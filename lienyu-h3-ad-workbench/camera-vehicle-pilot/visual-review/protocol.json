@@ -1,0 +1,43 @@
+{
+  "study": "camera-and-vehicle-observability-v1",
+  "unit": "one full uncut six-second clip",
+  "car": [
+    "parked",
+    "forward",
+    "reverse",
+    "other",
+    "uncertain"
+  ],
+  "camera": [
+    "fixed",
+    "withdraw",
+    "other",
+    "uncertain"
+  ],
+  "continuity": [
+    "continuous",
+    "cut",
+    "uncertain"
+  ],
+  "car_rule": "Use head/tail orientation, tire contacts and fixed road/objects as independent cues. 'Forward' means nose-first and 'reverse' means tail-first regardless of screen direction. Screen translation alone is inconclusive if the camera also moves. For a parked car, judge its relation to the same ground features over time.",
+  "camera_rule": "Use fixed scene landmarks beyond the car to distinguish fixed-viewpoint generation, camera retreat and other movement. 'withdraw' requires a retreat-compatible perspective change (for example foreground/background parallax), not just shrinking size. When dolly and optical zoom are indistinguishable use uncertain. No physical pose ground truth is available.",
+  "continuity_rule": "A cut, montage or changing view without a continuous trajectory counts as cut. If a single direction cannot be observed across distinct shots use uncertain or other.",
+  "intention_accounting": "Record vehicle movement relative to the road and the camera class independently. For moving intentions require the requested left/right screen travel as part of the vehicle-axis pass. Joint pass requires vehicle axis, camera axis, a continuous shot and a sustained right-facing nose. Uncertain fields fail when required. For stationary intentions measure parked relative to the road; screen centre may drift under camera motion.",
+  "human_roles": "Two independent AI raters observe anonymous original movies/contact sheets. They receive no intended direction, schedule, seed or numerical tracker output. A third independent AI reads disputed axes blind to the first two votes; if no majority, retain uncertain. Evidence includes frame references and observable landmarks.",
+  "disclosure": "Each matched seed uses four different text prompts. Effects in three seeds and one generated scene do not constitute generalized camera control or an estimate of physical pose.",
+  "nose": [
+    "right",
+    "left",
+    "front_or_rear",
+    "changes",
+    "uncertain"
+  ],
+  "travel": [
+    "right",
+    "left",
+    "stationary",
+    "other",
+    "uncertain"
+  ],
+  "pose_rule": "Independently record screen-facing nose throughout the clip and the predominant screen travel of the car centre. Both moving intentions specify screen travel (right for forward, left for reverse). All four specify a right-facing nose throughout the shot. For camera retreat the ground anchor may have some screen displacement."
+}

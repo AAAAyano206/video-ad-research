@@ -1,0 +1,225 @@
+{
+  "audit_kind": "arithmetic_and_asset_audit_only",
+  "extra_step_csv_cross_check": {
+    "csv_improvement_fraction": 0.9599256978247646,
+    "csv_lab_distance_to_blue": 3.4911611080169678,
+    "distance_matches": true,
+    "improvement_matches": true,
+    "lookup": {
+      "alpha": 1.5,
+      "layer": 49,
+      "mode": "target_global",
+      "step": 1
+    },
+    "step3_high_layer_reference": {
+      "improvement_fraction": 0.08305482638629202,
+      "lab_distance_to_blue": 79.88169860839844,
+      "lookup": {
+        "alpha": 1.5,
+        "layer": 49,
+        "mode": "global",
+        "step": 3
+      }
+    },
+    "validation_json_improvement_fraction": 0.9599256978247646,
+    "validation_json_lab_distance_to_blue": 3.4911611080169678
+  },
+  "metric_definition": {
+    "background_mae": "Mean absolute RGB channel difference from the same-seed red baseline outside the car mask (RGB 0-255).",
+    "color_statistic": "Euclidean norm between mask-mean colors in OpenCV uint8 Lab; target is the direct blue-reference output under the same seed.",
+    "interpretation_limit": "The ratio measures recorded target-color proximity. It does not itself establish non-target preservation or video performance.",
+    "paint_roi": "Threshold original paint mask at >240 then erode with a 9x9 all-ones kernel.",
+    "reported_configuration": {
+      "alpha": 1.5,
+      "development_seed": 42,
+      "held_out_seed": 101,
+      "layer": 49,
+      "mode": "target_global",
+      "step": 1
+    },
+    "reported_improvement_formula": "1 - candidate_distance / red_baseline_distance",
+    "reported_metric": "paint_lab_distance_to_blue"
+  },
+  "missing_for_full_reproduction_audit": [
+    "red and blue reference PNG inputs",
+    "paint, car, and wheel masks (far-background ROI is derived from the car mask)",
+    "complete, traceably mapped per-arm output PNG sets for seed42 and seed101",
+    "per-arm request and response records with model revision and service configuration",
+    "captured hidden states, donor delta, and same-norm random direction artifacts",
+    "hook patch or exact source revision that implements the injection",
+    "contact-sheet provenance mapping figure panels to output hashes",
+    "video samples and temporal evaluation artifacts"
+  ],
+  "record_inventory": {
+    "extra_step_metrics": "records/phase1_1_extra_step_metrics.csv",
+    "high_layer_metrics": "records/phase1_1_high_layer_metrics.csv",
+    "readme": "README.md",
+    "validation_metrics": "records/phase1_1_validation_metrics.json"
+  },
+  "schema_version": 1,
+  "scope": {
+    "not_performed": [
+      "model execution",
+      "image metric recomputation from source outputs",
+      "independent visual-quality judgement",
+      "training or checkpoint validation"
+    ],
+    "performed": [
+      "tar-member inventory",
+      "recorded-distance arithmetic",
+      "CSV-to-JSON consistency checks",
+      "PNG container identity checks"
+    ]
+  },
+  "source_archive": {
+    "filename": "h3_phase1_1_96pct_reproduction_v2.tar.gz",
+    "package_root": "h3_phase1_1_96pct_reproduction_v2",
+    "regular_file_count": 42,
+    "sha256": "7b82d7b5990e3c1023eee8e7442635eeab5e124acc41b0579db9a337d88eb69c"
+  },
+  "source_png_identity": {
+    "conclusion": "The archive retains two PNG figures with hash and IHDR identities. The complete baselines, per-arm outputs, masks and mapping of the figures to original output hashes needed to recompute image metrics are absent.",
+    "figures": {
+      "figures/phase1_1_l49_p15.png": {
+        "bit_depth": 8,
+        "byte_count": 3147060,
+        "color_type": 2,
+        "compression_method": 0,
+        "filter_method": 0,
+        "height": 1024,
+        "ihdr_valid": true,
+        "interlace_method": 0,
+        "png_signature_valid": true,
+        "sha256": "ed87832c8156b8a77f8616b890ae717c769b2bdfcba2701a00c41add0fcae365",
+        "width": 1024
+      },
+      "figures/phase1_1_l49_s1_g15.png": {
+        "bit_depth": 8,
+        "byte_count": 3147060,
+        "color_type": 2,
+        "compression_method": 0,
+        "filter_method": 0,
+        "height": 1024,
+        "ihdr_valid": true,
+        "interlace_method": 0,
+        "png_signature_valid": true,
+        "sha256": "2c9df5da07a1a5e11ed44ea97ab7c422b218b3ba2342c7936a13f40955e66327",
+        "width": 1024
+      }
+    },
+    "retained_figure_count": 2,
+    "retained_png_count": 2
+  },
+  "validation_ratio_checks": {
+    "seed101": {
+      "alpha_zero_check": {
+        "background_mae_from_red": 0.0,
+        "exact_red": true,
+        "paint_lab_distance_matches_red": true
+      },
+      "arms": {
+        "alpha0": {
+          "background_mae_from_red": 0.0,
+          "exact_red": true,
+          "paint_improvement_fraction_recorded": 0.0,
+          "paint_lab_distance_to_blue": 78.90192413330078,
+          "wheel_mae_from_red": 0.0
+        },
+        "blue": {
+          "background_mae_from_red": 5.949731826782227,
+          "exact_red": false,
+          "paint_improvement_fraction_recorded": 1.0,
+          "paint_lab_distance_to_blue": 0.0,
+          "wheel_mae_from_red": 6.004940032958984
+        },
+        "hidden": {
+          "background_mae_from_red": 10.93053913116455,
+          "exact_red": false,
+          "paint_improvement_fraction_recorded": 0.8240084712255555,
+          "paint_lab_distance_to_blue": 13.886070251464844,
+          "wheel_mae_from_red": 5.146333694458008
+        },
+        "random": {
+          "background_mae_from_red": 9.136517524719238,
+          "exact_red": false,
+          "paint_improvement_fraction_recorded": -0.01909526096582681,
+          "paint_lab_distance_to_blue": 80.40857696533203,
+          "wheel_mae_from_red": 2.671658754348755
+        },
+        "red": {
+          "background_mae_from_red": 0.0,
+          "exact_red": true,
+          "paint_improvement_fraction_recorded": 0.0,
+          "paint_lab_distance_to_blue": 78.90192413330078,
+          "wheel_mae_from_red": 0.0
+        }
+      },
+      "baseline_arm": "red",
+      "improved_arm": "hidden",
+      "random_control_arm": "random",
+      "ratio_check": {
+        "baseline_distance": 78.90192413330078,
+        "formula": "1 - improved_distance / baseline_distance",
+        "improved_distance": 13.886070251464844,
+        "improved_improvement_fraction_calculated": 0.8240084712255555,
+        "improved_improvement_fraction_recorded": 0.8240084712255555,
+        "improved_improvement_percent_calculated": 82.40084712255555,
+        "improved_matches_recorded": true,
+        "random_distance": 80.40857696533203,
+        "random_improvement_fraction_calculated": -0.01909526096582681,
+        "random_improvement_fraction_recorded": -0.01909526096582681,
+        "random_improvement_percent_calculated": -1.909526096582681,
+        "random_matches_recorded": true
+      }
+    },
+    "seed42": {
+      "arms": {
+        "blue": {
+          "background_mae_from_red": 2.837306022644043,
+          "exact_red": false,
+          "paint_improvement_fraction_recorded": 1.0,
+          "paint_lab_distance_to_blue": 0.0,
+          "wheel_mae_from_red": 12.994150161743164
+        },
+        "hidden": {
+          "background_mae_from_red": 1.3188984394073486,
+          "exact_red": false,
+          "paint_improvement_fraction_recorded": 0.9599256978247646,
+          "paint_lab_distance_to_blue": 3.4911611080169678,
+          "wheel_mae_from_red": 5.858190536499023
+        },
+        "random": {
+          "background_mae_from_red": 0.7358366847038269,
+          "exact_red": false,
+          "paint_improvement_fraction_recorded": -0.0020699513233903843,
+          "paint_lab_distance_to_blue": 87.29753112792969,
+          "wheel_mae_from_red": 1.7650285959243774
+        },
+        "red": {
+          "background_mae_from_red": 0.0,
+          "exact_red": true,
+          "paint_improvement_fraction_recorded": 0.0,
+          "paint_lab_distance_to_blue": 87.11720275878906,
+          "wheel_mae_from_red": 0.0
+        }
+      },
+      "baseline_arm": "red",
+      "improved_arm": "hidden",
+      "random_control_arm": "random",
+      "ratio_check": {
+        "baseline_distance": 87.11720275878906,
+        "formula": "1 - improved_distance / baseline_distance",
+        "improved_distance": 3.4911611080169678,
+        "improved_improvement_fraction_calculated": 0.9599256978247646,
+        "improved_improvement_fraction_recorded": 0.9599256978247646,
+        "improved_improvement_percent_calculated": 95.99256978247645,
+        "improved_matches_recorded": true,
+        "random_distance": 87.29753112792969,
+        "random_improvement_fraction_calculated": -0.0020699513233903843,
+        "random_improvement_fraction_recorded": -0.0020699513233903843,
+        "random_improvement_percent_calculated": -0.20699513233903843,
+        "random_matches_recorded": true
+      }
+    }
+  }
+}

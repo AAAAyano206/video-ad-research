@@ -1,0 +1,8 @@
+{
+  "id": "tail-visual-range", "revision": 1, "status": "historical",
+  "intent": "仅修改最后一个视觉素材，计算四段编码中需要更新的时间范围。",
+  "scope": "已验证的硬切时间线，各镜头相邻且没有时间重叠；不涉及声音或字幕。",
+  "instruction": "从前一镜结束时刻开始重做最后一镜，时刻取自当前模板。",
+  "source": "hypit-component-pilot/segment-isolation/results/receipt.json",
+  "reason_superseded": "叠化转场中，末镜素材在前一镜结束前已经可见。旧版保留用于复盘。"
+}

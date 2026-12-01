@@ -1,0 +1,41 @@
+{
+  "request_id": "paint-closing-12104",
+  "template_sha256": "42ebcb44a558de35963b71f4e259bcc5dc31dd5c115b39e922519a00e2e16ca3",
+  "selection": {
+    "entity": "hero-car",
+    "attribute": "vehicle.paint_color",
+    "shot": "closing-car",
+    "alpha": 3.25
+  },
+  "shots": [
+    {
+      "shot": "opening-car",
+      "impact": false,
+      "source_sha256": "5d8d7856d054017e8be3b824b818330f84fe79f80b642294ab65dda25ac84f79",
+      "source": "lienyu-h3-ad-workbench/r2/results/runs/concrete-studio-12102--base/video.mp4"
+    },
+    {
+      "shot": "shared-insert",
+      "impact": false,
+      "source_sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22",
+      "source": "lienyu-h3-ad-workbench/results/runs/river-insert--base/video.mp4"
+    },
+    {
+      "shot": "closing-car",
+      "impact": true,
+      "source_sha256": "856c28efe6018b5155e1c290461103c047dabf48d1216b3425110dd8c8d53b35",
+      "source": "lienyu-h3-ad-workbench/r2/results/runs/dusk-service-bay-12104--base/video.mp4"
+    }
+  ],
+  "expected_impacted": [
+    "closing-car"
+  ],
+  "source_package": "dusk-service-bay-12104--base",
+  "seed": 12104,
+  "duration": 6,
+  "width": 384,
+  "height": 256,
+  "steps": 4,
+  "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+  "direction_sha256": "69ca4d9228f7bc13dbae36fb5e2b0e9f32c012c9eda55df6a4edcfc9e9a3a918"
+}

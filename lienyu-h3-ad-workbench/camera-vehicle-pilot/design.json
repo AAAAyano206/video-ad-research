@@ -1,0 +1,38 @@
+{
+  "experiment_id": "h3-camera-versus-vehicle-motion-v1",
+  "status": "frozen_before_submission",
+  "model": "MiniMax-H3",
+  "runtime": "ModelArts Ascend NPU",
+  "seeds": [24101, 24102, 24103],
+  "settings": {
+    "duration_seconds": 6,
+    "fps": 24,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "common_prompt": "A single continuous daylight automotive proving-ground shot. One complete red passenger car is fully visible in a clean side-front or side view, with the front of the car pointing toward screen right. Fixed painted ground lane markings and several vertical background pillars remain clearly visible for motion reference. Realistic commercial automotive footage, stable geometry, no cuts, no additional vehicles, no people.",
+  "arms": {
+    "parked-locked": "The car remains parked and completely stationary. The physical camera is locked to a tripod and remains completely stationary. No pan, tilt, orbit, dolly, zoom, crop animation, reframing, or focal-length change.",
+    "forward-locked": "The physical camera is locked to a tripod and remains completely stationary. The car drives forward nose-first toward screen right along the lane. No reversing, no U-turn, no pan, tilt, orbit, dolly, zoom, crop animation, reframing, or focal-length change.",
+    "reverse-locked": "The physical camera is locked to a tripod and remains completely stationary. Without turning around, the car reverses tail-first toward screen left along the lane while its nose continues pointing screen right. No forward driving, no U-turn, no pan, tilt, orbit, dolly, zoom, crop animation, reframing, or focal-length change.",
+    "parked-dolly-away": "The car remains parked and completely stationary. The physical camera performs a straight backward dolly away from the car, increasing the camera-to-car distance. No optical zoom, digital zoom, crop animation, pan, tilt, orbit, or car motion. The fixed lane markings and background pillars reveal the physical camera translation and increasing field of view."
+  },
+  "request_count": 12,
+  "primary_axes": {
+    "vehicle_motion": ["stationary", "nose-first screen-right", "tail-first screen-left without turn"],
+    "camera_motion": ["locked physical camera", "physical backward dolly away without zoom"]
+  },
+  "source_only_review_fields": [
+    "vehicle direction: stationary, nose-first right, tail-first left, other, uncertain",
+    "camera behavior: locked, backward dolly away, other, uncertain",
+    "single continuous shot and car orientation retained"
+  ],
+  "interpretation_limits": [
+    "Each of the twelve outputs is an independent prompted generation, not a prompt-free replay.",
+    "The same three seeds are reused across arms. Actual recorded video and audio noise tensors and initial latent tensors must be compared across arms before treating seed reuse as matched noise.",
+    "Prompt compliance is judged from complete videos. Sparse coordinate measurements can support but cannot replace blinded visual review.",
+    "This pilot tests instruction separation in one proving-ground scene. It does not establish cross-scene, cross-model, or production-ad generalization."
+  ]
+}

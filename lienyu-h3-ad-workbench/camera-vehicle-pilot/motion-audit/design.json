@@ -1,0 +1,52 @@
+{
+  "experiment_id": "h3-camera-vehicle-motion-proxy-audit-v1",
+  "status": "frozen_before_media_available",
+  "scope": "Twelve original H3 development clips. Image measurements are explanatory proxies, not physical camera ground truth or blind intent judgments.",
+  "expected_cases": {
+    "seeds": [24101, 24102, 24103],
+    "intents": ["parked-locked", "forward-locked", "reverse-locked", "parked-dolly-away"]
+  },
+  "media_contract": {
+    "frames": 144,
+    "fps": 24,
+    "width": 384,
+    "height": 256,
+    "manifest_fields": ["id", "seed", "intent", "video", "video_sha256"]
+  },
+  "vehicle_proxy": {
+    "definition": "Per-frame high-chroma red pixels in OpenCV HSV (hue <= 16 or >= 163, saturation >= 55, value >= 25), morphologically closed with a 5 px ellipse. Retain components of at least 20 px whose centroids are in the lower 90% of the frame, then select the component nearest the prior accepted center. On the first frame, prefer the largest component in the central 90% of the image.",
+    "reported": [
+      "valid frame count",
+      "bounding-box center x and width on each valid frame",
+      "median center and width in frames 0-11 and 132-143",
+      "center displacement divided by starting width",
+      "ending-to-starting width ratio"
+    ],
+    "limit": "This tracks visible red chroma. It may miss shadows or reflections and may include red background. It is not a detector-based vehicle box."
+  },
+  "background_proxy": {
+    "definition": "For every adjacent pair, detect up to 500 Shi-Tomasi corners outside a 15 px dilation of the union of the two red-proxy boxes. Track them with pyramidal Lucas-Kanade flow and estimate a partial affine transform with RANSAC. Keep the pair only with at least 20 tracked points, 12 RANSAC inliers, and inlier fraction >= 0.45.",
+    "reported": [
+      "valid adjacent-pair count out of 143",
+      "median tracked-point flow magnitude",
+      "median affine translation magnitude",
+      "median affine scale",
+      "cumulative affine transform from valid pairs",
+      "maximum adjacent-frame luma mean absolute difference",
+      "unreliable pair indices"
+    ],
+    "limit": "A coherent background transform is consistent with camera or whole-scene motion, but 2D flow cannot by itself prove physical dolly motion. Generated geometry, moving shadows, parallax and cuts can affect it."
+  },
+  "comparison_windows": {
+    "start_frames_zero_based": [0, 11],
+    "end_frames_zero_based": [132, 143],
+    "figure_seed": 24102,
+    "figure_frames_zero_based": [0, 72, 143]
+  },
+  "interpretation": [
+    "Measurements are compared by seed so that each four-intent group shares the registered seed, prompt stem and generation settings.",
+    "No threshold in this audit determines pass or fail. Independent full-video reviewers judge whether the requested vehicle and camera motion occurred.",
+    "Every clip remains in the denominator. Missing proxy detections and unreliable flow pairs are reported rather than imputed.",
+    "The analysis must not read independent review labels."
+  ]
+}

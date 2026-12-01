@@ -1,0 +1,60 @@
+{
+  "experiment_id": "hypit-native-half-second-dissolve-v1",
+  "status": "svml_frozen_before_prediction_and_render",
+  "scope": "fresh half-second transition derived from fixed H3 development assets",
+  "hypit_version": "0.3.3",
+  "fps": 24,
+  "canvas": [768, 432],
+  "total_frames": 420,
+  "total_seconds": 17.5,
+  "timeline": {
+    "opening": [0, 144],
+    "river": [144, 288],
+    "tail": [276, 420],
+    "river_only": [144, 276],
+    "dissolve": [276, 288],
+    "tail_only": [288, 420],
+    "soundtrack": [0, 420]
+  },
+  "dissolve": {
+    "native_form": "@hypit/visual-track@1 Motion referenced by the tail Clip",
+    "tail_z": 1,
+    "river_z": 0,
+    "easing": "linear",
+    "alpha_by_absolute_frame": "(frame - 276 + 1) / 12 for absolute frames 276 through 287",
+    "pose_start": {
+      "at": "start",
+      "opacity": 0.08333333333333333,
+      "easing": "linear"
+    },
+    "pose_full": {
+      "at": "11f",
+      "opacity": 1.0
+    },
+    "pose_hold": {
+      "at": "end",
+      "opacity": 1.0
+    }
+  },
+  "variants": {
+    "red-tail": "dusk-service-bay-12104--base",
+    "blue-tail": "dusk-service-bay-12104--annotated"
+  },
+  "fixed_inputs": {
+    "opening_sha256": "5d8d7856d054017e8be3b824b818330f84fe79f80b642294ab65dda25ac84f79",
+    "river_sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22",
+    "red_tail_sha256": "856c28efe6018b5155e1c290461103c047dabf48d1216b3425110dd8c8d53b35",
+    "blue_tail_sha256": "acf39d04f839dc55f1704dd92e3860437806e67c3413c43b9c7c23ac7f8c779c",
+    "soundtrack_source": "hypit-component-pilot/results/red-red/final.mp4",
+    "soundtrack_selection": "first 420 video-clock frames",
+    "same_soundtrack_for_both_variants": true
+  },
+  "frozen_svml": "template/ad.svml",
+  "prediction_rule": "The independent prediction must be locked from the frozen SVML before native plan, build, capture, or output frames are opened.",
+  "capture": "save the exact PNG byte stream passed from Chromium to native FFmpeg",
+  "interpretation": [
+    "No new H3 inference is part of this experiment.",
+    "Browser-frame dependency and continuous H.264 propagation are separate measurements.",
+    "This round tests whether a card derived from the one-second transition generalizes to a fresh half-second transition."
+  ]
+}

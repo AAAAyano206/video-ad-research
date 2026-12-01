@@ -1,0 +1,49 @@
+{
+  "experiment_id": "hypit-native-dissolve-tail-swap-v1",
+  "status": "frozen_before_native_build",
+  "scope": "two revealed H3 development compositions; native Hypit 0.3.3 local build",
+  "fps": 24,
+  "canvas": [768, 432],
+  "total_frames": 408,
+  "timeline": {
+    "opening": [0, 144],
+    "river": [144, 288],
+    "tail": [264, 408],
+    "river_only": [144, 264],
+    "dissolve": [264, 288],
+    "tail_only": [288, 408]
+  },
+  "dissolve": {
+    "implementation": "native @hypit/visual-track Motion referenced by the tail Clip",
+    "tail_z": 1,
+    "river_z": 0,
+    "easing": "linear",
+    "tail_alpha_by_absolute_frame": "(frame - 264 + 1) / 24 for frames 264 through 287",
+    "tail_pose_start": 0.041666666666666664,
+    "tail_pose_end_frame_local": 23,
+    "tail_pose_end": 1.0
+  },
+  "audio": {
+    "source": "hypit-component-pilot/results/red-red/final.mp4",
+    "selection": "first 408 video-clock frames of one shared 18-second baseline soundtrack",
+    "same_for_both_variants": true
+  },
+  "variants": {
+    "red-tail": "dusk-service-bay-12104--base",
+    "blue-tail": "dusk-service-bay-12104--annotated"
+  },
+  "fixed_inputs": {
+    "opening_sha256": "5d8d7856d054017e8be3b824b818330f84fe79f80b642294ab65dda25ac84f79",
+    "river_sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22",
+    "red_tail_sha256": "856c28efe6018b5155e1c290461103c047dabf48d1216b3425110dd8c8d53b35",
+    "blue_tail_sha256": "acf39d04f839dc55f1704dd92e3860437806e67c3413c43b9c7c23ac7f8c779c"
+  },
+  "capture": "save the exact PNG byte stream sent by Chromium to the native FFmpeg encoder",
+  "primary_comparison": "red-tail versus blue-tail browser PNG frames, before H.264",
+  "interpretation": [
+    "Changing the tail is expected to change the 24 dissolve frames and the 120 tail-only frames.",
+    "Opening and river-only frames are expected to remain byte-identical before encoding.",
+    "Continuous H.264 can propagate differences outside the authored visual dependency; report it separately.",
+    "No H3 inference is performed in this experiment."
+  ]
+}

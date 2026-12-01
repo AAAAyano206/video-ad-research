@@ -1,0 +1,115 @@
+{
+  "verification_date": "2026-12-01",
+  "jobs": [
+    {
+      "scene": "opening",
+      "strength": 2.5,
+      "business_job_id": "85ad04a6-c90f-4566-b340-c05d61b08f26",
+      "h3_prompt_id": "1008362b-d02d-4dbd-ab9d-e16a7ff42a92",
+      "hypit_build_id": "bld_20261201T125619841Z_E8C27E6279",
+      "created_at": "2026-12-01T12:55:26.382+00:00",
+      "finished_at": "2026-12-01T12:56:36.623+00:00",
+      "elapsed_s": 70.241,
+      "h3_graph_s": 18.23,
+      "local_render_adapter_s": 18.383,
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "modelarts_workers_restored": true,
+      "h3_graph_acceptances": 1,
+      "input_condition_sha256": "b7683e3d6a5f87024376e0963de1df2371d4dce00e986699ef0699163597d7b2",
+      "edited_condition_sha256": "b937350cccbf16e35c78394fe9f02e4f72f0a4a4dc4499dca355074008aae34b",
+      "noise_sha256": "fcacfe8f66d6b486e76da995aa23db354c15acd3f895cc2ce71d3a7bfa2440d4",
+      "direction_sha256": "69ca4d9228f7bc13dbae36fb5e2b0e9f32c012c9eda55df6a4edcfc9e9a3a918",
+      "shot_sha256": "7c4f87e3556878e42023c8b03b3674b051d3241e0154c68b9757e160bd3012a3",
+      "baseline_sha256": "fa3e53cfc3a545b75e3724cfc4e84e22727602a0cfdcb9dfee0a8e0caa0f136d",
+      "export_sha256": "e55b6f50557b574d05a1e5334a8d9b457a341f55706435112467f5c75c8b0ce8",
+      "hypit_input_hashes_in_timeline_order": [
+        "fde420c56e28bcbde18c9a7b232527962047dac5dfc046acc33954513c3e2325",
+        "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22",
+        "856c28efe6018b5155e1c290461103c047dabf48d1216b3425110dd8c8d53b35"
+      ],
+      "unchanged_two_source_inputs_verified": true,
+      "selected_shot_visual_match": {
+        "method": "decoded RGB-equivalent PSNR after contain-fit reconstruction",
+        "timeline_start_seconds": 0,
+        "average_psnr_db": 39.048028,
+        "acceptance_threshold_db": 30.0,
+        "matched": true
+      },
+      "audio_pcm_exact": true,
+      "rgb_mae_per_six_seconds_out_of_255": [
+        28.7579495,
+        0.9522185,
+        1.3376078
+      ],
+      "frames": 432,
+      "duration_seconds": 18.0,
+      "size": [
+        768,
+        432
+      ],
+      "fps": "24/1",
+      "export": "opening-ad.mp4",
+      "screenshot": "opening-workbench.png",
+      "frame_audit": "opening-frame-audit.json"
+    },
+    {
+      "scene": "closing",
+      "strength": 3.5,
+      "business_job_id": "b0d6981b-1ca3-40a1-a626-1e40b13f9567",
+      "h3_prompt_id": "a4902fed-6215-4d1a-92a1-11ecff7ef28e",
+      "hypit_build_id": "bld_20261201T125243096Z_C96771EBE7",
+      "created_at": "2026-12-01T12:51:43.909+00:00",
+      "finished_at": "2026-12-01T12:53:01.298+00:00",
+      "elapsed_s": 77.389,
+      "h3_graph_s": 18.411,
+      "local_render_adapter_s": 22.956,
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "modelarts_workers_restored": true,
+      "h3_graph_acceptances": 1,
+      "input_condition_sha256": "f97d26d8dfccff804ca36c23df0ab05f77ebcb3cd5bbd87750519528a5a95be9",
+      "edited_condition_sha256": "ebb85f8054b8651151500f6cb250e5eb1922690997b052166aa96f5e55f967da",
+      "noise_sha256": "ab264968f4f225a76c09b94feb88f93dc5478319f9e5c232ed6d6fbb0cb6c764",
+      "direction_sha256": "69ca4d9228f7bc13dbae36fb5e2b0e9f32c012c9eda55df6a4edcfc9e9a3a918",
+      "shot_sha256": "f67b97d08224dab9110f044c6ef431c89111bfad92f38486bde66bc9a244629c",
+      "baseline_sha256": "fa3e53cfc3a545b75e3724cfc4e84e22727602a0cfdcb9dfee0a8e0caa0f136d",
+      "export_sha256": "28ffc8265f0a5d07bfaebc5dc33308b26f9e651c61dacf70c6c74190b6238d26",
+      "hypit_input_hashes_in_timeline_order": [
+        "5d8d7856d054017e8be3b824b818330f84fe79f80b642294ab65dda25ac84f79",
+        "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22",
+        "4e84a72fd01e98522b0090946663f487cb0864bb61f90c3c21c77b26f5e913ba"
+      ],
+      "unchanged_two_source_inputs_verified": true,
+      "selected_shot_visual_match": {
+        "method": "decoded RGB-equivalent PSNR after contain-fit reconstruction",
+        "timeline_start_seconds": 12,
+        "average_psnr_db": 38.996469,
+        "acceptance_threshold_db": 30.0,
+        "matched": true
+      },
+      "audio_pcm_exact": true,
+      "rgb_mae_per_six_seconds_out_of_255": [
+        1.4733839,
+        0.9552912,
+        36.526388
+      ],
+      "frames": 432,
+      "duration_seconds": 18.0,
+      "size": [
+        768,
+        432
+      ],
+      "fps": "24/1",
+      "export": "closing-ad.mp4",
+      "screenshot": "closing-workbench.png",
+      "frame_audit": "closing-frame-audit.json"
+    }
+  ],
+  "api_checks": {
+    "same_id_same_options": 200,
+    "same_id_different_options": 409,
+    "out_of_range": 400,
+    "cross_origin_submit": 403,
+    "video_range": 206,
+    "jobs_after_retry_checks": 2
+  }
+}

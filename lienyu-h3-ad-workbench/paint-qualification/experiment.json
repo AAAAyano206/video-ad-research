@@ -1,0 +1,72 @@
+{
+  "id": "h3-paint-qualification-r3-predeclared",
+  "status": "design_only_no_formal_samples_scored",
+  "attribute": "vehicle.paint_color",
+  "direction_alpha": 4.0,
+  "holdout_seeds": [
+    23101,
+    23102,
+    23103
+  ],
+  "holdout": {
+    "overcast-tram-depot": "Six-second continuous automotive catalogue shot. A metallic red coupe passes slowly across an overcast tram depot. The camera tracks its rear three-quarter view, the entire car visible. Clearly visible red painted roof pillars and lower rear bumper, dark window glass, red tail lamps, silver wheels. Neutral diffuse light, realistic materials, no cuts, no titles.",
+    "sunlit-glass-arcade": "Six-second automotive catalogue shot, a metallic red coupe rolls slowly past a glass arcade. Low side tracking camera, full car with a red painted wing and narrow red painted window frame. A warm reflection travels across the rear door and glass, lamps and wheels distinct, no cuts, no titles.",
+    "covered-ferry-exit": "Six-second automotive catalogue shot from rear three-quarter. A metallic red coupe rolls from a shaded covered ferry exit into soft daylight. Slow continuous camera move, full car visible. Dark red painted rocker and bumper, dark windows and red tail lamps. A narrow post briefly occludes the side of the vehicle. No cuts or titles."
+  },
+  "story": [],
+  "capture": {
+    "duration_seconds": 6,
+    "frames_per_second": 24,
+    "width": 384,
+    "height": 256,
+    "sampler_steps": 4,
+    "seed_policy": "R2 cases(): seed plus 3 times the zero-based scene index, preserving the listed ordering"
+  },
+  "comparison": {
+    "palette_sources": [
+      "recorded H3 video target-vector donor (primary)",
+      "experimental image-derived palette, after native H3-Image replay and a development-only transfer check"
+    ],
+    "source_masks": [
+      "frozen R2 reference mask",
+      "revised source-only mask frozen before new variants"
+    ],
+    "controls": [
+      "A0 replay with original archived video conditioning and noise",
+      "video equal-norm random direction on the same mask",
+      "image experiment only: alpha zero and equal-norm random as specified in the archive"
+    ],
+    "blind_review": "Review the complete anonymous clip against its source. Two independent reviewers, adjudicate disagreements. An unresolved or invisible required check cannot count as a pass. Report the primary source-annotated and fully automatic arms separately.",
+    "original_image_method": {
+      "source_archive": "h3_phase1_1_96pct_reproduction_v2.tar.gz",
+      "model": "MiniMax-H3-Image",
+      "direction": "paired blue minus red target hidden, same initial target state, built on seed 42",
+      "block": 49,
+      "step": 1,
+      "mode": "target_global",
+      "alpha": 1.5,
+      "image_steps": 6,
+      "validation_seed": 101,
+      "reference_metrics": "donor-audit.json",
+      "video_direct_hook": "unvalidated; R2 video has 4 sampler steps, and a shared layer index is insufficient to establish model equivalence"
+    },
+    "primary_arm": "archived video target-vector palette + revised source-annotated mask; choose and freeze mask code and annotation rules on revealed R2 before generating prospective variants",
+    "secondary": "Report the other arms by name. Additional image-derived arms require the supported transfer path and cannot replace the prespecified primary outcome."
+  },
+  "acceptance": {
+    "primary": "source-annotated protected paint",
+    "n": 9,
+    "advance_to_full_ad_at": 8,
+    "target": 9,
+    "strict_fields": [
+      "blue paint target",
+      "stable and complete across visible intervals",
+      "original body",
+      "original scene",
+      "original relative camera",
+      "other protected details and effects including lamps, glass, wheels, reflections and spill"
+    ],
+    "cost": "Record added inference and annotation/rework. Qualified-ad cost requires accepted whole ads.",
+    "cohort_policy": "Keep all nine planned cases and report failures or generation faults. The disclosed R2 shots are development examples. If a new result informs another tuning cycle, use a different fresh cohort for its confirmation."
+  }
+}

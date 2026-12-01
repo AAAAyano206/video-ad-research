@@ -1,0 +1,46 @@
+{
+  "experiment_id": "r3-reflection-exclusion-causal-audit-v1",
+  "status": "frozen_before_render",
+  "scope": "revealed R3 development set; not a qualification result",
+  "question": "Does the existing reflection exclusion itself account for visible red paint islands when every other frozen source-side choice is held fixed?",
+  "cases": [
+    "overcast-tram-depot-23103",
+    "sunlit-glass-arcade-23106",
+    "covered-ferry-exit-23107"
+  ],
+  "fixed_inputs": {
+    "source": "R3 source-only source.mp4",
+    "baseline_mask": "R3 revised.npz",
+    "baseline_video": "R3 annotated video.mp4",
+    "palette": "target_hue from the matching R3 annotated receipt",
+    "transfer": "the luminance-preserving paint_parts.transfer formula",
+    "video_encoding": "H.264 libx264 preset=fast crf=12 yuv420p, 24 fps",
+    "audio": "stream-copied from the R3 source"
+  },
+  "arms": {
+    "B0": "Recalculate the frozen revised paint mask without changing any selected pixel.",
+    "F": "Add only pixels that are weak-red, inside a source annotation whose kind is reflection, inside the existing include and frozen foreground masks, outside every other explicit exclusion, and absent from B0 paint.",
+    "N": "Attempt a disjoint same-frame area control inside frozen foreground, outside all frozen protection, every reflection polygon, and B0/F paint. Select deterministically by red-likeness, then distance to B0 paint, then raster index. Record rather than hide any capacity shortfall."
+  },
+  "weak_red_gate": {
+    "hue": "OpenCV hue <=16 or >=163",
+    "saturation_min": 25,
+    "value_min": 14,
+    "red_minus_green_min": 4,
+    "red_minus_blue_min": 3
+  },
+  "control_order": [
+    "smallest circular distance to red hue",
+    "largest saturation",
+    "largest red advantage over green and blue",
+    "smallest Euclidean distance to B0 paint",
+    "smallest raster index"
+  ],
+  "representative_frame_rule": "Per case, use the frame with the largest F-added pixel count; break ties by the lowest frame index.",
+  "interpretation_limits": [
+    "All three cases were selected after R3 failure review and are development evidence only.",
+    "F tests the existing reflection label only. It does not repair omitted ordinary paint, wheel-arch semantics, uncertain areas, or foreground errors.",
+    "N is an attempted area control. If a frame lacks enough eligible disjoint pixels, its shortfall remains in the formal result and N is not called area matched.",
+    "No H3 inference is added. A visual improvement cannot be promoted to R4 or 9/9 without a new frozen nine-video blind test."
+  ]
+}

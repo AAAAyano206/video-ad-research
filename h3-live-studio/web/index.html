@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#153f3a" />
+    <title>H3 实时广告工作台</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+    <style>
+      .media-grid.shot-view {
+        grid-template-columns: 1fr;
+      }
+      .media-grid.shot-view .media-card.master {
+        display: none;
+      }
+      .view-switch button:disabled {
+        cursor: not-allowed;
+        opacity: 0.38;
+      }
+      .control-panel,
+      .comparison,
+      .job-section {
+        min-width: 0;
+      }
+      @media (max-width: 440px) {
+        #download-receipt {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="H3 实时广告工作台首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32">
+            <path
+              d="M5 7h10v7H9v5H5zm13 0h9v7h-9zM12 17h15v8H12zM5 22h4v3H5z"
+            />
+          </svg>
+        </span>
+        <span><strong>H3</strong><i>×</i><strong>Hypit</strong></span>
+        <span class="product-name">实时广告工作台</span>
+      </a>
+      <div class="connections" aria-label="服务连接状态">
+        <span class="connection" id="modelarts-status"
+          ><i></i><span>ModelArts 检查中</span></span
+        >
+        <span class="connection" id="hypit-status"
+          ><i></i><span>Hypit 检查中</span></span
+        >
+        <button
+          class="icon-button"
+          id="refresh-health"
+          type="button"
+          aria-label="重新检查连接"
+          title="重新检查连接"
+        >
+          <svg viewBox="0 0 24 24">
+            <path d="M20 7v5h-5M4 17v-5h5" />
+            <path
+              d="M18.1 9A7 7 0 0 0 6.4 6.4L4 9m16 6-2.4 2.6A7 7 0 0 1 5.9 15"
+            />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>改一个镜头，实时生成一条新广告</h1>
+          <p class="hero-copy">
+            提交后由 ModelArts 上的原 H3 生成镜头，回传后交给 Hypit
+            替换对应片段。页面持续读取真实任务状态，完成后自动装载新成片。
+          </p>
+        </div>
+        <div class="pipeline" aria-label="实时生成流程">
+          <div><b>01</b><span>提交编辑</span></div>
+          <i></i>
+          <div><b>02</b><span>H3 生成</span></div>
+          <i></i>
+          <div><b>03</b><span>镜头回传</span></div>
+          <i></i>
+          <div><b>04</b><span>Hypit 组片</span></div>
+        </div>
+      </section>
+
+      <section class="studio-grid">
+        <aside class="control-panel card">
+          <div class="section-heading">
+            <span>生成设置</span>
+          </div>
+          <form id="job-form">
+            <fieldset>
+              <legend>要替换的镜头</legend>
+              <div
+                class="shot-options"
+                id="shot-options"
+                role="radiogroup"
+                aria-label="选择镜头"
+              >
+                <span class="skeleton block"></span>
+                <span class="skeleton block"></span>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>
+                <span>蓝色方向强度</span><output id="strength-output">—</output>
+              </legend>
+              <input id="strength" name="strength" type="range" disabled />
+              <div class="range-labels">
+                <span id="strength-min">—</span><span>目标颜色更强</span
+                ><span id="strength-max">—</span>
+              </div>
+            </fieldset>
+            <div class="run-summary">
+              <div><span>模型</span><b>MiniMax H3</b></div>
+              <div><span>算力</span><b>ModelArts NPU</b></div>
+              <div><span>组片</span><b>Hypit 原生构建</b></div>
+            </div>
+            <button
+              class="primary-button"
+              id="submit-job"
+              type="submit"
+              disabled
+            >
+              <span>实时生成并替换</span>
+              <svg viewBox="0 0 24 24"><path d="m8 5 8 7-8 7" /></svg>
+            </button>
+          </form>
+          <p class="form-note" id="form-note">正在连接真实生成服务…</p>
+        </aside>
+
+        <section class="comparison card" aria-label="母版与生成结果">
+          <div class="comparison-header">
+            <div>
+              <h2>母版与生成成片</h2>
+            </div>
+            <div class="view-switch" role="group" aria-label="显示方式">
+              <button class="active" type="button" data-view="compare">
+                同步对照
+              </button>
+              <button type="button" data-view="shot" disabled>新镜头</button>
+            </div>
+          </div>
+          <div class="media-grid" id="media-grid">
+            <article class="media-card master">
+              <div class="media-label"><span>母版</span><em>基线</em></div>
+              <div class="video-shell">
+                <video
+                  id="baseline-video"
+                  playsinline
+                  preload="metadata"
+                  muted
+                ></video>
+                <div class="video-empty" id="baseline-empty">
+                  <span class="spinner"></span>
+                  <p>正在读取母版</p>
+                </div>
+              </div>
+            </article>
+            <article class="media-card result">
+              <div class="media-label">
+                <span id="result-label">生成成片</span
+                ><em id="result-state">等待生成</em>
+              </div>
+              <div class="video-shell">
+                <video
+                  id="result-video"
+                  playsinline
+                  preload="metadata"
+                  muted
+                ></video>
+                <div class="video-empty result-empty" id="result-empty">
+                  <svg viewBox="0 0 48 48">
+                    <path
+                      d="M12 8h24v32H12zM7 15h5m24 0h5M7 24h5m24 0h5M7 33h5m24 0h5"
+                    />
+                    <path d="m21 19 9 5-9 5z" />
+                  </svg>
+                  <strong>完成后在这里自动替换</strong>
+                  <p>生成镜头和完整广告均来自本次真实任务</p>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="transport">
+            <button
+              class="transport-play"
+              id="play-button"
+              type="button"
+              disabled
+              aria-label="同步播放"
+            >
+              <svg class="play-icon" viewBox="0 0 24 24">
+                <path d="m8 5 10 7-10 7z" />
+              </svg>
+              <svg class="pause-icon" viewBox="0 0 24 24">
+                <path d="M7 5h4v14H7zm7 0h4v14h-4z" />
+              </svg>
+            </button>
+            <span class="time" id="elapsed">00:00.00</span>
+            <input
+              id="seek"
+              type="range"
+              min="0"
+              max="1"
+              value="0"
+              step="0.01"
+              disabled
+              aria-label="同步播放位置"
+            />
+            <span class="time" id="duration">00:00.00</span>
+            <button
+              class="icon-button"
+              id="mute-button"
+              type="button"
+              disabled
+              aria-label="开启声音"
+              title="开启声音"
+            >
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M4 9h4l5-4v14l-5-4H4zM17 9a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12"
+                />
+              </svg>
+            </button>
+            <a
+              class="download-button disabled"
+              id="download-result"
+              aria-disabled="true"
+              download
+            >
+              <svg viewBox="0 0 24 24">
+                <path d="M12 4v11m-5-5 5 5 5-5M5 19h14" /></svg
+              ><span>下载成片</span>
+            </a>
+            <a
+              class="download-button disabled"
+              id="download-receipt"
+              aria-disabled="true"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg viewBox="0 0 24 24">
+                <path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7m-7 4h5" /></svg
+              ><span>任务回执</span>
+            </a>
+          </div>
+        </section>
+      </section>
+
+      <section class="job-section card">
+        <div class="job-header">
+          <div>
+            <h2>真实任务进度</h2>
+          </div>
+          <div class="job-actions">
+            <span class="job-clock" id="job-clock">尚未提交</span>
+            <button
+              class="secondary-button"
+              id="refresh-job"
+              type="button"
+              disabled
+            >
+              <svg viewBox="0 0 24 24">
+                <path d="M20 7v5h-5M4 17v-5h5" />
+                <path
+                  d="M18.1 9A7 7 0 0 0 6.4 6.4L4 9m16 6-2.4 2.6A7 7 0 0 1 5.9 15"
+                />
+              </svg>
+              刷新任务
+            </button>
+          </div>
+        </div>
+        <div class="job-body idle" id="job-body">
+          <div class="empty-job" id="empty-job">
+            <span
+              >选择镜头和强度，提交后这里会显示服务器返回的每个真实阶段。</span
+            >
+          </div>
+          <div class="job-overview" id="job-overview" hidden>
+            <div class="job-identity">
+              <span class="status-badge" id="job-status"
+                ><i></i><span>排队中</span></span
+              >
+              <p>任务 ID <code id="job-id">—</code></p>
+              <p id="job-message">等待执行</p>
+            </div>
+            <div class="job-facts">
+              <div><span>H3 图任务</span><b id="model-job-id">等待返回</b></div>
+              <div><span>当前阶段</span><b id="job-stage">—</b></div>
+              <div><span>开始时间</span><b id="job-started">—</b></div>
+              <div><span>耗时</span><b id="job-elapsed">—</b></div>
+            </div>
+          </div>
+          <ol class="event-list" id="event-list" hidden></ol>
+          <div class="error-panel" id="error-panel" hidden>
+            <strong>任务未完成</strong>
+            <p id="error-detail"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span
+        >页面仅展示服务器真实返回的任务与媒体，刷新页面后会恢复最近一次任务。</span
+      >
+      <span>H3 × Hypit 研究工程</span>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

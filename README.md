@@ -4,6 +4,8 @@
 
 本仓库是研究过程的归档，包含大量负结果和未达标结论。数字口径以 [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md) 为准，各工程的细节和证据在对应目录的 README 里。
 
+[打开实时广告工作台工程](h3-live-studio/README.md)，可连接 ModelArts 原 H3 生成开场或收尾镜头，并用 Hypit 现场导出 18 秒新成片。
+
 ## 结论速览
 
 更新于 2026-11-26。

@@ -1,0 +1,28 @@
+{
+  "schema": "h3-paint-boundary-figure-selection.v1",
+  "method": "per case, select the earliest frame with the maximum count of combined_paint minus previous_f_paint; masks only, before rendering or output review",
+  "design_sha256": "143ab0c8c511ad163f11b7193c44677e95e20c58905aa022d0ca8e619a1dca4f",
+  "cases": {
+    "overcast-tram-depot-23103": {
+      "frame_0_based": 40,
+      "added_pixels_in_frame": 871,
+      "added_pixels_all_frames": 94601,
+      "frames_with_additions": 144,
+      "mask_sha256": "dcee1f7f5a25c247bfaeed82c10e056b0432da2fe1a45ca2af4439b67db88be0"
+    },
+    "sunlit-glass-arcade-23106": {
+      "frame_0_based": 106,
+      "added_pixels_in_frame": 1193,
+      "added_pixels_all_frames": 120456,
+      "frames_with_additions": 144,
+      "mask_sha256": "b3f5325ec2b8c81aaa2eb3873845a6a4aba01097fd7fbd1b1061dfd9e7e97af0"
+    },
+    "covered-ferry-exit-23107": {
+      "frame_0_based": 22,
+      "added_pixels_in_frame": 1331,
+      "added_pixels_all_frames": 59919,
+      "frames_with_additions": 144,
+      "mask_sha256": "1308a99b29289855b24d4f8c0774823448f0f2e0025f0b5f0c4980c853e3b20f"
+    }
+  }
+}

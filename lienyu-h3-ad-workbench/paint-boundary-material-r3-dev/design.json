@@ -1,0 +1,31 @@
+{
+  "experiment_id": "r3-glass-wheel-boundary-material-audit-v1",
+  "status": "frozen_before_run",
+  "scope": "revealed R3 development set derived from the frozen round-08 F masks",
+  "cases": [
+    "overcast-tram-depot-23103",
+    "sunlit-glass-arcade-23106",
+    "covered-ferry-exit-23107"
+  ],
+  "question": "Do the old glass and wheels protection boundaries contain strong-red pixels that remain connected to the round-08 paint material hypothesis?",
+  "fixed_inputs": {
+    "source": "the matching R3 source-only source.mp4",
+    "starting_paint": "round-08 f_paint",
+    "foreground": "the frozen R3 foreground",
+    "protection": "the frozen R3 protected mask and original source-only exclusion polygons"
+  },
+  "derivation": {
+    "boundary_band": "For each named glass or wheels union, dilate by a radius-4 OpenCV elliptical kernel and subtract the radius-4 erosion. This is a band on both sides of the old polygon boundary.",
+    "color_gate": "Use paint_parts.red_support(frame)[1], the existing source strong-red definition.",
+    "connectivity_gate": "Keep pixels whose OpenCV L2 distanceTransform distance to round-08 F paint is at most 10 pixels.",
+    "spatial_gate": "Keep pixels inside the frozen vehicle foreground and outside round-08 F paint.",
+    "protection_gate": "Never release reflection, tail_lamp, other_lamp, occluder, uncertain, any remaining frozen protection, or overlap between glass and wheels. The glass arm also excludes the complete wheels union; the wheels arm also excludes the complete glass union.",
+    "combination": "Union the disjoint glass and wheels additions with round-08 F paint."
+  },
+  "interpretation_limits": [
+    "The boundary band proposes source pixels for independent material classification. It does not assume that every selected boundary pixel is paint.",
+    "The eroded glass and wheels interiors stay protected. All colors outside the source strong-red gate stay protected.",
+    "No material truth labels, round-08 point-review results, edited output, or target video may be read when deriving these masks.",
+    "This three-video revealed development result cannot be counted as an R4 qualification or as evidence of 9/9."
+  ]
+}

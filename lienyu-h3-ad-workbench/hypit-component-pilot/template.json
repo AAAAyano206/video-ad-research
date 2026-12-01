@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "template_id": "hypit-hero-car-paint-component-v1",
+  "frame_rate": 24,
+  "canvas": {
+    "width": 768,
+    "height": 432
+  },
+  "entities": {
+    "hero-car": {
+      "editable_attributes": [
+        "vehicle.paint_color"
+      ]
+    }
+  },
+  "shots": [
+    {
+      "id": "opening-car",
+      "role": "hero-car opening",
+      "entities": [
+        "hero-car"
+      ],
+      "attribute": "vehicle.paint_color",
+      "sources": {
+        "red": "../r2/results/runs/concrete-studio-12102--base/video.mp4",
+        "blue": "../r2/results/runs/concrete-studio-12102--annotated/video.mp4"
+      }
+    },
+    {
+      "id": "shared-insert",
+      "role": "reusable insert without the hero car",
+      "entities": [],
+      "fixed_source": "../results/runs/river-insert--base/video.mp4"
+    },
+    {
+      "id": "closing-car",
+      "role": "hero-car closing",
+      "entities": [
+        "hero-car"
+      ],
+      "attribute": "vehicle.paint_color",
+      "sources": {
+        "red": "../r2/results/runs/dusk-service-bay-12104--base/video.mp4",
+        "blue": "../r2/results/runs/dusk-service-bay-12104--annotated/video.mp4"
+      }
+    }
+  ],
+  "requests": [
+    {
+      "id": "red-red",
+      "entity": "hero-car",
+      "attribute": "vehicle.paint_color",
+      "value": "red",
+      "overrides": {}
+    },
+    {
+      "id": "blue-red",
+      "entity": "hero-car",
+      "attribute": "vehicle.paint_color",
+      "value": "red",
+      "overrides": {
+        "opening-car": "blue"
+      }
+    },
+    {
+      "id": "red-blue",
+      "entity": "hero-car",
+      "attribute": "vehicle.paint_color",
+      "value": "red",
+      "overrides": {
+        "closing-car": "blue"
+      }
+    },
+    {
+      "id": "blue-blue",
+      "entity": "hero-car",
+      "attribute": "vehicle.paint_color",
+      "value": "blue",
+      "overrides": {}
+    }
+  ]
+}

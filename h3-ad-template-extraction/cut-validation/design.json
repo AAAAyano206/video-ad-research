@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "study": "pixel-only-visible-cut-holdout-v1",
+  "development_split": "development",
+  "held_splits": ["test", "paired-only"],
+  "frame_origin": 0,
+  "match_tolerance_frames": 2,
+  "baseline": {
+    "metric": "OpenCV HSV H/S 32x32 histogram Bhattacharyya distance between adjacent decoded frames",
+    "threshold": 0.48,
+    "minimum_spacing_rule": "candidate_frame - last_accepted_frame > decoded_fps",
+    "first_boundary": 0
+  },
+  "candidate": {
+    "decode": "OpenCV VideoCapture, video pixels only",
+    "resize": [96, 64],
+    "content": "mean absolute difference of H/S/V scaled to [0,1], with circular hue distance",
+    "edge": "mean absolute difference of normalized grayscale Sobel magnitudes",
+    "component_weight": {"content": 0.5, "edge": 0.5},
+    "local_radius_frames": 24,
+    "local_exclusion_frames": 3,
+    "mad_scale": 1.4826,
+    "mad_floor": "max(local MAD, 0.25 times development-wide MAD for same component/window, 1e-6)",
+    "minimum_spacing_frames": 12,
+    "non_maximum_suppression": "descending combined score, keep frames at least 12 apart, return time order",
+    "grid": {
+      "comparison_window_frames": [1, 3],
+      "mad_multiplier": [6, 8, 10]
+    }
+  },
+  "selection": {
+    "truth": "independent visible-cut labels on development video only",
+    "objective": "highest F1 within 2 frames",
+    "tie_breakers": ["higher recall", "fewer predictions", "larger MAD multiplier", "smaller comparison window"],
+    "empty_development_truth": "freeze window=1 and MAD multiplier=10 and report fallback"
+  },
+  "prohibited_signals": [
+    "editorial boundary positions",
+    "container keyframes",
+    "audio",
+    "known production cadence",
+    "held-set labels or predictions before parameter freeze"
+  ]
+}

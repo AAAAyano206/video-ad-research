@@ -1,0 +1,92 @@
+{
+  "contains_prompt": false,
+  "created_at_unix": 1796116872.444808,
+  "exported_at_unix": 1796116872.483909,
+  "files": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "ce9692cecf04674e518274f2e385828c3d6e6df021c6babed8a8cdb544d2944b",
+      "tensors": {
+        "t000000": {
+          "bytes": 2887680,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            141,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 1128,
+          "dtype": "torch.int64",
+          "shape": [
+            141
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "6d0e5867906cf23b31e8b3d1abc16d222a6db36699c57972be575886edc480bb",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "format": "lienyu.h3.condition-package.v1",
+  "noise_recorded_at_unix": 1796116872.5159593,
+  "noise_seed": "24103"
+}
