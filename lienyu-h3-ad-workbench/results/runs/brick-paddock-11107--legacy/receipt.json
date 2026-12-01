@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "job_id": "brick-paddock-11107--legacy",
+  "seed": 11107,
+  "variant": "legacy",
+  "attribute_id": "vehicle.paint_color",
+  "settings": {
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "package": "brick-paddock-11107--target",
+  "base_package": "brick-paddock-11107--base",
+  "prompt_id": "f32ecdce-90d0-4ad9-bf24-a1a03fbd368a",
+  "elapsed_s": 18.622753620147705,
+  "payloads": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "415210e4c30db4a087b2266596961b493767e08d1f6215f8b985c0dabdc78d6f",
+      "tensors": {
+        "t000000": {
+          "bytes": 1515520,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            74,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 592,
+          "dtype": "torch.int64",
+          "shape": [
+            74
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "d49b718afa936dc1b4c49fcab31aecfe1051ce0c590ae5c8f8c54f8e40451ebd",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "replay_received_prompt": false,
+  "media": [],
+  "experiment_arm": "target-vector",
+  "conditioning_edit": {
+    "job_id": "brick-paddock-11107--target",
+    "variant": "A1",
+    "attribute_id": "vehicle.paint_color",
+    "base_package": "brick-paddock-11107--base",
+    "base_condition_sha256": "6ad7b7448573ec33ccd037fb41ab25e9ddede175105261ee60a561ac692bbb94",
+    "tensor_key": "t000000",
+    "direction_sha256": "69ca4d9228f7bc13dbae36fb5e2b0e9f32c012c9eda55df6a4edcfc9e9a3a918",
+    "alpha": 4.0,
+    "matching_vector_job": null,
+    "random_direction_seed": null,
+    "delta_l2_before_cast": 89.50001525878906,
+    "actual_change_l2": 769.9035034179688,
+    "torch_version": "2.7.1+cpu"
+  },
+  "video": "video.mp4",
+  "video_sha256": "0fcd779ae07bb2c7b225bee3f82e356d1e98c10fa343c7a540f1463c287721b1",
+  "source_video_sha256": "63ac25b8a5371de9c1aeabcc1f1d86f13b784e381973642e93604f31a3d94dc4",
+  "donor_video_sha256": "02b088a3c618cd89514831d6163176c3540a4d6c909bb90a99f6eff4ba24c59e",
+  "donor_job": "brick-paddock-11107--target",
+  "mask_sha256": "727561db4b9f09e960b2d33b48d5e38d60c3e88e593a92d551763fe2dbf62538",
+  "dominant_hue_opencv": 110,
+  "hue_histogram_peak_fraction": 0.9428920303292214,
+  "method": "Source geometry and luminance + H3-generated dominant paint hue; no target hue is supplied",
+  "new_generation_calls": 0
+}

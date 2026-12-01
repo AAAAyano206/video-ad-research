@@ -1,0 +1,32 @@
+{
+  "format": "hypit.cli-builds@1",
+  "builds": [
+    {
+      "id": "bld_20261201T072753501Z_B1AC0FE032",
+      "createdAt": "2026-12-01T07:27:53.501Z",
+      "title": "H3 production entry reuse",
+      "outcome": "complete",
+      "run": "reuse.svrun",
+      "targetCount": 1,
+      "outputCount": 16
+    },
+    {
+      "id": "bld_20261201T072723694Z_86B3BE6145",
+      "createdAt": "2026-12-01T07:27:23.694Z",
+      "title": "H3 production entry cold",
+      "outcome": "complete",
+      "run": "cold.svrun",
+      "targetCount": 1,
+      "outputCount": 18
+    },
+    {
+      "id": "bld_20261201T072657236Z_1D296F638A",
+      "createdAt": "2026-12-01T07:26:57.236Z",
+      "title": "H3 production entry baseline",
+      "outcome": "complete",
+      "run": "baseline.svrun",
+      "targetCount": 1,
+      "outputCount": 18
+    }
+  ]
+}

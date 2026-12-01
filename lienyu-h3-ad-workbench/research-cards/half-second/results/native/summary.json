@@ -1,0 +1,80 @@
+{
+  "experiment_id": "hypit-native-half-second-dissolve-v1",
+  "status": "native_builds_complete_after_prediction_freeze",
+  "elapsed_seconds": 34.275,
+  "frozen_svml_sha256": "984840406316450ba76ef8cf9ef20d2c4d36efa4e4ce6366cc6322a898a4e5e0",
+  "variants": [
+    {
+      "variant": "red-tail",
+      "hypit_version": "0.3.3",
+      "design_sha256": "97134c5310b958a6ccb72eafcde7a20c2ba0967b655fd5732b3aecde98003f09",
+      "frozen_svml_sha256": "984840406316450ba76ef8cf9ef20d2c4d36efa4e4ce6366cc6322a898a4e5e0",
+      "run_svml_sha256": "984840406316450ba76ef8cf9ef20d2c4d36efa4e4ce6366cc6322a898a4e5e0",
+      "svrun_sha256": "ccf4759ee05cedf63cedd952ff44e3fe0be34e8836c0776a567d0762d3e010c0",
+      "source_bindings_sha256": "9e749f0ce3bce87cbe54449dc2a3fe368b98c4fa61171fe2dc98de219a406a96",
+      "plan": {
+        "choice_count": 4,
+        "local_request_count": 11,
+        "provider_request_count": 0,
+        "unresolved_request_count": 0
+      },
+      "completed_local_operations": 11,
+      "build_id": "bld_20261201T094050808Z_CCE17308B7",
+      "browser_png_frames": 420,
+      "browser_pngstream_sha256": "450418ba18e2ab0273c6fda7ca7dc65ed38896d63c203c51cfef75b6a548ff81",
+      "native_encode_argv_sha256": "a70bb99905ce71d6b9df682f9a033c1f63024fa8801e8ffd1afe30cce05c6619",
+      "final": {
+        "path": "final.mp4",
+        "sha256": "fe98e193366a1423b08e1071ed00a152ae30f4907f524f68c33f9f50be1ca733",
+        "video_frames": 420,
+        "video_rate": "24/1",
+        "duration": 17.5,
+        "audio_codec": "aac",
+        "audio_rate": 48000,
+        "audio_channels": 2
+      }
+    },
+    {
+      "variant": "blue-tail",
+      "hypit_version": "0.3.3",
+      "design_sha256": "97134c5310b958a6ccb72eafcde7a20c2ba0967b655fd5732b3aecde98003f09",
+      "frozen_svml_sha256": "984840406316450ba76ef8cf9ef20d2c4d36efa4e4ce6366cc6322a898a4e5e0",
+      "run_svml_sha256": "984840406316450ba76ef8cf9ef20d2c4d36efa4e4ce6366cc6322a898a4e5e0",
+      "svrun_sha256": "4106d15c3d0fc25a823c6d1a2794604151532c1153a19d22296ee758f1bf4c35",
+      "source_bindings_sha256": "6ecb95e3ec431eb6c6b9459196618792147bfd504a4713226e1bff932e85028a",
+      "plan": {
+        "choice_count": 4,
+        "local_request_count": 11,
+        "provider_request_count": 0,
+        "unresolved_request_count": 0
+      },
+      "completed_local_operations": 11,
+      "build_id": "bld_20261201T094107715Z_776C488DD6",
+      "browser_png_frames": 420,
+      "browser_pngstream_sha256": "223e9695f82e62d9f7eb77c086e689f5b4d45d681cc50ee428abb3f17e1897cd",
+      "native_encode_argv_sha256": "0ad052ddfed06d81d3d469520b0e0ac1a3a21d239672fa97f92d6376875d4e33",
+      "final": {
+        "path": "final.mp4",
+        "sha256": "b06bab78480dad80cd0811ec983e2c5d92034a7925b6156373f1b08c1dc73fe1",
+        "video_frames": 420,
+        "video_rate": "24/1",
+        "duration": 17.5,
+        "audio_codec": "aac",
+        "audio_rate": 48000,
+        "audio_channels": 2
+      }
+    }
+  ],
+  "pcm_s16le": {
+    "red-tail": {
+      "sha256": "171a7ce2a142700d32e44a2cacad287e2a458f0e761eba03c36cd444b87ace2b",
+      "bytes": 3360000
+    },
+    "blue-tail": {
+      "sha256": "171a7ce2a142700d32e44a2cacad287e2a458f0e761eba03c36cd444b87ace2b",
+      "bytes": 3360000
+    }
+  },
+  "pcm_identical": true,
+  "added_h3_calls": 0
+}

@@ -1,0 +1,749 @@
+{
+  "schema": "h3-paint-boundary-original-runtime.v1",
+  "compute": "original ModelArts downstream environment; CPU-only R3 paint postprocessor; no H3/model inference",
+  "python": "3.12.0 | packaged by Anaconda, Inc. | (main, Oct  2 2023, 17:19:42) [GCC 11.2.0]",
+  "platform": "Linux-5.10.0-182.0.0.95.r3450_281.hce2.aarch64-aarch64-with-glibc2.34",
+  "encoder": "ffmpeg version 4.2 Copyright (c) 2000-2019 the FFmpeg developers",
+  "programs": {
+    "paint_parts.py": "9d1e0970aa8390713d7d150d24477ac2e72e458f5b2cc43cadb6c8558bb3e436",
+    "paint_v2.py": "8f5fb43e09eb323e9bd08841524e478987c0f3f570f7ff5104acec39ced81df9"
+  },
+  "runner_sha256": "e19e4434676c1ff5b5d69cddaa6a1ee2d11600f37380b2ca2df9910c8046a86b",
+  "design_sha256": "143ab0c8c511ad163f11b7193c44677e95e20c58905aa022d0ca8e619a1dca4f",
+  "selection_sha256": "d6789667e2411c713f5909f515cbe53bc8c0ab9a6edb016678debdafb9aa21c7",
+  "previous_receipt_sha256": "41255cb6e0b2e1d6647e27d28242a1ed5bdd0caaf539debdc252c5c6dfac35b8",
+  "cases": {
+    "overcast-tram-depot-23103": {
+      "source": "/home/ma-user/work/lienyu/r3-paint-23101-09/cohort/results/runs/overcast-tram-depot-23103--base/video.mp4",
+      "source_sha256": "eec8b1dd35d045b9e4286dbeae1571891f6665939b21f193b1c6e660be93a405",
+      "source_pcm_s16le_sha256": "SHA256=c8ef145231d43bea3ee9692f92a8cb454a9be7680f4ca82c594188284a994d25",
+      "input_masks": "results/overcast-tram-depot-23103/masks.npz",
+      "input_masks_sha256": "dcee1f7f5a25c247bfaeed82c10e056b0432da2fe1a45ca2af4439b67db88be0",
+      "saved_round_08_f": "previous/overcast-tram-depot-23103/F/video.mp4",
+      "saved_round_08_f_sha256": "c69f4ab2b4c50b510764886cc8a0984a5e91b1c5916e10c2abc8893dc8922eeb",
+      "figure_frame_0_based": 40,
+      "mask_counts": {
+        "previous_f_paint": 2910720,
+        "added_glass": 23377,
+        "added_wheels": 71224,
+        "combined_paint": 3005321,
+        "net_added": 94601
+      },
+      "input_description": {
+        "npz_keys": [
+          "added_glass",
+          "added_wheels",
+          "annotations_sha256",
+          "combined_paint",
+          "design_sha256",
+          "explicit_blocked",
+          "foreground",
+          "frozen_protected",
+          "glass_label",
+          "glass_ring",
+          "label_overlap",
+          "max_distance",
+          "near_f_paint",
+          "previous_f_paint",
+          "reflection",
+          "remaining_protection",
+          "ring_radius",
+          "round08_masks_sha256",
+          "source_frames",
+          "source_rate",
+          "source_sha256",
+          "strong_red",
+          "wheels_label",
+          "wheels_ring"
+        ],
+        "npz_arrays": {
+          "glass_label": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "wheels_label": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "reflection": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "explicit_blocked": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "glass_ring": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "wheels_ring": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "strong_red": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "near_f_paint": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "previous_f_paint": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "foreground": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "frozen_protected": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "remaining_protection": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "label_overlap": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "added_glass": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "added_wheels": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "combined_paint": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "design_sha256": {
+            "shape": [],
+            "dtype": "<U64"
+          },
+          "source_sha256": {
+            "shape": [],
+            "dtype": "<U64"
+          },
+          "annotations_sha256": {
+            "shape": [],
+            "dtype": "<U64"
+          },
+          "round08_masks_sha256": {
+            "shape": [],
+            "dtype": "<U64"
+          },
+          "source_rate": {
+            "shape": [],
+            "dtype": "<U2"
+          },
+          "source_frames": {
+            "shape": [],
+            "dtype": "int64"
+          },
+          "ring_radius": {
+            "shape": [],
+            "dtype": "int64"
+          },
+          "max_distance": {
+            "shape": [],
+            "dtype": "float64"
+          }
+        },
+        "embedded_sha256": {
+          "design_sha256": "143ab0c8c511ad163f11b7193c44677e95e20c58905aa022d0ca8e619a1dca4f",
+          "source_sha256": "eec8b1dd35d045b9e4286dbeae1571891f6665939b21f193b1c6e660be93a405",
+          "annotations_sha256": "49a8cff9adcd05f563636de7c7a6a302c5efde84cb8c51dd0cfb8907b9ae43c6",
+          "round08_masks_sha256": "7fa962f1f42e93b2f02e6438bf3f69f139a53452a7749506f45a4544cc31fe29"
+        }
+      },
+      "renders": {
+        "F": {
+          "video": "overcast-tram-depot-23103/F/video.mp4",
+          "video_sha256": "c69f4ab2b4c50b510764886cc8a0984a5e91b1c5916e10c2abc8893dc8922eeb",
+          "rgb24_sha256": "SHA256=cfe60a14b5231814a9ea73ef46ef21500acc7c11d5a99e684caf2c0082b58821",
+          "pcm_s16le_sha256": "SHA256=c8ef145231d43bea3ee9692f92a8cb454a9be7680f4ca82c594188284a994d25",
+          "source_audio_identical": true,
+          "preencode_edited_frames_vs_source": 144,
+          "preencode_edited_pixels_vs_source": 2910720,
+          "byte_identical_to_saved_round_08_f": true
+        },
+        "F-plus-boundary": {
+          "video": "overcast-tram-depot-23103/F-plus-boundary/video.mp4",
+          "video_sha256": "b0ea16f48c9cfce61688f22d6e466f0375492b8bfd524e86fbd46dea61fee05e",
+          "rgb24_sha256": "SHA256=2b24e82b3c3339c71be28d45cd36159b35e0b0e656ded6e1a431e0dda52f2989",
+          "pcm_s16le_sha256": "SHA256=c8ef145231d43bea3ee9692f92a8cb454a9be7680f4ca82c594188284a994d25",
+          "source_audio_identical": true,
+          "preencode_edited_frames_vs_source": 144,
+          "preencode_edited_pixels_vs_source": 3005321,
+          "versus_f": {
+            "decoded_changed_frames": 144,
+            "decoded_changed_pixels": 10822335,
+            "first_changed_frame_0_based": 0,
+            "rgb_mae_255_units": 1.4480681478241344,
+            "rgb_mae_normalized_0_to_1": 0.005678698618918174,
+            "rgb_max_abs_255_units": 151,
+            "rgb_channel_samples": 42467328
+          },
+          "pcm_identical_to_f": true
+        }
+      }
+    },
+    "sunlit-glass-arcade-23106": {
+      "source": "/home/ma-user/work/lienyu/r3-paint-23101-09/cohort/results/runs/sunlit-glass-arcade-23106--base/video.mp4",
+      "source_sha256": "9442d76b9c62ee03f959860bb14bd4f26d80378acbb27a8a059597667ff0228a",
+      "source_pcm_s16le_sha256": "SHA256=d06045d79f531a35f7d4d48afd91d1350eee1588719fa19794fb3ce0abee6db2",
+      "input_masks": "results/sunlit-glass-arcade-23106/masks.npz",
+      "input_masks_sha256": "b3f5325ec2b8c81aaa2eb3873845a6a4aba01097fd7fbd1b1061dfd9e7e97af0",
+      "saved_round_08_f": "previous/sunlit-glass-arcade-23106/F/video.mp4",
+      "saved_round_08_f_sha256": "5903075c52fcb8aafeeaeed83bc36fb487e540fbd094fe7eb29afda08eb15b55",
+      "figure_frame_0_based": 106,
+      "mask_counts": {
+        "previous_f_paint": 1888221,
+        "added_glass": 52627,
+        "added_wheels": 67829,
+        "combined_paint": 2008677,
+        "net_added": 120456
+      },
+      "input_description": {
+        "npz_keys": [
+          "added_glass",
+          "added_wheels",
+          "annotations_sha256",
+          "combined_paint",
+          "design_sha256",
+          "explicit_blocked",
+          "foreground",
+          "frozen_protected",
+          "glass_label",
+          "glass_ring",
+          "label_overlap",
+          "max_distance",
+          "near_f_paint",
+          "previous_f_paint",
+          "reflection",
+          "remaining_protection",
+          "ring_radius",
+          "round08_masks_sha256",
+          "source_frames",
+          "source_rate",
+          "source_sha256",
+          "strong_red",
+          "wheels_label",
+          "wheels_ring"
+        ],
+        "npz_arrays": {
+          "glass_label": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "wheels_label": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "reflection": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "explicit_blocked": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "glass_ring": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "wheels_ring": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "strong_red": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "near_f_paint": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "previous_f_paint": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "foreground": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "frozen_protected": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "remaining_protection": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "label_overlap": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "added_glass": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "added_wheels": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "combined_paint": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "design_sha256": {
+            "shape": [],
+            "dtype": "<U64"
+          },
+          "source_sha256": {
+            "shape": [],
+            "dtype": "<U64"
+          },
+          "annotations_sha256": {
+            "shape": [],
+            "dtype": "<U64"
+          },
+          "round08_masks_sha256": {
+            "shape": [],
+            "dtype": "<U64"
+          },
+          "source_rate": {
+            "shape": [],
+            "dtype": "<U2"
+          },
+          "source_frames": {
+            "shape": [],
+            "dtype": "int64"
+          },
+          "ring_radius": {
+            "shape": [],
+            "dtype": "int64"
+          },
+          "max_distance": {
+            "shape": [],
+            "dtype": "float64"
+          }
+        },
+        "embedded_sha256": {
+          "design_sha256": "143ab0c8c511ad163f11b7193c44677e95e20c58905aa022d0ca8e619a1dca4f",
+          "source_sha256": "9442d76b9c62ee03f959860bb14bd4f26d80378acbb27a8a059597667ff0228a",
+          "annotations_sha256": "c20c25defc2202d083b3307b75a6316784a45f7c317f03fe6e6533ec83bb0a48",
+          "round08_masks_sha256": "c08a1121503411d7ffe9545d3441f99abe62595531e269c643f86ad34580dcdb"
+        }
+      },
+      "renders": {
+        "F": {
+          "video": "sunlit-glass-arcade-23106/F/video.mp4",
+          "video_sha256": "5903075c52fcb8aafeeaeed83bc36fb487e540fbd094fe7eb29afda08eb15b55",
+          "rgb24_sha256": "SHA256=300266551dc52b2098d2806271196b38c584fd6e21d55720a6632dc7854e95f3",
+          "pcm_s16le_sha256": "SHA256=d06045d79f531a35f7d4d48afd91d1350eee1588719fa19794fb3ce0abee6db2",
+          "source_audio_identical": true,
+          "preencode_edited_frames_vs_source": 144,
+          "preencode_edited_pixels_vs_source": 1888221,
+          "byte_identical_to_saved_round_08_f": true
+        },
+        "F-plus-boundary": {
+          "video": "sunlit-glass-arcade-23106/F-plus-boundary/video.mp4",
+          "video_sha256": "6b2f73229998b3e51eac02989a7b9ed2ce4336ee6269729bd2bc56fc82bceaa2",
+          "rgb24_sha256": "SHA256=bd3fe69850be35bc40439f2e6a7a15a49a40ca1b33fd693a968c22cde55345c5",
+          "pcm_s16le_sha256": "SHA256=d06045d79f531a35f7d4d48afd91d1350eee1588719fa19794fb3ce0abee6db2",
+          "source_audio_identical": true,
+          "preencode_edited_frames_vs_source": 144,
+          "preencode_edited_pixels_vs_source": 2008677,
+          "versus_f": {
+            "decoded_changed_frames": 144,
+            "decoded_changed_pixels": 10015093,
+            "first_changed_frame_0_based": 0,
+            "rgb_mae_255_units": 1.4687658945719402,
+            "rgb_mae_normalized_0_to_1": 0.0057598662532232945,
+            "rgb_max_abs_255_units": 254,
+            "rgb_channel_samples": 42467328
+          },
+          "pcm_identical_to_f": true
+        }
+      }
+    },
+    "covered-ferry-exit-23107": {
+      "source": "/home/ma-user/work/lienyu/r3-paint-23101-09/cohort/results/runs/covered-ferry-exit-23107--base/video.mp4",
+      "source_sha256": "f2aea9cef4a4f3ca3c2f6eede79da7db526de521f6b85ee8ce8242de4072ebcf",
+      "source_pcm_s16le_sha256": "SHA256=92eb35f1daa771f4f8fc14bf6f4792b4940f5f41c822e5390c338a27bb5186ca",
+      "input_masks": "results/covered-ferry-exit-23107/masks.npz",
+      "input_masks_sha256": "1308a99b29289855b24d4f8c0774823448f0f2e0025f0b5f0c4980c853e3b20f",
+      "saved_round_08_f": "previous/covered-ferry-exit-23107/F/video.mp4",
+      "saved_round_08_f_sha256": "2f249b921e242a10394746087ff856393399e926d808274c5c3205da95274dd6",
+      "figure_frame_0_based": 22,
+      "mask_counts": {
+        "previous_f_paint": 2176937,
+        "added_glass": 27990,
+        "added_wheels": 31929,
+        "combined_paint": 2236856,
+        "net_added": 59919
+      },
+      "input_description": {
+        "npz_keys": [
+          "added_glass",
+          "added_wheels",
+          "annotations_sha256",
+          "combined_paint",
+          "design_sha256",
+          "explicit_blocked",
+          "foreground",
+          "frozen_protected",
+          "glass_label",
+          "glass_ring",
+          "label_overlap",
+          "max_distance",
+          "near_f_paint",
+          "previous_f_paint",
+          "reflection",
+          "remaining_protection",
+          "ring_radius",
+          "round08_masks_sha256",
+          "source_frames",
+          "source_rate",
+          "source_sha256",
+          "strong_red",
+          "wheels_label",
+          "wheels_ring"
+        ],
+        "npz_arrays": {
+          "glass_label": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "wheels_label": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "reflection": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "explicit_blocked": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "glass_ring": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "wheels_ring": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "strong_red": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "near_f_paint": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "previous_f_paint": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "foreground": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "frozen_protected": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "remaining_protection": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "label_overlap": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "added_glass": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "added_wheels": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "combined_paint": {
+            "shape": [
+              144,
+              256,
+              384
+            ],
+            "dtype": "uint8"
+          },
+          "design_sha256": {
+            "shape": [],
+            "dtype": "<U64"
+          },
+          "source_sha256": {
+            "shape": [],
+            "dtype": "<U64"
+          },
+          "annotations_sha256": {
+            "shape": [],
+            "dtype": "<U64"
+          },
+          "round08_masks_sha256": {
+            "shape": [],
+            "dtype": "<U64"
+          },
+          "source_rate": {
+            "shape": [],
+            "dtype": "<U2"
+          },
+          "source_frames": {
+            "shape": [],
+            "dtype": "int64"
+          },
+          "ring_radius": {
+            "shape": [],
+            "dtype": "int64"
+          },
+          "max_distance": {
+            "shape": [],
+            "dtype": "float64"
+          }
+        },
+        "embedded_sha256": {
+          "design_sha256": "143ab0c8c511ad163f11b7193c44677e95e20c58905aa022d0ca8e619a1dca4f",
+          "source_sha256": "f2aea9cef4a4f3ca3c2f6eede79da7db526de521f6b85ee8ce8242de4072ebcf",
+          "annotations_sha256": "a9ad607a01507d2ac5e73fb67a28f8e9743ee5e70b334840906e62018457440b",
+          "round08_masks_sha256": "d45c99c9ba7d7f150309417c24405308eda2d3c917e56975595b582ee1e8d6c8"
+        }
+      },
+      "renders": {
+        "F": {
+          "video": "covered-ferry-exit-23107/F/video.mp4",
+          "video_sha256": "2f249b921e242a10394746087ff856393399e926d808274c5c3205da95274dd6",
+          "rgb24_sha256": "SHA256=bf2dd0a1aaedaf30af3e06a5f42449401f441b992408845398a0d99ff7ecdb9e",
+          "pcm_s16le_sha256": "SHA256=92eb35f1daa771f4f8fc14bf6f4792b4940f5f41c822e5390c338a27bb5186ca",
+          "source_audio_identical": true,
+          "preencode_edited_frames_vs_source": 144,
+          "preencode_edited_pixels_vs_source": 2176937,
+          "byte_identical_to_saved_round_08_f": true
+        },
+        "F-plus-boundary": {
+          "video": "covered-ferry-exit-23107/F-plus-boundary/video.mp4",
+          "video_sha256": "5b9833d1cbb8eb15c826462b15985f9d778df6e054912d619fcefa2ce4d885ce",
+          "rgb24_sha256": "SHA256=fe753dc40656625e86a0e90ad9a1ea4e78f2812fcee8515ef0af9fb1b95dfd17",
+          "pcm_s16le_sha256": "SHA256=92eb35f1daa771f4f8fc14bf6f4792b4940f5f41c822e5390c338a27bb5186ca",
+          "source_audio_identical": true,
+          "preencode_edited_frames_vs_source": 144,
+          "preencode_edited_pixels_vs_source": 2236856,
+          "versus_f": {
+            "decoded_changed_frames": 144,
+            "decoded_changed_pixels": 9466552,
+            "first_changed_frame_0_based": 0,
+            "rgb_mae_255_units": 1.0863511356306665,
+            "rgb_mae_normalized_0_to_1": 0.004260200531884967,
+            "rgb_max_abs_255_units": 165,
+            "rgb_channel_samples": 42467328
+          },
+          "pcm_identical_to_f": true
+        }
+      }
+    }
+  }
+}

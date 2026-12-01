@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "tool": "Hypit",
+  "tool_version": "0.3.3",
+  "title": "Hypit component pilot - blue-red",
+  "build_id": "bld_20261201T054832850Z_68B530BE42",
+  "final": {
+    "path": "/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-component-pilot/results/blue-red/final.mp4",
+    "sha256": "12935a8ed155bbdb458e91b9101024cc3e33892b998b927ff1bdeebe4b0693c8",
+    "duration": 18.0,
+    "fps": "24/1",
+    "frames": 432,
+    "width": 768,
+    "height": 432,
+    "audio": {
+      "codec": "aac",
+      "duration": 18.0,
+      "rate": 48000,
+      "channels": 2
+    }
+  },
+  "shots": [
+    {
+      "path": "/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/r2/results/runs/concrete-studio-12102--annotated/video.mp4",
+      "sha256": "0bafdb6f4bd14bfc4c98312ea28355061809e7de1f53e072bb35e3cabe14eac9",
+      "duration": 6.0,
+      "fps": "24/1",
+      "frames": 144,
+      "width": 384,
+      "height": 256,
+      "audio": {
+        "codec": "aac",
+        "duration": 6.0,
+        "rate": 32000,
+        "channels": 2
+      },
+      "timeline_start_s": 0.0,
+      "timeline_frames": 144,
+      "audio_check": {
+        "matched": true,
+        "samples": {
+          "0.25": {
+            "source_silent": false,
+            "correlation": 0.9995
+          },
+          "0.5": {
+            "source_silent": false,
+            "correlation": 0.9996
+          },
+          "0.75": {
+            "source_silent": false,
+            "correlation": 0.9995
+          }
+        }
+      }
+    },
+    {
+      "path": "/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/results/runs/river-insert--base/video.mp4",
+      "sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22",
+      "duration": 6.0,
+      "fps": "24/1",
+      "frames": 144,
+      "width": 384,
+      "height": 256,
+      "audio": {
+        "codec": "aac",
+        "duration": 6.0,
+        "rate": 32000,
+        "channels": 2
+      },
+      "timeline_start_s": 6.0,
+      "timeline_frames": 144,
+      "audio_check": {
+        "matched": true,
+        "samples": {
+          "0.25": {
+            "source_silent": false,
+            "correlation": 0.9961
+          },
+          "0.5": {
+            "source_silent": false,
+            "correlation": 0.9957
+          },
+          "0.75": {
+            "source_silent": false,
+            "correlation": 0.9954
+          }
+        }
+      }
+    },
+    {
+      "path": "/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/r2/results/runs/dusk-service-bay-12104--base/video.mp4",
+      "sha256": "856c28efe6018b5155e1c290461103c047dabf48d1216b3425110dd8c8d53b35",
+      "duration": 6.0,
+      "fps": "24/1",
+      "frames": 144,
+      "width": 384,
+      "height": 256,
+      "audio": {
+        "codec": "aac",
+        "duration": 6.0,
+        "rate": 32000,
+        "channels": 2
+      },
+      "timeline_start_s": 12.0,
+      "timeline_frames": 144,
+      "audio_check": {
+        "matched": true,
+        "samples": {
+          "0.25": {
+            "source_silent": false,
+            "correlation": 0.9998
+          },
+          "0.5": {
+            "source_silent": false,
+            "correlation": 0.9997
+          },
+          "0.75": {
+            "source_silent": false,
+            "correlation": 0.9997
+          }
+        }
+      }
+    }
+  ],
+  "planned_local_operations": 9,
+  "executed_local_operations": [
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-component-pilot/results/blue-red/ad.svml::component::media-02:inspect"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-component-pilot/results/blue-red/ad.svml::component::media-01:inspect"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-component-pilot/results/blue-red/ad.svml::component::media-03:inspect"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-component-pilot/results/blue-red/ad.svml::component::media-02:normalize"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-component-pilot/results/blue-red/ad.svml::component::media-01:normalize"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-component-pilot/results/blue-red/ad.svml::component::media-03:normalize"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-component-pilot/results/blue-red/ad.svml::component::final:request-audio-render"
+    },
+    {
+      "endpoint": "html.local",
+      "need": "need:need:author:/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-component-pilot/results/blue-red/ad.svml::component::final:request-visual"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-component-pilot/results/blue-red/ad.svml::component::final:request-mux"
+    }
+  ],
+  "hypit_provider_requests": 0,
+  "hypit_h3_calls": 0,
+  "timings_s": {
+    "plan": 0.71,
+    "build": 13.495,
+    "export": 0.36,
+    "compose": 15.188,
+    "local_execution": 11.299
+  }
+}

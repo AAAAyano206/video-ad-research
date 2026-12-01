@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "job_id": "holdout--vehicle.paint_color--desert-switchback--seed-9203--P4",
+  "seed": 9203,
+  "variant": "P4",
+  "attribute_id": "vehicle.paint_color",
+  "settings": {
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "package": "holdout--vehicle.paint_color--desert-switchback--seed-9203--A2",
+  "base_package": "hypit-holdout-paint-desert-switchback-9203",
+  "prompt_id": "d913f6d8-4018-4035-8ff9-ba766a1de8b9",
+  "elapsed_s": 8.039047956466675,
+  "payloads": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "6f520cb05cca0c1106259932ce651c34346729f9229a51a747ace3eb7ccb506d",
+      "tensors": {
+        "t000000": {
+          "bytes": 901120,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            44,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 352,
+          "dtype": "torch.int64",
+          "shape": [
+            44
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "eac001fbc660db8fbe489e20184f9a6e43bf8bd4680dedaea4f9bc0c90e7766a",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "replay_received_prompt": false,
+  "media": [],
+  "vector_edit": {
+    "job_id": "holdout--vehicle.paint_color--desert-switchback--seed-9203--A2",
+    "variant": "A2",
+    "attribute_id": "vehicle.paint_color",
+    "base_package": "hypit-holdout-paint-desert-switchback-9203",
+    "base_condition_sha256": "9d6b4daf4929e2f75c9eff73fefd7ecd7abdb733cdb1ab28a3c7968f616b5241",
+    "tensor_key": "t000000",
+    "direction_sha256": "69ca4d9228f7bc13dbae36fb5e2b0e9f32c012c9eda55df6a4edcfc9e9a3a918",
+    "alpha": 4,
+    "matching_vector_job": "holdout--vehicle.paint_color--desert-switchback--seed-9203--A1",
+    "random_direction_seed": 3059683338788535008,
+    "delta_l2_before_cast": 89.5000228881836,
+    "actual_change_l2": 593.6744995117188,
+    "torch_version": "2.7.1+cpu"
+  },
+  "video": "video.mp4",
+  "video_sha256": "8b56271e733b60e92ddfa96b2db58c330d6ed0630420525741e3d897042b17b2",
+  "source_video_sha256": "729e36cb40ef0be74bed48e59cd496253dc1c335ab9c0645016896ef7c4bf5fd",
+  "donor_video_sha256": "5bdd2aa75e4a2772e24693a369cb7c51df3b290e054b67ad89e83d0e4a386db7",
+  "donor_job": "holdout--vehicle.paint_color--desert-switchback--seed-9203--A2",
+  "mask_sha256": "5ab8742228c6e8b9cbaf421bee35cc69f2fa1deeffbf62fc0ea5f3c785a277b7",
+  "dominant_hue_opencv": 2,
+  "hue_histogram_peak_fraction": 0.8355413725448455,
+  "method": "Source geometry and luminance + H3-generated dominant paint hue; no target hue is supplied",
+  "new_generation_calls": 0
+}

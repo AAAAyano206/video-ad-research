@@ -1,0 +1,109 @@
+{
+  "state": "succeeded",
+  "worker_restored": true,
+  "lease_path_elapsed_s": 87.12242465699092,
+  "cases": [
+    {
+      "receipt": {
+        "remote_job_id": "batch-shot-1",
+        "prompt_id": "4814752a-b333-4c26-959d-8d6d38bc1193",
+        "remote_directory": "work/lienyu/h3-live-batch/3cdbd6b6-8928-4a8c-af06-dd7e26b3af71/batch-shot-1",
+        "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "source_package": "dusk-service-bay-12104--base",
+        "seed": 12104,
+        "scene": "closing",
+        "strength": 0.0,
+        "settings": {
+          "duration": 6,
+          "width": 384,
+          "height": 256,
+          "steps": 4,
+          "reference_model": false
+        },
+        "input_noise_sha256": "ab264968f4f225a76c09b94feb88f93dc5478319f9e5c232ed6d6fbb0cb6c764",
+        "input_condition_sha256": "f97d26d8dfccff804ca36c23df0ab05f77ebcb3cd5bbd87750519528a5a95be9",
+        "edited_condition_sha256": "f97d26d8dfccff804ca36c23df0ab05f77ebcb3cd5bbd87750519528a5a95be9",
+        "direction_sha256": "69ca4d9228f7bc13dbae36fb5e2b0e9f32c012c9eda55df6a4edcfc9e9a3a918",
+        "graph_sha256": "f0c9d4fa343cb1d07546d1ce71131f6f11414c8332212dbd216436f320d715c5",
+        "video_sha256": "c87962f8ed6244d4535234c5be0e485938cd8eac2640c6d63c0e288c721593f7",
+        "submitted_at": 1796133215.4103591,
+        "model_seconds": 18.295,
+        "received_text_prompt": false,
+        "workflow_cache": "none",
+        "provider": "ModelArts / MiniMax-H3"
+      },
+      "phase": {
+        "replay_start": 1796133215.15184,
+        "replay_end": 1796133234.498468
+      }
+    },
+    {
+      "receipt": {
+        "remote_job_id": "batch-shot-2",
+        "prompt_id": "d712a087-cc00-4913-ae00-61f7fb868ad0",
+        "remote_directory": "work/lienyu/h3-live-batch/3cdbd6b6-8928-4a8c-af06-dd7e26b3af71/batch-shot-2",
+        "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "source_package": "dusk-service-bay-12104--base",
+        "seed": 12104,
+        "scene": "closing",
+        "strength": 1.5,
+        "settings": {
+          "duration": 6,
+          "width": 384,
+          "height": 256,
+          "steps": 4,
+          "reference_model": false
+        },
+        "input_noise_sha256": "ab264968f4f225a76c09b94feb88f93dc5478319f9e5c232ed6d6fbb0cb6c764",
+        "input_condition_sha256": "f97d26d8dfccff804ca36c23df0ab05f77ebcb3cd5bbd87750519528a5a95be9",
+        "edited_condition_sha256": "b6d793ba0304ab76e0c671f3ad2050ebfa7b46b71317966da4d69b7515149a87",
+        "direction_sha256": "69ca4d9228f7bc13dbae36fb5e2b0e9f32c012c9eda55df6a4edcfc9e9a3a918",
+        "graph_sha256": "cd02bf94ca16fffb9f68e21226a600f71db31899326d35ffdc469c535da16af8",
+        "video_sha256": "e77c865c80fafa5eb84782439f65a08dbfcdb5226701341f2e4d9d670dd0254c",
+        "submitted_at": 1796133238.99057,
+        "model_seconds": 16.178,
+        "received_text_prompt": false,
+        "workflow_cache": "none",
+        "provider": "ModelArts / MiniMax-H3"
+      },
+      "phase": {
+        "replay_start": 1796133234.5114653,
+        "replay_end": 1796133256.368871
+      }
+    },
+    {
+      "receipt": {
+        "remote_job_id": "batch-shot-3",
+        "prompt_id": "89c5ce09-9c18-45ee-af06-ef4e4cc84788",
+        "remote_directory": "work/lienyu/h3-live-batch/3cdbd6b6-8928-4a8c-af06-dd7e26b3af71/batch-shot-3",
+        "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "source_package": "dusk-service-bay-12104--base",
+        "seed": 12104,
+        "scene": "closing",
+        "strength": 4.5,
+        "settings": {
+          "duration": 6,
+          "width": 384,
+          "height": 256,
+          "steps": 4,
+          "reference_model": false
+        },
+        "input_noise_sha256": "ab264968f4f225a76c09b94feb88f93dc5478319f9e5c232ed6d6fbb0cb6c764",
+        "input_condition_sha256": "f97d26d8dfccff804ca36c23df0ab05f77ebcb3cd5bbd87750519528a5a95be9",
+        "edited_condition_sha256": "51bc9e3505f31ebe56dfddf76782f1477577ec65dafcd867ce7fce21906afcea",
+        "direction_sha256": "69ca4d9228f7bc13dbae36fb5e2b0e9f32c012c9eda55df6a4edcfc9e9a3a918",
+        "graph_sha256": "af26b1474d0d4d6f9fdc279a4bc3f2a9bad0a340f7d5ea4a3e00d30de2380aeb",
+        "video_sha256": "000c76b0d306881be6321e3f3688079cd658507a3e4b8fd4d8211b90cc696aad",
+        "submitted_at": 1796133256.545615,
+        "model_seconds": 16.042,
+        "received_text_prompt": false,
+        "workflow_cache": "none",
+        "provider": "ModelArts / MiniMax-H3"
+      },
+      "phase": {
+        "replay_start": 1796133256.382804,
+        "replay_end": 1796133275.1978946
+      }
+    }
+  ]
+}

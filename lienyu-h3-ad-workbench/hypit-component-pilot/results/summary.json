@@ -1,0 +1,381 @@
+{
+  "schema_version": 1,
+  "status": "completed_with_failed_strict_segment_identity",
+  "template_id": "hypit-hero-car-paint-component-v1",
+  "template_sha256": "42ebcb44a558de35963b71f4e259bcc5dc31dd5c115b39e922519a00e2e16ca3",
+  "hypit_version": "0.3.3",
+  "hypit_author_sha256": "3e55bb19c6928dc4263f9a5821ada99aa13a261725a37a4a0d49af71bc2e03cd",
+  "combination_count": 4,
+  "shot_count_per_combination": 3,
+  "combinations": [
+    {
+      "request_id": "red-red",
+      "affected_shots": [],
+      "unaffected_shots": [
+        "opening-car",
+        "shared-insert",
+        "closing-car"
+      ],
+      "bindings": [
+        {
+          "shot_id": "opening-car",
+          "role": "hero-car opening",
+          "selected": "red",
+          "source": "lienyu-h3-ad-workbench/r2/results/runs/concrete-studio-12102--base/video.mp4",
+          "source_sha256": "5d8d7856d054017e8be3b824b818330f84fe79f80b642294ab65dda25ac84f79"
+        },
+        {
+          "shot_id": "shared-insert",
+          "role": "reusable insert without the hero car",
+          "selected": "fixed",
+          "source": "lienyu-h3-ad-workbench/results/runs/river-insert--base/video.mp4",
+          "source_sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22"
+        },
+        {
+          "shot_id": "closing-car",
+          "role": "hero-car closing",
+          "selected": "red",
+          "source": "lienyu-h3-ad-workbench/r2/results/runs/dusk-service-bay-12104--base/video.mp4",
+          "source_sha256": "856c28efe6018b5155e1c290461103c047dabf48d1216b3425110dd8c8d53b35"
+        }
+      ],
+      "hypit_build_id": "bld_20261201T054815948Z_8E41B26AB8",
+      "final_sha256": "fa3e53cfc3a545b75e3724cfc4e84e22727602a0cfdcb9dfee0a8e0caa0f136d",
+      "planned_local_operations": 9,
+      "hypit_compose_seconds": 18.063
+    },
+    {
+      "request_id": "blue-red",
+      "affected_shots": [
+        "opening-car"
+      ],
+      "unaffected_shots": [
+        "shared-insert",
+        "closing-car"
+      ],
+      "bindings": [
+        {
+          "shot_id": "opening-car",
+          "role": "hero-car opening",
+          "selected": "blue",
+          "source": "lienyu-h3-ad-workbench/r2/results/runs/concrete-studio-12102--annotated/video.mp4",
+          "source_sha256": "0bafdb6f4bd14bfc4c98312ea28355061809e7de1f53e072bb35e3cabe14eac9"
+        },
+        {
+          "shot_id": "shared-insert",
+          "role": "reusable insert without the hero car",
+          "selected": "fixed",
+          "source": "lienyu-h3-ad-workbench/results/runs/river-insert--base/video.mp4",
+          "source_sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22"
+        },
+        {
+          "shot_id": "closing-car",
+          "role": "hero-car closing",
+          "selected": "red",
+          "source": "lienyu-h3-ad-workbench/r2/results/runs/dusk-service-bay-12104--base/video.mp4",
+          "source_sha256": "856c28efe6018b5155e1c290461103c047dabf48d1216b3425110dd8c8d53b35"
+        }
+      ],
+      "hypit_build_id": "bld_20261201T054832850Z_68B530BE42",
+      "final_sha256": "12935a8ed155bbdb458e91b9101024cc3e33892b998b927ff1bdeebe4b0693c8",
+      "planned_local_operations": 9,
+      "hypit_compose_seconds": 15.188
+    },
+    {
+      "request_id": "red-blue",
+      "affected_shots": [
+        "closing-car"
+      ],
+      "unaffected_shots": [
+        "opening-car",
+        "shared-insert"
+      ],
+      "bindings": [
+        {
+          "shot_id": "opening-car",
+          "role": "hero-car opening",
+          "selected": "red",
+          "source": "lienyu-h3-ad-workbench/r2/results/runs/concrete-studio-12102--base/video.mp4",
+          "source_sha256": "5d8d7856d054017e8be3b824b818330f84fe79f80b642294ab65dda25ac84f79"
+        },
+        {
+          "shot_id": "shared-insert",
+          "role": "reusable insert without the hero car",
+          "selected": "fixed",
+          "source": "lienyu-h3-ad-workbench/results/runs/river-insert--base/video.mp4",
+          "source_sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22"
+        },
+        {
+          "shot_id": "closing-car",
+          "role": "hero-car closing",
+          "selected": "blue",
+          "source": "lienyu-h3-ad-workbench/r2/results/runs/dusk-service-bay-12104--annotated/video.mp4",
+          "source_sha256": "acf39d04f839dc55f1704dd92e3860437806e67c3413c43b9c7c23ac7f8c779c"
+        }
+      ],
+      "hypit_build_id": "bld_20261201T054849534Z_2355B4FA07",
+      "final_sha256": "2db6a9244bfad17e35720c26e9b0bb25dea9d331128141a9da745f955b548f97",
+      "planned_local_operations": 9,
+      "hypit_compose_seconds": 15.35
+    },
+    {
+      "request_id": "blue-blue",
+      "affected_shots": [
+        "opening-car",
+        "closing-car"
+      ],
+      "unaffected_shots": [
+        "shared-insert"
+      ],
+      "bindings": [
+        {
+          "shot_id": "opening-car",
+          "role": "hero-car opening",
+          "selected": "blue",
+          "source": "lienyu-h3-ad-workbench/r2/results/runs/concrete-studio-12102--annotated/video.mp4",
+          "source_sha256": "0bafdb6f4bd14bfc4c98312ea28355061809e7de1f53e072bb35e3cabe14eac9"
+        },
+        {
+          "shot_id": "shared-insert",
+          "role": "reusable insert without the hero car",
+          "selected": "fixed",
+          "source": "lienyu-h3-ad-workbench/results/runs/river-insert--base/video.mp4",
+          "source_sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22"
+        },
+        {
+          "shot_id": "closing-car",
+          "role": "hero-car closing",
+          "selected": "blue",
+          "source": "lienyu-h3-ad-workbench/r2/results/runs/dusk-service-bay-12104--annotated/video.mp4",
+          "source_sha256": "acf39d04f839dc55f1704dd92e3860437806e67c3413c43b9c7c23ac7f8c779c"
+        }
+      ],
+      "hypit_build_id": "bld_20261201T054906340Z_1B902CC474",
+      "final_sha256": "c2619a95a7d614339d9f515137e063fa1f6edf622f30ab5c8af36d8df6145813",
+      "planned_local_operations": 9,
+      "hypit_compose_seconds": 15.2
+    }
+  ],
+  "segment_checks": {
+    "audio_exact_across_all_combinations": true,
+    "requests": {
+      "red-red": {
+        "audio_pcm_sha256": "7d5621cc1a85cb77800e4004b525a8bb7b756726c2a324c8e5bdd84951b84a30",
+        "segments": {
+          "opening-car": "4c36fa42b71ed044430f5e39a24bb7f1b3fea663892c1b75ef90685ff025474d",
+          "shared-insert": "d3c455fd51dc2fccd8147b5c62a6592a352a78052321dec6ada198b8e6bd995e",
+          "closing-car": "97e225321075c826587279d924f34297e982dcf408b61049b31626e3c5aa2373"
+        }
+      },
+      "blue-red": {
+        "audio_pcm_sha256": "7d5621cc1a85cb77800e4004b525a8bb7b756726c2a324c8e5bdd84951b84a30",
+        "segments": {
+          "opening-car": "1bfd28737bf826b3418b953eb695be8c41cf22fe59fedf7d345303eee7b4200e",
+          "shared-insert": "d3c455fd51dc2fccd8147b5c62a6592a352a78052321dec6ada198b8e6bd995e",
+          "closing-car": "97e225321075c826587279d924f34297e982dcf408b61049b31626e3c5aa2373"
+        }
+      },
+      "red-blue": {
+        "audio_pcm_sha256": "7d5621cc1a85cb77800e4004b525a8bb7b756726c2a324c8e5bdd84951b84a30",
+        "segments": {
+          "opening-car": "4c36fa42b71ed044430f5e39a24bb7f1b3fea663892c1b75ef90685ff025474d",
+          "shared-insert": "72f7dffcacbe44419327373b7da9a324b4da195128c65fd9406b3212326b0274",
+          "closing-car": "ee8b1d65c47b4009fbf2b7ef0a65dde9e92328790cfd498ac2ad524db2773812"
+        }
+      },
+      "blue-blue": {
+        "audio_pcm_sha256": "7d5621cc1a85cb77800e4004b525a8bb7b756726c2a324c8e5bdd84951b84a30",
+        "segments": {
+          "opening-car": "1bfd28737bf826b3418b953eb695be8c41cf22fe59fedf7d345303eee7b4200e",
+          "shared-insert": "72f7dffcacbe44419327373b7da9a324b4da195128c65fd9406b3212326b0274",
+          "closing-car": "ee8b1d65c47b4009fbf2b7ef0a65dde9e92328790cfd498ac2ad524db2773812"
+        }
+      }
+    },
+    "same_binding_same_decoded_segment": false,
+    "different_bindings_distinct": true,
+    "shot_groups": {
+      "opening-car": [
+        {
+          "source_sha256": "5d8d7856d054017e8be3b824b818330f84fe79f80b642294ab65dda25ac84f79",
+          "requests": [
+            "red-red",
+            "red-blue"
+          ],
+          "decoded_segment_sha256_values": [
+            "4c36fa42b71ed044430f5e39a24bb7f1b3fea663892c1b75ef90685ff025474d"
+          ],
+          "same_binding_comparisons": [
+            {
+              "against": "red-red",
+              "request": "red-blue",
+              "strict_equal": true,
+              "changed_frames": 0,
+              "decoded_frames": 144,
+              "changed_pixels": 0,
+              "changed_channel_samples": 0,
+              "mean_absolute_channel_difference": 0.0,
+              "maximum_channel_difference": 0,
+              "decoded_channel_samples": 143327232
+            }
+          ],
+          "strict_equal_within_group": true
+        },
+        {
+          "source_sha256": "0bafdb6f4bd14bfc4c98312ea28355061809e7de1f53e072bb35e3cabe14eac9",
+          "requests": [
+            "blue-red",
+            "blue-blue"
+          ],
+          "decoded_segment_sha256_values": [
+            "1bfd28737bf826b3418b953eb695be8c41cf22fe59fedf7d345303eee7b4200e"
+          ],
+          "same_binding_comparisons": [
+            {
+              "against": "blue-red",
+              "request": "blue-blue",
+              "strict_equal": true,
+              "changed_frames": 0,
+              "decoded_frames": 144,
+              "changed_pixels": 0,
+              "changed_channel_samples": 0,
+              "mean_absolute_channel_difference": 0.0,
+              "maximum_channel_difference": 0,
+              "decoded_channel_samples": 143327232
+            }
+          ],
+          "strict_equal_within_group": true
+        }
+      ],
+      "shared-insert": [
+        {
+          "source_sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22",
+          "requests": [
+            "red-red",
+            "blue-red",
+            "red-blue",
+            "blue-blue"
+          ],
+          "decoded_segment_sha256_values": [
+            "72f7dffcacbe44419327373b7da9a324b4da195128c65fd9406b3212326b0274",
+            "d3c455fd51dc2fccd8147b5c62a6592a352a78052321dec6ada198b8e6bd995e"
+          ],
+          "same_binding_comparisons": [
+            {
+              "against": "red-red",
+              "request": "blue-red",
+              "strict_equal": true,
+              "changed_frames": 0,
+              "decoded_frames": 144,
+              "changed_pixels": 0,
+              "changed_channel_samples": 0,
+              "mean_absolute_channel_difference": 0.0,
+              "maximum_channel_difference": 0,
+              "decoded_channel_samples": 143327232
+            },
+            {
+              "against": "red-red",
+              "request": "red-blue",
+              "strict_equal": false,
+              "changed_frames": 30,
+              "decoded_frames": 144,
+              "changed_pixels": 2995116,
+              "changed_channel_samples": 7565907,
+              "mean_absolute_channel_difference": 0.09200152557191643,
+              "maximum_channel_difference": 22,
+              "decoded_channel_samples": 143327232
+            },
+            {
+              "against": "red-red",
+              "request": "blue-blue",
+              "strict_equal": false,
+              "changed_frames": 30,
+              "decoded_frames": 144,
+              "changed_pixels": 2995116,
+              "changed_channel_samples": 7565907,
+              "mean_absolute_channel_difference": 0.09200152557191643,
+              "maximum_channel_difference": 22,
+              "decoded_channel_samples": 143327232
+            }
+          ],
+          "strict_equal_within_group": false
+        }
+      ],
+      "closing-car": [
+        {
+          "source_sha256": "856c28efe6018b5155e1c290461103c047dabf48d1216b3425110dd8c8d53b35",
+          "requests": [
+            "red-red",
+            "blue-red"
+          ],
+          "decoded_segment_sha256_values": [
+            "97e225321075c826587279d924f34297e982dcf408b61049b31626e3c5aa2373"
+          ],
+          "same_binding_comparisons": [
+            {
+              "against": "red-red",
+              "request": "blue-red",
+              "strict_equal": true,
+              "changed_frames": 0,
+              "decoded_frames": 144,
+              "changed_pixels": 0,
+              "changed_channel_samples": 0,
+              "mean_absolute_channel_difference": 0.0,
+              "maximum_channel_difference": 0,
+              "decoded_channel_samples": 143327232
+            }
+          ],
+          "strict_equal_within_group": true
+        },
+        {
+          "source_sha256": "acf39d04f839dc55f1704dd92e3860437806e67c3413c43b9c7c23ac7f8c779c",
+          "requests": [
+            "red-blue",
+            "blue-blue"
+          ],
+          "decoded_segment_sha256_values": [
+            "ee8b1d65c47b4009fbf2b7ef0a65dde9e92328790cfd498ac2ad524db2773812"
+          ],
+          "same_binding_comparisons": [
+            {
+              "against": "red-blue",
+              "request": "blue-blue",
+              "strict_equal": true,
+              "changed_frames": 0,
+              "decoded_frames": 144,
+              "changed_pixels": 0,
+              "changed_channel_samples": 0,
+              "mean_absolute_channel_difference": 0.0,
+              "maximum_channel_difference": 0,
+              "decoded_channel_samples": 143327232
+            }
+          ],
+          "strict_equal_within_group": true
+        }
+      ]
+    }
+  },
+  "negative_control": {
+    "test": "bind a valid MP4 candidate to missing output shot-99.video",
+    "rejected": true,
+    "layer": "Hypit native plan/preflight",
+    "returncode": 1,
+    "plan_ok": false,
+    "request_issue_count": null,
+    "unresolved_request_count": null,
+    "stderr": "",
+    "error_code": "UNKNOWN_SOURCE_EXPORT",
+    "error_message": "unknown source export shot-99.video"
+  },
+  "initial_run_failure": {
+    "status": "incomplete; inspect retained outputs before retry",
+    "error_type": "RuntimeError",
+    "error": "Same source produced different decoded segment: shared-insert",
+    "preserved_as": "the first strict segment-identity failure before difference quantification was added"
+  },
+  "contact_sheet": "/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-component-pilot/results/contact-sheet.jpg",
+  "claims": {
+    "proven": "one author template, attribute-to-shot propagation, four local composition variants, shared insert source binding, audio preservation, native preflight rejection",
+    "not_proven": "two vehicle models, final ad quality, cost reduction, native business-attribute inference, or reuse of prior build records"
+  }
+}

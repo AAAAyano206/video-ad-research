@@ -1,0 +1,143 @@
+{
+  "status": "passed",
+  "scope": "downloaded final MP4 integrity, decoded RGB/PCM hashes, media layout, and round-08 F byte reproduction",
+  "decoder_note": "MP4 SHA-256 is checked across hosts. Decoded stream hashes are recorded separately because local FFmpeg and original FFmpeg 4.2 can decode or color-convert the same compressed bytes differently; PCM equality is evaluated within each decoder version.",
+  "local_ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "receipt_sha256": "c99a7653b07c09773aeffbf9b8e2dda42e4255413a52f2e469ce139e55b92336",
+  "figure_sha256": "4a5d87bb0c22d468b725c02943fbdd785c5faeda547dc7d32d8c544296810c20",
+  "verifier_sha256": "65f01ca85be852f88d25f4b01b0dd59bf06759c14b10a1965345f1aa97644a4e",
+  "cases": {
+    "overcast-tram-depot-23103": {
+      "source": "lienyu-h3-ad-workbench/paint-qualification/r3-run/cohort/source-only/overcast-tram-depot-23103/source.mp4",
+      "source_sha256": "eec8b1dd35d045b9e4286dbeae1571891f6665939b21f193b1c6e660be93a405",
+      "source_pcm_s16le_sha256": "SHA256=22698904852433f0f7c84e27a4fe50babb703dfde7f54270601a55574c5c5781",
+      "round_08_f_byte_identical": true,
+      "renders": {
+        "F": {
+          "video": "results/overcast-tram-depot-23103/F/video.mp4",
+          "video_sha256": "c69f4ab2b4c50b510764886cc8a0984a5e91b1c5916e10c2abc8893dc8922eeb",
+          "local_decoder_rgb24_sha256": "SHA256=a4433ad73d0d067f24e7409d89827cc96cfa2a56224622194829c077f413246e",
+          "local_decoder_pcm_s16le_sha256": "SHA256=22698904852433f0f7c84e27a4fe50babb703dfde7f54270601a55574c5c5781",
+          "original_ffmpeg_4_2_rgb24_sha256": "SHA256=cfe60a14b5231814a9ea73ef46ef21500acc7c11d5a99e684caf2c0082b58821",
+          "original_ffmpeg_4_2_pcm_s16le_sha256": "SHA256=c8ef145231d43bea3ee9692f92a8cb454a9be7680f4ca82c594188284a994d25",
+          "local_source_audio_identical": true,
+          "media": {
+            "width": 384,
+            "height": 256,
+            "fps": "24/1",
+            "frames": 144,
+            "audio_channels": 2,
+            "audio_sample_rate": 32000,
+            "duration_s": 6.0
+          }
+        },
+        "F-plus-boundary": {
+          "video": "results/overcast-tram-depot-23103/F-plus-boundary/video.mp4",
+          "video_sha256": "b0ea16f48c9cfce61688f22d6e466f0375492b8bfd524e86fbd46dea61fee05e",
+          "local_decoder_rgb24_sha256": "SHA256=109b14a3662fa13aa521093f49170f5ed17ad814976dc7e6e6d59353217c9222",
+          "local_decoder_pcm_s16le_sha256": "SHA256=22698904852433f0f7c84e27a4fe50babb703dfde7f54270601a55574c5c5781",
+          "original_ffmpeg_4_2_rgb24_sha256": "SHA256=2b24e82b3c3339c71be28d45cd36159b35e0b0e656ded6e1a431e0dda52f2989",
+          "original_ffmpeg_4_2_pcm_s16le_sha256": "SHA256=c8ef145231d43bea3ee9692f92a8cb454a9be7680f4ca82c594188284a994d25",
+          "local_source_audio_identical": true,
+          "media": {
+            "width": 384,
+            "height": 256,
+            "fps": "24/1",
+            "frames": 144,
+            "audio_channels": 2,
+            "audio_sample_rate": 32000,
+            "duration_s": 6.0
+          }
+        }
+      }
+    },
+    "sunlit-glass-arcade-23106": {
+      "source": "lienyu-h3-ad-workbench/paint-qualification/r3-run/cohort/source-only/sunlit-glass-arcade-23106/source.mp4",
+      "source_sha256": "9442d76b9c62ee03f959860bb14bd4f26d80378acbb27a8a059597667ff0228a",
+      "source_pcm_s16le_sha256": "SHA256=696a2c1d1604fcc1cfc051432aac0012b5510b85fcea5bb658e4de2e166c2623",
+      "round_08_f_byte_identical": true,
+      "renders": {
+        "F": {
+          "video": "results/sunlit-glass-arcade-23106/F/video.mp4",
+          "video_sha256": "5903075c52fcb8aafeeaeed83bc36fb487e540fbd094fe7eb29afda08eb15b55",
+          "local_decoder_rgb24_sha256": "SHA256=cd41b7a77914cc751f3df39475f54e660a79b07c125f95514a00b11009379264",
+          "local_decoder_pcm_s16le_sha256": "SHA256=696a2c1d1604fcc1cfc051432aac0012b5510b85fcea5bb658e4de2e166c2623",
+          "original_ffmpeg_4_2_rgb24_sha256": "SHA256=300266551dc52b2098d2806271196b38c584fd6e21d55720a6632dc7854e95f3",
+          "original_ffmpeg_4_2_pcm_s16le_sha256": "SHA256=d06045d79f531a35f7d4d48afd91d1350eee1588719fa19794fb3ce0abee6db2",
+          "local_source_audio_identical": true,
+          "media": {
+            "width": 384,
+            "height": 256,
+            "fps": "24/1",
+            "frames": 144,
+            "audio_channels": 2,
+            "audio_sample_rate": 32000,
+            "duration_s": 6.0
+          }
+        },
+        "F-plus-boundary": {
+          "video": "results/sunlit-glass-arcade-23106/F-plus-boundary/video.mp4",
+          "video_sha256": "6b2f73229998b3e51eac02989a7b9ed2ce4336ee6269729bd2bc56fc82bceaa2",
+          "local_decoder_rgb24_sha256": "SHA256=00be56c1f73c39b795d8c2ed44f8c697c497a582149e70dfb9cfa63d63cf7563",
+          "local_decoder_pcm_s16le_sha256": "SHA256=696a2c1d1604fcc1cfc051432aac0012b5510b85fcea5bb658e4de2e166c2623",
+          "original_ffmpeg_4_2_rgb24_sha256": "SHA256=bd3fe69850be35bc40439f2e6a7a15a49a40ca1b33fd693a968c22cde55345c5",
+          "original_ffmpeg_4_2_pcm_s16le_sha256": "SHA256=d06045d79f531a35f7d4d48afd91d1350eee1588719fa19794fb3ce0abee6db2",
+          "local_source_audio_identical": true,
+          "media": {
+            "width": 384,
+            "height": 256,
+            "fps": "24/1",
+            "frames": 144,
+            "audio_channels": 2,
+            "audio_sample_rate": 32000,
+            "duration_s": 6.0
+          }
+        }
+      }
+    },
+    "covered-ferry-exit-23107": {
+      "source": "lienyu-h3-ad-workbench/paint-qualification/r3-run/cohort/source-only/covered-ferry-exit-23107/source.mp4",
+      "source_sha256": "f2aea9cef4a4f3ca3c2f6eede79da7db526de521f6b85ee8ce8242de4072ebcf",
+      "source_pcm_s16le_sha256": "SHA256=fd085ad084655dccb893c9913728115ec6fd3da2b632321eb612ca78f4bc859a",
+      "round_08_f_byte_identical": true,
+      "renders": {
+        "F": {
+          "video": "results/covered-ferry-exit-23107/F/video.mp4",
+          "video_sha256": "2f249b921e242a10394746087ff856393399e926d808274c5c3205da95274dd6",
+          "local_decoder_rgb24_sha256": "SHA256=0892fdd51a09e6a07c338d2b64c30ae75dbafbd7e6b20a8c1e0bb247f23ad1ea",
+          "local_decoder_pcm_s16le_sha256": "SHA256=fd085ad084655dccb893c9913728115ec6fd3da2b632321eb612ca78f4bc859a",
+          "original_ffmpeg_4_2_rgb24_sha256": "SHA256=bf2dd0a1aaedaf30af3e06a5f42449401f441b992408845398a0d99ff7ecdb9e",
+          "original_ffmpeg_4_2_pcm_s16le_sha256": "SHA256=92eb35f1daa771f4f8fc14bf6f4792b4940f5f41c822e5390c338a27bb5186ca",
+          "local_source_audio_identical": true,
+          "media": {
+            "width": 384,
+            "height": 256,
+            "fps": "24/1",
+            "frames": 144,
+            "audio_channels": 2,
+            "audio_sample_rate": 32000,
+            "duration_s": 6.0
+          }
+        },
+        "F-plus-boundary": {
+          "video": "results/covered-ferry-exit-23107/F-plus-boundary/video.mp4",
+          "video_sha256": "5b9833d1cbb8eb15c826462b15985f9d778df6e054912d619fcefa2ce4d885ce",
+          "local_decoder_rgb24_sha256": "SHA256=a8b32a82371a967da8e62c4f5ec1b7eaa72fed21f5e1a5490e7a579175a2e5f2",
+          "local_decoder_pcm_s16le_sha256": "SHA256=fd085ad084655dccb893c9913728115ec6fd3da2b632321eb612ca78f4bc859a",
+          "original_ffmpeg_4_2_rgb24_sha256": "SHA256=fe753dc40656625e86a0e90ad9a1ea4e78f2812fcee8515ef0af9fb1b95dfd17",
+          "original_ffmpeg_4_2_pcm_s16le_sha256": "SHA256=92eb35f1daa771f4f8fc14bf6f4792b4940f5f41c822e5390c338a27bb5186ca",
+          "local_source_audio_identical": true,
+          "media": {
+            "width": 384,
+            "height": 256,
+            "fps": "24/1",
+            "frames": 144,
+            "audio_channels": 2,
+            "audio_sample_rate": 32000,
+            "duration_s": 6.0
+          }
+        }
+      }
+    }
+  }
+}

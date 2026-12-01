@@ -1,0 +1,106 @@
+{
+  "case": "overcast-tram-depot-23103",
+  "development_set": true,
+  "source_frames": 144,
+  "source_rate": "24",
+  "target_hue": 109,
+  "added_h3_calls": 0,
+  "input_hashes": {
+    "source": "eec8b1dd35d045b9e4286dbeae1571891f6665939b21f193b1c6e660be93a405",
+    "annotations": "49a8cff9adcd05f563636de7c7a6a302c5efde84cb8c51dd0cfb8907b9ae43c6",
+    "frozen_revised_mask": "ada43326f44f65a229ec8ffd8f171c556d66fcada54c65f5ebf32fbac1ee1106",
+    "archived_baseline_video": "2a4307f3b4c1d9f2ea4d25ae70fd878697641628634f6207e911a9c744a51b12",
+    "experiment": "caaa1a1896b935365911a890ee32d024fa7c3a811c1bfb7ce3f60d2387b63f64"
+  },
+  "baseline_reproduction": {
+    "frozen_and_archived_mask_arrays_equal": true,
+    "frozen_and_archived_mask_files_equal": true,
+    "preencode_changed_pixels": 2437913,
+    "receipt_changed_pixels": 2437913,
+    "decoded_delivery_exact": false,
+    "delivery_vs_archived": {
+      "changed_frames": 144,
+      "changed_pixel_frames": 13448993,
+      "rgb_mae_0_255": 1.875650594263901,
+      "max_channel_difference": 31
+    },
+    "encoding_disclosure": "The local rebuild uses the same archived frames, transfer function, and render entry point, but its decoded H.264 delivery differs from the archived R3 file. Treatment-effect delivery comparisons therefore use the local recomputed B0."
+  },
+  "reflection_release": {
+    "eligible_pixel_frames": 472807,
+    "frames_with_added_pixels": 144,
+    "per_frame_min": 871,
+    "per_frame_median": 1166.5,
+    "per_frame_max": 13081,
+    "preencode_vs_source": {
+      "frames": 144,
+      "pixel_frames": 2910720,
+      "per_frame_min": 17367,
+      "per_frame_median": 20750.0,
+      "per_frame_max": 21340
+    },
+    "preencode_vs_recomputed_baseline": {
+      "changed_frames": 144,
+      "changed_pixel_frames": 472807,
+      "rgb_mae_0_255": 1.3778885028980397,
+      "max_channel_difference": 164
+    },
+    "delivery_vs_archived_baseline": {
+      "changed_frames": 144,
+      "changed_pixel_frames": 13471219,
+      "rgb_mae_0_255": 3.180734940517096,
+      "max_channel_difference": 162
+    },
+    "delivery_vs_recomputed_baseline": {
+      "changed_frames": 144,
+      "changed_pixel_frames": 10670039,
+      "rgb_mae_0_255": 2.5807749194863403,
+      "max_channel_difference": 162
+    }
+  },
+  "control": {
+    "target_pixel_frames": 472807,
+    "actual_pixel_frames": 147733,
+    "shortfall_pixel_frames": 325074,
+    "frames_with_shortfall": 72,
+    "positive_f_area_matched_frames": 72,
+    "positive_f_area_matched_pixel_frames": 76587,
+    "positive_f_shortfall_frames": 72,
+    "weak_red_actual_pixel_frames": 35752,
+    "weak_red_fraction": 0.2420041561465617,
+    "area_matched_all_positive_f_frames": false,
+    "preencode_vs_source": {
+      "frames": 144,
+      "pixel_frames": 2582093,
+      "per_frame_min": 5471,
+      "per_frame_median": 19859.0,
+      "per_frame_max": 21234
+    },
+    "preencode_vs_recomputed_baseline": {
+      "changed_frames": 144,
+      "changed_pixel_frames": 144180,
+      "rgb_mae_0_255": 0.10809983147515191,
+      "max_channel_difference": 197
+    },
+    "delivery_vs_archived_baseline": {
+      "changed_frames": 144,
+      "changed_pixel_frames": 13463757,
+      "rgb_mae_0_255": 1.9741344922854576,
+      "max_channel_difference": 155
+    },
+    "delivery_vs_recomputed_baseline": {
+      "changed_frames": 144,
+      "changed_pixel_frames": 10747385,
+      "rgb_mae_0_255": 1.3891498895339023,
+      "max_channel_difference": 155
+    }
+  },
+  "audio_preserved": true,
+  "representative_frame": 103,
+  "outputs": {
+    "masks.npz": "7fa962f1f42e93b2f02e6438bf3f69f139a53452a7749506f45a4544cc31fe29",
+    "baseline-recomputed.mp4": "9fe7f056f3b167db93257b245034be47bfda25d0bc86c8ce289e630b88572261",
+    "reflection-released.mp4": "8734a2b23cd8d96d86e5b69b5cd810860030f5b547b7371c050b7553fe07b23f",
+    "control.mp4": "eeafc7ec424f127c1be3085c820187375a0520c428f3703471c38ccbe26d17ab"
+  }
+}

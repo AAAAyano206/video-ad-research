@@ -1,0 +1,130 @@
+{
+  "key": "13780004167f4c4297ab8918d3456209c7e3ba04e2eb5a5d41aac3c0f30eda90",
+  "identity": {
+    "template_sha256": "42ebcb44a558de35963b71f4e259bcc5dc31dd5c115b39e922519a00e2e16ca3",
+    "selection": {
+      "entity": "hero-car",
+      "attribute": "vehicle.paint_color",
+      "shot": "closing-car",
+      "alpha": 3.25
+    },
+    "shots": [
+      {
+        "shot": "opening-car",
+        "impact": false,
+        "source_sha256": "5d8d7856d054017e8be3b824b818330f84fe79f80b642294ab65dda25ac84f79",
+        "source": "lienyu-h3-ad-workbench/r2/results/runs/concrete-studio-12102--base/video.mp4"
+      },
+      {
+        "shot": "shared-insert",
+        "impact": false,
+        "source_sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22",
+        "source": "lienyu-h3-ad-workbench/results/runs/river-insert--base/video.mp4"
+      },
+      {
+        "shot": "closing-car",
+        "impact": true,
+        "source_sha256": "856c28efe6018b5155e1c290461103c047dabf48d1216b3425110dd8c8d53b35",
+        "source": "lienyu-h3-ad-workbench/r2/results/runs/dusk-service-bay-12104--base/video.mp4"
+      }
+    ],
+    "expected_impacted": [
+      "closing-car"
+    ],
+    "source_package": "dusk-service-bay-12104--base",
+    "seed": 12104,
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+    "direction_sha256": "69ca4d9228f7bc13dbae36fb5e2b0e9f32c012c9eda55df6a4edcfc9e9a3a918",
+    "model_weight_sha256": "7ad4c73e6e378b822ffd1629f27f632d3787d95f5e468e3af958f98c58df96a5",
+    "base_payloads": {
+      "conditioning": {
+        "tensor_file": "conditioning.safetensors",
+        "tensor_sha256": "f97d26d8dfccff804ca36c23df0ab05f77ebcb3cd5bbd87750519528a5a95be9",
+        "tensors": {
+          "t000000": {
+            "bytes": 1802240,
+            "dtype": "torch.float32",
+            "shape": [
+              1,
+              88,
+              5120
+            ]
+          },
+          "t000001": {
+            "bytes": 704,
+            "dtype": "torch.int64",
+            "shape": [
+              88
+            ]
+          }
+        },
+        "tree_file": "conditioning.json",
+        "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+      },
+      "latent": {
+        "tensor_file": "latent.safetensors",
+        "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+        "tensors": {
+          "t000000": {
+            "bytes": 1732608,
+            "dtype": "torch.float32",
+            "shape": [
+              1,
+              24,
+              47,
+              16,
+              24
+            ]
+          },
+          "t000001": {
+            "bytes": 67328,
+            "dtype": "torch.float32",
+            "shape": [
+              1,
+              32,
+              2,
+              263
+            ]
+          }
+        },
+        "tree_file": "latent.json",
+        "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+      },
+      "noise": {
+        "tensor_file": "noise.safetensors",
+        "tensor_sha256": "ab264968f4f225a76c09b94feb88f93dc5478319f9e5c232ed6d6fbb0cb6c764",
+        "tensors": {
+          "t000000": {
+            "bytes": 1732608,
+            "dtype": "torch.float32",
+            "shape": [
+              1,
+              24,
+              47,
+              16,
+              24
+            ]
+          },
+          "t000001": {
+            "bytes": 67328,
+            "dtype": "torch.float32",
+            "shape": [
+              1,
+              32,
+              2,
+              263
+            ]
+          }
+        },
+        "tree_file": "noise.json",
+        "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+      }
+    },
+    "graph_builder_sha256": "1323a611e5d66238ff99bcdb96a59abd2c3f329d98f6cced2f8ef2c79eeaf353",
+    "edit_code_sha256": "30e3ab2b0fddfc4c26f2b523d62d7d12b4eccc87e8c478325a3b2f551c39f3a9"
+  }
+}

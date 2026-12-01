@@ -1,0 +1,25 @@
+{
+  "format": "hypit.runtime-local@1",
+  "dataRoot": ".hypit-runtime",
+  "credentials": {},
+  "endpoints": {
+    "media.local": {
+      "use": "@hypit/media-local",
+      "config": {
+        "ffmpegPath": "/private/tmp/h3-hypit-cli.7mmRoE/ffmpeg",
+        "ffprobePath": "/private/tmp/h3-hypit-cli.7mmRoE/node_modules/@ffprobe-installer/darwin-arm64/ffprobe",
+        "defaultConcurrency": 2
+      }
+    },
+    "html.local": {
+      "use": "@hypit/provider-html-local",
+      "config": {
+        "ffmpegPath": "/private/tmp/h3-hypit-cli.7mmRoE/ffmpeg",
+        "ffprobePath": "/private/tmp/h3-hypit-cli.7mmRoE/node_modules/@ffprobe-installer/darwin-arm64/ffprobe",
+        "workers": 2,
+        "defaultConcurrency": 1
+      }
+    }
+  },
+  "bindings": {}
+}

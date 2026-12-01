@@ -1,0 +1,286 @@
+{
+  "format": "hypit.build-result@1",
+  "title": "H3 half-second card blue-tail",
+  "source": {
+    "id": "ad.svml"
+  },
+  "run": {
+    "id": "ad.svrun"
+  },
+  "targets": [
+    "final.video"
+  ],
+  "outputs": {
+    "opening.video": {
+      "displayName": "opening",
+      "type": {
+        "module": {
+          "name": "@hypit/blob",
+          "version": "1"
+        },
+        "name": "Blob"
+      },
+      "value": {
+        "kind": "external-file",
+        "uri": "file:///Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/r2/results/runs/concrete-studio-12102--base/video.mp4",
+        "size": 403533,
+        "mediaType": "video/mp4"
+      }
+    },
+    "river.video": {
+      "displayName": "river",
+      "type": {
+        "module": {
+          "name": "@hypit/blob",
+          "version": "1"
+        },
+        "name": "Blob"
+      },
+      "value": {
+        "kind": "external-file",
+        "uri": "file:///Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/results/runs/river-insert--base/video.mp4",
+        "size": 232476,
+        "mediaType": "video/mp4"
+      }
+    },
+    "soundtrack.video": {
+      "displayName": "soundtrack",
+      "type": {
+        "module": {
+          "name": "@hypit/blob",
+          "version": "1"
+        },
+        "name": "Blob"
+      },
+      "value": {
+        "kind": "external-file",
+        "uri": "file:///Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-component-pilot/results/red-red/final.mp4",
+        "size": 1293211,
+        "mediaType": "video/mp4"
+      }
+    },
+    "tail.video": {
+      "displayName": "tail",
+      "type": {
+        "module": {
+          "name": "@hypit/blob",
+          "version": "1"
+        },
+        "name": "Blob"
+      },
+      "value": {
+        "kind": "external-file",
+        "uri": "file:///Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/r2/results/runs/dusk-service-bay-12104--annotated/video.mp4",
+        "size": 793996,
+        "mediaType": "video/mp4"
+      }
+    },
+    "full": {
+      "displayName": "full",
+      "type": {
+        "module": {
+          "name": "@hypit/spatial",
+          "version": "1"
+        },
+        "name": "SpatialFrame"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0001.json"
+      }
+    },
+    "cut.timeline": {
+      "displayName": "cut",
+      "type": {
+        "module": {
+          "name": "@hypit/timeline",
+          "version": "1"
+        },
+        "name": "Timeline"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0002.json"
+      }
+    },
+    "cut.opening": {
+      "displayName": "cut",
+      "type": {
+        "module": {
+          "name": "@hypit/temporal",
+          "version": "1"
+        },
+        "name": "TemporalWindow"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0003.json"
+      }
+    },
+    "cut.river": {
+      "displayName": "cut",
+      "type": {
+        "module": {
+          "name": "@hypit/temporal",
+          "version": "1"
+        },
+        "name": "TemporalWindow"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0004.json"
+      }
+    },
+    "cut.soundtrack": {
+      "displayName": "cut",
+      "type": {
+        "module": {
+          "name": "@hypit/temporal",
+          "version": "1"
+        },
+        "name": "TemporalWindow"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0005.json"
+      }
+    },
+    "cut.tail": {
+      "displayName": "cut",
+      "type": {
+        "module": {
+          "name": "@hypit/temporal",
+          "version": "1"
+        },
+        "name": "TemporalWindow"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0006.json"
+      }
+    },
+    "opening-media.media": {
+      "displayName": "opening-media",
+      "type": {
+        "module": {
+          "name": "@hypit/media",
+          "version": "1"
+        },
+        "name": "SynchronizedMedia"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0007.json"
+      }
+    },
+    "river-media.media": {
+      "displayName": "river-media",
+      "type": {
+        "module": {
+          "name": "@hypit/media",
+          "version": "1"
+        },
+        "name": "SynchronizedMedia"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0008.json"
+      }
+    },
+    "soundtrack-media.media": {
+      "displayName": "soundtrack-media",
+      "type": {
+        "module": {
+          "name": "@hypit/media",
+          "version": "1"
+        },
+        "name": "SynchronizedMedia"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0009.json"
+      }
+    },
+    "sound.audio": {
+      "displayName": "sound",
+      "type": {
+        "module": {
+          "name": "@hypit/composition",
+          "version": "1"
+        },
+        "name": "AudioTrack"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0010.json"
+      }
+    },
+    "tail-media.media": {
+      "displayName": "tail-media",
+      "type": {
+        "module": {
+          "name": "@hypit/media",
+          "version": "1"
+        },
+        "name": "SynchronizedMedia"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0011.json"
+      }
+    },
+    "picture.visual": {
+      "displayName": "picture",
+      "type": {
+        "module": {
+          "name": "@hypit/composition",
+          "version": "1"
+        },
+        "name": "VisualTrack"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0012.json"
+      }
+    },
+    "ad.composition": {
+      "displayName": "ad",
+      "type": {
+        "module": {
+          "name": "@hypit/composition",
+          "version": "1"
+        },
+        "name": "Composition"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0013.json"
+      }
+    },
+    "final.video": {
+      "displayName": "final",
+      "type": {
+        "module": {
+          "name": "@hypit/blob",
+          "version": "1"
+        },
+        "name": "Blob"
+      },
+      "value": {
+        "kind": "build-file",
+        "path": "files/file-0005.mp4",
+        "size": 1290264,
+        "mediaType": "video/mp4"
+      }
+    }
+  },
+  "outcome": "complete",
+  "executionLog": {
+    "kind": "build-file",
+    "path": "execution.jsonl",
+    "size": 13966,
+    "mediaType": "application/x-ndjson"
+  },
+  "operations": [],
+  "finishedAt": 1796118081144
+}

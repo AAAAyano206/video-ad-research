@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "job_id": "dusk-service-bay-12104--target",
+  "seed": 12104,
+  "variant": "A1",
+  "attribute_id": "vehicle.paint_color",
+  "settings": {
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "package": "dusk-service-bay-12104--target",
+  "base_package": "dusk-service-bay-12104--base",
+  "prompt_id": "85040d56-a5be-4ff3-8a0b-ea9ab6da4b34",
+  "elapsed_s": 19.06891942024231,
+  "payloads": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "3202d31098ac2c5eaa16a06dcc4bf159286ac6283db7c3c9ea21f8bea7521c35",
+      "tensors": {
+        "t000000": {
+          "bytes": 1802240,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            88,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 704,
+          "dtype": "torch.int64",
+          "shape": [
+            88
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "ab264968f4f225a76c09b94feb88f93dc5478319f9e5c232ed6d6fbb0cb6c764",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "replay_received_prompt": false,
+  "media": [],
+  "experiment_arm": "target-vector",
+  "conditioning_edit": {
+    "job_id": "dusk-service-bay-12104--target",
+    "variant": "A1",
+    "attribute_id": "vehicle.paint_color",
+    "base_package": "dusk-service-bay-12104--base",
+    "base_condition_sha256": "f97d26d8dfccff804ca36c23df0ab05f77ebcb3cd5bbd87750519528a5a95be9",
+    "tensor_key": "t000000",
+    "direction_sha256": "69ca4d9228f7bc13dbae36fb5e2b0e9f32c012c9eda55df6a4edcfc9e9a3a918",
+    "alpha": 4.0,
+    "matching_vector_job": null,
+    "random_direction_seed": null,
+    "delta_l2_before_cast": 89.50001525878906,
+    "actual_change_l2": 839.5784912109375,
+    "torch_version": "2.7.1+cpu"
+  },
+  "video": "video.mp4",
+  "video_sha256": "ed27332959da3c8cd75771084d55574c9c8931ace179cfa829570cf0d04396a2"
+}

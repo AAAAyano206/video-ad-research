@@ -1,0 +1,636 @@
+{
+  "tolerance_frames": 2,
+  "held_timelines": 12,
+  "held_frames": 2880,
+  "held_authored_joins": 5,
+  "held_joins_visually_annotated": 3,
+  "independence": "The 36s and 18s timelines share the river insert; they count as two timelines, not independent imports. A0 30s coastal pair excluded because it repeats development inputs.",
+  "scores": {
+    "development": {
+      "visible": {
+        "baseline": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "false_per_minute": 0.0
+        },
+        "candidate": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5,
+          "false_per_minute": 0.0
+        }
+      },
+      "editorial": {
+        "baseline": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_per_minute": 1.0
+        },
+        "candidate": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_per_minute": 1.0
+        }
+      }
+    },
+    "test": {
+      "visible": {
+        "baseline": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_per_minute": 0.0
+        },
+        "candidate": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666,
+          "false_per_minute": 0.5
+        }
+      },
+      "editorial": {
+        "baseline": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75,
+          "false_per_minute": 0.0
+        },
+        "candidate": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.6666666666666666,
+          "recall": 0.4,
+          "f1": 0.5,
+          "false_per_minute": 0.5
+        }
+      }
+    }
+  },
+  "paired_only": {
+    "baseline": {
+      "original": [
+        1130
+      ],
+      "blue": [
+        360,
+        750,
+        1112,
+        1189
+      ],
+      "matched": 0
+    },
+    "candidate": {
+      "original": [
+        1356
+      ],
+      "blue": [
+        360,
+        720,
+        751,
+        1080,
+        1189
+      ],
+      "matched": 0
+    }
+  },
+  "assessment": {
+    "M01": {
+      "baseline": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      },
+      "candidate": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      }
+    },
+    "M02": {
+      "baseline": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      },
+      "candidate": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      }
+    },
+    "M03": {
+      "baseline": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      },
+      "candidate": {
+        "visible": {
+          "hits": [],
+          "extra": [
+            22
+          ],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [
+            22
+          ],
+          "missed": []
+        }
+      }
+    },
+    "M04": {
+      "baseline": {
+        "visible": {
+          "hits": [
+            [
+              1130,
+              1130,
+              1130
+            ]
+          ],
+          "extra": [],
+          "missed": [
+            {
+              "start": 1277,
+              "end": 1277,
+              "type": "hard",
+              "reason": "1276 的灯在左前景，伴玻璃反光；1277 换到另一侧近机位，灯、车身透视和背景树的位置整体跳变。"
+            },
+            {
+              "start": 1356,
+              "end": 1356,
+              "type": "hard",
+              "reason": "1355 仍是正面大灯特写，1356 跳到后视镜和翼子板，大灯只剩局部。"
+            }
+          ]
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [
+            1130
+          ],
+          "missed": [
+            {
+              "start": 360,
+              "end": 360,
+              "type": "join"
+            },
+            {
+              "start": 720,
+              "end": 720,
+              "type": "join"
+            },
+            {
+              "start": 1080,
+              "end": 1080,
+              "type": "join"
+            }
+          ]
+        }
+      },
+      "candidate": {
+        "visible": {
+          "hits": [
+            [
+              1356,
+              1356,
+              1356
+            ]
+          ],
+          "extra": [],
+          "missed": [
+            {
+              "start": 1130,
+              "end": 1130,
+              "type": "hard",
+              "reason": "1129 为人物与整车全景，1130 跳至车门下沿的特写。"
+            },
+            {
+              "start": 1277,
+              "end": 1277,
+              "type": "hard",
+              "reason": "1276 的灯在左前景，伴玻璃反光；1277 换到另一侧近机位，灯、车身透视和背景树的位置整体跳变。"
+            }
+          ]
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [
+            1356
+          ],
+          "missed": [
+            {
+              "start": 360,
+              "end": 360,
+              "type": "join"
+            },
+            {
+              "start": 720,
+              "end": 720,
+              "type": "join"
+            },
+            {
+              "start": 1080,
+              "end": 1080,
+              "type": "join"
+            }
+          ]
+        }
+      }
+    },
+    "M05": {
+      "baseline": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      },
+      "candidate": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      }
+    },
+    "M06": {
+      "baseline": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": [
+            {
+              "start": 144,
+              "end": 144,
+              "type": "join"
+            }
+          ]
+        }
+      },
+      "candidate": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": [
+            {
+              "start": 144,
+              "end": 144,
+              "type": "join"
+            }
+          ]
+        }
+      }
+    },
+    "M07": {
+      "baseline": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      },
+      "candidate": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      }
+    },
+    "M08": {
+      "baseline": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      },
+      "candidate": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      }
+    },
+    "M09": {
+      "baseline": {
+        "visible": {
+          "hits": [
+            [
+              720,
+              720,
+              720
+            ]
+          ],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [
+            [
+              720,
+              720,
+              720
+            ]
+          ],
+          "extra": [],
+          "missed": [
+            {
+              "start": 360,
+              "end": 360,
+              "type": "join"
+            }
+          ]
+        }
+      },
+      "candidate": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": [
+            {
+              "start": 720,
+              "end": 720,
+              "type": "hard",
+              "reason": "沿湖公路跟拍红色跑车直接切为静止水面与桥梁远景。"
+            }
+          ]
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": [
+            {
+              "start": 360,
+              "end": 360,
+              "type": "join"
+            },
+            {
+              "start": 720,
+              "end": 720,
+              "type": "join"
+            }
+          ]
+        }
+      }
+    },
+    "M10": {
+      "baseline": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      },
+      "candidate": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      }
+    },
+    "M11": {
+      "baseline": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      },
+      "candidate": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      }
+    },
+    "M13": {
+      "baseline": {
+        "visible": {
+          "hits": [
+            [
+              144,
+              144,
+              144
+            ],
+            [
+              288,
+              288,
+              288
+            ]
+          ],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [
+            [
+              144,
+              144,
+              144
+            ],
+            [
+              288,
+              288,
+              288
+            ]
+          ],
+          "extra": [],
+          "missed": []
+        }
+      },
+      "candidate": {
+        "visible": {
+          "hits": [
+            [
+              144,
+              144,
+              144
+            ],
+            [
+              288,
+              288,
+              288
+            ]
+          ],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [
+            [
+              144,
+              144,
+              144
+            ],
+            [
+              288,
+              288,
+              288
+            ]
+          ],
+          "extra": [],
+          "missed": []
+        }
+      }
+    },
+    "M14": {
+      "baseline": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      },
+      "candidate": {
+        "visible": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        },
+        "editorial": {
+          "hits": [],
+          "extra": [],
+          "missed": []
+        }
+      }
+    }
+  },
+  "sources": {
+    "manifest.json": "079fb8cb4079d33f2fac20a6b9e608291dc2de381f66c2065fa21829e45cbe64",
+    "visual-labels.json": "f9d70221d7763156f26176fb8f57a84ffa2cf544182e3c3c226901ee991fa173",
+    "predictions.json": "140b15accc2ead7f7d5ae06af1dfd0ee71dfd678d81c4a938e5ce7df4d30e566"
+  }
+}

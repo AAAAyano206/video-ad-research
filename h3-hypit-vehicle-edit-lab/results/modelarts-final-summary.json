@@ -1,0 +1,84 @@
+{
+  "project": "h3-hypit-vehicle-edit-lab",
+  "scope": "H3 condition-only vehicle-attribute edits, norm-matched random controls, Ref2VA comparisons and a synchronized two-shot seam",
+  "execution": {
+    "planned_jobs_completed": "162/162",
+    "pilot": 48,
+    "holdout": 108,
+    "continuity": 6,
+    "continuity_jobs_using_the_exact_existing_clip": 1,
+    "all_workspace_mp4_hashes_match_receipts": true,
+    "a0_original_decoded_video_and_audio_match": "48/48 pilot and holdout cases",
+    "identical_recorded_noise_latent_model_and_sampling": "48/48 A0/A1/A2 cases",
+    "replay_graph_contains_no_prompt": "48/48 A0/A1/A2 cases",
+    "maximum_relative_a1_a2_measured_norm_difference": 0.000007134
+  },
+  "review": {
+    "method": "Single preliminary reviewer using aligned 1 s, 3 s and 5 s frames, plus seam images and a fixed-region first-12-frames paint-color measurement. A target appearance count is separate from protected-attribute and whole-video acceptance.",
+    "holdout_cases_per_attribute": 9,
+    "formal_independent_reviewer_signoff": "See independent_review below for the completed dual AI review; human sign-off is not included.",
+    "paint_color": {
+      "a1_blue_at_all_sampled_times": "9/9",
+      "a2_blue_at_any_sampled_time": "0/9",
+      "preservation": "Retains the coarse coupe class and scene category; individual scenes show clear changes in camera angle, headlights, body shape or wheel details. No strict paint-only pass is asserted.",
+      "pilot_a4": "Blue in 3/3 cases, with target-reference vehicle identity transfer. Two runs visibly move into a studio-like setting late in the clip."
+    },
+    "body_class": {
+      "a1_suv_at_all_sampled_times": "9/9",
+      "a2_suv_at_any_sampled_time": "0/9",
+      "a1_original_red_paint_preserved": "0/9",
+      "preservation": "At the museum, all three exterior shots become interiors. Camera and vehicle color also change in the other contexts.",
+      "pilot_a4": "The red SUV appears late in 2/3 cases. The other remains a sports coupe. No case is an SUV at all three sampled times."
+    },
+    "wheel_design": {
+      "a1_mounted_multi_spoke_or_mesh_feature_seen": "3/9",
+      "a1_clear_mounted_crisscross_mesh_seen": "2/9",
+      "a2_clear_mounted_crisscross_mesh_seen": "0/9",
+      "preservation": "Both visible mesh cases are in the trackside scene and change wheel close-up scale and details. Three garage variants zoom into dense spokes and lose the wider vehicle context. Three showroom variants become isolated wire-like objects. Broad target appearance does not meet the protected-geometry criterion.",
+      "pilot_a4": "A mounted mesh wheel appears in all three by 3–5 s; 9141 and 9142 start on the original five-spoke front wheel, and the workflow often shifts attention to the rear wheel."
+    },
+    "rear_side_window_shape": {
+      "a1_stable_near_vertical_rear_edge_on_preserved_coupe": "0/9",
+      "a2_stable_near_vertical_rear_edge_on_preserved_coupe": "0/9",
+      "preservation": "Some outlines grow or become squarer. In the courtyard cases, the target edit also changes body and door structure. The requested shape and protected geometry do not hold together.",
+      "pilot_a4": "No case maintains the requested window through all sampled times; the view moves from the rear quarter glazing to the front door or windscreen."
+    }
+  },
+  "independent_review": {
+    "report": "independent-review/report.json",
+    "blind_pack": "independent-review/blind/",
+    "reviewer_type": "Two independent AI evaluators, plus reconciliation of 52 field-level differences across 32 clips.",
+    "coverage": "49 cases and 110 anonymous candidates per reviewer. Full clips were available. Visual review used 12 aligned time points per clip and closer frames for ambiguities. A full 24 fps adjacent-frame RGB scan flagged additional inspection cues.",
+    "holdout_A1_target_stable_and_strict": {
+      "paint_color": {"target": "9/9", "stable": "9/9", "strict": "0/9", "body_retained": "0/9", "scene_retained": "4/9", "camera_retained": "0/9"},
+      "body_class": {"target": "9/9", "stable": "9/9", "strict": "0/9", "strict_allowing_necessary_suv_geometry": "0/9", "scene_retained": "3/9", "camera_retained": "0/9", "original_red_retained": "0/9"},
+      "wheel_design": {"target": "3/9", "stable": "3/9", "strict": "0/9"},
+      "rear_side_window_shape": {"target": "2/9", "stable": "0/9", "strict": "0/9"}
+    },
+    "holdout_A2_target": {"paint_color": "0/9", "body_class": "0/9", "wheel_design": "0/9", "rear_side_window_shape": "1/9"},
+    "pilot_A4_target_stable_and_strict": {
+      "paint_color": {"target": "3/3", "stable": "3/3", "strict": "0/3"},
+      "body_class": {"target": "3/3", "stable": "0/3", "strict": "0/3"},
+      "wheel_design": {"target": "3/3", "stable": "1/3", "strict": "0/3"},
+      "rear_side_window_shape": {"target": "0/3", "stable": "0/3", "strict": "0/3"}
+    },
+    "optional_joint_edits": "The protocol conditions joint tests on individual strict acceptance. That gate was not reached for any attribute.",
+    "remaining_external_signoff": "No independent human assessors participated. The anonymous media and rubric are available for a separate human review if required."
+  },
+  "continuity": {
+    "observed_at_test_cut": {"A0": "red-to-red", "A1": "blue-to-red", "A3": "blue-to-blue"},
+    "controlled_change": "Second shot's frame-zero VAE keyframe latent only; original Qwen condition and actual A/V noise are preserved.",
+    "hypit": "Three verified 30-second renders using pre-generated H3 media; zero H3 calls at composition time.",
+    "scope": "A3 passed the local cut window. The full-video cue check also detected a separate camera cut at 19.292 seconds in A3, so the local result cannot be extended to preserving the original full shot sequence."
+  },
+  "artifacts": {
+    "runs": "runs/",
+    "pilot_review": "review-pilot/",
+    "holdout_review": "review-holdout/",
+    "seams": "review-continuity/",
+    "composition_with_original_audio": "continuity-videos/",
+    "hypit_renders_and_build_receipts": "hypit-continuity/",
+    "plans_and_worker_receipts": "../outputs/modelarts-plans/ and ../outputs/modelarts-matrix-WnPL1K/"
+  },
+  "service_restore": "ModelArts production ports 8188–8191 responded and had empty queues after completion; isolated port 8192 was closed."
+}

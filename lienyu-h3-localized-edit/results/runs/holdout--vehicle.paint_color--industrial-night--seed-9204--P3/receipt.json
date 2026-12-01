@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "job_id": "holdout--vehicle.paint_color--industrial-night--seed-9204--P3",
+  "seed": 9204,
+  "variant": "P3",
+  "attribute_id": "vehicle.paint_color",
+  "settings": {
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "package": "holdout--vehicle.paint_color--industrial-night--seed-9204--A1",
+  "base_package": "hypit-holdout-paint-industrial-night-9204",
+  "prompt_id": "58076b7d-f9a5-417a-a7e4-fb5b64ff1877",
+  "elapsed_s": 8.039407968521118,
+  "payloads": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "9f332b00c06a12091ebf8e110e89df1a006b54c0b6304b86d61aeea25c9fd2c5",
+      "tensors": {
+        "t000000": {
+          "bytes": 942080,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            46,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 368,
+          "dtype": "torch.int64",
+          "shape": [
+            46
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "942277306e54c5ab1851b30fde52badb32ac2fe416c9916dbacca75ed7437141",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "replay_received_prompt": false,
+  "media": [],
+  "vector_edit": {
+    "job_id": "holdout--vehicle.paint_color--industrial-night--seed-9204--A1",
+    "variant": "A1",
+    "attribute_id": "vehicle.paint_color",
+    "base_package": "hypit-holdout-paint-industrial-night-9204",
+    "base_condition_sha256": "79bad2b2bd2b6305b4660b416f02a262475e752afa5b40ddc49e7c371461d6f0",
+    "tensor_key": "t000000",
+    "direction_sha256": "69ca4d9228f7bc13dbae36fb5e2b0e9f32c012c9eda55df6a4edcfc9e9a3a918",
+    "alpha": 4,
+    "matching_vector_job": null,
+    "random_direction_seed": null,
+    "delta_l2_before_cast": 89.50001525878906,
+    "actual_change_l2": 607.0167846679688,
+    "torch_version": "2.7.1+cpu"
+  },
+  "video": "video.mp4",
+  "video_sha256": "e175031ad354273dfd01db7c3d98bd0cb5e074445e36ddcafe46641c86d0069a",
+  "source_video_sha256": "e01a323ef8386a84443459d7f1317a90e227454e5b3b9dedf5dc19711ed8efe1",
+  "donor_video_sha256": "67f28a5b11b155b5d9c1438005df7f820551f220e5e2a12196e6be3c7d59217b",
+  "donor_job": "holdout--vehicle.paint_color--industrial-night--seed-9204--A1",
+  "mask_sha256": "27220cb0495a8fac6eddce20662b7c9063a7e6dd10b730c137f1b355a931896d",
+  "dominant_hue_opencv": 111,
+  "hue_histogram_peak_fraction": 0.8758727359859837,
+  "method": "Source geometry and luminance + H3-generated dominant paint hue; no target hue is supplied",
+  "new_generation_calls": 0
+}

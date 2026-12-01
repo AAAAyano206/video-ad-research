@@ -1,0 +1,34 @@
+{
+  "scope": "three now-unblinded calibration frames; upper car half and within five pixels of edited paint; color candidates are not material ground truth",
+  "legend": {
+    "yellow": "protected",
+    "cyan": "outside foreground",
+    "magenta": "inside unprotected but unselected"
+  },
+  "cases": {
+    "concrete-studio-12101": {
+      "source_frame": 138,
+      "visible_red_candidate_pixels_near_upper_paint_edges": {
+        "in_protected_region": 1100,
+        "outside_foreground_unprotected": 3,
+        "inside_foreground_unprotected": 0
+      }
+    },
+    "concrete-studio-12102": {
+      "source_frame": 138,
+      "visible_red_candidate_pixels_near_upper_paint_edges": {
+        "in_protected_region": 1411,
+        "outside_foreground_unprotected": 77,
+        "inside_foreground_unprotected": 1
+      }
+    },
+    "concrete-studio-12103": {
+      "source_frame": 138,
+      "visible_red_candidate_pixels_near_upper_paint_edges": {
+        "in_protected_region": 1312,
+        "outside_foreground_unprotected": 17,
+        "inside_foreground_unprotected": 4
+      }
+    }
+  }
+}

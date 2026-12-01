@@ -1,0 +1,89 @@
+{
+  "version": "offline-image-palette-transfer-v1",
+  "status": "development_only_single_disclosed_case",
+  "case": "concrete-studio-12102",
+  "purpose": "use a static archived H3-Image output only as an offline color palette for the existing R2 video paint transfer",
+  "video_hidden_state_injection": false,
+  "retests_original_96_percent_image_claim": false,
+  "strict_video_score": null,
+  "archive_sha256": "7b82d7b5990e3c1023eee8e7442635eeab5e124acc41b0579db9a337d88eb69c",
+  "archive_expected_sha256": "7b82d7b5990e3c1023eee8e7442635eeab5e124acc41b0579db9a337d88eb69c",
+  "donor_archive_member": "h3_phase1_1_96pct_reproduction_v2/figures/phase1_1_l49_s1_g15.png",
+  "donor_sha256": "2c9df5da07a1a5e11ed44ea97ab7c422b218b3ba2342c7936a13f40955e66327",
+  "donor_roi_polygon_pixels": [
+    [
+      720,
+      430
+    ],
+    [
+      780,
+      420
+    ],
+    [
+      790,
+      460
+    ],
+    [
+      750,
+      485
+    ],
+    [
+      715,
+      475
+    ]
+  ],
+  "donor_roi_mask_pixels": 3651,
+  "donor_roi_eligible_chromatic_pixels": 3429,
+  "palette_peak_fraction": 0.999876510685319,
+  "derived_image_palette_hue": 108,
+  "archived_video_palette_hue": 108,
+  "hue_difference": 0,
+  "hue_identical": true,
+  "source_sha256": "5d8d7856d054017e8be3b824b818330f84fe79f80b642294ab65dda25ac84f79",
+  "frozen_source_annotated_mask_sha256": "0e49c9c805dceea946a4f4ee6783c6415338074125ca569163e356d6f4291435",
+  "source_annotations_sha256": "2bc49f4715611eae25ac9db0c59b60811d3ec377d9a715f51aeede0c7a7ad809",
+  "archived_video_sha256": "0bafdb6f4bd14bfc4c98312ea28355061809e7de1f53e072bb35e3cabe14eac9",
+  "candidate_video_sha256": "7726d8dad24c124760822892fd3b7574c1892926793607e6c09ddef2957e60b0",
+  "codec_matched_control_sha256": "7726d8dad24c124760822892fd3b7574c1892926793607e6c09ddef2957e60b0",
+  "candidate_equals_control_file_sha256": true,
+  "candidate_equals_archived_file_sha256": false,
+  "frames": 144,
+  "rate": "24",
+  "paint_mask_frames": 144,
+  "paint_mask_pixel_frames": 3040966,
+  "paint_mask_median_pixels_per_frame": 20945.5,
+  "candidate_changed_frames_before_encode": 144,
+  "candidate_changed_pixels_before_encode": 3040966,
+  "control_changed_frames_before_encode": 144,
+  "control_changed_pixels_before_encode": 3040966,
+  "candidate_and_control_coverage_identical": true,
+  "off_mask_pixels_exact_before_encode": true,
+  "protected_pixels_exact_before_encode": true,
+  "audio_preserved": true,
+  "encoded_audio_payload_hashes": {
+    "source": "SHA256=829c4a454bff05e378b211eea3776efad636aa782361cbcaa9349f78795c93a3",
+    "original_archive": "SHA256=829c4a454bff05e378b211eea3776efad636aa782361cbcaa9349f78795c93a3",
+    "candidate": "SHA256=829c4a454bff05e378b211eea3776efad636aa782361cbcaa9349f78795c93a3",
+    "codec_matched_control": "SHA256=829c4a454bff05e378b211eea3776efad636aa782361cbcaa9349f78795c93a3"
+  },
+  "encoded_audio_payload_identical": true,
+  "source_audio_hashes": [
+    "SHA256=b7195a9ba80defc66da9f9c5c96b0468088e1c47c15d33a12408d1708f09f06a"
+  ],
+  "archived_receipt_audio_hashes": [
+    "SHA256=df4e7e08942f4a76cd93bd567d94bffe91599e1d89c4bd67ad91e51aba657ab7"
+  ],
+  "current_runtime_audio_hashes_match_across_all_videos": true,
+  "decoded_candidate_vs_codec_matched_control": {
+    "changed_pixels": 0,
+    "mean_absolute_channel_difference": 0.0,
+    "maximum_channel_difference": 0
+  },
+  "decoded_candidate_vs_original_historical_encode_not_codec_matched": {
+    "changed_pixels": 13534488,
+    "mean_absolute_channel_difference": 1.818993956954391,
+    "maximum_channel_difference": 36
+  },
+  "triptych_frame": 5,
+  "evidence_boundary": "one disclosed historical case; palette transfer only; no hidden-state video injection, no strict assessment, and no repeat of the archived image improvement claim"
+}

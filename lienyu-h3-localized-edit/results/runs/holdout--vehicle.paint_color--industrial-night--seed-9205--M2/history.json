@@ -1,0 +1,299 @@
+{
+  "prompt": [
+    9,
+    "5517bd74-0309-4a01-b132-07b652eff8c3",
+    {
+      "1": {
+        "class_type": "UNETLoader",
+        "inputs": {
+          "unet_name": "minimax_h3_fl2va_int8_convrot.safetensors",
+          "weight_dtype": "default"
+        }
+      },
+      "2": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+          "type": "minimax",
+          "device": "default"
+        }
+      },
+      "3": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "4": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+        }
+      },
+      "5": {
+        "class_type": "MultiNPUParallelConfig",
+        "inputs": {
+          "model": [
+            "6",
+            0
+          ],
+          "clip": [
+            "2",
+            0
+          ],
+          "video_vae": [
+            "3",
+            0
+          ],
+          "audio_vae": [
+            "4",
+            0
+          ],
+          "npu_count": "2"
+        }
+      },
+      "6": {
+        "class_type": "LoraLoaderModelOnly",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "lora_name": "minimax_h3_fl2v_turbo_4step_v1.1_768p_comfyui_bf16.safetensors",
+          "strength_model": 1.0
+        }
+      },
+      "7": {
+        "class_type": "LienyuH3LoadConditionPackage",
+        "inputs": {
+          "package_name": "holdout--vehicle.paint_color--industrial-night--seed-9205--A2"
+        }
+      },
+      "8": {
+        "class_type": "LienyuH3ReplayInitialNoise",
+        "inputs": {
+          "package_name": "holdout--vehicle.paint_color--industrial-night--seed-9205--A2"
+        }
+      },
+      "9": {
+        "class_type": "MiniMaxH3TurboSampler",
+        "inputs": {}
+      },
+      "10": {
+        "class_type": "BasicScheduler",
+        "inputs": {
+          "model": [
+            "5",
+            0
+          ],
+          "scheduler": "beta",
+          "steps": 4,
+          "denoise": 1.0
+        }
+      },
+      "11": {
+        "class_type": "BasicGuider",
+        "inputs": {
+          "model": [
+            "5",
+            0
+          ],
+          "conditioning": [
+            "7",
+            0
+          ]
+        }
+      },
+      "12": {
+        "class_type": "SamplerCustomAdvanced",
+        "inputs": {
+          "noise": [
+            "8",
+            0
+          ],
+          "guider": [
+            "11",
+            0
+          ],
+          "sampler": [
+            "95",
+            0
+          ],
+          "sigmas": [
+            "10",
+            0
+          ],
+          "latent_image": [
+            "7",
+            1
+          ]
+        }
+      },
+      "13": {
+        "class_type": "MiniMaxH3VAEDecodeParallel",
+        "inputs": {
+          "samples": [
+            "12",
+            0
+          ],
+          "vae": [
+            "5",
+            2
+          ],
+          "model": [
+            "5",
+            0
+          ]
+        }
+      },
+      "14": {
+        "class_type": "VAEDecodeAudio",
+        "inputs": {
+          "samples": [
+            "12",
+            0
+          ],
+          "vae": [
+            "5",
+            3
+          ]
+        }
+      },
+      "15": {
+        "class_type": "CreateVideo",
+        "inputs": {
+          "images": [
+            "17",
+            0
+          ],
+          "audio": [
+            "18",
+            0
+          ],
+          "fps": 24.0,
+          "bit_depth": 8
+        }
+      },
+      "16": {
+        "class_type": "SaveVideo",
+        "inputs": {
+          "video": [
+            "15",
+            0
+          ],
+          "filename_prefix": "holdout--vehicle.paint_color--industrial-night--seed-9205--M2",
+          "format": "mp4",
+          "codec": "auto"
+        }
+      },
+      "17": {
+        "class_type": "ImageFromBatch",
+        "inputs": {
+          "image": [
+            "13",
+            0
+          ],
+          "batch_index": 0,
+          "length": 144
+        }
+      },
+      "18": {
+        "class_type": "TrimAudioDuration",
+        "inputs": {
+          "audio": [
+            "14",
+            0
+          ],
+          "start_index": 0.0,
+          "duration": 6.0
+        }
+      },
+      "95": {
+        "class_type": "LienyuLocalizedH3Sampler",
+        "inputs": {
+          "sampler": [
+            "9",
+            0
+          ],
+          "latent": [
+            "7",
+            1
+          ],
+          "case_id": "holdout--vehicle.paint_color--industrial-night--seed-9205",
+          "mode": "lock",
+          "attribute": "paint",
+          "mask_sha256": "8c1bf7249abe77b7cdb2913a6de714d4c5560d25fc6510bcd083522c170b6402",
+          "mask_directory": "masks-segmented",
+          "trajectory_sha256": "b6ec8f9fd79b33cc8bc52c43df03f91307c7eceab5f64e442d2d84e2f3cd91ce"
+        }
+      }
+    },
+    {
+      "h3_local_task_id": "holdout--vehicle.paint_color--industrial-night--seed-9205--A2",
+      "client_id": "h3-local-holdout--vehicle.paint_color--industrial-night--seed-9205--A2",
+      "create_time": 1795522911754
+    },
+    [
+      "16"
+    ]
+  ],
+  "outputs": {
+    "16": {
+      "images": [
+        {
+          "filename": "holdout--vehicle.paint_color--industrial-night--seed-9205--M2_00001_.mp4",
+          "subfolder": "",
+          "type": "output"
+        }
+      ],
+      "animated": [
+        true
+      ]
+    }
+  },
+  "status": {
+    "status_str": "success",
+    "completed": true,
+    "messages": [
+      [
+        "execution_start",
+        {
+          "prompt_id": "5517bd74-0309-4a01-b132-07b652eff8c3",
+          "timestamp": 1795522911755
+        }
+      ],
+      [
+        "execution_cached",
+        {
+          "nodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "9",
+            "10"
+          ],
+          "prompt_id": "5517bd74-0309-4a01-b132-07b652eff8c3",
+          "timestamp": 1795522911763
+        }
+      ],
+      [
+        "execution_success",
+        {
+          "prompt_id": "5517bd74-0309-4a01-b132-07b652eff8c3",
+          "timestamp": 1795522919604
+        }
+      ]
+    ]
+  },
+  "meta": {
+    "16": {
+      "node_id": "16",
+      "display_node": "16",
+      "parent_node": null,
+      "real_node_id": "16"
+    }
+  }
+}

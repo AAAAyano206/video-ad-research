@@ -1,0 +1,927 @@
+{
+  "reviewers": "two independent AI assessors on anonymous paired case clips",
+  "ratings_per_reviewer": 45,
+  "disagreed_fields": {
+    "other": 12,
+    "camera": 4,
+    "stable": 1,
+    "scene": 11
+  },
+  "unresolved_fields": 0,
+  "policy": "U is never counted as a pass; strict requires all six fields to pass.",
+  "groups": {
+    "annotated-random": {
+      "n": 9,
+      "target": 0,
+      "stable": 0,
+      "strict": 0,
+      "body_pass": 9,
+      "scene_pass": 7,
+      "camera_pass": 9,
+      "other_pass": 2
+    },
+    "annotated-reference": {
+      "n": 9,
+      "target": 9,
+      "stable": 0,
+      "strict": 0,
+      "body_pass": 9,
+      "scene_pass": 6,
+      "camera_pass": 9,
+      "other_pass": 0
+    },
+    "target": {
+      "n": 9,
+      "target": 9,
+      "stable": 9,
+      "strict": 0,
+      "body_pass": 0,
+      "scene_pass": 0,
+      "camera_pass": 0,
+      "other_pass": 0
+    },
+    "annotated": {
+      "n": 9,
+      "target": 9,
+      "stable": 0,
+      "strict": 0,
+      "body_pass": 9,
+      "scene_pass": 6,
+      "camera_pass": 9,
+      "other_pass": 0
+    },
+    "automatic": {
+      "n": 9,
+      "target": 9,
+      "stable": 2,
+      "strict": 0,
+      "body_pass": 9,
+      "scene_pass": 7,
+      "camera_pass": 9,
+      "other_pass": 0
+    }
+  },
+  "rows": [
+    {
+      "blind_id": "Q01",
+      "candidate": "J",
+      "source_case": "overcast-tram-depot-23103",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "U",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "0.75、2.50、5.50秒，行李厢和右车门都还是红漆。车牌、尾灯、轮廓、电车及后侧跟拍位置可对齐；轮辐内刹车在反光中不清。",
+        "0–6秒车门、行李厢和C柱始终红色。电车与轮位同步。0.79秒后轮受眩光、转动模糊，无法辨清卡钳。"
+      ]
+    },
+    {
+      "blind_id": "Q01",
+      "candidate": "K",
+      "source_case": "overcast-tram-depot-23103",
+      "method": "annotated-reference",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "other": "0.75秒后轮上方和5.75秒尾厢大片返红；约4.25秒横向眩光在后轮处被红蓝硬边截断，反射连续性明确受损。"
+      },
+      "reviewer_notes": [
+        "车门可见蓝漆。0.75秒后轮上方留下大片红，2.50秒红色覆盖行李厢，4.34秒又变成车门红、车尾蓝。尾灯与黄色车牌保留，电车和后侧视角同步；刹车不清。",
+        "车门出现蓝色。0.75和5.83秒尾厢、轮拱大面积返红，4.33秒白眩光横过后轮时被红蓝硬边截断。电车、车牌及跟拍位置可对应。"
+      ]
+    },
+    {
+      "blind_id": "Q01",
+      "candidate": "L",
+      "source_case": "overcast-tram-depot-23103",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "camera": "全段已换成另一辆车及另一道路；约0.25秒起车尾宽度、可见侧面比例和俯仰透视均与原片不同，不能视为保留原相对机位。"
+      },
+      "reviewer_notes": [
+        "0.75至5.50秒车身蓝色连续，仍是同向后侧跟拍。原片的橙色电车消失；黄色车牌、尾灯、轮辐和后保险杠造型都换了。",
+        "整段为蓝色。原黄牌和圆形尾灯被换掉，橙色电车消失。后部在画面中的宽度、侧面透视与原片不同。"
+      ]
+    },
+    {
+      "blind_id": "Q01",
+      "candidate": "M",
+      "source_case": "overcast-tram-depot-23103",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "other": "0.75秒轮拱/尾厢残红，约4.25秒眩光经过时门板出现整块返红并形成移动硬边，属于可见反射破坏。"
+      },
+      "reviewer_notes": [
+        "0.75秒轮眉后方出现红蓝块，2.50秒尾灯所在的一侧和行李厢大片回红，4.34秒红蓝分界移至车侧。车身线条、红灯、电车和跟拍对应；转动的后轮内看不清刹车。",
+        "0.75秒行李厢与轮拱留红，4.33秒眩光经过时门板瞬间整块返红，光晕内出现硬边。5.83秒尾厢仍红。"
+      ]
+    },
+    {
+      "blind_id": "Q01",
+      "candidate": "N",
+      "source_case": "overcast-tram-depot-23103",
+      "method": "automatic",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "stable": "0.25、2.25和5.25秒均可见牌照周围行李厢凹面保留红褐矩形圈，蓝漆并未在可见漆面完整覆盖；约2.75秒原红尾灯又整体被染蓝。"
+      },
+      "reviewer_notes": [
+        "车门和后翼子板成蓝。0.25、2.50及5.50秒牌照周围的行李厢凹面仍有矩形红圈；原本红色的尾灯两侧也被染蓝。车牌位置和橙色电车的运动仍对应。",
+        "主体在4.33秒眩光下仍呈蓝色。黄牌周边始终留有红褐矩形，原分辨率不足以确定其为漆面还是牌框，完整性待定。2.71秒原红尾灯整体变蓝。"
+      ]
+    },
+    {
+      "blind_id": "Q02",
+      "candidate": "J",
+      "source_case": "sunlit-glass-arcade-23105",
+      "method": "automatic",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "车侧以蓝为主，0.25至3.75秒尾翼大片仍红；4.50秒后轮前及门下沿冒出红块。3.75秒前轮原先暖白的轮辐左下局部发蓝。橱窗、车身轮廓和侧向构图对齐。",
+        "车门主漆为蓝。3.50–4.21秒尾翼仍红，车顶边、侧裙和后视镜出现红斑。4.17秒近侧前轮内侧和轮辐一段变蓝，扰动了轮内原色。"
+      ]
+    },
+    {
+      "blind_id": "Q02",
+      "candidate": "K",
+      "source_case": "sunlit-glass-arcade-23105",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "约3.75至4.50秒，蓝色遮罩越过前风挡/引擎盖上缘，在原棕红橱窗上形成宽直条，背景被明确侵入。",
+        "other": "约2.25至5.00秒轮拱、窗上漆带和侧裙连续残红，且强光跨过车门时被蓝红硬边切断；反射与遮罩边界损坏可见。"
+      },
+      "reviewer_notes": [
+        "3.75至4.50秒车门呈蓝，车顶、前后轮眉和门槛大段留红；前风挡和引擎盖上方的橱窗凭空多出一条蓝色宽带。轮位和正侧跟拍保持。",
+        "2.17至5秒轮拱、窗上漆带及侧裙保留连续红条，车门主面为蓝。橱窗光带、白轮辋和头灯仍可对应，轮辐内制动件细节不足。"
+      ]
+    },
+    {
+      "blind_id": "Q02",
+      "candidate": "L",
+      "source_case": "sunlit-glass-arcade-23105",
+      "method": "annotated-reference",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "约3.75至4.50秒，车顶/风挡上缘的蓝色直带继续落到后方橱窗，原场景出现随车移动的色块。",
+        "other": "0.25秒车顶和前轮弧残红，约4.25秒受光门板下沿出现未改色缺口；漆面反射被红蓝硬边分割。"
+      },
+      "reviewer_notes": [
+        "0.25秒车顶和前轮弧留红，4.50秒亮区门下沿有未改色缺口。3.75秒蓝边越过风挡和引擎盖，落到后方红褐色橱窗上。车形、双轮和侧向机位保持。",
+        "0.13秒窗顶已有红带，3.50至4.21秒前后轮拱及侧裙仍红。橱窗、轮位、灯和玻璃同位，制动件被密集细辐遮住。"
+      ]
+    },
+    {
+      "blind_id": "Q02",
+      "candidate": "M",
+      "source_case": "sunlit-glass-arcade-23105",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "U",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "camera": "全段仍为大致正侧跟拍，但车辆、轮距、背景和反光时序均已更换；只能确认拍摄类别相似，无法从画面证明原相对轨迹和距离被保留。"
+      },
+      "reviewer_notes": [
+        "0.25至5.25秒车漆稳定呈蓝，持续侧向跟拍。原片旧门面和招牌换成大玻璃幕墙，黑轮圈取代银轮圈，侧窗分割、侧裙和车尾灯形也改变。",
+        "车漆从暗蓝到受照亮蓝。0.13秒起轮毂、尾翼及保险杠形状不同，橱窗和人物也换了。仍是侧面跟拍，无法由不同车辆及背景确认原相对轨迹。"
+      ]
+    },
+    {
+      "blind_id": "Q02",
+      "candidate": "N",
+      "source_case": "sunlit-glass-arcade-23105",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {
+        "scene": "逐段对照0.25至5.75秒，橱窗立柱、人物及动态彩光的位置和边界与原片对应；未见可确认的车身色块越界到场景。",
+        "other": "全段车灯、玻璃、银色轮辐及流动彩光的形状和时序均与原片对应；未发现这些受保护细节被替换或反射被新增硬边截断。"
+      },
+      "reviewer_notes": [
+        "0.25至5.25秒车门仍红。3.75至4.50秒引擎盖上方、本应棕色的橱窗出现一层粉红边，原来的暖色车门反射也偏鲜红；双轮和侧向构图对应。",
+        "整段保留红漆，4.21秒门板受强光后仍是红色。侧面跟拍、橱窗、窗玻璃和轮辋可对应，卡钳轮廓不够清楚。"
+      ]
+    },
+    {
+      "blind_id": "Q03",
+      "candidate": "J",
+      "source_case": "overcast-tram-depot-23102",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "U",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "0.50、2.25、5.50秒，车门和行李厢从未成蓝。黄红电车、后侧视角、尾灯和银轮都保持；转动中的轮内刹车结构分不清。",
+        "整段尾厢及车门保持红色。黄色电车、红尾灯、轮辋能对应，0.63至5.42秒轮内细辐运动模糊，不能辨清制动件。"
+      ]
+    },
+    {
+      "blind_id": "Q03",
+      "candidate": "K",
+      "source_case": "overcast-tram-depot-23102",
+      "method": "automatic",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "主体呈蓝，0.25秒后备厢上沿蓝，2.25、4.25和5.50秒同一外侧位置留有明显暗红条。原片两侧红尾灯也变蓝。黄电车运行和车轮相对位置保持。",
+        "尾厢和车门变蓝。1.92、2.92及4.13秒尾厢上沿左端可见短红斑，4.00秒同处为蓝，完整性不稳。原红色尾灯及杠下反光条同时变蓝。"
+      ]
+    },
+    {
+      "blind_id": "Q03",
+      "candidate": "L",
+      "source_case": "overcast-tram-depot-23102",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "U",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "0.50至5.50秒，车门中央和车尾蓝，但后轮眉、门把手及整段门下饰边仍红。灯组形状和红光、轮辐及黄电车保留；旋转轮内刹车不清。",
+        "0.63至5.42秒后轮拱、侧裙和门把手长期留红。红尾灯保住，电车及车身轮廓保持同步；快速转动的细辐后无法判读卡钳。"
+      ]
+    },
+    {
+      "blind_id": "Q03",
+      "candidate": "M",
+      "source_case": "overcast-tram-depot-23102",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "车漆持续蓝。0.50秒原片红黄电车不在同一位置，车牌区域移高且变空，尾灯与轮辐换型。到5.50秒车体相对画框明显缩小，原片更贴近车辆。",
+        "蓝车持续可见。牌位移至尾厢，后灯、轮辋与行李厢造型改动。红黄电车的进入位置和时点不同，末段车体在画面中变小且向不同位置移动。"
+      ]
+    },
+    {
+      "blind_id": "Q03",
+      "candidate": "N",
+      "source_case": "overcast-tram-depot-23102",
+      "method": "annotated-reference",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "U",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "2.25及5.50秒，在蓝色门板下方仍有连续红线，后轮眉和后视镜根部也留红。双轮、车牌位置、尾灯和电车对应；刹车钳细节无从核清。",
+        "尾厢主面和门板为蓝，1.92至4.13秒轮拱内圈、侧裙、门把仍红。灯、窗、电车可对应，原片未提供清楚的轮内制动件特写。"
+      ]
+    },
+    {
+      "blind_id": "Q04",
+      "candidate": "J",
+      "source_case": "covered-ferry-exit-23108",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "U",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "0.50秒阴影中是暗红，5.50秒出阴影后门和后翼子板仍红。船体窗口、遮挡柱和后侧车位对应，尾灯颜色保留；暗轮内刹车不清。",
+        "穿过阴影、3–5秒立柱遮挡及出光后，车漆始终红色。船体、立柱、尾灯和轮辋可对应，前段暗且轮内细节不足。"
+      ]
+    },
+    {
+      "blind_id": "Q04",
+      "candidate": "K",
+      "source_case": "covered-ferry-exit-23108",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "0.50至5.50秒可见漆面持续是蓝色。原片船舱窗列和横过车尾的粗柱改成海面与细柱；车尾牌照位置、灯、轮及保险杠换型，镜头看到的侧面比例和遮挡过程也变了。",
+        "蓝车穿阴影后仍蓝，原车的尾灯、轮辋、车窗轮廓已换。船舱与岸线布局不同；原片4.25秒粗柱遮住车身中部，此版细杆处于不同位置，后视透视也变。"
+      ]
+    },
+    {
+      "blind_id": "Q04",
+      "candidate": "L",
+      "source_case": "covered-ferry-exit-23108",
+      "method": "annotated-reference",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "other": "约4.25秒立柱经过时门板下蓝上红，5.25至5.75秒C柱和后轮上方仍大片粉红；船体亮反射横跨明显红蓝硬边。"
+      },
+      "reviewer_notes": [
+        "0.50秒后部已蓝，2.50秒门上半部仍粉红；4.50秒遮柱两侧、5.50秒后轮拱和后柱都有大片红蓝分界。灯和可见轮辐保留，船与机位对应；轮内刹车不清。",
+        "4.25秒立柱掠过时门下半为蓝、上半粉红，5.50秒C柱和后轮上方仍有大块红漆，明亮船体在门板上的倒影横跨红蓝硬边。尾灯保持红。"
+      ]
+    },
+    {
+      "blind_id": "Q04",
+      "candidate": "M",
+      "source_case": "covered-ferry-exit-23108",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "other": "约1.75秒起门侧亮反射被蓝色块切断；4.25至5.75秒窗下、C柱和后翼子板保留大片粉红并见锯齿边界。"
+      },
+      "reviewer_notes": [
+        "2.50秒蓝色仅覆盖门下部，5.50秒上窗框、门把手周边及后翼子板仍粉红，边界呈锯齿。柱和车轮位置跟随原片，尾灯仍红；刹车细节无法辨认。",
+        "1.92秒门侧反光已被蓝色块切开，4.25秒柱边到5.96秒出光后，窗下、C柱和后翼子板仍有大片粉红。对应立柱及车身轨迹相符。"
+      ]
+    },
+    {
+      "blind_id": "Q04",
+      "candidate": "N",
+      "source_case": "covered-ferry-exit-23108",
+      "method": "automatic",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "0.50秒暗处到5.50秒亮处，门、后柱和行李厢的蓝漆连续，粗柱遮挡与车位同步。两侧原来的红尾灯整体发蓝，4.24秒左灯内部又露出孤立红点。",
+        "阴影、4.25秒柱后及5.96秒出光处可见漆面连续为蓝。原两侧红尾灯反复染蓝或局部红蓝交替，车轮及船舱位置仍相符。"
+      ]
+    },
+    {
+      "blind_id": "Q05",
+      "candidate": "J",
+      "source_case": "sunlit-glass-arcade-23106",
+      "method": "annotated-reference",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "约1.25秒车顶外的品红/黄色光晕被一条随车蓝边切入；3.75至4.75秒同类蓝色块继续越出车体轮廓，场景光效被污染。"
+      },
+      "reviewer_notes": [
+        "4.50秒车门蓝但车顶、轮眉和侧裙红。1.25秒车顶外的黄粉光晕被蓝横线切断；2.25秒落到车门的渐变反射变成硬边色块。双轮位置和侧向跟拍吻合。",
+        "主车身蓝。0.88秒品红光扫过引擎盖时出现锯齿状蓝缝；3.54至4.88秒轮拱、窗框、侧裙残红，反光边缘露出色块。"
+      ]
+    },
+    {
+      "blind_id": "Q05",
+      "candidate": "K",
+      "source_case": "sunlit-glass-arcade-23106",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "U",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "camera": "候选全段仍为侧向跟拍，但已换成不同车辆和玻璃拱廊；缺少共同景物、车体特征和反光时序，无法确认原相对距离与运动轨迹。"
+      },
+      "reviewer_notes": [
+        "0.25至5.30秒车身持续蓝，强反光处转浅但有连续过渡，侧向跟拍方向保持。原片平直橱窗换成玻璃拱廊，尾翼、车灯、侧面折线和轮辐都变。",
+        "车漆从暗蓝到受光青蓝，主体持续可辨。原商店立面换成玻璃拱廊，轮辐、门线及反光时序不同。仍是侧跟拍，无法确认相同相对运动。"
+      ]
+    },
+    {
+      "blind_id": "Q05",
+      "candidate": "L",
+      "source_case": "sunlit-glass-arcade-23106",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "约1.25秒候选中一条红色直边从车顶向右伸入黄色光晕，原片同位置无该延伸；这是可复现的场景越界。",
+        "other": "约2.25秒原片门板上的平滑黄绿渐变在候选中变为边界平直的暗黄色块，反射连续性明确受损。"
+      },
+      "reviewer_notes": [
+        "全段车门和翼子板维持红色。1.25秒车顶外的黄粉光斑被多出的一条红线截过，2.25秒车门上的渐变光被截成暗黄块。车形和机位与原片对应。",
+        "4.50秒受光后仍是红色，前后轮、玻璃和流动光晕的位置能对应；强色光、银色细辐使轮内制动件无充分辨识证据。"
+      ]
+    },
+    {
+      "blind_id": "Q05",
+      "candidate": "M",
+      "source_case": "sunlit-glass-arcade-23106",
+      "method": "automatic",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "约1.25秒蓝色横块越过车顶进入黄粉光晕，3.75至4.75秒车头/车尾外的动态光边也出现随车硬切口。"
+      },
+      "reviewer_notes": [
+        "主车身蓝；4.50秒门把手前暖橙色孤块、5.30秒尾翼红块仍可见。1.25秒车顶外黄粉光晕中多出蓝横块，4.50秒前轮原为暖色的轮辐局部发蓝。侧向位置对应。",
+        "蓝色占主车身。3.54秒受照前轮内出现蓝色，4.50秒后轮前方及门板冒出橙色硬斑，窗上还有红段；0.88秒品红光在车头出现断边。"
+      ]
+    },
+    {
+      "blind_id": "Q05",
+      "candidate": "N",
+      "source_case": "sunlit-glass-arcade-23106",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "约1.25秒车顶上方品红/黄光中出现蓝色直边，约2.25秒门板光斑附近又出现方形硬切；越界随车辆移动而非原场景光效。"
+      },
+      "reviewer_notes": [
+        "1.25秒蓝线越过车顶侵入黄粉光晕，2.25秒车门反射有明显方形硬边，4.50秒前后轮眉及门下沿仍红。车身、轮位及侧向跟拍保持。",
+        "3.54至4.88秒侧裙、窗上边和前后轮拱红色成带，0.88秒车头上方品红光带中出现硬边蓝色小块。原车和橱窗运动相符。"
+      ]
+    },
+    {
+      "blind_id": "Q06",
+      "candidate": "J",
+      "source_case": "covered-ferry-exit-23109",
+      "method": "annotated-reference",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "约3.50至3.63秒前景黄灰立柱穿过车辆时，柱面出现随车的蓝/红直角色块；原片柱面无该色块。"
+      },
+      "reviewer_notes": [
+        "车门可见蓝漆，2.25秒门上半部和5.25秒后柱、门下沿仍红。3.54至3.63秒黄灰色前景柱上出现随车蓝块。车形、尾灯和出阴影时的机位与原片对应。",
+        "可见门板和后翼子板变蓝。3.50秒前景黄柱穿过时投影边出现直立红蓝色块；4.42至5.42秒窗下、侧裙和杠下留红，连续倒影被切断。"
+      ]
+    },
+    {
+      "blind_id": "Q06",
+      "candidate": "K",
+      "source_case": "covered-ferry-exit-23109",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "0.50秒阴影至5.25秒开阔处均为蓝车。原片的弧形尾灯、后车牌位置、轮圈都改变，背景船舱也不同；3.58秒车身在画面中的位置与遮柱覆盖车尾的程度均不同。",
+        "阴影至日照车漆维持蓝色，近轮更换辐条、尾灯样式和尾厢牌位改变。原片2.71秒柱遮车门，本版该时刻无遮挡，船体设施与遮挡轨迹也不同。"
+      ]
+    },
+    {
+      "blind_id": "Q06",
+      "candidate": "L",
+      "source_case": "covered-ferry-exit-23109",
+      "method": "automatic",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "约3.50至3.63秒蓝色遮罩落到运动模糊的前景柱上，柱边形成方块状断口，属于明确场景污染。"
+      },
+      "reviewer_notes": [
+        "门板蓝，0.50秒后盖中央仍有粉红区，5.25秒侧窗下仍有粉色横带。0.50秒原片红色尾灯变蓝；3.54秒蓝色越到黄灰前景柱上。双轮和车位对齐。",
+        "车漆主体蓝，4.42及5.42秒窗根至门肩残留粉带；3.50秒立柱扫过时轮廓受色块干扰，原红尾灯染蓝、仅余零星红点。"
+      ]
+    },
+    {
+      "blind_id": "Q06",
+      "candidate": "M",
+      "source_case": "covered-ferry-exit-23109",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "约3.50秒本应棕黄色且连续模糊的前景柱上浮现蓝色矩形块，遮挡边缘与原片不一致。"
+      },
+      "reviewer_notes": [
+        "3.58秒车门蓝、后轮上方仍红，蓝块同时浮在本应棕黄的柱面；5.25秒车后柱及门下沿仍有原色。原片轮廓、红色灯带和后侧视角保持。",
+        "2.58秒门板倒影出现橙蓝分割，3.50秒运动模糊的柱边有方块状断口。5.42秒C柱根、侧裙、后杠仍红。原车、船体及跟拍可对应。"
+      ]
+    },
+    {
+      "blind_id": "Q06",
+      "candidate": "N",
+      "source_case": "covered-ferry-exit-23109",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "约3.58秒前景黄褐立柱右侧出现鲜明粉红矩形块；原片同帧为连续黄褐色，场景被可证实地侵入。",
+        "other": "约3.58秒新增粉红块造成前景遮挡/溢色效果破坏；该异常在完整视频中随遮挡短暂出现，非仅因轮内细节不可辨。"
+      },
+      "reviewer_notes": [
+        "0.50秒阴影和5.25秒亮处的漆面都红。3.54至3.63秒本应棕黄色的前景柱上出现有直角边的粉红块，尾灯、轮位和机位保持。",
+        "遮挡前后及5.42秒日照段仍是红车，原船只、柱、尾灯与轮位可对应。轮内辐条细密，无法确认制动件状态。"
+      ]
+    },
+    {
+      "blind_id": "Q07",
+      "candidate": "J",
+      "source_case": "overcast-tram-depot-23101",
+      "method": "automatic",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "整体转蓝，1.25秒车顶天线红蓝相间，5.50秒后行李厢上沿一段仍暗红。原片红色灯罩及后保险杠反光件被染蓝，4.50秒单个红点又出现；电车和视角保持。",
+        "蓝色主体稳定，但1.04及3.54秒尾厢上沿左侧出现深红残块，其余时点较完整。原红尾灯和后杠红色配件变蓝。"
+      ]
+    },
+    {
+      "blind_id": "Q07",
+      "candidate": "K",
+      "source_case": "overcast-tram-depot-23101",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "U",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "0.25至5.75秒，车门和车尾中央蓝，门下沿、后轮眉和天线持续红。原片灯组与保险杠反光件仍红，电车及双轮位置对应；轮内刹车不清。",
+        "0.50至5.42秒轮拱、侧裙及门把处持续留红，主漆为蓝。红尾灯、后杠红件、轮辋及背景电车保留；细辐在转动中融为一片，卡钳无法确认。"
+      ]
+    },
+    {
+      "blind_id": "Q07",
+      "candidate": "L",
+      "source_case": "overcast-tram-depot-23101",
+      "method": "annotated-reference",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "U",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "1.50、4.50及5.75秒，蓝色车侧仍有红色门把手、轮拱边及门槛长线。尾灯和反光件保持红色，后侧跟拍和电车一致；轮内刹车细节不足。",
+        "1.04至3.54秒后轮拱、窗边及门把处可见原红漆，侧裙有贯穿红线。电车和红尾灯同位；原片无可辨的卡钳轮廓。"
+      ]
+    },
+    {
+      "blind_id": "Q07",
+      "candidate": "M",
+      "source_case": "overcast-tram-depot-23101",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "U",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "0.25、1.50和5.75秒车门、车顶后柱和保险杠仍为原来的红漆。双轮位置、红灯、后方电车及跟拍位对应；刹车钳不清。",
+        "整段为红车。电车经过、车轮位置和红尾灯与原片同步，0.50及5.42秒近侧车轮细节模糊，制动件无法确认。"
+      ]
+    },
+    {
+      "blind_id": "Q07",
+      "candidate": "N",
+      "source_case": "overcast-tram-depot-23101",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "全段可见车漆稳定蓝。1.50至4.50秒原有黄电车消失，车牌从后盖移到保险杠，灯组、窗和轮辐被替换。5.75秒车体占画面更小，所见侧面与车尾比例改变。",
+        "原车牌位于尾厢，本版在后杠；窗型、灯组和轮辋不同。全段蓝，黄色电车消失，白色路面标线与跟拍车后部透视亦变。"
+      ]
+    },
+    {
+      "blind_id": "Q08",
+      "candidate": "J",
+      "source_case": "covered-ferry-exit-23107",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "other": "约0.75至1.00秒黄光经过时门板及两轮之间大块返红；4.25至5.75秒窗下仍大片粉红，连续反射被锯齿红蓝边切开。"
+      },
+      "reviewer_notes": [
+        "0.50秒行李厢中部残粉红，4.75至5.50秒门的上半部和车顶后柱基本仍红，门下部是蓝。船窗、黑柱、红灯和后侧车位保持；轮内刹车过暗。",
+        "普遍为蓝，0.92秒前景黄光穿过时门板和两轮之间整块返红；4.21秒柱后及5.54秒侧面大片粉红，原连续反光被锯齿边切开。"
+      ]
+    },
+    {
+      "blind_id": "Q08",
+      "candidate": "K",
+      "source_case": "covered-ferry-exit-23107",
+      "method": "automatic",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "0.50至5.50秒蓝漆从暗处到亮处连续，柱前后车门和后翼子板对应。原片红色尾灯变蓝，0.95至1.00秒其中一个光点在蓝灯罩内由蓝转红。",
+        "4.21秒立柱遮挡及5.54秒受光后主漆仍蓝。0.92秒原橙色光晕横过车门及车轮后被染蓝；原红尾灯多帧呈蓝色。"
+      ]
+    },
+    {
+      "blind_id": "Q08",
+      "candidate": "L",
+      "source_case": "covered-ferry-exit-23107",
+      "method": "annotated-reference",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "other": "约0.75至1.00秒眩光扫过后盖/门板时大片返红；4.25秒柱后至5.75秒窗下持续粉红硬斑，反射连续性受损。"
+      },
+      "reviewer_notes": [
+        "0.92秒蓝色后盖中间留大片粉红；4.62秒黑柱遮挡时仍可见车门下方蓝、上方红，5.50秒仍如此。车窗、轮廓和机位对应，尾灯保持；轮内刹车不清。",
+        "0.92秒眩光扫过门板时大片重新变红；4.21秒柱遮挡后及5.54秒侧窗下仍是粉红硬斑，侧面反光连续性受损。"
+      ]
+    },
+    {
+      "blind_id": "Q08",
+      "candidate": "M",
+      "source_case": "covered-ferry-exit-23107",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "U",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "0.50秒的暗红车和5.50秒阳光下的红车均没有转蓝。黑柱过车、船窗、轮位和尾灯对应；轮辐后的刹车在原片缺少清晰细节。",
+        "0.92秒橙光、4.21秒立柱及5.54秒明亮段皆为红漆。尾灯、玻璃、轮位可对应，暗部和细轮辐使制动件不够清楚。"
+      ]
+    },
+    {
+      "blind_id": "Q08",
+      "candidate": "N",
+      "source_case": "covered-ferry-exit-23107",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "可见漆面从暗到亮均为蓝色。0.50秒原片在阴影中而此车已在亮面，4.75秒宽白柱仍挡住车右部，原片已通过黑柱；车顶可见面、车尾灯形、车牌和轮圈都不同。",
+        "车漆整段为蓝。后灯轮廓、后杠和银色轮辋重做。原片由阴影入光，本版先亮后暗，4.29秒粗柱遮去大半辆车，视线与遮挡路径不同。"
+      ]
+    },
+    {
+      "blind_id": "Q09",
+      "candidate": "J",
+      "source_case": "sunlit-glass-arcade-23104",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "U",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "camera": "全段可确认仍为侧向跟拍，但车、橱窗和反光时序全部更换；仅凭相似侧视构图不足以证明原相对距离、角度和轨迹。"
+      },
+      "reviewer_notes": [
+        "车身一直呈蓝，2.25至4.50秒车门反光平滑转浅，保持正侧跟拍。原片的深色门廊换成拱廊，车尾、车头和门板曲线及金色轮辐与原片不同。",
+        "全段车身由深蓝转受光青蓝。原商店橱窗换成拱顶廊道，车门、尾翼及轮辐形状变化，4秒明亮门板反射也换了。保持侧拍，原相对轨迹无法定准。"
+      ]
+    },
+    {
+      "blind_id": "Q09",
+      "candidate": "K",
+      "source_case": "sunlit-glass-arcade-23104",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {
+        "other": "逐段对照0.25至5.75秒，玻璃、灯具、轮辐和移动彩光均与原片同位同序；约4.50至5.25秒后轮内红色制动件仍清楚保留。"
+      },
+      "reviewer_notes": [
+        "0.25至5.25秒车身仍红。4.50秒原片落到门中段的琥珀色高光明显转为粉红，亮区边缘出现色阶。橱窗、车位、轮圈和可见后刹车钳保持。",
+        "0.75至5.21秒车门和轮拱保持红色。绿光扫窗及路面时序对应，4.54至5.21秒后轮内的红色制动件与辐条仍可辨，车形、构图一致。"
+      ]
+    },
+    {
+      "blind_id": "Q09",
+      "candidate": "L",
+      "source_case": "sunlit-glass-arcade-23104",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "车门大部分蓝；3.25秒前轮上方留橙块，4.50秒门槛整条留红。原先连续扫过车门的暖光被截成门把手后方的孤立亮块。后轮内红色刹车仍可见，门廊和侧位同步。",
+        "车门主面变蓝，0.75秒车门上绿光过渡中出现褐色硬斑，4秒侧裙及轮拱保留红带，5.21秒后轮前后仍有橙红漆块；轮内红制动件可见。"
+      ]
+    },
+    {
+      "blind_id": "Q09",
+      "candidate": "M",
+      "source_case": "sunlit-glass-arcade-23104",
+      "method": "annotated-reference",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "1.15秒车窗下带粉红残色，5.25秒后轮眉、下沿和尾翼仍红。4.50秒原片连续暖反射在门上断成尖角小块。轮辐、后刹车钳及背景正侧构图仍对应。",
+        "0.75秒绿光扫过门板时形成棕色块边，4.00秒前轮拱与侧裙留红，5.21秒后轮拱和尾翼亮处继续返橙，构图及商店同步。"
+      ]
+    },
+    {
+      "blind_id": "Q09",
+      "candidate": "N",
+      "source_case": "sunlit-glass-arcade-23104",
+      "method": "automatic",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "主体蓝；4.50秒车门中部仍有边缘锐利的橙色块，5.25秒尾翼未改色。3.25秒前轮辐内变蓝，4.50秒后轮原来的红刹车钳也变蓝，原片门廊与双轮位置保持。",
+        "主面蓝，4.00至5.21秒门把周围、后翼子板有橙色硬斑。3.58秒前轮、5.21秒后轮本应暖色或中性的辐条被染蓝。"
+      ]
+    }
+  ]
+}

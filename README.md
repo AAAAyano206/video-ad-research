@@ -60,6 +60,8 @@ Hypit 合成 ── 同一时间线绑定新旧镜头，保留各段音轨
 ```
 video-ad-research/
 ├── PROJECT_PROGRESS.md          研究总览，数字口径来源
+├── AGENTS.md                    每轮汇报与入稿约定
+├── 汽车视频广告技术验证报告.docx   面向领导的持续汇报文档
 ├── batch-pipeline/              条件包重放、压缩、编辑与 latent 复用
 ├── lienyu_h3_nodes/             ComfyUI 条件/噪声/latent 节点
 ├── remote-audit/                远端节点审计快照（DiT 跳层）
@@ -68,6 +70,8 @@ video-ad-research/
 ├── h3-hypit-vehicle-edit-lab/   H3 × Hypit 车辆属性与接缝实验
 ├── lienyu-h3-localized-edit/    区域约束与原镜头潜变量回注
 ├── lienyu-h3-ad-workbench/      部件换色工作台与成本对照
+├── h3-live-studio/              实时广告工作台（ModelArts 生成 + Hypit 导出）
+├── 汽车广告演示/                 四版对照台、车型编辑对照与离线演示
 └── hypit-upstream-main/         Hypit 上游快照（见下方合规说明）
 ```
 
@@ -96,9 +100,21 @@ python3 h3-ad-template-extraction/extract_pixel_template.py source.mp4 --output 
 
 脚本里保留的是当时的远端目录结构，复跑前需要按各工程 README 调整路径。每条实验的通过与否都记录在对应目录的 `results/`、`*.json` 评估文件里。
 
-## 仓库未包含的内容
+## 仓库内容与入库规则
 
-`results/`、`r2/`、模型权重、抽帧与成片音视频没有入库，原因是体积超过 GitHub 单文件 100 MB 限制，且多数是可再生的实验产物。需要复核时以本地归档为准。
+入库以「可追溯、可复核、体积可控」为准，取舍规则写在这里，避免每轮重新判断：
+
+| 内容 | 是否入库 | 说明 |
+| --- | --- | --- |
+| 代码、脚本、配置、文档 | ✅ | 全部入库 |
+| `results/`、`r2/` 下的文本记录（`*.json`、`*.jsonl`、`*.csv`、`*.md`、`*.txt`、`*.py`） | ✅ | 指标、评估清单、标注与回执，约 15 MB |
+| 文档中链接的证据媒体（`*.mp4`、对比图 `*.jpg`、`*.png`） | ✅ | 用 `git add -f <path>` 显式入库，保证 README / 进度表里的链接可点 |
+| 演示包 `汽车广告演示.zip` | ✅ | 完整离线演示的整包下载入口，约 18 MB |
+| `results/`、`r2/` 下其余音视频、`*.npz`、`*.pngstream`、`*.wav` 等实验产物 | ❌ | 体积大且可再生，以本地归档为准 |
+| 模型权重（`*.safetensors` / `*.pt` / `*.bin` 等） | ❌ | 不入库 |
+| 打包产物（`*.tar.gz` / `*.zip`）、虚拟环境、`node_modules/`、`__pycache__/`、`.runtime/` | ❌ | 不入库 |
+
+新增证据文件时，先在文档里引用，再 `git add -f` 对应文件；不要在未引用的情况下批量放开 `results/` 目录。
 
 ## 合规说明
 
@@ -109,6 +125,9 @@ python3 h3-ad-template-extraction/extract_pixel_template.py source.mp4 --output 
 | 文档 | 内容 |
 | --- | --- |
 | [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md) | 总览、工程地图、已验证链路、待验证清单 |
+| [汽车视频广告技术验证报告.docx](汽车视频广告技术验证报告.docx) | 面向领导的持续汇报文档 |
+| [h3-live-studio/README.md](h3-live-studio/README.md) | 实时工作台：ModelArts 生成 + Hypit 导出 |
+| [汽车广告演示/index.html](汽车广告演示/index.html) | 四版对照台与离线演示 |
 | [h3-ad-template-extraction/TEMPLATE_SCHEMA.md](h3-ad-template-extraction/TEMPLATE_SCHEMA.md) | 可编辑模板的数据结构 |
 | [h3-hypit-vehicle-edit-lab/docs/experiment-protocol.md](h3-hypit-vehicle-edit-lab/docs/experiment-protocol.md) | 车辆实验协议与组别定义 |
 | [h3-hypit-vehicle-edit-lab/docs/hypit-integration.md](h3-hypit-vehicle-edit-lab/docs/hypit-integration.md) | Hypit 接入设计 |

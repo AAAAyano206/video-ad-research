@@ -1,0 +1,108 @@
+{
+  "paths": {
+    "base": {
+      "h3_calls": 3,
+      "gpu_requests_elapsed_s": 86.63034057617188,
+      "postprocess_elapsed_s": 0,
+      "hypit_compose_elapsed_s": 24.598,
+      "hypit_operations": 9,
+      "composition_audio_checks": [
+        true,
+        true,
+        true
+      ],
+      "serial_elapsed_s": 111.22834057617187
+    },
+    "full": {
+      "h3_calls": 3,
+      "gpu_requests_elapsed_s": 80.2583966255188,
+      "postprocess_elapsed_s": 41.97932692524046,
+      "hypit_compose_elapsed_s": 25.425,
+      "hypit_operations": 9,
+      "composition_audio_checks": [
+        true,
+        true,
+        true
+      ],
+      "serial_elapsed_s": 147.66272355075927
+    },
+    "selective": {
+      "h3_calls": 2,
+      "gpu_requests_elapsed_s": 57.14897418022156,
+      "postprocess_elapsed_s": 41.956025711260736,
+      "hypit_compose_elapsed_s": 24.904,
+      "hypit_operations": 9,
+      "composition_audio_checks": [
+        true,
+        true,
+        true
+      ],
+      "serial_elapsed_s": 124.00899989148229
+    }
+  },
+  "matched_arm_evidence": {
+    "shot_decoded_streams_equal": true,
+    "final_decoded_streams_equal": true,
+    "mask_hashes_equal": true
+  },
+  "per_shot": {
+    "base": {
+      "causeway": {
+        "v": "SHA256=13adf63bbce4d15543573d77bd0cc617a3cd290f19972fc5fac8a9742c803f86",
+        "a": "SHA256=374e07ce534b9f41719be7a8b84568802ee4031e40896860dbd37971289bfb97"
+      },
+      "causeway-continuation": {
+        "v": "SHA256=ee0384d4429a6e90d7ffd191eaef72ae6dcd03a07fa6e460f064512c88bb038f",
+        "a": "SHA256=e17c6304fbaec48aa0fec34c551559bee40d3b477485e79f94eeb4732de6412c"
+      },
+      "river-insert": {
+        "v": "SHA256=dad39c632b449a1587f9b594858008f854809ce465af6d0fd645afb899a0f1b4",
+        "a": "SHA256=63e3d2c109820eab01246c7b3d3ad9f36388097f184ceea5e0d07dd8652213a9"
+      }
+    },
+    "full": {
+      "causeway": {
+        "v": "SHA256=a62d1975f25bc9fa7f41c9a097aa9df6605ccc729361a4bc36bbf9fb820ee55f",
+        "a": "SHA256=374e07ce534b9f41719be7a8b84568802ee4031e40896860dbd37971289bfb97"
+      },
+      "causeway-continuation": {
+        "v": "SHA256=ca3818f3bde015cb3a40d0c8fbbf82157cefab4444fc35e2adadcefd53edb9cf",
+        "a": "SHA256=e17c6304fbaec48aa0fec34c551559bee40d3b477485e79f94eeb4732de6412c"
+      },
+      "river-insert": {
+        "v": "SHA256=dad39c632b449a1587f9b594858008f854809ce465af6d0fd645afb899a0f1b4",
+        "a": "SHA256=63e3d2c109820eab01246c7b3d3ad9f36388097f184ceea5e0d07dd8652213a9"
+      }
+    },
+    "selective": {
+      "causeway": {
+        "v": "SHA256=a62d1975f25bc9fa7f41c9a097aa9df6605ccc729361a4bc36bbf9fb820ee55f",
+        "a": "SHA256=374e07ce534b9f41719be7a8b84568802ee4031e40896860dbd37971289bfb97"
+      },
+      "causeway-continuation": {
+        "v": "SHA256=ca3818f3bde015cb3a40d0c8fbbf82157cefab4444fc35e2adadcefd53edb9cf",
+        "a": "SHA256=e17c6304fbaec48aa0fec34c551559bee40d3b477485e79f94eeb4732de6412c"
+      },
+      "river-insert": {
+        "v": "SHA256=dad39c632b449a1587f9b594858008f854809ce465af6d0fd645afb899a0f1b4",
+        "a": "SHA256=63e3d2c109820eab01246c7b3d3ad9f36388097f184ceea5e0d07dd8652213a9"
+      }
+    }
+  },
+  "final_hashes": {
+    "base": {
+      "v": "SHA256=48716b9ad998438781ad81fc06b41d8a8ed5ce0077bfc72e55835628dc5d3387",
+      "a": "SHA256=a82f8184ce0c646ca02fe08a6a0fc1dce89e2a7c76aabe53d76eeea5289e0050"
+    },
+    "full": {
+      "v": "SHA256=28d2a91866be31c3a2cfed39703676f56e9ad9785031abd4c82e1d7cd81be75c",
+      "a": "SHA256=a82f8184ce0c646ca02fe08a6a0fc1dce89e2a7c76aabe53d76eeea5289e0050"
+    },
+    "selective": {
+      "v": "SHA256=28d2a91866be31c3a2cfed39703676f56e9ad9785031abd4c82e1d7cd81be75c",
+      "a": "SHA256=a82f8184ce0c646ca02fe08a6a0fc1dce89e2a7c76aabe53d76eeea5289e0050"
+    }
+  },
+  "aligned_still_grid": "results/story/aligned.jpg",
+  "elapsed_definition": "Sum of H3 request waits, CPU paint pass, and local Hypit plan/build/export. Excludes base asset preparation, transfers, and human review."
+}

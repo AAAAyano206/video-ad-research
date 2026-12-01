@@ -1,0 +1,36 @@
+{
+  "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+  "text_encoder": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+  "video_vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+  "audio_vae": "minimax_h3_audio_vae_fp32.safetensors",
+  "lora": "minimax_h3_fl2v_turbo_4step_v1.1_768p_comfyui_bf16.safetensors",
+  "sampler": "MiniMaxH3TurboSampler",
+  "schedule": {
+    "model": [
+      "5",
+      0
+    ],
+    "scheduler": "beta",
+    "steps": 4,
+    "denoise": 1.0
+  },
+  "hypit_cli": "0.3.3",
+  "capture_and_replay_workers": [
+    "isolated capture worker ready at 8192 (pid 1885961)",
+    "isolated replay worker ready at 8192 (pid 1895015)"
+  ],
+  "production_worker_status": [
+    "8188 ready",
+    "8189 ready",
+    "8190 ready",
+    "8191 ready"
+  ],
+  "local_code_sha256": {
+    "experiment.json": "c22932fd6c43b29f6a668b3f5128224917923bd917b119ef89d9e10e406d2338",
+    "paint_parts.py": "9d1e0970aa8390713d7d150d24477ac2e72e458f5b2cc43cadb6c8558bb3e436",
+    "worker.sh": "87b909cba6a707e2c13754d03d807b8a2fcae9977d4d39c73bbcae58788c4f71",
+    "h3_runs.py": "f038d808832e3d4f9f36bd52b4ada37119ade2c2183ec5514525200a4f269744",
+    "compose.py": "515bf30d487609d8fd848b99031ae327f765d3cc484f0a49e9c2cdcfb83d77c9",
+    "review_pack.py": "fa3757a9b1494258500df4e38a2664b918a54ba607517fb37808d839c4f05864"
+  }
+}

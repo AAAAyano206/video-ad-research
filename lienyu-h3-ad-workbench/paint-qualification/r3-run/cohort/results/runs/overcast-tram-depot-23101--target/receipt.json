@@ -1,0 +1,121 @@
+{
+  "status": "completed",
+  "job_id": "overcast-tram-depot-23101--target",
+  "seed": 23101,
+  "variant": "A1",
+  "package": "overcast-tram-depot-23101--target",
+  "base_package": "overcast-tram-depot-23101--base",
+  "settings": {
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "attribute_id": "vehicle.paint_color",
+  "prompt_id": "165f3595-13b5-44a5-8fb6-52b6660a55c6",
+  "elapsed_s": 18.090933322906494,
+  "payloads": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "a4415d43d108660ca0d2e5d48b18a0dd5b3926d39e03010514705709b6517820",
+      "tensors": {
+        "t000000": {
+          "bytes": 1413120,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            69,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 552,
+          "dtype": "torch.int64",
+          "shape": [
+            69
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "4ffb4177e0e614a52243bc38c59163737770e912d6044a22e92a477d32d2a712",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "replay_received_prompt": false,
+  "video": "video.mp4",
+  "video_sha256": "156bd11ffc9cc91f0175b26178735663e0eb65a4784dc70d8f375d2ccae86963",
+  "experiment_arm": "target-vector",
+  "conditioning_edit": {
+    "job_id": "overcast-tram-depot-23101--target",
+    "variant": "A1",
+    "attribute_id": "vehicle.paint_color",
+    "base_package": "overcast-tram-depot-23101--base",
+    "base_condition_sha256": "d9968b646e06da9fb70b68d68852276ee95feaa38f5b80588a2680a3d3c38b8c",
+    "tensor_key": "t000000",
+    "direction_sha256": "69ca4d9228f7bc13dbae36fb5e2b0e9f32c012c9eda55df6a4edcfc9e9a3a918",
+    "alpha": 4.0,
+    "matching_vector_job": null,
+    "random_direction_seed": null,
+    "delta_l2_before_cast": 89.50001525878906,
+    "actual_change_l2": 743.4385375976562,
+    "torch_version": "2.7.1+cpu"
+  }
+}

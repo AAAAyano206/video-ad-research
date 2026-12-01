@@ -1,0 +1,25 @@
+{
+  "format": "hypit.runtime-local@1",
+  "dataRoot": ".hypit-runtime",
+  "credentials": {},
+  "endpoints": {
+    "media.local": {
+      "use": "@hypit/media-local",
+      "config": {
+        "ffmpegPath": "/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-production-entry/native.py",
+        "ffprobePath": "/opt/homebrew/bin/ffprobe",
+        "defaultConcurrency": 2
+      }
+    },
+    "html.local": {
+      "use": "@hypit/provider-html-local",
+      "config": {
+        "ffmpegPath": "/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-production-entry/native.py",
+        "ffprobePath": "/opt/homebrew/bin/ffprobe",
+        "workers": 2,
+        "defaultConcurrency": 1
+      }
+    }
+  },
+  "bindings": {}
+}

@@ -1,0 +1,42 @@
+{
+  "continuity--vehicle.paint_color--story-1--coastal-chain": {
+    "A0": {
+      "elapsed_s": 28.107146978378296,
+      "video_sha256": "93fb7b9c3799751a05a51678dedecf3c0fa0fae0c55dae13b9dd5d276febc5ab"
+    },
+    "A1": {
+      "elapsed_s": 18.073850870132446,
+      "video_sha256": "c29cffbbeadf63e1683958ae2f18b0e6dd5bbf019a802bee5ae494d1fdc70814"
+    },
+    "A3": {
+      "elapsed_s": 0,
+      "video_sha256": "c29cffbbeadf63e1683958ae2f18b0e6dd5bbf019a802bee5ae494d1fdc70814"
+    },
+    "seam_reuses_clip": true
+  },
+  "continuity--vehicle.paint_color--story-2--coastal-chain": {
+    "A0": {
+      "elapsed_s": 18.051738500595093,
+      "video_sha256": "69b8c8fe5dde16118dea6a18e5b3cf7ca38bdcfd11071f26c2b312dba429f861"
+    },
+    "A1": {
+      "elapsed_s": 18.07740092277527,
+      "video_sha256": "35dc0551439d9f5fff7e98583b178d0c026a17b8e863f80dfa881f7ed497dd48"
+    },
+    "A3": {
+      "elapsed_s": 23.28402328491211,
+      "video_sha256": "58ac9cbb9d69e6ee922e71a37ebd2680f9a70a801919fc29e71b77676d6fd9ad"
+    },
+    "seam_reuses_clip": false,
+    "first_frame_sync": {
+      "parent_job": "continuity--vehicle.paint_color--story-1--coastal-chain--A3",
+      "source_condition_package": "continuity--vehicle.paint_color--story-2--coastal-chain--A1",
+      "new_frame_sha256": "f4790b95de995c28e1f326a55c059bad2fc8f36f456c5ac23b44861b17d7b3ae",
+      "new_frame_package": "hypit-chain-a3-frame",
+      "replaced_condition_tensor": "t000002",
+      "qwen_condition_tensor_unchanged": true,
+      "separate_image_keyframe_latent_only": true
+    },
+    "a3_noise_and_latent_match_a1": true
+  }
+}

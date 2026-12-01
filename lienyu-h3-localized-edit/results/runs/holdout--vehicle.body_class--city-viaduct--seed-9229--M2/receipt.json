@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "job_id": "holdout--vehicle.body_class--city-viaduct--seed-9229--M2",
+  "seed": 9229,
+  "variant": "M2",
+  "attribute_id": "vehicle.body_class",
+  "settings": {
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "package": "holdout--vehicle.body_class--city-viaduct--seed-9229--A2",
+  "base_package": "hypit-holdout-body-city-viaduct-9229",
+  "prompt_id": "c7fd8dba-70f7-43bb-9a0c-281a98922578",
+  "elapsed_s": 7.973689079284668,
+  "payloads": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "567909a24edb99988d59485f9524afc9d2d10b955ce1655b80b1f9bbead287d2",
+      "tensors": {
+        "t000000": {
+          "bytes": 798720,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            39,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 312,
+          "dtype": "torch.int64",
+          "shape": [
+            39
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "150237d2616fe3d4e5ad14bad3ebea596c9d5e5f076f8c27e9cac08b500d3db7",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "replay_received_prompt": false,
+  "media": [],
+  "vector_edit": {
+    "job_id": "holdout--vehicle.body_class--city-viaduct--seed-9229--A2",
+    "variant": "A2",
+    "attribute_id": "vehicle.body_class",
+    "base_package": "hypit-holdout-body-city-viaduct-9229",
+    "base_condition_sha256": "6bf0bfd8788f0356fd4b57bc1f852c5dfa66d5abf8cb52d76514898430d34835",
+    "tensor_key": "t000000",
+    "direction_sha256": "b3d937b94dd194f73d7f17b9f200102c0235b940fc56e6a078e3b2cb832920b9",
+    "alpha": 4,
+    "matching_vector_job": "holdout--vehicle.body_class--city-viaduct--seed-9229--A1",
+    "random_direction_seed": 12103828797259106689,
+    "delta_l2_before_cast": 205.32125854492188,
+    "actual_change_l2": 1282.232666015625,
+    "torch_version": "2.7.1+cpu"
+  },
+  "video": "video.mp4",
+  "video_sha256": "b86739bd542c913ace337b331bdce2364a3ebe0675d61f0e87df93c9533eb776",
+  "source_job": "holdout--vehicle.body_class--city-viaduct--seed-9229--A2",
+  "request_sha256": "e8b920c60fd8c5360c425d23ff5f0d749101ca966e43a23700c97a344e43e1a0",
+  "mask_sha256": "635dcdc21eef438eba6cf59d8fd22dcc0aa92282b61f0adc8d94edcc1ca892f4",
+  "trajectory_sha256": "e85388fe831a2cf2770b4c715d3b3743b83e6ff25f7e00a2d0be3ce9b6b16b1e",
+  "generation_calls": 1
+}

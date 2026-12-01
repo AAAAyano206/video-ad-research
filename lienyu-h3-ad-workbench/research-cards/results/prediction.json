@@ -1,0 +1,59 @@
+{
+  "study": "replay-versioned-research-card-on-unseen-dissolve",
+  "source_template_sha256": "984840406316450ba76ef8cf9ef20d2c4d36efa4e4ce6366cc6322a898a4e5e0",
+  "card_sha256": {
+    "tail-visual-range-v1.json": "2b1c4991592b93fdb59359c95febcd5fd6771dcd1d56ec97cb6e9bb40cdde797",
+    "tail-visual-range-v2.json": "539b66fcdd219c9bff6672a4107e3343f8ae42723d75a155670100b02d0672a0"
+  },
+  "evidence": {
+    "1": "7c87780930e681c3bc77d3927c60f7ec49fbf9a9b8319cfb1e493a513a3515a4",
+    "2": "24182b3ae0edaa16e77b94462bc526431bd53640004e1e61eb5e006216d323a9"
+  },
+  "active_card": 2,
+  "historical_card": 1,
+  "intended_domain": "browser images before H.264",
+  "current": {
+    "status": "matched",
+    "clip": "tail-clip",
+    "window": "tail",
+    "first": 276,
+    "end": 420,
+    "last_other_window_end": 288,
+    "positive_alpha": 0.08333333333333333
+  },
+  "predictions": {
+    "parameterized": [
+      276,
+      420
+    ],
+    "copied_previous_frame_constant": [
+      264,
+      420
+    ],
+    "hard_cut_rule_misapplied": [
+      288,
+      420
+    ]
+  },
+  "negative_controls": {
+    "unmeasured_version": "outside_scope",
+    "audio_changed": "outside_scope",
+    "altered_digest": "evidence_changed"
+  },
+  "role_access": {
+    "new_executor": [
+      "active_card",
+      "new_template"
+    ],
+    "reviewer": [
+      "frozen_prediction",
+      "red_pngs",
+      "blue_pngs"
+    ],
+    "archivist": [
+      "previous_revisions",
+      "source_documents",
+      "hashes"
+    ]
+  }
+}

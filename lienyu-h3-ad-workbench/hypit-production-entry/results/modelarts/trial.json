@@ -1,0 +1,108 @@
+{
+  "branch": "one changed closing shot",
+  "unique_confirmed_submissions": 1,
+  "injected_exit": 75,
+  "recovered": true,
+  "confirmations": [
+    "049be935-89ff-4944-aff8-c20192e690f9"
+  ],
+  "warm_additional_submissions": 0,
+  "conflict_rejected": true,
+  "overlapping_lock_requests": true,
+  "model_weight_sha256": "7ad4c73e6e378b822ffd1629f27f632d3787d95f5e468e3af958f98c58df96a5",
+  "events": [
+    {
+      "worker": "first",
+      "event": "request_lock_enter",
+      "time": 1796109859.1977284,
+      "pid": 1412802,
+      "content_key": "13780004167f4c4297ab8918d3456209c7e3ba04e2eb5a5d41aac3c0f30eda90"
+    },
+    {
+      "worker": "first",
+      "event": "lock_acquired",
+      "time": 1796109859.2002485,
+      "pid": 1412802
+    },
+    {
+      "worker": "retry",
+      "event": "request_lock_enter",
+      "time": 1796109859.2148669,
+      "pid": 1412803,
+      "content_key": "13780004167f4c4297ab8918d3456209c7e3ba04e2eb5a5d41aac3c0f30eda90"
+    },
+    {
+      "worker": "first",
+      "event": "remote_submit_confirmed",
+      "time": 1796109863.8108492,
+      "pid": 1412802,
+      "prompt_id": "049be935-89ff-4944-aff8-c20192e690f9"
+    },
+    {
+      "worker": "first",
+      "event": "injected_exit_after_confirmation",
+      "time": 1796109863.8127282,
+      "pid": 1412802,
+      "code": 75
+    },
+    {
+      "worker": "retry",
+      "event": "lock_acquired",
+      "time": 1796109863.9184349,
+      "pid": 1412803
+    },
+    {
+      "worker": "retry",
+      "event": "resumed_confirmed",
+      "time": 1796109863.9828231,
+      "pid": 1412803,
+      "prompt_id": "049be935-89ff-4944-aff8-c20192e690f9"
+    },
+    {
+      "worker": "retry",
+      "event": "completed",
+      "time": 1796109884.7507522,
+      "pid": 1412803,
+      "prompt_id": "049be935-89ff-4944-aff8-c20192e690f9"
+    },
+    {
+      "worker": "warm",
+      "event": "request_lock_enter",
+      "time": 1796109884.7711167,
+      "pid": 1412785,
+      "content_key": "13780004167f4c4297ab8918d3456209c7e3ba04e2eb5a5d41aac3c0f30eda90"
+    },
+    {
+      "worker": "warm",
+      "event": "lock_acquired",
+      "time": 1796109884.7729292,
+      "pid": 1412785
+    },
+    {
+      "worker": "warm",
+      "event": "cache_hit",
+      "time": 1796109884.7777164,
+      "pid": 1412785,
+      "prompt_id": "049be935-89ff-4944-aff8-c20192e690f9"
+    },
+    {
+      "worker": "collision",
+      "event": "request_lock_enter",
+      "time": 1796109884.7877805,
+      "pid": 1412785,
+      "content_key": "3d63c906a11ed27cec634a2e4e4a4e65429f35a2bfee5fbeea2f9b282fdd54f6"
+    },
+    {
+      "worker": "collision",
+      "event": "lock_acquired",
+      "time": 1796109884.789561,
+      "pid": 1412785
+    },
+    {
+      "worker": "collision",
+      "event": "rejected",
+      "time": 1796109884.7923808,
+      "pid": 1412785
+    }
+  ]
+}

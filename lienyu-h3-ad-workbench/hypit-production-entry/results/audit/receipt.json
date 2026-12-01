@@ -1,0 +1,255 @@
+{
+  "status": "passed",
+  "scope": "one 18-second three-shot hard-cut template; only the closing shot changes",
+  "measurement": {
+    "frame_unit": "decoded RGB24 frame",
+    "audio_unit": "decoded stereo PCM s16le sample frame",
+    "native": "Hypit whole-timeline H.264 export",
+    "segmented": "same captured Hypit browser pixels, each shot encoded independently then stream-concatenated"
+  },
+  "inputs": {
+    "baseline": {
+      "video_path": "lienyu-h3-ad-workbench/hypit-production-entry/results/native/exports/baseline.mp4",
+      "capture_directory": "lienyu-h3-ad-workbench/hypit-production-entry/results/native/captures/baseline",
+      "receipt_path": "lienyu-h3-ad-workbench/hypit-production-entry/results/native/receipts/baseline.json",
+      "files": {
+        "video": "fa3e53cfc3a545b75e3724cfc4e84e22727602a0cfdcb9dfee0a8e0caa0f136d",
+        "png_stream": "689eba66b0f41e5882d17949267c1f1ee4e3f8f4cff436a7f9c0661f23814ce8",
+        "encoder_args": "679ca3e623a4ce0d81bb3a0641eda1e0fa21e543fa97df28a851d4955275c9ab",
+        "receipt": "f15d4c0b30caab8270e25ceba9d760b3c116fd76f2cd7f50c85d4331085f2489"
+      },
+      "build_id": "bld_20261201T072657236Z_1D296F638A",
+      "executed_local_operations": 9,
+      "hypit_h3_calls": 0
+    },
+    "variant_full": {
+      "video_path": "lienyu-h3-ad-workbench/hypit-production-entry/results/native/exports/cold.mp4",
+      "capture_directory": "lienyu-h3-ad-workbench/hypit-production-entry/results/native/captures/cold",
+      "receipt_path": "lienyu-h3-ad-workbench/hypit-production-entry/results/native/receipts/cold.json",
+      "files": {
+        "video": "02668eb71ce0b1df4f3d4f4b4ea6a3d24fccecab9e2460f9ca7fb6ac25ad5816",
+        "png_stream": "9dbde6b894e3b08e7ad31c618ed7882fb086acc2112940051ba05d0655ad6adf",
+        "encoder_args": "fb36b89fc36e409b4464a5cb0fc6c243f9ebe1987609b281e55cf850af287580",
+        "receipt": "419803fe2bfb43d0e81f6a7956033b00de81d45c2af70ff16529dac0234121fa"
+      },
+      "build_id": "bld_20261201T072723694Z_86B3BE6145",
+      "executed_local_operations": 9,
+      "hypit_h3_calls": 0
+    },
+    "variant_reuse": {
+      "video_path": "lienyu-h3-ad-workbench/hypit-production-entry/results/native/exports/reuse.mp4",
+      "capture_directory": "lienyu-h3-ad-workbench/hypit-production-entry/results/native/captures/reuse",
+      "receipt_path": "lienyu-h3-ad-workbench/hypit-production-entry/results/native/receipts/reuse.json",
+      "files": {
+        "video": "02668eb71ce0b1df4f3d4f4b4ea6a3d24fccecab9e2460f9ca7fb6ac25ad5816",
+        "png_stream": "9dbde6b894e3b08e7ad31c618ed7882fb086acc2112940051ba05d0655ad6adf",
+        "encoder_args": "9dc41c2ab199d9b5b226d0494308b7decf74ed4b4df81aa194c6fd79a0b2b91f",
+        "receipt": "88b5038cf6cbcc1f99aaf139f86b3c79a733ff4165ac2f3333f171f0a9da3e18"
+      },
+      "build_id": "bld_20261201T072753501Z_B1AC0FE032",
+      "executed_local_operations": 5,
+      "hypit_h3_calls": 0
+    }
+  },
+  "comparisons_vs_baseline": {
+    "browser": {
+      "identical_frames_by_shot": [
+        144,
+        144,
+        0
+      ],
+      "changed_frames_by_shot": [
+        0,
+        0,
+        144
+      ],
+      "all_identical_frames": 288
+    },
+    "native": {
+      "identical_frames_by_shot": [
+        144,
+        110,
+        0
+      ],
+      "changed_frames_by_shot": [
+        0,
+        34,
+        144
+      ],
+      "all_identical_frames": 254
+    },
+    "segmented": {
+      "identical_frames_by_shot": [
+        144,
+        144,
+        0
+      ],
+      "changed_frames_by_shot": [
+        0,
+        0,
+        144
+      ],
+      "all_identical_frames": 288
+    }
+  },
+  "full_vs_reused_variant": {
+    "browser": {
+      "identical_frames_by_shot": [
+        144,
+        144,
+        144
+      ],
+      "changed_frames_by_shot": [
+        0,
+        0,
+        0
+      ],
+      "all_identical_frames": 432
+    },
+    "native": {
+      "identical_frames_by_shot": [
+        144,
+        144,
+        144
+      ],
+      "changed_frames_by_shot": [
+        0,
+        0,
+        0
+      ],
+      "all_identical_frames": 432
+    }
+  },
+  "part_file_sha256": {
+    "baseline": [
+      "86d1c99a0b70a5f76aff324080bb6fc168ce7d45c822b67711393190a3857adf",
+      "f1c505ac1d5f8a467794153275cc5ec7b450c25d01b3d3054ddf162ddbf54925",
+      "5403d1de79cdbfb073ab1d5afcd8106fd5b10a826c5a097ffb0fd3486a7cd3fa"
+    ],
+    "variant_reuse": [
+      "86d1c99a0b70a5f76aff324080bb6fc168ce7d45c822b67711393190a3857adf",
+      "f1c505ac1d5f8a467794153275cc5ec7b450c25d01b3d3054ddf162ddbf54925",
+      "397b7aedaca7cd3129865f1532844ba9660a620d157ea23b24f776c3792e2136"
+    ]
+  },
+  "media": {
+    "baseline": {
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "width": 768,
+      "height": 432,
+      "fps": "24/1",
+      "frames": 432,
+      "duration_s": 18.0,
+      "audio_duration_s": 18.0,
+      "audio_rate": 48000,
+      "audio_channels": 2,
+      "timestamps_on_24fps_grid": true
+    },
+    "variant_full": {
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "width": 768,
+      "height": 432,
+      "fps": "24/1",
+      "frames": 432,
+      "duration_s": 18.0,
+      "audio_duration_s": 18.0,
+      "audio_rate": 48000,
+      "audio_channels": 2,
+      "timestamps_on_24fps_grid": true
+    },
+    "variant_reuse": {
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "width": 768,
+      "height": 432,
+      "fps": "24/1",
+      "frames": 432,
+      "duration_s": 18.0,
+      "audio_duration_s": 18.0,
+      "audio_rate": 48000,
+      "audio_channels": 2,
+      "timestamps_on_24fps_grid": true
+    },
+    "segmented_baseline": {
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "width": 768,
+      "height": 432,
+      "fps": "24/1",
+      "frames": 432,
+      "duration_s": 18.0,
+      "audio_duration_s": 18.0,
+      "audio_rate": 48000,
+      "audio_channels": 2,
+      "timestamps_on_24fps_grid": true
+    },
+    "segmented_variant": {
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "width": 768,
+      "height": 432,
+      "fps": "24/1",
+      "frames": 432,
+      "duration_s": 18.0,
+      "audio_duration_s": 18.0,
+      "audio_rate": 48000,
+      "audio_channels": 2,
+      "timestamps_on_24fps_grid": true
+    }
+  },
+  "audio": {
+    "baseline": {
+      "sha256": "7d5621cc1a85cb77800e4004b525a8bb7b756726c2a324c8e5bdd84951b84a30",
+      "bytes": 3456000,
+      "units": 864000,
+      "unit": "stereo_sample_frames"
+    },
+    "variant_full": {
+      "sha256": "7d5621cc1a85cb77800e4004b525a8bb7b756726c2a324c8e5bdd84951b84a30",
+      "bytes": 3456000,
+      "units": 864000,
+      "unit": "stereo_sample_frames"
+    },
+    "variant_reuse": {
+      "sha256": "7d5621cc1a85cb77800e4004b525a8bb7b756726c2a324c8e5bdd84951b84a30",
+      "bytes": 3456000,
+      "units": 864000,
+      "unit": "stereo_sample_frames"
+    },
+    "segmented_baseline": {
+      "sha256": "7d5621cc1a85cb77800e4004b525a8bb7b756726c2a324c8e5bdd84951b84a30",
+      "bytes": 3456000,
+      "units": 864000,
+      "unit": "stereo_sample_frames"
+    },
+    "segmented_variant": {
+      "sha256": "7d5621cc1a85cb77800e4004b525a8bb7b756726c2a324c8e5bdd84951b84a30",
+      "bytes": 3456000,
+      "units": 864000,
+      "unit": "stereo_sample_frames"
+    }
+  },
+  "checks": {
+    "only_closing_shot_changed_before_encoding": true,
+    "full_and_reuse_builds_have_same_browser_frames": true,
+    "full_and_reuse_builds_have_same_decoded_video": true,
+    "segmented_export_preserves_reused_shots": true,
+    "segmented_export_keeps_closing_change": true,
+    "decoded_pcm_preserved_everywhere": true,
+    "all_outputs_are_18s_432_frames_on_grid": true
+  },
+  "outputs": {
+    "comparison": "comparison.jpg",
+    "baseline_segmented": {
+      "path": "exports/baseline.mp4",
+      "sha256": "d8e22c9c8f3cfc7fcf3cef61d1934db048e6c2f989fba30a38f299cecc1ad28b"
+    },
+    "variant_segmented": {
+      "path": "exports/variant_reuse.mp4",
+      "sha256": "8be6858c7060b9e88f9fa521d2a12d3a0b2b2c38e9dfb0849e3a32730117bae4"
+    }
+  },
+  "boundary": "hard cuts only; transitions, cross-shot layers and mixed audio envelopes were not tested"
+}

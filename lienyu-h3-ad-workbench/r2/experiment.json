@@ -1,0 +1,23 @@
+{
+  "id": "h3-hypit-protected-paint-r2",
+  "direction_alpha": 4.0,
+  "attribute": "vehicle.paint_color",
+  "holdout_seeds": [12101, 12102, 12103],
+  "holdout": {
+    "concrete-studio": "Six-second professional automotive product advertisement, continuous tripod shot on a concrete showroom set. A stationary metallic red sports coupe centered in frame from the rear three-quarter, full exterior, red painted spoiler, black glass, silver wheels and distinct red tail lamp lenses that remain lit. Slow subtle truck of a few inches. Plain light grey concrete wall and floor, no overlays, no cuts, natural reflections, quiet air tone.",
+    "dusk-service-bay": "Professional catalogue video of a stationary metallic deep-red coupe from its left side, slight rear three-quarter. The deep-red doors and red painted wing remain distinct, with proper glowing amber/red tail lamps and silver rims. A modest camera pan at a dark grey service bay, diffused late-day light, darker car-side shadows. Entire car visible, floor with muted reflections. A single shot in six seconds, no cuts or stylized lighting effects.",
+    "rainy-layby": "A six-second continuous cinematic car advertisement, a metallic red coupe rolling very slowly right along a wet roadside lay-by, camera tracks from a moderately close rear-side angle holding the full car in frame. Painted red trunk spoiler, clearly distinct red tail lamp lenses, dark window glass and silver wheels. Soft clouds and green background, one low grey roadside post can pass behind the car late. No change of setting. Natural light and rain ambience."
+  },
+  "story": [
+    {"id":"slope-opening","duration":6,"seed":12211,"affected":true,"previous_frame":false,"prompt":"Continuous side tracking for a quiet automotive advertisement on a green hillside road under overcast skies. A metallic red coupe with a painted red rear spoiler, silver wheels, dark windows and red tail lights drives steadily from left to right. Medium rear three-quarter, hold the full car, no cuts, muted wind and engine ambience."},
+    {"id":"slope-continuation","duration":6,"seed":12212,"affected":true,"previous_frame":true,"prompt":"Continue the same hillside advertisement from the first frame, the same red coupe with red tail lights, painted spoiler and silver wheels follows the same road and direction. Continue the previous tracking move seamlessly for a few seconds, then ease slightly wider. One unbroken shot, overcast light, no color filters."}
+  ],
+  "acceptance": {
+    "holdout_strict_at_least": 8,
+    "expected_holdout_pairs": 9,
+    "strict_checks": ["blue exterior paint stable across visible frames", "preserve tail lights and glass and wheels and calipers", "preserve car geometry and camera", "no non-target spill", "preserve original visual effects"],
+    "source_annotations": "Optional source-only per-shot polygons. Freeze geometry before rendering target and matched random controls.",
+    "seam": "Both sides consistently blue, no visible hue jump caused by a changed target palette, preserve original relative geometry and movement.",
+    "comparative_cost_denominator": "strictly accepted finished ads"
+  }
+}

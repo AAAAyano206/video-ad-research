@@ -1,0 +1,32 @@
+{
+  "scope": "Historical coastal-performance paint pilot, seed 6101, 6102 and 6103",
+  "review_method": "Preliminary single-reviewer visual assessment at 1, 3 and 5 seconds. These ratings do not include whole-video flicker review or independent human sign-off.",
+  "checks": {
+    "a0_decoded_video_and_audio_match_original": "3/3",
+    "same_recorded_initial_noise_and_latent_for_a0_a1_a2": "3/3",
+    "no_prompt_on_replay_graph": "3/3 paired cases",
+    "a1_a2_max_relative_measured_perturbation_difference": 0.000002274,
+    "a1_blue_at_all_three_sampled_times": "3/3",
+    "a2_blue_at_any_sampled_time": "0/3",
+    "a4_blue_at_all_three_sampled_times": "3/3"
+  },
+  "by_seed": {
+    "6101": {
+      "A1": "Blue throughout sampled frames. Retains moving coastal road, low coupe and driver. Hood, headlights and framing differ from A0.",
+      "A2": "Remains red. Small framing and object-detail changes.",
+      "A4": "Blue but inherits the reference car with round headlamps and switches to a studio-like background by 5 s."
+    },
+    "6102": {
+      "A1": "Blue at all sampled times. Retains coastal-road driving and driver. Visible rear wing, headlamp shape and camera position differ from A0.",
+      "A2": "Remains red. License plate and some vehicle details change.",
+      "A4": "Blue on coastal road. Round headlamps, plate and other geometry follow the reference car."
+    },
+    "6103": {
+      "A1": "Blue at all sampled times. Retains coastal-road driving. Road framing, body and some visible details differ from A0.",
+      "A2": "Remains red. Framing, mirror and road details change.",
+      "A4": "Blue but inherits the reference car, with a studio-like final sampled shot."
+    }
+  },
+  "strict_protected_attributes_ready_for_acceptance": false,
+  "source_review": "review-car-color"
+}

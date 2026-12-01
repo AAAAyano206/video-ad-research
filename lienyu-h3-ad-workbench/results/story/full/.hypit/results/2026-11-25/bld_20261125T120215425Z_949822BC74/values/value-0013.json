@@ -1,0 +1,144 @@
+{
+  "format": "hypit.result-value@1",
+  "value": {
+    "clips": [
+      {
+        "artifact": null,
+        "fadeInSamples": 0,
+        "fadeOutSamples": 0,
+        "gain": 1,
+        "id": "cut.window-01",
+        "sourceTime": {
+          "pieces": [
+            {
+              "rate": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "sourceAtStart": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "target": {
+                "endSampleExclusive": 720000,
+                "startSample": 0
+              }
+            }
+          ],
+          "sourceSampleFrames": 720000
+        },
+        "subjectId": "shot-01",
+        "target": {
+          "endSampleExclusive": 720000,
+          "startSample": 0
+        }
+      },
+      {
+        "artifact": null,
+        "fadeInSamples": 0,
+        "fadeOutSamples": 0,
+        "gain": 1,
+        "id": "cut.window-02",
+        "sourceTime": {
+          "pieces": [
+            {
+              "rate": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "sourceAtStart": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "target": {
+                "endSampleExclusive": 720000,
+                "startSample": 0
+              }
+            }
+          ],
+          "sourceSampleFrames": 720000
+        },
+        "subjectId": "shot-02",
+        "target": {
+          "endSampleExclusive": 1440000,
+          "startSample": 720000
+        }
+      },
+      {
+        "artifact": null,
+        "fadeInSamples": 0,
+        "fadeOutSamples": 0,
+        "gain": 1,
+        "id": "cut.window-03",
+        "sourceTime": {
+          "pieces": [
+            {
+              "rate": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "sourceAtStart": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "target": {
+                "endSampleExclusive": 288000,
+                "startSample": 0
+              }
+            }
+          ],
+          "sourceSampleFrames": 288000
+        },
+        "subjectId": "shot-03",
+        "target": {
+          "endSampleExclusive": 1728000,
+          "startSample": 1440000
+        }
+      }
+    ],
+    "id": "sound",
+    "kind": "audio",
+    "timelineId": "cut"
+  },
+  "resources": [
+    {
+      "at": [
+        "clips",
+        0,
+        "artifact"
+      ],
+      "file": {
+        "kind": "build-file",
+        "path": "files/file-0003.wav",
+        "size": 2880078,
+        "mediaType": "audio/wav"
+      }
+    },
+    {
+      "at": [
+        "clips",
+        1,
+        "artifact"
+      ],
+      "file": {
+        "kind": "build-file",
+        "path": "files/file-0001.wav",
+        "size": 2880078,
+        "mediaType": "audio/wav"
+      }
+    },
+    {
+      "at": [
+        "clips",
+        2,
+        "artifact"
+      ],
+      "file": {
+        "kind": "build-file",
+        "path": "files/file-0005.wav",
+        "size": 1152078,
+        "mediaType": "audio/wav"
+      }
+    }
+  ]
+}

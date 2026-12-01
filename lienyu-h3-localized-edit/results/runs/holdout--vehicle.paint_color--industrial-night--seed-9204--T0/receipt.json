@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "job_id": "holdout--vehicle.paint_color--industrial-night--seed-9204--T0",
+  "seed": 9204,
+  "variant": "T0",
+  "attribute_id": "vehicle.paint_color",
+  "settings": {
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "package": "hypit-holdout-paint-industrial-night-9204",
+  "base_package": "hypit-holdout-paint-industrial-night-9204",
+  "prompt_id": "9b87c800-7cc0-4055-a254-bead1451e87a",
+  "elapsed_s": 7.896463871002197,
+  "payloads": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "79bad2b2bd2b6305b4660b416f02a262475e752afa5b40ddc49e7c371461d6f0",
+      "tensors": {
+        "t000000": {
+          "bytes": 942080,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            46,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 368,
+          "dtype": "torch.int64",
+          "shape": [
+            46
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "942277306e54c5ab1851b30fde52badb32ac2fe416c9916dbacca75ed7437141",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "replay_received_prompt": false,
+  "media": [],
+  "vector_edit": null,
+  "video": "video.mp4",
+  "video_sha256": "f0050f4d7ff0153d9d3d78865967008ca1c8e2182fe19b04901a2c6b447d0df2",
+  "source_job": "holdout--vehicle.paint_color--industrial-night--seed-9204--A0",
+  "request_sha256": "ed41e2e036c1e5c29605de206650a44aeddb80642da445c5ba6b7140d547ea1e",
+  "mask_sha256": "9e0a2096bc9cc11de09b64ce83d1bc5de1cf0cbbf0633499fdeeebb85a7b2fe7",
+  "trajectory_sha256": "f69ad12477b96e4c6764189baa38cca17e9a69d3bf9d42aa8b2dc4934552f344",
+  "generation_calls": 1
+}

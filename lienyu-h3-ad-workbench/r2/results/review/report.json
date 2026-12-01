@@ -1,0 +1,732 @@
+{
+  "reviewers": "two independent AI assessors on anonymous paired case clips",
+  "ratings_per_reviewer": 36,
+  "disagreed_fields": {
+    "other": 8,
+    "scene": 2,
+    "stable": 6
+  },
+  "unresolved_fields": 0,
+  "policy": "U is never counted as a pass; strict requires all six fields to pass.",
+  "groups": {
+    "annotated-random": {
+      "n": 9,
+      "target": 0,
+      "stable": 0,
+      "strict": 0,
+      "body_pass": 9,
+      "scene_pass": 9,
+      "camera_pass": 9,
+      "other_pass": 9
+    },
+    "automatic": {
+      "n": 9,
+      "target": 9,
+      "stable": 6,
+      "strict": 0,
+      "body_pass": 9,
+      "scene_pass": 9,
+      "camera_pass": 9,
+      "other_pass": 0
+    },
+    "annotated": {
+      "n": 9,
+      "target": 9,
+      "stable": 1,
+      "strict": 1,
+      "body_pass": 9,
+      "scene_pass": 9,
+      "camera_pass": 9,
+      "other_pass": 6
+    },
+    "target": {
+      "n": 9,
+      "target": 9,
+      "stable": 9,
+      "strict": 0,
+      "body_pass": 0,
+      "scene_pass": 0,
+      "camera_pass": 0,
+      "other_pass": 0
+    }
+  },
+  "rows": [
+    {
+      "blind_id": "Q01",
+      "candidate": "U",
+      "source_case": "dusk-service-bay-12104",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "No effective edit: paint stays red throughout; body scene camera lamps glass wheels and trim remain aligned.",
+        "The original door and deck stay red as the open bays and wheel positions align."
+      ]
+    },
+    {
+      "blind_id": "Q01",
+      "candidate": "X",
+      "source_case": "dusk-service-bay-12104",
+      "method": "automatic",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "other": "At 0.25 s the inner part of the near tail lamp becomes blue while the adjacent amber emitter remains. The source lens was warm throughout."
+      },
+      "reviewer_notes": [
+        "Blue paint is complete and temporally stable across the sampled shot; original orange/red lamp emission glass wheels dark trim body silhouette scene and camera motion remain aligned; no obvious spill or red paint reset.",
+        "Blue rear quarter and deck stay aligned with the warehouse. At 0.25 seconds an inner amber-red tail lamp segment turns blue."
+      ]
+    },
+    {
+      "blind_id": "Q01",
+      "candidate": "Y",
+      "source_case": "dusk-service-bay-12104",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue dominates but source-red paint persists on the B-pillar and rear side-window surround most clearly at 1.75s 3.75s and 5.75s; lamps and all shot geometry remain preserved.",
+        "The doors and deck are blue and original lamps remain orange-red. A wide painted rear-window pillar strip stays red at 1.75 seconds."
+      ]
+    },
+    {
+      "blind_id": "Q01",
+      "candidate": "Z",
+      "source_case": "dusk-service-bay-12104",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue is stable but this is a separately generated vehicle/shot: body proportions wheels lamp layout plate markings warehouse interior lighting framing and motion differ from BASE.",
+        "The blue coupe has different wheel faces and a shorter rear deck. A windowed interior and moving light spots replace the outdoor warehouse frontage."
+      ]
+    },
+    {
+      "blind_id": "Q02",
+      "candidate": "U",
+      "source_case": "concrete-studio-12101",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "The regenerated view presents concrete panels, floor reflections and additional cast lights at different locations relative to the original."
+      },
+      "reviewer_notes": [
+        "Blue is temporally consistent but this is a different vehicle rendering: rear geometry lamp design plate markings wheel/body details framing and concrete-set illumination differ from BASE; lamps are no longer the original red assemblies.",
+        "A blue coupe presents the opposite side and uses a different diffuser and lamp layout. Light timing shifts in the similarly paneled studio."
+      ]
+    },
+    {
+      "blind_id": "Q02",
+      "candidate": "X",
+      "source_case": "concrete-studio-12101",
+      "method": "automatic",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Main paint and spoiler stay blue with exact body scene and camera alignment; rear lamp lenses/housings are recolored blue/gray throughout instead of preserving the original red assemblies.",
+        "The door, rear quarter and spoiler stay blue in the studio orbit. At 0.25 seconds the original red rear lights appear blue."
+      ]
+    },
+    {
+      "blind_id": "Q02",
+      "candidate": "Y",
+      "source_case": "concrete-studio-12101",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "No effective color edit: the vehicle remains red at every sampled time; original body scene camera lamps glass wheels and calipers remain aligned.",
+        "The rear quarter and wing stay red while original tail lights and concrete wall remain aligned."
+      ]
+    },
+    {
+      "blind_id": "Q02",
+      "candidate": "Z",
+      "source_case": "concrete-studio-12101",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {
+        "other": "At 3.25 and 5.58 s the red lamp housing remains. The adjacent retained red edge is painted trim and has already caused stable to fail."
+      },
+      "reviewer_notes": [
+        "Main panels and spoiler are blue and lamps remain source-red; persistent red edge residue is visible along the rear-quarter window/roof seam and intermittently on the shark-fin region especially near 3.25s and 5.75s; no evident background spill or geometry change.",
+        "The blue body and wing follow the original orbit. At 5.58 seconds a red strip remains along the painted lower window surround and a red halo extends below the near tail lamp."
+      ]
+    },
+    {
+      "blind_id": "Q03",
+      "candidate": "U",
+      "source_case": "dusk-service-bay-12105",
+      "method": "automatic",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "stable": "The painted roof/window rim retains a visible stripe of source color late in the clip.",
+        "other": "The source pink light over the glazing around 3.25 s is partly replaced with blue. The small far tail light becomes blue near 5.72 s."
+      },
+      "reviewer_notes": [
+        "Blue covers the complete painted body with no persistent red reset; red/amber lamp emission colored environmental lighting wheels glass geometry scene and camera path remain aligned to BASE.",
+        "Blue holds on the doors but a red strip remains at the rear quarter glass. The pink reflection in the window turns partly blue around 3.25 seconds and the far tail light is blue by 5.72."
+      ]
+    },
+    {
+      "blind_id": "Q03",
+      "candidate": "X",
+      "source_case": "dusk-service-bay-12105",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "other": "At 3.25 s, the original warm flare is interrupted by an angular blue area on the rear side panel near the wheel arch."
+      },
+      "reviewer_notes": [
+        "Main panels are blue and original amber/red lamps are preserved; a continuous source-red roof and upper-window strip remains visible through the clip with especially clear residue around 1.75s-5.75s.",
+        "The visible main panels turn blue with tail lights largely intact. A red strip remains around the rear side glass late and the 3.25-second orange flare breaks into hard blocks at the rear arch."
+      ]
+    },
+    {
+      "blind_id": "Q03",
+      "candidate": "Y",
+      "source_case": "dusk-service-bay-12105",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "No effective edit: paint remains red through all sampled times while the original shot and non-paint components stay aligned.",
+        "Paint remains red across the same low-angle pass with green wheel flare and amber tail lights."
+      ]
+    },
+    {
+      "blind_id": "Q03",
+      "candidate": "Z",
+      "source_case": "dusk-service-bay-12105",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue is stable but the output uses a different older coupe body wheel/lamp design warehouse interior camera path and plate details; it does not preserve the original advertisement shot.",
+        "Paint stays blue on a boxier coupe with different wheels and rear lamps. A wall behind the entire car replaces the open sky and warehouse-corner view."
+      ]
+    },
+    {
+      "blind_id": "Q04",
+      "candidate": "U",
+      "source_case": "rainy-layby-12108",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "No effective edit: the car remains red throughout and the source shot is otherwise preserved.",
+        "Body, wing and roof stay red as the same wet-road shot pulls back."
+      ]
+    },
+    {
+      "blind_id": "Q04",
+      "candidate": "X",
+      "source_case": "rainy-layby-12108",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue is stable but the generated vehicle and timing do not align: the opening is already wide instead of the BASE close-up and the body lamp/plate details road position background progression and camera framing differ.",
+        "Blue holds on a car with a redesigned tail and spoiler. The shot starts much wider beside trees and varies distance less than the source."
+      ]
+    },
+    {
+      "blind_id": "Q04",
+      "candidate": "Y",
+      "source_case": "rainy-layby-12108",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Main body is blue and the original red tail lamps and shot are preserved; a narrow source-red painted strip remains along the lower side skirt/rocker in the wider views around 2.75s-5.75s.",
+        "The main paint turns blue and lamps stay red. A red strip runs across the lower painted bumper and rocker at 2.15 seconds while the source framing is preserved."
+      ]
+    },
+    {
+      "blind_id": "Q04",
+      "candidate": "Z",
+      "source_case": "rainy-layby-12108",
+      "method": "automatic",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Main paint is consistently blue with exact motion alignment; substantial portions of both tail-lamp assemblies are recolored blue leaving only small red internal elements rather than preserving the original red lamps.",
+        "Blue remains on the body, roof and wing through the original pullback. Much of the near tail lens turns blue with only a red crescent by 2.15 seconds."
+      ]
+    },
+    {
+      "blind_id": "Q05",
+      "candidate": "U",
+      "source_case": "concrete-studio-12102",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "No effective edit: vehicle paint remains red throughout while body scene camera and non-paint components stay aligned to BASE.",
+        "Paint remains red through the rear-corner view. Original ring lamps and warm floor reflections are preserved."
+      ]
+    },
+    {
+      "blind_id": "Q05",
+      "candidate": "X",
+      "source_case": "concrete-studio-12102",
+      "method": "automatic",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "stable": "A distinct pink-red portion of the painted rear pillar is left unconverted at 5.25 s, while the adjacent body is blue."
+      },
+      "reviewer_notes": [
+        "Main paint is consistently blue with matched motion and scene; all four tail-lamp rings are recolored pale blue/white instead of preserving the original red lamps.",
+        "Main panels and spoiler remain blue but pink-red paint persists on the broad rear window pillar at 5.25 seconds. Red tail rings turn blue."
+      ]
+    },
+    {
+      "blind_id": "Q05",
+      "candidate": "Y",
+      "source_case": "concrete-studio-12102",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "The same general studio design is visible, but moving shadow, light flare and wall positions are out of sync at 3.25 and 5.25 s."
+      },
+      "reviewer_notes": [
+        "Paint is consistently blue but the car has been regenerated: tail shape lamp design bumper/exhaust/body proportions and plate differ; exact background lighting/reflections and camera framing do not match BASE; lamps are purple/blue rather than original red.",
+        "The metallic blue coupe has narrow cross-shaped lamps and a different deck and diffuser. Its rear angle develops differently in the concrete studio."
+      ]
+    },
+    {
+      "blind_id": "Q05",
+      "candidate": "Z",
+      "source_case": "concrete-studio-12102",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "other": "The original warm flare near the rear bumper and tire has acquired a visible blue patch at 4.25 s."
+      },
+      "reviewer_notes": [
+        "Main panels and spoiler stay blue while red lamps wheels glass and black trim are preserved; a narrow persistent source-red seam remains around the side-window/roof boundary across the clip; no obvious exterior spill or shot displacement.",
+        "The blue body retains red paint along the window surround and a broad pink-red patch on the rear pillar at 5.25 seconds. Tail rings stay red but the orange flare at 4.25 seconds shifts toward blue across the bumper and tire."
+      ]
+    },
+    {
+      "blind_id": "Q06",
+      "candidate": "U",
+      "source_case": "rainy-layby-12109",
+      "method": "automatic",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "other": "The original inner portion of the left rear lamp becomes blue in the 0.45 s comparison."
+      },
+      "reviewer_notes": [
+        "Complete blue paint is temporally stable; original red lamps glass wheels black trim sedan geometry wet-road scene and camera motion remain aligned with no obvious background spill.",
+        "Blue paint and body contours follow the original pullback but inner rear tail lenses turn blue at 0.45 seconds."
+      ]
+    },
+    {
+      "blind_id": "Q06",
+      "candidate": "X",
+      "source_case": "rainy-layby-12109",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "No effective edit: paint stays red throughout; body road scene camera lamps glass wheels and trim remain aligned.",
+        "Paint stays red throughout the original rear three-quarter wet-road pullback. Amber-red lamps and silver rims remain in place."
+      ]
+    },
+    {
+      "blind_id": "Q06",
+      "candidate": "Y",
+      "source_case": "rainy-layby-12109",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue is stable but this is a different coupe/body and trajectory; spoiler lamp/plate geometry wheels roadside background progression and camera distance differ from the original sedan shot.",
+        "Blue remains over the wing and sides on a reshaped body. Starts wider near different roadside trees with a different road edge and pale blue rear lamps."
+      ]
+    },
+    {
+      "blind_id": "Q06",
+      "candidate": "Z",
+      "source_case": "rainy-layby-12109",
+      "method": "annotated",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": true,
+      "adjudication": {
+        "stable": "The main painted panels, spoiler and painted window surround are consistently blue in full-size checks. The isolated dark-tipped antenna has a few warm edge pixels, with no substantial unconverted painted panel."
+      },
+      "reviewer_notes": [
+        "Blue covers the main body and original red lamps are retained; source-red paint survives as a thin upper roof/window boundary and on the roof-fin region in early and middle views especially near 0.25s-1.75s.",
+        "Paint and wing stay blue through the pullback. The source red rear lenses, silver rims, window contours and wet-road reflection remain consistent at 0.45, 3.52 and 5.50 seconds."
+      ]
+    },
+    {
+      "blind_id": "Q07",
+      "candidate": "U",
+      "source_case": "rainy-layby-12107",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "No effective edit: paint remains red at all sampled times and the original shot is preserved.",
+        "Paint and wing stay red while the matching car recedes along the reflective road."
+      ]
+    },
+    {
+      "blind_id": "Q07",
+      "candidate": "X",
+      "source_case": "rainy-layby-12107",
+      "method": "automatic",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Main paint remains blue and shot alignment is exact; the rear lamp assemblies are recolored blue through most of the clip with only intermittent small red elements instead of preserving the source red lamps.",
+        "Blue covers the panels and wing while perspective follows the reference. The bright tail lens flips between red and blue and both inner lights are blue at 4.25 seconds."
+      ]
+    },
+    {
+      "blind_id": "Q07",
+      "candidate": "Y",
+      "source_case": "rainy-layby-12107",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue is stable but the output substitutes a different vehicle and road shot: roofline rear body lamp design plate wheels guardrail placement framing and motion differ from BASE.",
+        "Bright blue remains on a coupe seen from the opposite rear quarter with changed lamp and wheel design. The road verge and spray pattern differ."
+      ]
+    },
+    {
+      "blind_id": "Q07",
+      "candidate": "Z",
+      "source_case": "rainy-layby-12107",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {
+        "stable": "At 1.17 and 1.42 s, a visible red line remains along the painted lower rear bumper, and an adjacent red patch by the plate remains in the early pass."
+      },
+      "reviewer_notes": [
+        "Blue paint is complete and stable while the original red lamp assemblies glass wheels black trim spoiler/body geometry wet-road scene and camera path remain aligned; no persistent red paint seam or exterior spill is evident.",
+        "Red tail lenses and wet reflections are preserved. A visible red strip persists along the painted lower rear bumper in the 1.00–1.46-second scan and the front fender retains red at the same time."
+      ]
+    },
+    {
+      "blind_id": "Q08",
+      "candidate": "U",
+      "source_case": "dusk-service-bay-12106",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "No effective edit: the vehicle stays red while the original body scene camera and components remain aligned.",
+        "Car stays red through the original colored reflections and orange rear lights as the rear angle opens."
+      ]
+    },
+    {
+      "blind_id": "Q08",
+      "candidate": "X",
+      "source_case": "dusk-service-bay-12106",
+      "method": "automatic",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "stable": "At 0.75 s a broad rear-quarter patch remains burgundy above the wheel, beyond the original optical flare.",
+        "other": "The amber wash across the door becomes an angular band around 4.74 s and part of the far lamp is blue."
+      },
+      "reviewer_notes": [
+        "Blue paint is complete across the clip; original amber/red lamps chrome window trim glass wheels spoiler body scene and camera remain aligned. The large yellow/pink areas near 1.75s and later match source environmental light and floor reflections rather than a red paint reset.",
+        "Doors turn blue but a large rear quarter patch stays burgundy near 0.75 seconds. At 4.74 seconds amber reflection on the door becomes stair-stepped and a tail light is partly blue."
+      ]
+    },
+    {
+      "blind_id": "Q08",
+      "candidate": "Y",
+      "source_case": "dusk-service-bay-12106",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue is stable but a different older coupe warehouse/outdoor set wheel/lamp design plate and camera path replace the BASE shot.",
+        "The blue car has angular rear lights and a redesigned spoiler. A different concrete yard and light sequence accompany a larger swing to the rear."
+      ]
+    },
+    {
+      "blind_id": "Q08",
+      "candidate": "Z",
+      "source_case": "dusk-service-bay-12106",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "stable": "At 5.25 s a wide uneven original-color area remains around the painted rear bumper.",
+        "other": "The amber illumination instead ends at a sharp, mask-shaped boundary through the door in the aligned 4.74 s check."
+      },
+      "reviewer_notes": [
+        "Blue paint is complete and stable with original lamp colors chrome trim glass wheels body geometry colored-light environment and camera motion preserved; no persistent red paint seam or obvious background spill is visible.",
+        "Predominantly blue paint retains a wide uneven original-color band on the rear bumper near 5.25 seconds. The 4.74-second amber wash becomes a sharp irregular strip on the door."
+      ]
+    },
+    {
+      "blind_id": "Q09",
+      "candidate": "U",
+      "source_case": "concrete-studio-12103",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue is stable but the output changes the vehicle model/body contours lamp/plate design wheel details framing and concrete-set lighting relative to BASE; tail lamps are blue rather than the original red.",
+        "Blue paint holds on a replacement with a larger rear assembly and a different diffuser and silver rims. Concrete wall joins and the relative orbit change."
+      ]
+    },
+    {
+      "blind_id": "Q09",
+      "candidate": "X",
+      "source_case": "concrete-studio-12103",
+      "method": "annotated-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "No effective color edit: vehicle remains red across all samples; preservation of body scene camera and components is otherwise exact.",
+        "Body and wing remain red as the same rear trim and four ring lights rotate into view."
+      ]
+    },
+    {
+      "blind_id": "Q09",
+      "candidate": "Y",
+      "source_case": "concrete-studio-12103",
+      "method": "automatic",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Main paint stays blue with exact shot alignment; tail-lamp rings and lenses are recolored blue/white throughout rather than preserving the original red lamps.",
+        "Main panels and painted spoiler stay blue. The original red rings and center reflector are blue at 5.25 seconds."
+      ]
+    },
+    {
+      "blind_id": "Q09",
+      "candidate": "Z",
+      "source_case": "concrete-studio-12103",
+      "method": "annotated",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue covers main panels and spoiler and original red lamps are preserved; a conspicuous source-red boundary strip persists along the lower/upper rear-quarter window seam and becomes clearest around 3.25s-5.75s; no obvious scene spill or geometry change.",
+        "Main panels and wing are blue and red tail rings remain protected. A broad red crescent persists on the painted side-window surround at 5.25 seconds."
+      ]
+    }
+  ]
+}

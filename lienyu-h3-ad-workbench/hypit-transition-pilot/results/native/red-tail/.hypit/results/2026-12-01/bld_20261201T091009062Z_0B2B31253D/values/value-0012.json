@@ -1,0 +1,894 @@
+{
+  "format": "hypit.result-value@1",
+  "value": {
+    "id": "picture",
+    "kind": "visual",
+    "presents": [
+      {
+        "elements": [
+          {
+            "id": "cut.opening:placement",
+            "kind": "box",
+            "order": 0,
+            "style": [
+              {
+                "name": "height",
+                "value": "432px"
+              },
+              {
+                "name": "left",
+                "value": "0px"
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": "0px"
+              },
+              {
+                "name": "width",
+                "value": "768px"
+              }
+            ]
+          },
+          {
+            "id": "cut.opening:pose",
+            "kind": "box",
+            "order": 1,
+            "parent": "cut.opening:placement",
+            "style": [
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "transform-origin",
+                "value": "center center"
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          },
+          {
+            "id": "cut.opening:frame",
+            "kind": "box",
+            "order": 2,
+            "parent": "cut.opening:pose",
+            "style": [
+              {
+                "name": "box-sizing",
+                "value": "border-box"
+              },
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "overflow",
+                "value": "hidden"
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          },
+          {
+            "id": "content:sampling",
+            "kind": "box",
+            "order": 3,
+            "parent": "cut.opening:frame",
+            "style": [
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "transform-origin",
+                "value": "384px 216px"
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          },
+          {
+            "id": "content:appearance",
+            "kind": "box",
+            "order": 4,
+            "parent": "content:sampling",
+            "style": [
+              {
+                "name": "filter",
+                "value": "none"
+              },
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "opacity",
+                "value": 1
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          },
+          {
+            "id": "content:mapping",
+            "kind": "box",
+            "order": 5,
+            "parent": "content:appearance",
+            "style": [
+              {
+                "name": "height",
+                "value": "256px"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "transform",
+                "value": "matrix(1.6875,0,0,1.6875,60,0)"
+              },
+              {
+                "name": "transform-origin",
+                "value": "0 0"
+              },
+              {
+                "name": "width",
+                "value": "384px"
+              }
+            ]
+          },
+          {
+            "artifact": null,
+            "id": "content",
+            "kind": "video",
+            "muted": true,
+            "order": 6,
+            "parent": "content:mapping",
+            "sourceTime": {
+              "pieces": [
+                {
+                  "rate": {
+                    "denominator": 1,
+                    "numerator": 1
+                  },
+                  "sourceAtStart": {
+                    "denominator": 1,
+                    "numerator": 0
+                  },
+                  "target": {
+                    "endFrameExclusive": 144,
+                    "startFrame": 0
+                  }
+                }
+              ],
+              "sourceFrameCount": 144,
+              "sourceFrameRate": {
+                "denominator": 1,
+                "numerator": 24
+              }
+            },
+            "style": [
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          }
+        ],
+        "id": "cut.opening",
+        "order": 0,
+        "span": {
+          "endFrameExclusive": 144,
+          "startFrame": 0
+        },
+        "subjectId": "opening-clip",
+        "z": 0
+      },
+      {
+        "elements": [
+          {
+            "id": "cut.river:placement",
+            "kind": "box",
+            "order": 0,
+            "style": [
+              {
+                "name": "height",
+                "value": "432px"
+              },
+              {
+                "name": "left",
+                "value": "0px"
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": "0px"
+              },
+              {
+                "name": "width",
+                "value": "768px"
+              }
+            ]
+          },
+          {
+            "id": "cut.river:pose",
+            "kind": "box",
+            "order": 1,
+            "parent": "cut.river:placement",
+            "style": [
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "transform-origin",
+                "value": "center center"
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          },
+          {
+            "id": "cut.river:frame",
+            "kind": "box",
+            "order": 2,
+            "parent": "cut.river:pose",
+            "style": [
+              {
+                "name": "box-sizing",
+                "value": "border-box"
+              },
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "overflow",
+                "value": "hidden"
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          },
+          {
+            "id": "content:sampling",
+            "kind": "box",
+            "order": 3,
+            "parent": "cut.river:frame",
+            "style": [
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "transform-origin",
+                "value": "384px 216px"
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          },
+          {
+            "id": "content:appearance",
+            "kind": "box",
+            "order": 4,
+            "parent": "content:sampling",
+            "style": [
+              {
+                "name": "filter",
+                "value": "none"
+              },
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "opacity",
+                "value": 1
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          },
+          {
+            "id": "content:mapping",
+            "kind": "box",
+            "order": 5,
+            "parent": "content:appearance",
+            "style": [
+              {
+                "name": "height",
+                "value": "256px"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "transform",
+                "value": "matrix(1.6875,0,0,1.6875,60,0)"
+              },
+              {
+                "name": "transform-origin",
+                "value": "0 0"
+              },
+              {
+                "name": "width",
+                "value": "384px"
+              }
+            ]
+          },
+          {
+            "artifact": null,
+            "id": "content",
+            "kind": "video",
+            "muted": true,
+            "order": 6,
+            "parent": "content:mapping",
+            "sourceTime": {
+              "pieces": [
+                {
+                  "rate": {
+                    "denominator": 1,
+                    "numerator": 1
+                  },
+                  "sourceAtStart": {
+                    "denominator": 1,
+                    "numerator": 0
+                  },
+                  "target": {
+                    "endFrameExclusive": 144,
+                    "startFrame": 0
+                  }
+                }
+              ],
+              "sourceFrameCount": 144,
+              "sourceFrameRate": {
+                "denominator": 1,
+                "numerator": 24
+              }
+            },
+            "style": [
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          }
+        ],
+        "id": "cut.river",
+        "order": 1,
+        "span": {
+          "endFrameExclusive": 288,
+          "startFrame": 144
+        },
+        "subjectId": "river-clip",
+        "z": 0
+      },
+      {
+        "elements": [
+          {
+            "id": "cut.tail:placement",
+            "kind": "box",
+            "order": 0,
+            "style": [
+              {
+                "name": "height",
+                "value": "432px"
+              },
+              {
+                "name": "left",
+                "value": "0px"
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": "0px"
+              },
+              {
+                "name": "width",
+                "value": "768px"
+              }
+            ]
+          },
+          {
+            "animation": {
+              "keyframes": [
+                {
+                  "atFrame": 0,
+                  "easing": "linear",
+                  "style": [
+                    {
+                      "name": "opacity",
+                      "value": 0.041667
+                    },
+                    {
+                      "name": "transform",
+                      "value": "none"
+                    }
+                  ]
+                },
+                {
+                  "atFrame": 23,
+                  "style": [
+                    {
+                      "name": "opacity",
+                      "value": 1
+                    },
+                    {
+                      "name": "transform",
+                      "value": "none"
+                    }
+                  ]
+                },
+                {
+                  "atFrame": 144,
+                  "style": [
+                    {
+                      "name": "opacity",
+                      "value": 1
+                    },
+                    {
+                      "name": "transform",
+                      "value": "none"
+                    }
+                  ]
+                }
+              ]
+            },
+            "id": "cut.tail:pose",
+            "kind": "box",
+            "order": 1,
+            "parent": "cut.tail:placement",
+            "style": [
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "transform-origin",
+                "value": "50% 50%"
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          },
+          {
+            "id": "cut.tail:frame",
+            "kind": "box",
+            "order": 2,
+            "parent": "cut.tail:pose",
+            "style": [
+              {
+                "name": "box-sizing",
+                "value": "border-box"
+              },
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "overflow",
+                "value": "hidden"
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          },
+          {
+            "id": "content:sampling",
+            "kind": "box",
+            "order": 3,
+            "parent": "cut.tail:frame",
+            "style": [
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "transform-origin",
+                "value": "384px 216px"
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          },
+          {
+            "id": "content:appearance",
+            "kind": "box",
+            "order": 4,
+            "parent": "content:sampling",
+            "style": [
+              {
+                "name": "filter",
+                "value": "none"
+              },
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "opacity",
+                "value": 1
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          },
+          {
+            "id": "content:mapping",
+            "kind": "box",
+            "order": 5,
+            "parent": "content:appearance",
+            "style": [
+              {
+                "name": "height",
+                "value": "256px"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "transform",
+                "value": "matrix(1.6875,0,0,1.6875,60,0)"
+              },
+              {
+                "name": "transform-origin",
+                "value": "0 0"
+              },
+              {
+                "name": "width",
+                "value": "384px"
+              }
+            ]
+          },
+          {
+            "artifact": null,
+            "id": "content",
+            "kind": "video",
+            "muted": true,
+            "order": 6,
+            "parent": "content:mapping",
+            "sourceTime": {
+              "pieces": [
+                {
+                  "rate": {
+                    "denominator": 1,
+                    "numerator": 1
+                  },
+                  "sourceAtStart": {
+                    "denominator": 1,
+                    "numerator": 0
+                  },
+                  "target": {
+                    "endFrameExclusive": 144,
+                    "startFrame": 0
+                  }
+                }
+              ],
+              "sourceFrameCount": 144,
+              "sourceFrameRate": {
+                "denominator": 1,
+                "numerator": 24
+              }
+            },
+            "style": [
+              {
+                "name": "height",
+                "value": "100%"
+              },
+              {
+                "name": "left",
+                "value": 0
+              },
+              {
+                "name": "position",
+                "value": "absolute"
+              },
+              {
+                "name": "top",
+                "value": 0
+              },
+              {
+                "name": "width",
+                "value": "100%"
+              }
+            ]
+          }
+        ],
+        "id": "cut.tail",
+        "order": 2,
+        "span": {
+          "endFrameExclusive": 408,
+          "startFrame": 264
+        },
+        "subjectId": "tail-clip",
+        "z": 1
+      }
+    ],
+    "timelineId": "cut",
+    "visualIr": "hypit.visual-ir@1"
+  },
+  "resources": [
+    {
+      "at": [
+        "presents",
+        0,
+        "elements",
+        6,
+        "artifact"
+      ],
+      "file": {
+        "kind": "build-file",
+        "path": "files/file-0003.mp4",
+        "size": 245420,
+        "mediaType": "video/mp4"
+      }
+    },
+    {
+      "at": [
+        "presents",
+        1,
+        "elements",
+        6,
+        "artifact"
+      ],
+      "file": {
+        "kind": "build-file",
+        "path": "files/file-0001.mp4",
+        "size": 94317,
+        "mediaType": "video/mp4"
+      }
+    },
+    {
+      "at": [
+        "presents",
+        2,
+        "elements",
+        6,
+        "artifact"
+      ],
+      "file": {
+        "kind": "build-file",
+        "path": "files/file-0004.mp4",
+        "size": 160236,
+        "mediaType": "video/mp4"
+      }
+    }
+  ]
+}

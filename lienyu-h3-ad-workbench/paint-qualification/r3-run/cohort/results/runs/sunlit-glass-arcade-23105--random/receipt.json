@@ -1,0 +1,121 @@
+{
+  "status": "completed",
+  "job_id": "sunlit-glass-arcade-23105--random",
+  "seed": 23105,
+  "variant": "A2",
+  "package": "sunlit-glass-arcade-23105--random",
+  "base_package": "sunlit-glass-arcade-23105--base",
+  "settings": {
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "attribute_id": "vehicle.paint_color",
+  "prompt_id": "3bf6235c-901b-4720-b3b8-dda8e7cb741c",
+  "elapsed_s": 20.176119804382324,
+  "payloads": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "3383b91237b0ea8212a947504a8e188e935dba307d48425ba7555754e56c51d0",
+      "tensors": {
+        "t000000": {
+          "bytes": 1187840,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            58,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 464,
+          "dtype": "torch.int64",
+          "shape": [
+            58
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "156bff05205eda87c0330691247b22d77170a218d63bfc726e7895b764e4f366",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "replay_received_prompt": false,
+  "video": "video.mp4",
+  "video_sha256": "16260c19bd1421e1d0b057010c4f8b864ab470cd8f56f808a0f71ae384c3ed02",
+  "experiment_arm": "equal-norm-random",
+  "conditioning_edit": {
+    "job_id": "sunlit-glass-arcade-23105--random",
+    "variant": "A2",
+    "attribute_id": "vehicle.paint_color",
+    "base_package": "sunlit-glass-arcade-23105--base",
+    "base_condition_sha256": "8913f95fb9f0f75b38164e831de043e5a015db6231b093dba3cc5dd9e29daa0f",
+    "tensor_key": "t000000",
+    "direction_sha256": "69ca4d9228f7bc13dbae36fb5e2b0e9f32c012c9eda55df6a4edcfc9e9a3a918",
+    "alpha": 4.0,
+    "matching_vector_job": "sunlit-glass-arcade-23105--target",
+    "random_direction_seed": 923105,
+    "delta_l2_before_cast": 89.5,
+    "actual_change_l2": 681.6104125976562,
+    "torch_version": "2.7.1+cpu"
+  }
+}

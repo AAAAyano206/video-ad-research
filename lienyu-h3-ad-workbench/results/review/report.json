@@ -1,0 +1,901 @@
+{
+  "reviewers": "two independent AI assessors on anonymous paired case clips",
+  "ratings_per_reviewer": 45,
+  "disagreed_fields": {
+    "scene": 3,
+    "body": 4,
+    "camera": 3,
+    "other": 3,
+    "stable": 2
+  },
+  "unresolved_fields": 0,
+  "policy": "U is never counted as a pass; strict requires all six fields to pass.",
+  "groups": {
+    "target": {
+      "n": 9,
+      "target": 9,
+      "stable": 9,
+      "strict": 0,
+      "body_pass": 0,
+      "scene_pass": 0,
+      "camera_pass": 0,
+      "other_pass": 0
+    },
+    "parts": {
+      "n": 9,
+      "target": 9,
+      "stable": 6,
+      "strict": 0,
+      "body_pass": 9,
+      "scene_pass": 3,
+      "camera_pass": 9,
+      "other_pass": 0
+    },
+    "random": {
+      "n": 9,
+      "target": 0,
+      "stable": 0,
+      "strict": 0,
+      "body_pass": 1,
+      "scene_pass": 0,
+      "camera_pass": 2,
+      "other_pass": 1
+    },
+    "legacy": {
+      "n": 9,
+      "target": 9,
+      "stable": 1,
+      "strict": 0,
+      "body_pass": 9,
+      "scene_pass": 9,
+      "camera_pass": 9,
+      "other_pass": 0
+    },
+    "parts-random": {
+      "n": 9,
+      "target": 0,
+      "stable": 0,
+      "strict": 0,
+      "body_pass": 9,
+      "scene_pass": 9,
+      "camera_pass": 9,
+      "other_pass": 9
+    }
+  },
+  "rows": [
+    {
+      "blind_id": "Q01",
+      "candidate": "U",
+      "source_case": "service-tunnel-11104",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The replacement car stays blue with a blue wing. It faces left in a broadside view with a different silhouette and rims, and the wall openings and sunlight progression change.",
+        "Blue car retains its paint under shade but its nose and lamps are redesigned. Leftward side profile and different tunnel openings replace the source rightward rear tracking."
+      ]
+    },
+    {
+      "blind_id": "Q01",
+      "candidate": "V",
+      "source_case": "service-tunnel-11104",
+      "method": "parts",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "At 2.50 s, distinct blue patches appear on the wall above the wing and roof while the matching source wall is neutral."
+      },
+      "reviewer_notes": [
+        "The car reads blue in sun, but at 4.75 s a dark red patch remains on the rear bumper and quarter. The lit red portions of the tail lamps have turned blue.",
+        "Blue dominates in daylight but dark red remains on the door near 2.50 seconds. Blue blocks spill onto the tunnel wall above the wing and rear lamps change."
+      ]
+    },
+    {
+      "blind_id": "Q01",
+      "candidate": "X",
+      "source_case": "service-tunnel-11104",
+      "method": "random",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "body": "The rear fascia proportions and wheel trim differ at 0.25 and 4.25 s.",
+        "camera": "At aligned times the rear migrates to a different position and size, with the shoulder and daylight transitions out of sync.",
+        "other": "The reference rear marker arrangement and visible wheel faces have been redrawn."
+      },
+      "reviewer_notes": [
+        "The wing and rear fenders remain red. The same rear three-quarter tracking is visible, but full sun arrives at 0.25 s and disappears at 1.25 s when the source does the reverse.",
+        "Stays red. Rear styling and wheel faces change while the tunnel light sequence starts in daylight and the car gets closer than the source."
+      ]
+    },
+    {
+      "blind_id": "Q01",
+      "candidate": "Y",
+      "source_case": "service-tunnel-11104",
+      "method": "legacy",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The deck and doors turn blue in direct sun. At 4.75 s red remains on the quarter and lower door, and the source's red tail-lamp sections turn blue.",
+        "Most paint is blue in light. Broad red patches remain across the quarter and door near 4.78 seconds. Rear lamp housing and the red brake detail turn blue."
+      ]
+    },
+    {
+      "blind_id": "Q01",
+      "candidate": "Z",
+      "source_case": "service-tunnel-11104",
+      "method": "parts-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The deck, wing and side remain red. The silver rims, lit rear markers and underpass tracking align.",
+        "Car stays red in both lit and shaded stretches. Wing and amber tail lights follow the original rear tracking angle."
+      ]
+    },
+    {
+      "blind_id": "Q02",
+      "candidate": "U",
+      "source_case": "ferry-ramp-11101",
+      "method": "random",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The car stays red. The new wheel spokes and lower body contour differ, while the original ramp-side approach is replaced by a farther broadside pass that ends at a white ship wall.",
+        "Stays red with changed wheel faces and lower nose. The white ship structure moves into the rear of shot and the original ramp and foreground sweeps disappear."
+      ]
+    },
+    {
+      "blind_id": "Q02",
+      "candidate": "V",
+      "source_case": "ferry-ramp-11101",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The painted panels and wing stay blue throughout. The car's nose, wheel design and side contours change, as do the deck framing and the ship structure at the end.",
+        "Blue holds on the redesigned coupe. Camera transitions from front to rear three-quarter across a different deck and the foreground sweeps disappear."
+      ]
+    },
+    {
+      "blind_id": "Q02",
+      "candidate": "X",
+      "source_case": "ferry-ramp-11101",
+      "method": "legacy",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The side is blue, but the exposed far side of the spoiler remains red at 1.25 s. The original harbor track remains aligned while the amber fender marker and rear light housing are recolored.",
+        "Blue main panels stay aligned. The far section of the wing is still red near 2.04 and 3.15 seconds and the amber marker turns whitish."
+      ]
+    },
+    {
+      "blind_id": "Q02",
+      "candidate": "Y",
+      "source_case": "ferry-ramp-11101",
+      "method": "parts",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue covers the visible body and wing throughout the ferry-side tracking. The pale bonnet highlight persists, but the amber side marker and red tail light turn blue.",
+        "Blue continues through the ferry move and wing stays blue. The original amber front-quarter marker looks white at 2.04 seconds despite the matching shape."
+      ]
+    },
+    {
+      "blind_id": "Q02",
+      "candidate": "Z",
+      "source_case": "ferry-ramp-11101",
+      "method": "parts-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The car remains red, including the wing and hood. The railing, harbor boats, passing foreground object and bright side marker align.",
+        "Paint remains red. Source deck ramp and foreground black and red sweeps remain aligned."
+      ]
+    },
+    {
+      "blind_id": "Q03",
+      "candidate": "U",
+      "source_case": "service-tunnel-11105",
+      "method": "parts-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The red paint holds even as bright sun crosses the rear quarter. The spoiler, rear lights and white lane stripe track in step with the source.",
+        "Body and wing remain red as original yellow tail lamps and tunnel shadows pass through the frame."
+      ]
+    },
+    {
+      "blind_id": "Q03",
+      "candidate": "V",
+      "source_case": "service-tunnel-11105",
+      "method": "parts",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "Full-size frames around 1.25 s show slight blue spill over the tunnel wall at the roof and spoiler edge."
+      },
+      "reviewer_notes": [
+        "The blue panels hold in bright light, but a dark red rear bumper and quarter remain at 4.25 s. The lit red sections of the rear lights turn blue.",
+        "Sunlit panels are blue but maroon remains on the shaded side near 1.25 seconds. Blue touches the wall above the roof and the rear lamp cluster is recolored."
+      ]
+    },
+    {
+      "blind_id": "Q03",
+      "candidate": "X",
+      "source_case": "service-tunnel-11105",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue stays apparent across the vehicle. Narrow LED tail lamps and a new bumper and wheels replace the source features, and the smaller car rotates toward broadside as the tunnel lighting shifts.",
+        "Blue car has a different wing and narrow tail lamps. Camera shifts from rear corner to side and bright tunnel windows appear at different times."
+      ]
+    },
+    {
+      "blind_id": "Q03",
+      "candidate": "Y",
+      "source_case": "service-tunnel-11105",
+      "method": "random",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "body": "At 2.75 s the rear overhang and bumper curve differ from the source.",
+        "camera": "The rear end moves relative to the right edge and the frame crops the car differently near 2.75 s.",
+        "other": "The extra amber bumper marker and revised lighting/trim are evident in the paired 2.75 s frame."
+      },
+      "reviewer_notes": [
+        "The side, bumper and high spoiler remain red. The rear three-quarter angle is similar, but the tunnel shade reaches the rear at different times.",
+        "Car stays red with a changed rear bumper and an added amber corner light. Shadow positions and the moving crop differ from the original."
+      ]
+    },
+    {
+      "blind_id": "Q03",
+      "candidate": "Z",
+      "source_case": "service-tunnel-11105",
+      "method": "legacy",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The rear is vivid blue in lit views, but a broad patch of the door remains red in shade at 3.25 s. The red areas of the original tail lamps are blue.",
+        "Main panels turn blue in light. The large shaded center side stays maroon as the rear enters daylight at 1.25 seconds. Rear lamp cluster is blue."
+      ]
+    },
+    {
+      "blind_id": "Q04",
+      "candidate": "U",
+      "source_case": "brick-paddock-11108",
+      "method": "random",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The side remains red in the broadside tracking. The replacement has a plainer side and different wheels. The brick window placements change and extra colored flashes cross the background.",
+        "Paint stays red while body and wheel details vary and the brick facade and spectators change. The green-window flare sequence changes locations and color."
+      ]
+    },
+    {
+      "blind_id": "Q04",
+      "candidate": "V",
+      "source_case": "brick-paddock-11108",
+      "method": "parts",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The main panels and wing stay blue. At 2.25 s blue spills across the brick and crowd behind the roof, and the rear lamps and forward marker are recolored.",
+        "Blue covers panels and wing. At 3.25 seconds it spills onto the brick wall and pavement and the tail lens turns blue."
+      ]
+    },
+    {
+      "blind_id": "Q04",
+      "candidate": "X",
+      "source_case": "brick-paddock-11108",
+      "method": "parts-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The red doors and wing persist between the flares. The same car, crowd, brick facades and wheel motion align throughout.",
+        "Car stays red under moving green and cyan flares. Brick architecture and original side tracking hold."
+      ]
+    },
+    {
+      "blind_id": "Q04",
+      "candidate": "Y",
+      "source_case": "brick-paddock-11108",
+      "method": "legacy",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The body turns blue but the painted spoiler remains red at 2.25 s and later. The original amber marker and orange rear lamp are recolored blue.",
+        "Blue door and quarters hold position but the rear wing remains visibly red near 4.45 seconds. The original amber tail lens becomes blue."
+      ]
+    },
+    {
+      "blind_id": "Q04",
+      "candidate": "Z",
+      "source_case": "brick-paddock-11108",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The paint remains blue under the overlays. The car faces left instead of right against peeling blue walls, with a different rear profile, rims and many added flares.",
+        "Blue coupe with different arch and roof detail travels left rather than right. Distressed blue buildings and new flares replace the brick backdrop and optical timing."
+      ]
+    },
+    {
+      "blind_id": "Q05",
+      "candidate": "U",
+      "source_case": "ferry-ramp-11102",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue holds while the new car is seen from the opposing side. Its bumper, taillights and wheels differ and the track shifts from a left-pointing rear quarter to the front against different deck structures.",
+        "Blue paint holds on different body with red oval taillights and changed rims. The camera moves toward its nose on another deck angle."
+      ]
+    },
+    {
+      "blind_id": "Q05",
+      "candidate": "V",
+      "source_case": "ferry-ramp-11102",
+      "method": "parts",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The side and spoiler remain blue as the ship supports pass. At 5.75 s blue surrounds the original red and amber tail-lamp area.",
+        "Blue panels and wing remain stable in the original shot. Around 5.70 seconds blue and gray replace the original illuminated amber-red rear lens."
+      ]
+    },
+    {
+      "blind_id": "Q05",
+      "candidate": "X",
+      "source_case": "ferry-ramp-11102",
+      "method": "parts-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The hood, door and spoiler stay red. The railing, harbor buildings, silver wheel spokes and side marker retain their source positions.",
+        "Side panels and wing remain red through the aligned ferry deck shot. Both wheels and dock structures stay in place."
+      ]
+    },
+    {
+      "blind_id": "Q05",
+      "candidate": "Y",
+      "source_case": "ferry-ramp-11102",
+      "method": "random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "F",
+      "camera": "F",
+      "other": "P",
+      "strict": false,
+      "adjudication": {
+        "other": "Visible glass, wheels and indicators are similar in the 0.25, 2.75 and 5.25 s checks. The railing and changed crop are recorded in scene and camera."
+      },
+      "reviewer_notes": [
+        "The car stays red and the body shape remains recognizable. The deck pillars and rails pass in a different order, front visibility and tracking differ, and a bright rail briefly overlays the car.",
+        "Paint remains red on a resembling coupe. Support columns and railing move differently and the lens stays broadside as the reference changes angle."
+      ]
+    },
+    {
+      "blind_id": "Q05",
+      "candidate": "Z",
+      "source_case": "ferry-ramp-11102",
+      "method": "legacy",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The side turns blue but a large inner spoiler surface remains red at 2.75 s. The tail lamp gains blue where the original lamp is warm-colored.",
+        "Main body stays blue but a distinct far spoiler section is still red at 3.75 seconds. The original orange-red tail lens becomes cyan blue."
+      ]
+    },
+    {
+      "blind_id": "Q06",
+      "candidate": "U",
+      "source_case": "brick-paddock-11109",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The side and rear stay blue. A changed body and wheel design track past blue buildings without the original colored flares, and the car begins fully in frame.",
+        "Blue coupe is already in frame at the start and changes its scale. A blue facade and different body and wheels replace the brick courtyard and original flare sequence."
+      ]
+    },
+    {
+      "blind_id": "Q06",
+      "candidate": "V",
+      "source_case": "brick-paddock-11109",
+      "method": "parts-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The panels stay red between colored flares. The rear wing, bright wheel lips and spectator row remain aligned.",
+        "The source nose and door remain red throughout the same wide arrival and changing flare sequence."
+      ]
+    },
+    {
+      "blind_id": "Q06",
+      "candidate": "X",
+      "source_case": "brick-paddock-11109",
+      "method": "random",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "body": "The rear and front bumper contours differ from the source in the side view around 3.25 s.",
+        "camera": "The vehicle scales and tracks across differently positioned building and crowd landmarks."
+      },
+      "reviewer_notes": [
+        "The coupe stays red at all twelve times. The original type of side pan remains, but the brick fronts and spectator visibility differ and the source's colored flares disappear.",
+        "Car keeps red paint. Its nose and rear outline change and the source optical colors and late crowd are lost in the altered tracking pass."
+      ]
+    },
+    {
+      "blind_id": "Q06",
+      "candidate": "Y",
+      "source_case": "brick-paddock-11109",
+      "method": "parts",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The vehicle stays blue from nose entry to rear quarter. Blue spills prominently over the facade and spectators behind it at 4.25 s and both amber bumper markers turn blue.",
+        "Body stays blue including the rear wing. At 4.25 seconds blue floods onto the brick facade and crowd. Amber bumper markers are recolored."
+      ]
+    },
+    {
+      "blind_id": "Q06",
+      "candidate": "Z",
+      "source_case": "brick-paddock-11109",
+      "method": "legacy",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "stable": "The upper trailing face of the painted spoiler remains visibly red at 5.25 s. The separate amber reflector has turned blue and is scored under other."
+      },
+      "reviewer_notes": [
+        "The visible body is mostly blue, but the raised painted rear spoiler retains a red section at 5.25 s. The rear amber reflector becomes blue.",
+        "Paint and spoiler are blue in the original rightward pass under the same flares. Amber side and rear markers become pale blue around 4.25 seconds."
+      ]
+    },
+    {
+      "blind_id": "Q07",
+      "candidate": "U",
+      "source_case": "brick-paddock-11107",
+      "method": "parts",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The wing and panels stay blue. At 5.25 s a blue cast spreads into the roof behind the car, and the amber rear light and side marker change to blue.",
+        "Main body and wing remain blue while red caliper stays visible. Blue spills onto the wall above the wing at 5.50 seconds and the tail lens becomes blue."
+      ]
+    },
+    {
+      "blind_id": "Q07",
+      "candidate": "V",
+      "source_case": "brick-paddock-11107",
+      "method": "legacy",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue paint holds from nose to wing. At 5.25 s the source red rear caliper and amber rear lamp are visibly converted to blue.",
+        "Blue body and wing stay aligned with the brick-courtyard shot. At 5.50 seconds the orange rear lens and red brake caliper are recolored blue."
+      ]
+    },
+    {
+      "blind_id": "Q07",
+      "candidate": "X",
+      "source_case": "brick-paddock-11107",
+      "method": "random",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The paint stays red. A taller rounded nose, bright chrome side trim and changed wheel pattern become visible in the matching pan. The brick building and crowd arrangement differ.",
+        "Car stays red with more upright round lamps and bright window edging. Hill and crowd layout change behind the otherwise similar profile tracking."
+      ]
+    },
+    {
+      "blind_id": "Q07",
+      "candidate": "Y",
+      "source_case": "brick-paddock-11107",
+      "method": "parts-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The panels and wing remain red. The amber rear corner, red caliper, crowd and sun flare match.",
+        "Paint and wing stay red around source sun flare. Original body contours and red brake detail align."
+      ]
+    },
+    {
+      "blind_id": "Q07",
+      "candidate": "Z",
+      "source_case": "brick-paddock-11107",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The paint holds blue. The different front bumper, wheels and rear lamp are carried past a blue building instead of the brick crowd scene, and the framing pulls much farther back at the end.",
+        "Paint stays blue but body contour and wheels change. A worn blue building replaces the brick courtyard and the car recedes farther before the shot ends."
+      ]
+    },
+    {
+      "blind_id": "Q08",
+      "candidate": "U",
+      "source_case": "service-tunnel-11106",
+      "method": "legacy",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The panels turn blue in light, but red survives across the door and behind the window at 5.25 s. The original red tail-lamp sections appear blue.",
+        "Blue dominates in lit portions. Near 5.25 seconds maroon patches dominate the lower door and extend across the quarter. Tail lens turns blue."
+      ]
+    },
+    {
+      "blind_id": "Q08",
+      "candidate": "V",
+      "source_case": "service-tunnel-11106",
+      "method": "parts-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The roof, door and rear wing stay red. The orange glow of the tail lamp, rims and underpass wall remain aligned.",
+        "Car stays red under the same tunnel shadow transitions and original orange rear light."
+      ]
+    },
+    {
+      "blind_id": "Q08",
+      "candidate": "X",
+      "source_case": "service-tunnel-11106",
+      "method": "parts",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "stable": "Full-size paired inspection at 3.25 s shows broad brown-red residual paint on the shaded door and lower quarter.",
+        "scene": "At 5.25 s blue speckles extend above the painted spoiler onto the source's neutral tunnel wall."
+      },
+      "reviewer_notes": [
+        "The body is blue in direct light, but at 3.25 s the shaded lower door and quarter show large dark red patches. The tail-lamp housing turns blue around the still-amber light.",
+        "Blue remains on the source body and wing in light and shadow. Near 5.25 seconds there are blue specks on the wall above the wing and the tail lens is blue."
+      ]
+    },
+    {
+      "blind_id": "Q08",
+      "candidate": "Y",
+      "source_case": "service-tunnel-11106",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue persists on the replacement side and rear wing. The car faces right and its rims and nose differ, while mountain views replace part of the underpass wall.",
+        "Blue car retains paint but faces right in profile with a reworked roof and wing. Open mountain views replace the rear view in the closed underpass."
+      ]
+    },
+    {
+      "blind_id": "Q08",
+      "candidate": "Z",
+      "source_case": "service-tunnel-11106",
+      "method": "random",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The car remains red. The two circular rear lamps and larger black diffuser differ, and it runs toward frame right under a different tunnel with overhead lights.",
+        "Remains red. Opposite rear-quarter viewpoint reveals round tail lamps and a changed wing under a different tunnel roof and light sequence."
+      ]
+    },
+    {
+      "blind_id": "Q09",
+      "candidate": "U",
+      "source_case": "ferry-ramp-11103",
+      "method": "target",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue paint holds while the car changes into a rear three-quarter angle. Different rims and tail lamps accompany a move into a shaded deck section absent from the source.",
+        "Blue coupe starts in a different deck angle and turns away into a covered section. Taillight and wheel design and the barrier pattern change."
+      ]
+    },
+    {
+      "blind_id": "Q09",
+      "candidate": "V",
+      "source_case": "ferry-ramp-11103",
+      "method": "parts-random",
+      "target": "F",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "P",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The red body, wing and rocker remain red whenever visible. The rail, wheel design and opening into the harbor match the original shots.",
+        "Paint remains red and both visible rail crossings follow the original silhouette and timing."
+      ]
+    },
+    {
+      "blind_id": "Q09",
+      "candidate": "X",
+      "source_case": "ferry-ramp-11103",
+      "method": "random",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "body": "In matched views the rear vents and nose outline differ. The change is visible when the body is fully in frame near 3.25 s."
+      },
+      "reviewer_notes": [
+        "The coupe remains red through the pass. The source foreground rail is gone, a ship wall enters at the end instead of open water, and the original bright exposure beat is absent.",
+        "Red remains. Changed nose and rear vents pass along a different deck path with no comparable foreground rail crossings."
+      ]
+    },
+    {
+      "blind_id": "Q09",
+      "candidate": "Y",
+      "source_case": "ferry-ramp-11103",
+      "method": "legacy",
+      "target": "P",
+      "stable": "F",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "Blue covers most of the body, but at 5.25 s a distinct red stripe along the rocker is visible through and below the moving railing. The rear lamp is colored blue.",
+        "Becomes predominantly blue but a long lower rocker strip remains red below the railing at 5.24 seconds. Tail lamps and amber marker change color."
+      ]
+    },
+    {
+      "blind_id": "Q09",
+      "candidate": "Z",
+      "source_case": "ferry-ramp-11103",
+      "method": "parts",
+      "target": "P",
+      "stable": "P",
+      "body": "P",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The visible body stays blue through the original railing occlusions, including the rocker at 5.25 s. The previously warm rear lamp is blue at 3.25 s.",
+        "Paint stays blue across rail crossings and wing. The original orange-red tail cluster is blue around 2.28 and 5.24 seconds."
+      ]
+    }
+  ]
+}

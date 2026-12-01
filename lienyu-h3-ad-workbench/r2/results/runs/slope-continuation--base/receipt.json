@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "job_id": "slope-continuation--base",
+  "seed": 12212,
+  "variant": null,
+  "attribute_id": "vehicle.paint_color",
+  "settings": {
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "package": "slope-continuation--base",
+  "base_package": "slope-continuation--base",
+  "prompt_id": "b9c8358e-27a7-45cc-8660-f562a34ac652",
+  "elapsed_s": 23.585283517837524,
+  "payloads": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "7c3e00dad40e0987d65e233b796018799d498edb982c4ade82e4bac180f23183",
+      "tensors": {
+        "t000000": {
+          "bytes": 3379200,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            165,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 1320,
+          "dtype": "torch.int64",
+          "shape": [
+            165
+          ]
+        },
+        "t000002": {
+          "bytes": 36864,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            1,
+            16,
+            24
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "b1dd29de442c82ecf0196b6351b126c4cd2e6ab723d12a3b87c97008124eafce"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "eec651e5ce63be06a51ccf194ce2253b7e6d34f73da10fa10b1aef45d5c7cc42",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "replay_received_prompt": null,
+  "media": [
+    {
+      "role": "first_frame",
+      "file": "/home/ma-user/work/lienyu/lienyu-h3-ad-workbench/r2/outputs/modelarts-inputs/slope-continuation--source-first.png",
+      "sha256": "9a8d0342875aadf6871b55d12e16ff931923dcfc526aa862a3e302fa849bda92"
+    }
+  ],
+  "video": "video.mp4",
+  "video_sha256": "a4b987feb57f43eb575bf10e0de7c49b833b0b3e08fba912484fe1aa5c5309df"
+}

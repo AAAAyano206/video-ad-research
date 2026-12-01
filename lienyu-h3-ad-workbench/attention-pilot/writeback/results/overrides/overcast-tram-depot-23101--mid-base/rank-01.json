@@ -1,0 +1,58 @@
+{
+  "schema": "h3-token-qk-writeback.v1",
+  "request_id": "overcast-tram-depot-23101--mid-base",
+  "case": "overcast-tram-depot-23101",
+  "role": "mid-base",
+  "source_role": "capture-a",
+  "source_model_sha256": "6e80371361f6c2fc14c01fa01c0bbe28057a4ac5e3d69ec1f6f730843f85bad9",
+  "implementation_sha256": "faec0a4146e015905b6b0583a3978a3e9bb331142499bdac06d85ab3147527ad",
+  "active_sha256": "aa509f1e662987560bf0d3620a1c83acdaa89d46446437105454df065db968d0",
+  "rank": 1,
+  "world_size": 2,
+  "block": 25,
+  "t_v": 0.0,
+  "current_layout_seq_len": 5107,
+  "current_video_segments": [
+    [
+      595,
+      5107
+    ]
+  ],
+  "current_video_grid_t_y_x": [
+    47,
+    8,
+    12
+  ],
+  "qk_shape": [
+    1,
+    56,
+    2554,
+    128
+  ],
+  "qk_dtype": "bfloat16",
+  "head_dim": 128,
+  "selected_positions_global": 192,
+  "selected_heads": [
+    0,
+    28
+  ],
+  "local_token_head_rows": 256,
+  "qk_values_per_row": 256,
+  "different_from_source_before": 256,
+  "current_matches_frozen_target_before": 256,
+  "current_matches_frozen_target_all": true,
+  "readback_matches_source": 256,
+  "readback_matches_source_all": true,
+  "source_files_sha256": {
+    "block-25-step-0000000000000000-rank-00.npz": "30294293e403c3976303fbccedfaf5f8bfdc0b67cc5af656baa7c9e7a59a55a8",
+    "block-25-step-0000000000000000-rank-00.json": "71563c8e43d03de9dd19686df06174f13a1a4c5b0113ffaf5540131707c615be",
+    "block-25-step-0000000000000000-rank-01.npz": "6489c7c1f4969240885fccdfe2e353e3b61e5d0cacbe840d5edb3e94c7f706ed",
+    "block-25-step-0000000000000000-rank-01.json": "615f964c98989fcb0d549572ccbd7337db8f2a060ee23efe00d9c6e25d67bbeb"
+  },
+  "target_files_sha256": {
+    "block-25-step-0000000000000000-rank-00.npz": "703e8764e2529b2e4d2974633221193a05fba8b764a10ef93ba2cac4f9b87789",
+    "block-25-step-0000000000000000-rank-00.json": "9b4a076c7b3963e2f1b9ae4d6c828d2df06017a18488fd4f3eb6838121b10e7c",
+    "block-25-step-0000000000000000-rank-01.npz": "13318aab2242061d96d2a5bf823b837f88458eb48f27c41a4023aa083796f432",
+    "block-25-step-0000000000000000-rank-01.json": "12f7d0d4f05fdcbd8d2f3356d420eb51425df4e3ec25142a63a2b6825021934f"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "job_id": "reverse-locked-24101",
+  "seed": 24101,
+  "variant": "reverse-locked",
+  "attribute_id": null,
+  "settings": {
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "package": "reverse-locked-24101",
+  "base_package": null,
+  "prompt_id": "bf4b7d88-4552-4ab5-9228-5a8a21daeb87",
+  "elapsed_s": 22.371145248413086,
+  "payloads": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "ce9692cecf04674e518274f2e385828c3d6e6df021c6babed8a8cdb544d2944b",
+      "tensors": {
+        "t000000": {
+          "bytes": 2887680,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            141,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 1128,
+          "dtype": "torch.int64",
+          "shape": [
+            141
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "b0dca5a05c3a5445cc177ad40be73944655fe87a33a6939aeaf307de1250560e",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "replay_received_prompt": null,
+  "media": [],
+  "experiment_id": "h3-camera-versus-vehicle-motion-v1",
+  "prompt_sha256": "44e16f7be8cedefe3063d3413827a0b792b6872daf625d2478423ae5e99a56e8",
+  "prompted_generation": true,
+  "video": "video.mp4",
+  "video_sha256": "57f289110039e2c4be3d94c131a1f536227554ab019969784cc3a12850d78bb0"
+}

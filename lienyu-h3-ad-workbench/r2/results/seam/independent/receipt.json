@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "tool": "Hypit",
+  "tool_version": "0.3.3",
+  "title": "R2 slope - independent",
+  "build_id": "bld_20261126T025020390Z_674D49A4E8",
+  "final": {
+    "path": "/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/independent/final.mp4",
+    "sha256": "3fe77c0ab32b330ded5f0d3978ef2bcf9ddf2466fb66710edf01c19dd50576ed",
+    "duration": 12.0,
+    "fps": "24/1",
+    "frames": 288,
+    "width": 768,
+    "height": 432,
+    "audio": {
+      "codec": "aac",
+      "duration": 12.0,
+      "rate": 48000,
+      "channels": 2
+    }
+  },
+  "shots": [
+    {
+      "path": "/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/runs/slope-opening--independent/video.mp4",
+      "sha256": "3425e7cae9e2a5ace6712f10a66b104f8236a51fcbd82be4c32ce2021626e248",
+      "duration": 6.0,
+      "fps": "24/1",
+      "frames": 144,
+      "width": 384,
+      "height": 256,
+      "audio": {
+        "codec": "aac",
+        "duration": 6.0,
+        "rate": 32000,
+        "channels": 2
+      },
+      "timeline_start_s": 0.0,
+      "timeline_frames": 144,
+      "audio_check": {
+        "matched": true,
+        "samples": {
+          "0.25": {
+            "source_silent": false,
+            "correlation": 0.9998
+          },
+          "0.5": {
+            "source_silent": false,
+            "correlation": 0.9993
+          },
+          "0.75": {
+            "source_silent": false,
+            "correlation": 0.9997
+          }
+        }
+      }
+    },
+    {
+      "path": "/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/runs/slope-continuation--independent/video.mp4",
+      "sha256": "4f607256704315be01d1d80d4dd7d46e0aeadfcf80af916bc400966ae2c5205e",
+      "duration": 6.0,
+      "fps": "24/1",
+      "frames": 144,
+      "width": 384,
+      "height": 256,
+      "audio": {
+        "codec": "aac",
+        "duration": 6.0,
+        "rate": 32000,
+        "channels": 2
+      },
+      "timeline_start_s": 6.0,
+      "timeline_frames": 144,
+      "audio_check": {
+        "matched": true,
+        "samples": {
+          "0.25": {
+            "source_silent": false,
+            "correlation": 0.9996
+          },
+          "0.5": {
+            "source_silent": false,
+            "correlation": 0.9998
+          },
+          "0.75": {
+            "source_silent": false,
+            "correlation": 0.9997
+          }
+        }
+      }
+    }
+  ],
+  "planned_local_operations": 7,
+  "executed_local_operations": [
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/independent/ad.svml::component::media-01:inspect"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/independent/ad.svml::component::media-02:inspect"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/independent/ad.svml::component::media-02:normalize"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/independent/ad.svml::component::media-01:normalize"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/independent/ad.svml::component::final:request-audio-render"
+    },
+    {
+      "endpoint": "html.local",
+      "need": "need:need:author:/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/independent/ad.svml::component::final:request-visual"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/independent/ad.svml::component::final:request-mux"
+    }
+  ],
+  "hypit_provider_requests": 0,
+  "hypit_h3_calls": 0,
+  "timings_s": {
+    "plan": 0.778,
+    "build": 10.389,
+    "export": 0.362,
+    "compose": 12.408,
+    "local_execution": 7.891
+  }
+}

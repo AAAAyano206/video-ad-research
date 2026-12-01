@@ -1,0 +1,543 @@
+{
+  "job": "e948156b-33ca-49d0-8a61-49426494cfa6",
+  "scores": {
+    "png_master_vs_replacement": {
+      "identical_frames_by_shot": [
+        144,
+        144,
+        0
+      ],
+      "changed_insert_frames_zero_based": []
+    },
+    "native_master_vs_replacement": {
+      "identical_frames_by_shot": [
+        144,
+        124,
+        0
+      ],
+      "changed_insert_frames_zero_based": [
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ]
+    },
+    "reused_vs_full_segmented": {
+      "identical_frames_by_shot": [
+        144,
+        144,
+        144
+      ],
+      "changed_insert_frames_zero_based": []
+    },
+    "segmented_master_vs_replacement": {
+      "identical_frames_by_shot": [
+        144,
+        144,
+        0
+      ],
+      "changed_insert_frames_zero_based": []
+    }
+  },
+  "checks": {
+    "all_frames_reused_vs_full": true,
+    "both_original_shots_exact": true,
+    "audio_matches_master": true,
+    "mp4_byte_exact": true
+  },
+  "native": {
+    "master": {
+      "receipt": {
+        "schema_version": 1,
+        "tool": "Hypit",
+        "tool_version": "0.3.3",
+        "title": "Online shot replacement",
+        "build_id": "bld_20261201T134750924Z_1FE19A2C4F",
+        "final": {
+          "path": "/private/tmp/h3-r15/build/master/native/final.mp4",
+          "sha256": "d905624c75761d5493c825bb3915c9992fc68588c87718e88b33d968bfe57fbc",
+          "duration": 18.0,
+          "fps": "24/1",
+          "frames": 432,
+          "width": 768,
+          "height": 432,
+          "audio": {
+            "codec": "aac",
+            "duration": 18.0,
+            "rate": 48000,
+            "channels": 2
+          }
+        },
+        "shots": [
+          {
+            "path": "/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/r2/results/runs/concrete-studio-12102--base/video.mp4",
+            "sha256": "5d8d7856d054017e8be3b824b818330f84fe79f80b642294ab65dda25ac84f79",
+            "duration": 6.0,
+            "fps": "24/1",
+            "frames": 144,
+            "width": 384,
+            "height": 256,
+            "audio": {
+              "codec": "aac",
+              "duration": 6.0,
+              "rate": 32000,
+              "channels": 2
+            },
+            "timeline_start_s": 0.0,
+            "timeline_frames": 144,
+            "audio_check": {
+              "matched": true,
+              "samples": {
+                "0.25": {
+                  "source_silent": false,
+                  "correlation": 0.9995
+                },
+                "0.5": {
+                  "source_silent": false,
+                  "correlation": 0.9996
+                },
+                "0.75": {
+                  "source_silent": false,
+                  "correlation": 0.9995
+                }
+              }
+            }
+          },
+          {
+            "path": "/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/results/runs/river-insert--base/video.mp4",
+            "sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22",
+            "duration": 6.0,
+            "fps": "24/1",
+            "frames": 144,
+            "width": 384,
+            "height": 256,
+            "audio": {
+              "codec": "aac",
+              "duration": 6.0,
+              "rate": 32000,
+              "channels": 2
+            },
+            "timeline_start_s": 6.0,
+            "timeline_frames": 144,
+            "audio_check": {
+              "matched": true,
+              "samples": {
+                "0.25": {
+                  "source_silent": false,
+                  "correlation": 0.9961
+                },
+                "0.5": {
+                  "source_silent": false,
+                  "correlation": 0.9957
+                },
+                "0.75": {
+                  "source_silent": false,
+                  "correlation": 0.9954
+                }
+              }
+            }
+          },
+          {
+            "path": "/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/r2/results/runs/dusk-service-bay-12104--base/video.mp4",
+            "sha256": "856c28efe6018b5155e1c290461103c047dabf48d1216b3425110dd8c8d53b35",
+            "duration": 6.0,
+            "fps": "24/1",
+            "frames": 144,
+            "width": 384,
+            "height": 256,
+            "audio": {
+              "codec": "aac",
+              "duration": 6.0,
+              "rate": 32000,
+              "channels": 2
+            },
+            "timeline_start_s": 12.0,
+            "timeline_frames": 144,
+            "audio_check": {
+              "matched": true,
+              "samples": {
+                "0.25": {
+                  "source_silent": false,
+                  "correlation": 0.9998
+                },
+                "0.5": {
+                  "source_silent": false,
+                  "correlation": 0.9997
+                },
+                "0.75": {
+                  "source_silent": false,
+                  "correlation": 0.9997
+                }
+              }
+            }
+          }
+        ],
+        "planned_local_operations": 9,
+        "executed_local_operations": [
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/master/native/ad.svml::component::media-02:inspect"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/master/native/ad.svml::component::media-01:inspect"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/master/native/ad.svml::component::media-03:inspect"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/master/native/ad.svml::component::media-02:normalize"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/master/native/ad.svml::component::media-01:normalize"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/master/native/ad.svml::component::media-03:normalize"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/master/native/ad.svml::component::final:request-audio-render"
+          },
+          {
+            "endpoint": "html.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/master/native/ad.svml::component::final:request-visual"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/master/native/ad.svml::component::final:request-mux"
+          }
+        ],
+        "hypit_provider_requests": 0,
+        "hypit_h3_calls": 0,
+        "timings_s": {
+          "plan": 1.808,
+          "build": 15.735,
+          "export": 0.39,
+          "compose": 18.659,
+          "local_execution": 13.032
+        }
+      },
+      "elapsed": 20.392006042000048
+    },
+    "full": {
+      "receipt": {
+        "schema_version": 1,
+        "tool": "Hypit",
+        "tool_version": "0.3.3",
+        "title": "Online shot replacement",
+        "build_id": "bld_20261201T134810504Z_BC4F2163AD",
+        "final": {
+          "path": "/private/tmp/h3-r15/build/full/native/final.mp4",
+          "sha256": "70fd474979cef23d095551656234396c468b43f847a1b16042b7b27b0b5874b9",
+          "duration": 18.0,
+          "fps": "24/1",
+          "frames": 432,
+          "width": 768,
+          "height": 432,
+          "audio": {
+            "codec": "aac",
+            "duration": 18.0,
+            "rate": 48000,
+            "channels": 2
+          }
+        },
+        "shots": [
+          {
+            "path": "/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/r2/results/runs/concrete-studio-12102--base/video.mp4",
+            "sha256": "5d8d7856d054017e8be3b824b818330f84fe79f80b642294ab65dda25ac84f79",
+            "duration": 6.0,
+            "fps": "24/1",
+            "frames": 144,
+            "width": 384,
+            "height": 256,
+            "audio": {
+              "codec": "aac",
+              "duration": 6.0,
+              "rate": 32000,
+              "channels": 2
+            },
+            "timeline_start_s": 0.0,
+            "timeline_frames": 144,
+            "audio_check": {
+              "matched": true,
+              "samples": {
+                "0.25": {
+                  "source_silent": false,
+                  "correlation": 0.9995
+                },
+                "0.5": {
+                  "source_silent": false,
+                  "correlation": 0.9996
+                },
+                "0.75": {
+                  "source_silent": false,
+                  "correlation": 0.9995
+                }
+              }
+            }
+          },
+          {
+            "path": "/Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/results/runs/river-insert--base/video.mp4",
+            "sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22",
+            "duration": 6.0,
+            "fps": "24/1",
+            "frames": 144,
+            "width": 384,
+            "height": 256,
+            "audio": {
+              "codec": "aac",
+              "duration": 6.0,
+              "rate": 32000,
+              "channels": 2
+            },
+            "timeline_start_s": 6.0,
+            "timeline_frames": 144,
+            "audio_check": {
+              "matched": true,
+              "samples": {
+                "0.25": {
+                  "source_silent": false,
+                  "correlation": 0.9961
+                },
+                "0.5": {
+                  "source_silent": false,
+                  "correlation": 0.9957
+                },
+                "0.75": {
+                  "source_silent": false,
+                  "correlation": 0.9954
+                }
+              }
+            }
+          },
+          {
+            "path": "/Users/ayano/work/projects/video-ad-research/h3-live-studio/.runtime/jobs/e948156b-33ca-49d0-8a61-49426494cfa6/generated-with-original-audio.mp4",
+            "sha256": "ffad1228378849be08f5709b5f39c5827a3b60860c27a7fb5f715a163eb2df64",
+            "duration": 6.0,
+            "fps": "24/1",
+            "frames": 144,
+            "width": 384,
+            "height": 256,
+            "audio": {
+              "codec": "aac",
+              "duration": 6.0,
+              "rate": 32000,
+              "channels": 2
+            },
+            "timeline_start_s": 12.0,
+            "timeline_frames": 144,
+            "audio_check": {
+              "matched": true,
+              "samples": {
+                "0.25": {
+                  "source_silent": false,
+                  "correlation": 0.9998
+                },
+                "0.5": {
+                  "source_silent": false,
+                  "correlation": 0.9997
+                },
+                "0.75": {
+                  "source_silent": false,
+                  "correlation": 0.9997
+                }
+              }
+            }
+          }
+        ],
+        "planned_local_operations": 9,
+        "executed_local_operations": [
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/full/native/ad.svml::component::media-02:inspect"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/full/native/ad.svml::component::media-01:inspect"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/full/native/ad.svml::component::media-03:inspect"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/full/native/ad.svml::component::media-02:normalize"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/full/native/ad.svml::component::media-01:normalize"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/full/native/ad.svml::component::media-03:normalize"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/full/native/ad.svml::component::final:request-audio-render"
+          },
+          {
+            "endpoint": "html.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/full/native/ad.svml::component::final:request-visual"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/full/native/ad.svml::component::final:request-mux"
+          }
+        ],
+        "hypit_provider_requests": 0,
+        "hypit_h3_calls": 0,
+        "timings_s": {
+          "plan": 1.01,
+          "build": 15.963,
+          "export": 0.39,
+          "compose": 18.063,
+          "local_execution": 13.225
+        }
+      },
+      "elapsed": 19.80718433300035
+    },
+    "shot": {
+      "receipt": {
+        "schema_version": 1,
+        "tool": "Hypit",
+        "tool_version": "0.3.3",
+        "title": "Online shot replacement",
+        "build_id": "bld_20261201T134830288Z_F2E020806C",
+        "final": {
+          "path": "/private/tmp/h3-r15/build/shot/native/final.mp4",
+          "sha256": "dc0e2708946e38cdf134ceffee15e5d1398b4e7d5d3de7543f18d5afee5b6781",
+          "duration": 6.0,
+          "fps": "24/1",
+          "frames": 144,
+          "width": 768,
+          "height": 432,
+          "audio": {
+            "codec": "aac",
+            "duration": 6.0,
+            "rate": 48000,
+            "channels": 2
+          }
+        },
+        "shots": [
+          {
+            "path": "/Users/ayano/work/projects/video-ad-research/h3-live-studio/.runtime/jobs/e948156b-33ca-49d0-8a61-49426494cfa6/generated-with-original-audio.mp4",
+            "sha256": "ffad1228378849be08f5709b5f39c5827a3b60860c27a7fb5f715a163eb2df64",
+            "duration": 6.0,
+            "fps": "24/1",
+            "frames": 144,
+            "width": 384,
+            "height": 256,
+            "audio": {
+              "codec": "aac",
+              "duration": 6.0,
+              "rate": 32000,
+              "channels": 2
+            },
+            "timeline_start_s": 0.0,
+            "timeline_frames": 144,
+            "audio_check": {
+              "matched": true,
+              "samples": {
+                "0.25": {
+                  "source_silent": false,
+                  "correlation": 0.9998
+                },
+                "0.5": {
+                  "source_silent": false,
+                  "correlation": 0.9997
+                },
+                "0.75": {
+                  "source_silent": false,
+                  "correlation": 0.9998
+                }
+              }
+            }
+          }
+        ],
+        "planned_local_operations": 5,
+        "executed_local_operations": [
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/shot/native/ad.svml::component::media-01:inspect"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/shot/native/ad.svml::component::media-01:normalize"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/shot/native/ad.svml::component::final:request-audio-render"
+          },
+          {
+            "endpoint": "html.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/shot/native/ad.svml::component::final:request-visual"
+          },
+          {
+            "endpoint": "media.local",
+            "need": "need:need:author:/private/tmp/h3-r15/build/shot/native/ad.svml::component::final:request-mux"
+          }
+        ],
+        "hypit_provider_requests": 0,
+        "hypit_h3_calls": 0,
+        "timings_s": {
+          "plan": 1.021,
+          "build": 7.817,
+          "export": 0.382,
+          "compose": 9.83,
+          "local_execution": 5.257
+        }
+      },
+      "elapsed": 10.730073000000175
+    }
+  },
+  "audio": {
+    "master": {
+      "sha256": "7d5621cc1a85cb77800e4004b525a8bb7b756726c2a324c8e5bdd84951b84a30",
+      "stereo_sample_frames": 864000
+    },
+    "full": {
+      "sha256": "7d5621cc1a85cb77800e4004b525a8bb7b756726c2a324c8e5bdd84951b84a30",
+      "stereo_sample_frames": 864000
+    },
+    "reuse": {
+      "sha256": "7d5621cc1a85cb77800e4004b525a8bb7b756726c2a324c8e5bdd84951b84a30",
+      "stereo_sample_frames": 864000
+    },
+    "segmented": {
+      "sha256": "7d5621cc1a85cb77800e4004b525a8bb7b756726c2a324c8e5bdd84951b84a30",
+      "stereo_sample_frames": 864000
+    }
+  },
+  "reuse_mp4_sha256": "f9d86e8c4f5dd507677da796d6a3e5b0c80cf9ad02e9602277da1ef5eebce4df",
+  "reference_mp4_sha256": "f9d86e8c4f5dd507677da796d6a3e5b0c80cf9ad02e9602277da1ef5eebce4df",
+  "reuse_output_geometry": {
+    "video": "h264",
+    "audio": "aac",
+    "fps": 24,
+    "frame_count": 432,
+    "duration_s": 18,
+    "all_presentation_timestamps_on_grid": true
+  },
+  "remux_seconds": 0.03567833299985068,
+  "live_provider_calls_this_experiment": 0
+}

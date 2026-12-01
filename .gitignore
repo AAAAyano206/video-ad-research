@@ -1,8 +1,23 @@
-# === 大体积结果产物（不入库，避免触发 GitHub 100MB 单文件限制）===
-**/results/
-**/r2/
+# === 研究记录：文本类产物入库（json / jsonl / csv / md / txt / py）===
+# results/ 与 r2/ 下默认全忽略，再按扩展名放行文本记录，保证指标、清单、标注可追溯。
+**/results/**
+**/r2/**
+!**/results/**/
+!**/r2/**/
+!**/results/**/*.json
+!**/results/**/*.jsonl
+!**/results/**/*.csv
+!**/results/**/*.md
+!**/results/**/*.txt
+!**/results/**/*.py
+!**/r2/**/*.json
+!**/r2/**/*.jsonl
+!**/r2/**/*.csv
+!**/r2/**/*.md
+!**/r2/**/*.txt
+!**/r2/**/*.py
 
-# === 二进制 / 模型权重 / 压缩包 / 音视频 ===
+# === 大体积二进制：模型权重 / 音视频 / 压缩包 / 抓包流（不入库）===
 *.safetensors
 *.ckpt
 *.pt
@@ -20,6 +35,14 @@
 *.avi
 *.wav
 *.mp3
+*.m4a
+*.sqlite
+*.sqlite3
+*.db
+*.pngstream
+*.svs
+*.svml
+*.svrun
 
 # === 运行时 / 构建产物 ===
 **/node_modules/
@@ -30,6 +53,8 @@
 **/.next/
 **/dist/
 **/build/
+**/.runtime/
+**/.ruff_cache/
 
 # === 系统 / IDE ===
 .DS_Store
@@ -37,3 +62,7 @@
 .idea/
 .vscode/
 *.iml
+
+# 说明：文档（README / PROJECT_PROGRESS 等）里链接的证据媒体（mp4、对比图）用
+#   git add -f <path>
+# 显式入库，避免把整目录的实验输出都带进来。入库范围与理由见 README「仓库内容与入库规则」。

@@ -1,0 +1,56 @@
+{
+  "format": "hypit.result-value@1",
+  "value": {
+    "clips": [
+      {
+        "artifact": null,
+        "fadeInSamples": 0,
+        "fadeOutSamples": 0,
+        "gain": 1,
+        "id": "cut.soundtrack",
+        "sourceTime": {
+          "pieces": [
+            {
+              "rate": {
+                "denominator": 1,
+                "numerator": 1
+              },
+              "sourceAtStart": {
+                "denominator": 1,
+                "numerator": 0
+              },
+              "target": {
+                "endSampleExclusive": 840000,
+                "startSample": 0
+              }
+            }
+          ],
+          "sourceSampleFrames": 864000
+        },
+        "subjectId": "soundtrack-clip",
+        "target": {
+          "endSampleExclusive": 840000,
+          "startSample": 0
+        }
+      }
+    ],
+    "id": "sound",
+    "kind": "audio",
+    "timelineId": "cut"
+  },
+  "resources": [
+    {
+      "at": [
+        "clips",
+        0,
+        "artifact"
+      ],
+      "file": {
+        "kind": "build-file",
+        "path": "files/file-0003.wav",
+        "size": 3456078,
+        "mediaType": "audio/wav"
+      }
+    }
+  ]
+}

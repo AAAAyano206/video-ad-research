@@ -1,0 +1,77 @@
+{
+  "A0": {
+    "method": "FFmpeg stream copy",
+    "inputs_sha256": [
+      "93fb7b9c3799751a05a51678dedecf3c0fa0fae0c55dae13b9dd5d276febc5ab",
+      "69b8c8fe5dde16118dea6a18e5b3cf7ca38bdcfd11071f26c2b312dba429f861"
+    ],
+    "output": "A0-two-shots.mp4",
+    "sha256": "93b26d1bab246b037af0f60d8c36e00f6afcd9accb44b2455dbb39997d828ce9",
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "nb_frames": "720"
+        },
+        {
+          "codec_type": "audio",
+          "nb_frames": "940"
+        }
+      ],
+      "format": {
+        "duration": "30.032000"
+      }
+    }
+  },
+  "A1": {
+    "method": "FFmpeg stream copy",
+    "inputs_sha256": [
+      "c29cffbbeadf63e1683958ae2f18b0e6dd5bbf019a802bee5ae494d1fdc70814",
+      "35dc0551439d9f5fff7e98583b178d0c026a17b8e863f80dfa881f7ed497dd48"
+    ],
+    "output": "A1-two-shots.mp4",
+    "sha256": "a13ef4ebbeff38fb51a4c2361400c0867f121547fe0fd1b9cf16f0fc983e6069",
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "nb_frames": "720"
+        },
+        {
+          "codec_type": "audio",
+          "nb_frames": "940"
+        }
+      ],
+      "format": {
+        "duration": "30.032000"
+      }
+    }
+  },
+  "A3": {
+    "method": "FFmpeg stream copy",
+    "inputs_sha256": [
+      "c29cffbbeadf63e1683958ae2f18b0e6dd5bbf019a802bee5ae494d1fdc70814",
+      "58ac9cbb9d69e6ee922e71a37ebd2680f9a70a801919fc29e71b77676d6fd9ad"
+    ],
+    "output": "A3-two-shots.mp4",
+    "sha256": "3cbce531e69d024517fb3f1a9a52e7f65f2b7c5f6b74bc174ce49d3a0e0579f4",
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "nb_frames": "720"
+        },
+        {
+          "codec_type": "audio",
+          "nb_frames": "940"
+        }
+      ],
+      "format": {
+        "duration": "30.032000"
+      }
+    }
+  }
+}

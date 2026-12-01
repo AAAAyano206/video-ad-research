@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "job_id": "ferry-ramp-11103--legacy",
+  "seed": 11103,
+  "variant": "legacy",
+  "attribute_id": "vehicle.paint_color",
+  "settings": {
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "package": "ferry-ramp-11103--target",
+  "base_package": "ferry-ramp-11103--base",
+  "prompt_id": "6cf6e56d-f9a4-42dd-b349-b035ebea7076",
+  "elapsed_s": 19.70365881919861,
+  "payloads": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "569ab539a949a16cbaf6496605ef83908b7809915c6ebc39e87f0e68c3e693b2",
+      "tensors": {
+        "t000000": {
+          "bytes": 1454080,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            71,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 568,
+          "dtype": "torch.int64",
+          "shape": [
+            71
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "cfd2856568a862493a8d4c5c0bfa62b511990207f9136d4bcf8ee96636cd07af",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "replay_received_prompt": false,
+  "media": [],
+  "experiment_arm": "target-vector",
+  "conditioning_edit": {
+    "job_id": "ferry-ramp-11103--target",
+    "variant": "A1",
+    "attribute_id": "vehicle.paint_color",
+    "base_package": "ferry-ramp-11103--base",
+    "base_condition_sha256": "d409fe80e85e4a289e764f634874f0ead0f17f5c411d006643b9335b18bb1ba9",
+    "tensor_key": "t000000",
+    "direction_sha256": "69ca4d9228f7bc13dbae36fb5e2b0e9f32c012c9eda55df6a4edcfc9e9a3a918",
+    "alpha": 4.0,
+    "matching_vector_job": null,
+    "random_direction_seed": null,
+    "delta_l2_before_cast": 89.50001525878906,
+    "actual_change_l2": 754.135986328125,
+    "torch_version": "2.7.1+cpu"
+  },
+  "video": "video.mp4",
+  "video_sha256": "a8feeb4f2f570e012cefbcb164e5bc341d21d14006695e40bd0bd921883d439f",
+  "source_video_sha256": "6bc29ff364b63e494f89a5933bc30b85652a67f393eaa95995a04f35e76ae229",
+  "donor_video_sha256": "ec3dd70e9f3c622101130e59505a08bb3130137110d345377ffb00ef1c0adb37",
+  "donor_job": "ferry-ramp-11103--target",
+  "mask_sha256": "1bc1fc63f913d51afc350268750e77ee90a14050b2656ffdb86ecde2b27fa62c",
+  "dominant_hue_opencv": 106,
+  "hue_histogram_peak_fraction": 0.9664095090035588,
+  "method": "Source geometry and luminance + H3-generated dominant paint hue; no target hue is supplied",
+  "new_generation_calls": 0
+}

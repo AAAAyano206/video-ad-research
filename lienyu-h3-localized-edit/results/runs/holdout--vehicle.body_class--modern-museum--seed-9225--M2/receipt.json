@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "job_id": "holdout--vehicle.body_class--modern-museum--seed-9225--M2",
+  "seed": 9225,
+  "variant": "M2",
+  "attribute_id": "vehicle.body_class",
+  "settings": {
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "package": "holdout--vehicle.body_class--modern-museum--seed-9225--A2",
+  "base_package": "hypit-holdout-body-modern-museum-9225",
+  "prompt_id": "283976a6-eaa6-4343-9fbc-581d2354c12c",
+  "elapsed_s": 7.864488363265991,
+  "payloads": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "017216ea352b4245cdbfebfb060dca54e6528e1449ce0a45ceda67892387dad8",
+      "tensors": {
+        "t000000": {
+          "bytes": 860160,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            42,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 336,
+          "dtype": "torch.int64",
+          "shape": [
+            42
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "6bc3ca06acbf05d1af7b6f949736dafb70ccd07eec0bd96e8adb8ce4ba7d5250",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "replay_received_prompt": false,
+  "media": [],
+  "vector_edit": {
+    "job_id": "holdout--vehicle.body_class--modern-museum--seed-9225--A2",
+    "variant": "A2",
+    "attribute_id": "vehicle.body_class",
+    "base_package": "hypit-holdout-body-modern-museum-9225",
+    "base_condition_sha256": "846cc2edf4a806cd8ba3a58ac0116b465c71b2fb8dedf8ac0fc53888898f4292",
+    "tensor_key": "t000000",
+    "direction_sha256": "b3d937b94dd194f73d7f17b9f200102c0235b940fc56e6a078e3b2cb832920b9",
+    "alpha": 4,
+    "matching_vector_job": "holdout--vehicle.body_class--modern-museum--seed-9225--A1",
+    "random_direction_seed": 7013629825643534982,
+    "delta_l2_before_cast": 205.32127380371094,
+    "actual_change_l2": 1330.6322021484375,
+    "torch_version": "2.7.1+cpu"
+  },
+  "video": "video.mp4",
+  "video_sha256": "3952f04fa2bc7b7fefd3b614ef482ec213259720d05d7c4f17ba2739fc45530f",
+  "source_job": "holdout--vehicle.body_class--modern-museum--seed-9225--A2",
+  "request_sha256": "a5fc0a3dfebd53fa199580d21318c41544ffcac0a412996d08cd5fa1562100bd",
+  "mask_sha256": "fc7339e7e7a999e67b36dd67555c1a61618a542dfe922ebb58ce632c301ae72b",
+  "trajectory_sha256": "e8656f9688bc219ef430c338a0660a732652bf4a02a0e03816057daa39a8e2f4",
+  "generation_calls": 1
+}

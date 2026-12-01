@@ -1,0 +1,107 @@
+{
+  "status": "completed",
+  "job_id": "overcast-tram-depot-23103--replay",
+  "seed": 23103,
+  "variant": "A0",
+  "package": "overcast-tram-depot-23103--base",
+  "base_package": "overcast-tram-depot-23103--base",
+  "settings": {
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "attribute_id": "vehicle.paint_color",
+  "prompt_id": "f5ba3c17-86c9-4c59-83c3-3e1bcdf5deeb",
+  "elapsed_s": 20.34130835533142,
+  "payloads": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "d9968b646e06da9fb70b68d68852276ee95feaa38f5b80588a2680a3d3c38b8c",
+      "tensors": {
+        "t000000": {
+          "bytes": 1413120,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            69,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 552,
+          "dtype": "torch.int64",
+          "shape": [
+            69
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "d648cbcd69d18301d6256a9bb5b03ee0eb21e19bcf922a5c0c8b9bdde980f45f",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "replay_received_prompt": false,
+  "video": "video.mp4",
+  "video_sha256": "99ebcd2e3ae2eb9ac53e2504ba02be3ec67ce2e14f26d42404f03da6d8039ccb",
+  "experiment_arm": "original",
+  "conditioning_edit": null
+}

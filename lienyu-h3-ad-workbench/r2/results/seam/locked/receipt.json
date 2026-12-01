@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "tool": "Hypit",
+  "tool_version": "0.3.3",
+  "title": "R2 slope - locked",
+  "build_id": "bld_20261126T025033327Z_C124CF5365",
+  "final": {
+    "path": "/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/locked/final.mp4",
+    "sha256": "162426fd4d673354d1d442a9d5fd29032ec82417cfea6a12ca24f52586ba767d",
+    "duration": 12.0,
+    "fps": "24/1",
+    "frames": 288,
+    "width": 768,
+    "height": 432,
+    "audio": {
+      "codec": "aac",
+      "duration": 12.0,
+      "rate": 48000,
+      "channels": 2
+    }
+  },
+  "shots": [
+    {
+      "path": "/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/runs/slope-opening--independent/video.mp4",
+      "sha256": "3425e7cae9e2a5ace6712f10a66b104f8236a51fcbd82be4c32ce2021626e248",
+      "duration": 6.0,
+      "fps": "24/1",
+      "frames": 144,
+      "width": 384,
+      "height": 256,
+      "audio": {
+        "codec": "aac",
+        "duration": 6.0,
+        "rate": 32000,
+        "channels": 2
+      },
+      "timeline_start_s": 0.0,
+      "timeline_frames": 144,
+      "audio_check": {
+        "matched": true,
+        "samples": {
+          "0.25": {
+            "source_silent": false,
+            "correlation": 0.9998
+          },
+          "0.5": {
+            "source_silent": false,
+            "correlation": 0.9993
+          },
+          "0.75": {
+            "source_silent": false,
+            "correlation": 0.9997
+          }
+        }
+      }
+    },
+    {
+      "path": "/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/runs/slope-continuation--locked/video.mp4",
+      "sha256": "e0da3175c8e528a7ce6a5abd5a944f5abcfe7ea4f0fd8e893fd893479d5a07a7",
+      "duration": 6.0,
+      "fps": "24/1",
+      "frames": 144,
+      "width": 384,
+      "height": 256,
+      "audio": {
+        "codec": "aac",
+        "duration": 6.0,
+        "rate": 32000,
+        "channels": 2
+      },
+      "timeline_start_s": 6.0,
+      "timeline_frames": 144,
+      "audio_check": {
+        "matched": true,
+        "samples": {
+          "0.25": {
+            "source_silent": false,
+            "correlation": 0.9996
+          },
+          "0.5": {
+            "source_silent": false,
+            "correlation": 0.9998
+          },
+          "0.75": {
+            "source_silent": false,
+            "correlation": 0.9997
+          }
+        }
+      }
+    }
+  ],
+  "planned_local_operations": 7,
+  "executed_local_operations": [
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/locked/ad.svml::component::media-01:inspect"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/locked/ad.svml::component::media-02:inspect"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/locked/ad.svml::component::media-01:normalize"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/locked/ad.svml::component::media-02:normalize"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/locked/ad.svml::component::final:request-audio-render"
+    },
+    {
+      "endpoint": "html.local",
+      "need": "need:need:author:/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/locked/ad.svml::component::final:request-visual"
+    },
+    {
+      "endpoint": "media.local",
+      "need": "need:need:author:/Users/ayano/Downloads/workspace/lienyu-h3-ad-workbench/r2/results/seam/locked/ad.svml::component::final:request-mux"
+    }
+  ],
+  "hypit_provider_requests": 0,
+  "hypit_h3_calls": 0,
+  "timings_s": {
+    "plan": 0.633,
+    "build": 9.741,
+    "export": 0.366,
+    "compose": 11.302,
+    "local_execution": 7.536
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "scope": "One recorded coastal-shot seam, 15 s + 15 s, seed 5101 followed by seed 7002",
+  "method": "Compare visible paint on both sides of the cut at 0.08, 0.25 and 0.46 seconds.",
+  "observed_paint": {"A0": "red to red", "A1": "blue to red", "A3": "blue to blue"},
+  "controlled": {
+    "first_shot_a3_reuses_a1_bit_exact": true,
+    "second_shot_original_av_latent_and_noise_unchanged": true,
+    "second_shot_qwen_embedding_and_token_tags_unchanged": true,
+    "replacement": "frame-zero VAE keyframe latent, encoded from the exact last decoded frame of shot 1"
+  },
+  "bounded_conclusion": "In this one cut, replacing the incoming keyframe fixes the observed vehicle-color reset across the sampled seam. It also anchors the incoming frame more tightly to the outgoing camera angle. Full-segment and multi-cut consistency are separate measurements.",
+  "source_review": "review-continuity"
+}

@@ -1,0 +1,31 @@
+{
+  "times": [
+    18,
+    57,
+    96,
+    135
+  ],
+  "seed": 2310309,
+  "cases": [
+    "overcast-tram-depot-23103",
+    "sunlit-glass-arcade-23106",
+    "covered-ferry-exit-23107"
+  ],
+  "stages": "Freeze code/protocol; obtain masks; draw source-material queries; lock both independent blind ratings; score.",
+  "strata": {
+    "added_glass": 2,
+    "added_wheels": 2,
+    "prior_paint": 1,
+    "other_glass_wheel_interior": 1
+  },
+  "draw": "Each of these four fixed frames per clip: random uniform pixel in each stratum, no replacement. Two from one stratum must be at least six pixels apart. Keep empty draws and disagreements.",
+  "decision": "A material error confirmed independently in the new boundary additions counts against using the rule automatically. A favorable point count on three exposed videos cannot replace fresh strict qualification.",
+  "label_classes": [
+    "paint",
+    "paint_reflection",
+    "physical_part",
+    "background",
+    "uncertain"
+  ],
+  "test_code_sha256": "22fba445c8862d2f3353809955f402f6e4f678ee8adea5c3f3ed3c6e734977da"
+}

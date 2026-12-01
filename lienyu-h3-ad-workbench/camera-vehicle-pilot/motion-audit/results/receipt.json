@@ -1,0 +1,24 @@
+{
+  "experiment_id": "h3-camera-vehicle-motion-proxy-audit-v1",
+  "scope": "Twelve original H3 development clips. Image measurements are explanatory proxies, not physical camera ground truth or blind intent judgments.",
+  "python": "3.9.6",
+  "opencv": "4.10.0",
+  "programs": {
+    "analyze.py": "d3bc44f7538bbbfefba86c35420df10ffaff961f6c93a337637187133c0dd9e8",
+    "collect_manifest.py": "a13c9fffc66f75a59e0925988ac274bfae170e30496278d83c2a3be0ba0b4a0f",
+    "figure.py": "7f7b3b3be17f17c854e67365776be354ddbb078872c5970a642205a835bb7e03",
+    "finalize.py": "bf9664b18e5b25f887ce1ae3ea67470de5f287a3fcbe71faaf01a75bd0efcdf8"
+  },
+  "design_sha256": "dde416a6af84585b23c55fd566b0ff77d377a7b631c9d85669462cf4e8958a39",
+  "manifest_sha256": "062b4c588e2658ca81b98fdbc09a9e880c15592a22af6996251c9eeccbc612e5",
+  "measurements_sha256": "db2ad9f0fb0697714782ae5311174206cd9eca1cd50ad981014208ba98f76765",
+  "figure_sha256": "fdb10ae7c2912e344b0b264eb3905c9383aa7c9a4de55e618923fc1348513315",
+  "denominators": {
+    "clips": 12,
+    "decoded_frames": 1728,
+    "adjacent_frame_pairs": 1716,
+    "vehicle_proxy_valid_frames": 1689,
+    "background_proxy_valid_pairs": 1382
+  },
+  "review_labels_read": false
+}

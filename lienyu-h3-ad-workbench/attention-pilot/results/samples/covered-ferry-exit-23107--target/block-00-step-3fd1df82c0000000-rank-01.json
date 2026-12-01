@@ -1,0 +1,47 @@
+{
+  "schema": "h3-token-qk-shadow.v1",
+  "request_id": "covered-ferry-exit-23107--target",
+  "source_model_sha256": "6e80371361f6c2fc14c01fa01c0bbe28057a4ac5e3d69ec1f6f730843f85bad9",
+  "active_sha256": "e7e7d702b1e70fbe0fa901f01d2d5d7f5f94658ee9444768b8282224ad9c67ef",
+  "block": 0,
+  "t_v": 0.27926701307296753,
+  "rank": 1,
+  "world_size": 2,
+  "shard": [
+    2551,
+    5103
+  ],
+  "layout_seq_len": 5103,
+  "video_grid_t_y_x": [
+    47,
+    8,
+    12
+  ],
+  "video_segments": [
+    [
+      591,
+      5103
+    ]
+  ],
+  "heads": [
+    0,
+    28
+  ],
+  "head_dim": 128,
+  "source_dtype": "bfloat16",
+  "stored_numeric_dtype": "float32",
+  "stored_exact_bits_dtype": "uint16",
+  "qk_axes": [
+    "selected_location_and_head",
+    "q_or_k",
+    "head_dimension"
+  ],
+  "relations": [
+    "self",
+    "time+1",
+    "y+1",
+    "x+1"
+  ],
+  "local_selected_locations": 128,
+  "npz_sha256": "2a3480e1686eec82986e8f0d9f0e2a283083c457434f62411e2b1caf468babf6"
+}

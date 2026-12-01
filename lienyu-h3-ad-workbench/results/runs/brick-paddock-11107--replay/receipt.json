@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "job_id": "brick-paddock-11107--replay",
+  "seed": 11107,
+  "variant": "A0",
+  "attribute_id": "vehicle.paint_color",
+  "settings": {
+    "duration": 6,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "reference_model": false
+  },
+  "package": "brick-paddock-11107--base",
+  "base_package": "brick-paddock-11107--base",
+  "prompt_id": "5159acea-724e-4ef8-bbe9-e2d9485f9337",
+  "elapsed_s": 19.737563848495483,
+  "payloads": {
+    "conditioning": {
+      "tensor_file": "conditioning.safetensors",
+      "tensor_sha256": "6ad7b7448573ec33ccd037fb41ab25e9ddede175105261ee60a561ac692bbb94",
+      "tensors": {
+        "t000000": {
+          "bytes": 1515520,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            74,
+            5120
+          ]
+        },
+        "t000001": {
+          "bytes": 592,
+          "dtype": "torch.int64",
+          "shape": [
+            74
+          ]
+        }
+      },
+      "tree_file": "conditioning.json",
+      "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de"
+    },
+    "latent": {
+      "tensor_file": "latent.safetensors",
+      "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "latent.json",
+      "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044"
+    },
+    "noise": {
+      "tensor_file": "noise.safetensors",
+      "tensor_sha256": "d49b718afa936dc1b4c49fcab31aecfe1051ce0c590ae5c8f8c54f8e40451ebd",
+      "tensors": {
+        "t000000": {
+          "bytes": 1732608,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            24,
+            47,
+            16,
+            24
+          ]
+        },
+        "t000001": {
+          "bytes": 67328,
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            32,
+            2,
+            263
+          ]
+        }
+      },
+      "tree_file": "noise.json",
+      "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5"
+    }
+  },
+  "replay_received_prompt": false,
+  "media": [],
+  "experiment_arm": "original",
+  "conditioning_edit": null,
+  "video": "video.mp4",
+  "video_sha256": "a2c051b07e43ae284b8575b25697591d7bf69b70c9ed6e3c86d29bb869983703"
+}

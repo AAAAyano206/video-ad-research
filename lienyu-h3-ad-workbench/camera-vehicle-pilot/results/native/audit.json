@@ -1,0 +1,1091 @@
+{
+  "experiment_id": "h3-camera-versus-vehicle-motion-v1",
+  "scope": "twelve independent prompted generations on the original H3 ModelArts worker",
+  "design_sha256": "b71dc9b5fda04834c22d7180f4fd3887f29145e0ba5043e8463583204fdcb89c",
+  "executed_runner_sha256": "d9ccd602f9c9c20960b0ec934c1ccad5a632cbd615c1348de91090e8735624bc",
+  "model_workflow": {
+    "unet": {
+      "unet_name": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    },
+    "clip": {
+      "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    },
+    "video_vae": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    },
+    "audio_vae": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "parallel_npu_count": "2",
+    "lora": {
+      "model": [
+        "1",
+        0
+      ],
+      "lora_name": "minimax_h3_fl2v_turbo_4step_v1.1_768p_comfyui_bf16.safetensors",
+      "strength_model": 1.0
+    },
+    "sampler": "MiniMaxH3TurboSampler",
+    "scheduler": {
+      "model": [
+        "5",
+        0
+      ],
+      "scheduler": "beta",
+      "steps": 4,
+      "denoise": 1.0
+    }
+  },
+  "request_count": 12,
+  "requests": [
+    {
+      "id": "forward-locked-24101",
+      "arm": "forward-locked",
+      "seed": 24101,
+      "prompt_id": "e6433f48-f0eb-40ca-80cb-1cca9d59544a",
+      "prompt_sha256": "9a3280de24b0f0210c53174d31ee74d6103a504301ec67fecf9054f72c9b0a91",
+      "video_sha256": "3a1e20ec1be58934535b48dcf9f379fdb74f8e5f3f525df79dcc51104c628e1d",
+      "request_sha256": "2482208d6f591b05edb7c99b58e761a284149b6c0ba8c97b8fe7cc320e9764b1",
+      "history_sha256": "916b6f93c3bc30832c4a8ec43ee7c1af5a00da51e136fd92016a33ee047f9d2c",
+      "package_manifest_sha256": "f66470dbcd29fe39012ff5ca76e434517814126d662be141bd28b008b41d81ff",
+      "payloads": {
+        "conditioning": {
+          "tensor_sha256": "a4b30deb998a09009d492984f5e81e19ffb6641054255a23fadaba88857143f5",
+          "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de",
+          "shapes": [
+            [
+              1,
+              129,
+              5120
+            ],
+            [
+              129
+            ]
+          ]
+        },
+        "latent": {
+          "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        },
+        "noise": {
+          "tensor_sha256": "b0dca5a05c3a5445cc177ad40be73944655fe87a33a6939aeaf307de1250560e",
+          "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        }
+      },
+      "media": {
+        "width": 384,
+        "height": 256,
+        "fps": "24/1",
+        "decoded_frames": 144,
+        "duration_s": 6.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_rate": 32000,
+        "audio_channels": 2
+      }
+    },
+    {
+      "id": "parked-dolly-away-24101",
+      "arm": "parked-dolly-away",
+      "seed": 24101,
+      "prompt_id": "84d8c3ff-4924-4585-8d9a-ab05a709d441",
+      "prompt_sha256": "0a9ce0e880bae5f415f1f096369fd8e60a215f4dc7eaaaf53242402276abe005",
+      "video_sha256": "dbef58a0b1954745203855a1f3fe1faf45a7517fdeb208182a8456f94df7c05e",
+      "request_sha256": "a277a9915fb37740443b87c99987bbc79cee44239228c248b8bc80cd8ea45743",
+      "history_sha256": "9db906ab6483f5843b7f4a09aa9614cf98e66b78438c94cbc12f85ff4fb0b81c",
+      "package_manifest_sha256": "6c4303187e6fbc57dd602a67da87384b37057f65d7cd718fc345f57c2971eafb",
+      "payloads": {
+        "conditioning": {
+          "tensor_sha256": "fae6c8c51e3383ecabe2b372a25242d60b2d680e43f31dc9e28920fc89e85196",
+          "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de",
+          "shapes": [
+            [
+              1,
+              140,
+              5120
+            ],
+            [
+              140
+            ]
+          ]
+        },
+        "latent": {
+          "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        },
+        "noise": {
+          "tensor_sha256": "b0dca5a05c3a5445cc177ad40be73944655fe87a33a6939aeaf307de1250560e",
+          "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        }
+      },
+      "media": {
+        "width": 384,
+        "height": 256,
+        "fps": "24/1",
+        "decoded_frames": 144,
+        "duration_s": 6.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_rate": 32000,
+        "audio_channels": 2
+      }
+    },
+    {
+      "id": "parked-locked-24101",
+      "arm": "parked-locked",
+      "seed": 24101,
+      "prompt_id": "cf85f319-10cb-4de7-92e8-67d28c1f4c46",
+      "prompt_sha256": "633af8d3e822de35dc13d2c3958dd1459cb5c940f7248197d052d549758f7215",
+      "video_sha256": "c1b8928da6278b27550d3870a46a84f8c0c45fc86e85b4e059d5a9418f7edf6f",
+      "request_sha256": "aa6adac20250855a8438d9904cb3b73dd8fc39a2cbfb85137f0f53947325fc00",
+      "history_sha256": "baccac7d8f2b698a069630d462677fa1fe6551ff1a5e7b951fa87f80ec2c7b35",
+      "package_manifest_sha256": "c7df3292626e488b67c2050ee4280e7f79720cd9ce269ae3b40099b95c62bec1",
+      "payloads": {
+        "conditioning": {
+          "tensor_sha256": "21eb395790c8c771a1c1937062a2611f01d6f32321edd7f6826ca128c45519b0",
+          "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de",
+          "shapes": [
+            [
+              1,
+              117,
+              5120
+            ],
+            [
+              117
+            ]
+          ]
+        },
+        "latent": {
+          "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        },
+        "noise": {
+          "tensor_sha256": "b0dca5a05c3a5445cc177ad40be73944655fe87a33a6939aeaf307de1250560e",
+          "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        }
+      },
+      "media": {
+        "width": 384,
+        "height": 256,
+        "fps": "24/1",
+        "decoded_frames": 144,
+        "duration_s": 6.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_rate": 32000,
+        "audio_channels": 2
+      }
+    },
+    {
+      "id": "reverse-locked-24101",
+      "arm": "reverse-locked",
+      "seed": 24101,
+      "prompt_id": "bf4b7d88-4552-4ab5-9228-5a8a21daeb87",
+      "prompt_sha256": "44e16f7be8cedefe3063d3413827a0b792b6872daf625d2478423ae5e99a56e8",
+      "video_sha256": "57f289110039e2c4be3d94c131a1f536227554ab019969784cc3a12850d78bb0",
+      "request_sha256": "f69515b5791fe7cef35b79620cf734dc8f75ad5ee6201e4b6af1c6c413f9ea62",
+      "history_sha256": "a09b006efd687021f772c4f87ee33c16a374e3a3f88d4f24fe4aa68270ff011c",
+      "package_manifest_sha256": "e89047c137d37f712c7b5d455bd2ffcf1dfda69273aecc72fb79969f394a2f42",
+      "payloads": {
+        "conditioning": {
+          "tensor_sha256": "ce9692cecf04674e518274f2e385828c3d6e6df021c6babed8a8cdb544d2944b",
+          "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de",
+          "shapes": [
+            [
+              1,
+              141,
+              5120
+            ],
+            [
+              141
+            ]
+          ]
+        },
+        "latent": {
+          "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        },
+        "noise": {
+          "tensor_sha256": "b0dca5a05c3a5445cc177ad40be73944655fe87a33a6939aeaf307de1250560e",
+          "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        }
+      },
+      "media": {
+        "width": 384,
+        "height": 256,
+        "fps": "24/1",
+        "decoded_frames": 144,
+        "duration_s": 6.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_rate": 32000,
+        "audio_channels": 2
+      }
+    },
+    {
+      "id": "forward-locked-24102",
+      "arm": "forward-locked",
+      "seed": 24102,
+      "prompt_id": "207e2b66-30b0-4e50-9b35-cd64a5ab61f5",
+      "prompt_sha256": "9a3280de24b0f0210c53174d31ee74d6103a504301ec67fecf9054f72c9b0a91",
+      "video_sha256": "64ba97268f0db9d4cf9740438df1c9cca4af2e137069248ba8cf54affb792634",
+      "request_sha256": "8547881002eefd10f2b3806beec4e30548d9ba59967485ad5b02684051592281",
+      "history_sha256": "6b5be8dbe390be4c4e1e7bcf345bd6a940db8e7f912f466a4030f25abc36b2e9",
+      "package_manifest_sha256": "591cfdc97ba6dfbfc2779e8806344b485f8704cf7a35cca4870c31417ee77de5",
+      "payloads": {
+        "conditioning": {
+          "tensor_sha256": "a4b30deb998a09009d492984f5e81e19ffb6641054255a23fadaba88857143f5",
+          "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de",
+          "shapes": [
+            [
+              1,
+              129,
+              5120
+            ],
+            [
+              129
+            ]
+          ]
+        },
+        "latent": {
+          "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        },
+        "noise": {
+          "tensor_sha256": "d3eb0cb000ad3632316e13ec1efdb14f1fa5f73b8d735a5d55c735d9c181e559",
+          "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        }
+      },
+      "media": {
+        "width": 384,
+        "height": 256,
+        "fps": "24/1",
+        "decoded_frames": 144,
+        "duration_s": 6.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_rate": 32000,
+        "audio_channels": 2
+      }
+    },
+    {
+      "id": "parked-dolly-away-24102",
+      "arm": "parked-dolly-away",
+      "seed": 24102,
+      "prompt_id": "19a9220b-ea93-4c03-8769-61bc7f81a136",
+      "prompt_sha256": "0a9ce0e880bae5f415f1f096369fd8e60a215f4dc7eaaaf53242402276abe005",
+      "video_sha256": "5233369b1844a2ddc0557ad3e6d6c85a647013f318ce21b688a5f08418e3d8b0",
+      "request_sha256": "a8f156dbbdb68698b7aaa4fdd753598c9dab7179d6a94f98d2e9808e40107ab9",
+      "history_sha256": "e073c8d487ec51e6ff95583d297aa2c83e0a97d9e518a2f77b9cdd2244f0206e",
+      "package_manifest_sha256": "16b11473b4b878237d5cb7847eae1c15a134418e99936ade29ef39285a8741d9",
+      "payloads": {
+        "conditioning": {
+          "tensor_sha256": "fae6c8c51e3383ecabe2b372a25242d60b2d680e43f31dc9e28920fc89e85196",
+          "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de",
+          "shapes": [
+            [
+              1,
+              140,
+              5120
+            ],
+            [
+              140
+            ]
+          ]
+        },
+        "latent": {
+          "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        },
+        "noise": {
+          "tensor_sha256": "d3eb0cb000ad3632316e13ec1efdb14f1fa5f73b8d735a5d55c735d9c181e559",
+          "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        }
+      },
+      "media": {
+        "width": 384,
+        "height": 256,
+        "fps": "24/1",
+        "decoded_frames": 144,
+        "duration_s": 6.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_rate": 32000,
+        "audio_channels": 2
+      }
+    },
+    {
+      "id": "parked-locked-24102",
+      "arm": "parked-locked",
+      "seed": 24102,
+      "prompt_id": "9ec892cb-5291-440e-8e5f-cbf1216cb352",
+      "prompt_sha256": "633af8d3e822de35dc13d2c3958dd1459cb5c940f7248197d052d549758f7215",
+      "video_sha256": "74614cda292eab3aa04bbaf88f015bdee29366becfc4a698f79c915e09753de6",
+      "request_sha256": "950e814b9dd98379c1aebee1fb12cc5bbf3c1834ff194af5a7306fee2ee1fcb9",
+      "history_sha256": "1ec48420976a82c0328680c391cf89b8a4013049471cc818a40a80ebb8d0f196",
+      "package_manifest_sha256": "efb474f2c3c3b01ae7e0bd73909abae1606766acae859c6ea8f52acde91ee7f5",
+      "payloads": {
+        "conditioning": {
+          "tensor_sha256": "21eb395790c8c771a1c1937062a2611f01d6f32321edd7f6826ca128c45519b0",
+          "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de",
+          "shapes": [
+            [
+              1,
+              117,
+              5120
+            ],
+            [
+              117
+            ]
+          ]
+        },
+        "latent": {
+          "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        },
+        "noise": {
+          "tensor_sha256": "d3eb0cb000ad3632316e13ec1efdb14f1fa5f73b8d735a5d55c735d9c181e559",
+          "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        }
+      },
+      "media": {
+        "width": 384,
+        "height": 256,
+        "fps": "24/1",
+        "decoded_frames": 144,
+        "duration_s": 6.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_rate": 32000,
+        "audio_channels": 2
+      }
+    },
+    {
+      "id": "reverse-locked-24102",
+      "arm": "reverse-locked",
+      "seed": 24102,
+      "prompt_id": "51fc7670-09ca-44ed-9153-32eb322406a5",
+      "prompt_sha256": "44e16f7be8cedefe3063d3413827a0b792b6872daf625d2478423ae5e99a56e8",
+      "video_sha256": "9ac04058d98370c3185d6f720c233fba2081987e5fd5efccdbbeedcb809b82d1",
+      "request_sha256": "7846358990034111813e84886760596540cc1da7d5ea11b6175f0d5f71dd9a6a",
+      "history_sha256": "1943236f8558225f7a301686fb2f4c680cc1a5d8e7483943288ea9ca9531b6a8",
+      "package_manifest_sha256": "7be9bc32c1f0ccdff43b3c212a74dcac9af056b451d6ca052ce9e88e368d2948",
+      "payloads": {
+        "conditioning": {
+          "tensor_sha256": "ce9692cecf04674e518274f2e385828c3d6e6df021c6babed8a8cdb544d2944b",
+          "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de",
+          "shapes": [
+            [
+              1,
+              141,
+              5120
+            ],
+            [
+              141
+            ]
+          ]
+        },
+        "latent": {
+          "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        },
+        "noise": {
+          "tensor_sha256": "d3eb0cb000ad3632316e13ec1efdb14f1fa5f73b8d735a5d55c735d9c181e559",
+          "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        }
+      },
+      "media": {
+        "width": 384,
+        "height": 256,
+        "fps": "24/1",
+        "decoded_frames": 144,
+        "duration_s": 6.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_rate": 32000,
+        "audio_channels": 2
+      }
+    },
+    {
+      "id": "forward-locked-24103",
+      "arm": "forward-locked",
+      "seed": 24103,
+      "prompt_id": "ea52b8cd-ee49-4bff-8d32-1e0109209457",
+      "prompt_sha256": "9a3280de24b0f0210c53174d31ee74d6103a504301ec67fecf9054f72c9b0a91",
+      "video_sha256": "55e076523b862bb62ae5e2330ed47a2ee32d5a3550833ef60441b10d84c8099d",
+      "request_sha256": "e82521ee721d23f6cd377ff780c98ae8f98f689c6c02b5ef0827ff084bd68aa8",
+      "history_sha256": "47573f6176b7bccbe44114969a8f5ca3cd5fd015069d1e5cd4bbe8a91b46b60f",
+      "package_manifest_sha256": "4fefa59da6d6fd249a37d440db578d15a5c7f8f9d31fc03478c1bcdeedb4ddb0",
+      "payloads": {
+        "conditioning": {
+          "tensor_sha256": "a4b30deb998a09009d492984f5e81e19ffb6641054255a23fadaba88857143f5",
+          "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de",
+          "shapes": [
+            [
+              1,
+              129,
+              5120
+            ],
+            [
+              129
+            ]
+          ]
+        },
+        "latent": {
+          "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        },
+        "noise": {
+          "tensor_sha256": "6d0e5867906cf23b31e8b3d1abc16d222a6db36699c57972be575886edc480bb",
+          "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        }
+      },
+      "media": {
+        "width": 384,
+        "height": 256,
+        "fps": "24/1",
+        "decoded_frames": 144,
+        "duration_s": 6.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_rate": 32000,
+        "audio_channels": 2
+      }
+    },
+    {
+      "id": "parked-dolly-away-24103",
+      "arm": "parked-dolly-away",
+      "seed": 24103,
+      "prompt_id": "8a7bd875-b00d-439d-8cee-2bf19ea385ec",
+      "prompt_sha256": "0a9ce0e880bae5f415f1f096369fd8e60a215f4dc7eaaaf53242402276abe005",
+      "video_sha256": "918d42b5cc37e246f4510ce4ff3589e5eb47a3e433d799a5947c4d2d258f578f",
+      "request_sha256": "d89998ef138f5757af08f902773c786409f495784ffa994cd177a597d80d45af",
+      "history_sha256": "c2e14e0b42b959232b6dbec234159348cb9d6fcdf5b7fd8d9cfc13d386f63abc",
+      "package_manifest_sha256": "2c461b5528c5226287720ba5f972bb32dedc7bfbf665291255853794bf2086bd",
+      "payloads": {
+        "conditioning": {
+          "tensor_sha256": "fae6c8c51e3383ecabe2b372a25242d60b2d680e43f31dc9e28920fc89e85196",
+          "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de",
+          "shapes": [
+            [
+              1,
+              140,
+              5120
+            ],
+            [
+              140
+            ]
+          ]
+        },
+        "latent": {
+          "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        },
+        "noise": {
+          "tensor_sha256": "6d0e5867906cf23b31e8b3d1abc16d222a6db36699c57972be575886edc480bb",
+          "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        }
+      },
+      "media": {
+        "width": 384,
+        "height": 256,
+        "fps": "24/1",
+        "decoded_frames": 144,
+        "duration_s": 6.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_rate": 32000,
+        "audio_channels": 2
+      }
+    },
+    {
+      "id": "parked-locked-24103",
+      "arm": "parked-locked",
+      "seed": 24103,
+      "prompt_id": "27af5161-3938-4643-b369-245d62aaf494",
+      "prompt_sha256": "633af8d3e822de35dc13d2c3958dd1459cb5c940f7248197d052d549758f7215",
+      "video_sha256": "60fa330b99c19f54e978823b03a101474f111cee2ce2c4b2a0c58a5949f92bd5",
+      "request_sha256": "acb2d00af86a943eabe614cc4c94f0c022e8de04ee20e64d6094fe4f438534d8",
+      "history_sha256": "4ec9f966b9eef9a230e21eda1fadc1bbb244cd2e71e2cddfdcd30c01b663265a",
+      "package_manifest_sha256": "a473c6ce0ddd3dc245d5366623ccf41c4a21163116662c8f82a2fd8c8882ae94",
+      "payloads": {
+        "conditioning": {
+          "tensor_sha256": "21eb395790c8c771a1c1937062a2611f01d6f32321edd7f6826ca128c45519b0",
+          "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de",
+          "shapes": [
+            [
+              1,
+              117,
+              5120
+            ],
+            [
+              117
+            ]
+          ]
+        },
+        "latent": {
+          "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        },
+        "noise": {
+          "tensor_sha256": "6d0e5867906cf23b31e8b3d1abc16d222a6db36699c57972be575886edc480bb",
+          "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        }
+      },
+      "media": {
+        "width": 384,
+        "height": 256,
+        "fps": "24/1",
+        "decoded_frames": 144,
+        "duration_s": 6.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_rate": 32000,
+        "audio_channels": 2
+      }
+    },
+    {
+      "id": "reverse-locked-24103",
+      "arm": "reverse-locked",
+      "seed": 24103,
+      "prompt_id": "57df0097-6a12-4f44-a8ff-21bb8c6e1b21",
+      "prompt_sha256": "44e16f7be8cedefe3063d3413827a0b792b6872daf625d2478423ae5e99a56e8",
+      "video_sha256": "4a63d55892c75243aae524473142de2102fc98a491c95587ca837c98bc6ba797",
+      "request_sha256": "3f147f14f023f2bd11279bd823a2fe88a66ffe52af952e53991cd3864a598950",
+      "history_sha256": "e3ea1e9edf3fc12f51d7960b9080de6116ae12ba462529273748d41ee566ec1c",
+      "package_manifest_sha256": "7142b24043e5af98e481c584ab0f89a1a5dce69dc33a648019316a5cec148516",
+      "payloads": {
+        "conditioning": {
+          "tensor_sha256": "ce9692cecf04674e518274f2e385828c3d6e6df021c6babed8a8cdb544d2944b",
+          "tree_sha256": "ae0ef631f30fef2de43d2361deaf2fdee44d7f4b529a48966af512503b98d8de",
+          "shapes": [
+            [
+              1,
+              141,
+              5120
+            ],
+            [
+              141
+            ]
+          ]
+        },
+        "latent": {
+          "tensor_sha256": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "tree_sha256": "7109eba8dbc434deb955df932f9a58b9bbf1f6be4a5d389c350b65017d161044",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        },
+        "noise": {
+          "tensor_sha256": "6d0e5867906cf23b31e8b3d1abc16d222a6db36699c57972be575886edc480bb",
+          "tree_sha256": "8a92ab730c4725249ab258ccd032786f18bd105bce10abe87537c3a1433edaa5",
+          "shapes": [
+            [
+              1,
+              24,
+              47,
+              16,
+              24
+            ],
+            [
+              1,
+              32,
+              2,
+              263
+            ]
+          ]
+        }
+      },
+      "media": {
+        "width": 384,
+        "height": 256,
+        "fps": "24/1",
+        "decoded_frames": 144,
+        "duration_s": 6.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_rate": 32000,
+        "audio_channels": 2
+      }
+    }
+  ],
+  "same_seed_payload_comparisons": {
+    "24101": {
+      "conditioning": {
+        "all_four_tensor_sha256_equal": false,
+        "all_four_tree_sha256_equal": true,
+        "tensor_sha256_by_arm": {
+          "forward-locked": "a4b30deb998a09009d492984f5e81e19ffb6641054255a23fadaba88857143f5",
+          "parked-dolly-away": "fae6c8c51e3383ecabe2b372a25242d60b2d680e43f31dc9e28920fc89e85196",
+          "parked-locked": "21eb395790c8c771a1c1937062a2611f01d6f32321edd7f6826ca128c45519b0",
+          "reverse-locked": "ce9692cecf04674e518274f2e385828c3d6e6df021c6babed8a8cdb544d2944b"
+        }
+      },
+      "latent": {
+        "all_four_tensor_sha256_equal": true,
+        "all_four_tree_sha256_equal": true,
+        "tensor_sha256_by_arm": {
+          "forward-locked": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "parked-dolly-away": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "parked-locked": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "reverse-locked": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14"
+        }
+      },
+      "noise": {
+        "all_four_tensor_sha256_equal": true,
+        "all_four_tree_sha256_equal": true,
+        "tensor_sha256_by_arm": {
+          "forward-locked": "b0dca5a05c3a5445cc177ad40be73944655fe87a33a6939aeaf307de1250560e",
+          "parked-dolly-away": "b0dca5a05c3a5445cc177ad40be73944655fe87a33a6939aeaf307de1250560e",
+          "parked-locked": "b0dca5a05c3a5445cc177ad40be73944655fe87a33a6939aeaf307de1250560e",
+          "reverse-locked": "b0dca5a05c3a5445cc177ad40be73944655fe87a33a6939aeaf307de1250560e"
+        }
+      }
+    },
+    "24102": {
+      "conditioning": {
+        "all_four_tensor_sha256_equal": false,
+        "all_four_tree_sha256_equal": true,
+        "tensor_sha256_by_arm": {
+          "forward-locked": "a4b30deb998a09009d492984f5e81e19ffb6641054255a23fadaba88857143f5",
+          "parked-dolly-away": "fae6c8c51e3383ecabe2b372a25242d60b2d680e43f31dc9e28920fc89e85196",
+          "parked-locked": "21eb395790c8c771a1c1937062a2611f01d6f32321edd7f6826ca128c45519b0",
+          "reverse-locked": "ce9692cecf04674e518274f2e385828c3d6e6df021c6babed8a8cdb544d2944b"
+        }
+      },
+      "latent": {
+        "all_four_tensor_sha256_equal": true,
+        "all_four_tree_sha256_equal": true,
+        "tensor_sha256_by_arm": {
+          "forward-locked": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "parked-dolly-away": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "parked-locked": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "reverse-locked": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14"
+        }
+      },
+      "noise": {
+        "all_four_tensor_sha256_equal": true,
+        "all_four_tree_sha256_equal": true,
+        "tensor_sha256_by_arm": {
+          "forward-locked": "d3eb0cb000ad3632316e13ec1efdb14f1fa5f73b8d735a5d55c735d9c181e559",
+          "parked-dolly-away": "d3eb0cb000ad3632316e13ec1efdb14f1fa5f73b8d735a5d55c735d9c181e559",
+          "parked-locked": "d3eb0cb000ad3632316e13ec1efdb14f1fa5f73b8d735a5d55c735d9c181e559",
+          "reverse-locked": "d3eb0cb000ad3632316e13ec1efdb14f1fa5f73b8d735a5d55c735d9c181e559"
+        }
+      }
+    },
+    "24103": {
+      "conditioning": {
+        "all_four_tensor_sha256_equal": false,
+        "all_four_tree_sha256_equal": true,
+        "tensor_sha256_by_arm": {
+          "forward-locked": "a4b30deb998a09009d492984f5e81e19ffb6641054255a23fadaba88857143f5",
+          "parked-dolly-away": "fae6c8c51e3383ecabe2b372a25242d60b2d680e43f31dc9e28920fc89e85196",
+          "parked-locked": "21eb395790c8c771a1c1937062a2611f01d6f32321edd7f6826ca128c45519b0",
+          "reverse-locked": "ce9692cecf04674e518274f2e385828c3d6e6df021c6babed8a8cdb544d2944b"
+        }
+      },
+      "latent": {
+        "all_four_tensor_sha256_equal": true,
+        "all_four_tree_sha256_equal": true,
+        "tensor_sha256_by_arm": {
+          "forward-locked": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "parked-dolly-away": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "parked-locked": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+          "reverse-locked": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14"
+        }
+      },
+      "noise": {
+        "all_four_tensor_sha256_equal": true,
+        "all_four_tree_sha256_equal": true,
+        "tensor_sha256_by_arm": {
+          "forward-locked": "6d0e5867906cf23b31e8b3d1abc16d222a6db36699c57972be575886edc480bb",
+          "parked-dolly-away": "6d0e5867906cf23b31e8b3d1abc16d222a6db36699c57972be575886edc480bb",
+          "parked-locked": "6d0e5867906cf23b31e8b3d1abc16d222a6db36699c57972be575886edc480bb",
+          "reverse-locked": "6d0e5867906cf23b31e8b3d1abc16d222a6db36699c57972be575886edc480bb"
+        }
+      }
+    }
+  },
+  "matched_noise_conclusion": {
+    "video_audio_noise_equal_within_each_seed": true,
+    "initial_latent_equal_within_each_seed": true,
+    "conditioning_expected_to_differ": true
+  },
+  "worker_lifecycle": {
+    "run_log_sha256": "32e2cecc04db420d62eca1cb466c05388148b3ec213cf90773aa910b610e3f50",
+    "isolated_worker_port": 8192,
+    "isolated_worker_stopped_after_run": true,
+    "production_ports_restored": [
+      8188,
+      8189,
+      8190,
+      8191
+    ],
+    "completion_lines": [
+      "parked-locked-24101: completed",
+      "forward-locked-24101: completed",
+      "reverse-locked-24101: completed",
+      "parked-dolly-away-24101: completed",
+      "parked-locked-24102: completed",
+      "forward-locked-24102: completed",
+      "reverse-locked-24102: completed",
+      "parked-dolly-away-24102: completed",
+      "parked-locked-24103: completed",
+      "forward-locked-24103: completed",
+      "reverse-locked-24103: completed",
+      "parked-dolly-away-24103: completed"
+    ],
+    "restore_lines": [
+      "8188 ready",
+      "8189 ready",
+      "8190 ready",
+      "8191 ready"
+    ]
+  }
+}

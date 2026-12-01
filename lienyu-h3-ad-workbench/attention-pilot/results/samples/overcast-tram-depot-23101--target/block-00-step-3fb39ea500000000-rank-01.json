@@ -1,0 +1,47 @@
+{
+  "schema": "h3-token-qk-shadow.v1",
+  "request_id": "overcast-tram-depot-23101--target",
+  "source_model_sha256": "6e80371361f6c2fc14c01fa01c0bbe28057a4ac5e3d69ec1f6f730843f85bad9",
+  "active_sha256": "3192b4923cc4b881c791b32a9d50b647ebc3f6baf85d9ec3b58f0e097648e61d",
+  "block": 0,
+  "t_v": 0.07663947343826294,
+  "rank": 1,
+  "world_size": 2,
+  "shard": [
+    2553,
+    5107
+  ],
+  "layout_seq_len": 5107,
+  "video_grid_t_y_x": [
+    47,
+    8,
+    12
+  ],
+  "video_segments": [
+    [
+      595,
+      5107
+    ]
+  ],
+  "heads": [
+    0,
+    28
+  ],
+  "head_dim": 128,
+  "source_dtype": "bfloat16",
+  "stored_numeric_dtype": "float32",
+  "stored_exact_bits_dtype": "uint16",
+  "qk_axes": [
+    "selected_location_and_head",
+    "q_or_k",
+    "head_dimension"
+  ],
+  "relations": [
+    "self",
+    "time+1",
+    "y+1",
+    "x+1"
+  ],
+  "local_selected_locations": 128,
+  "npz_sha256": "c25393bb06e4ed6e4db2f64d1a931815c6e9a1d7a6c2cb7be820c00d1a7985c9"
+}

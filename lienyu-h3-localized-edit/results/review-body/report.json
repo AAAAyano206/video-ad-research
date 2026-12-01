@@ -1,0 +1,711 @@
+{
+  "reviewers": "two independent AI assessors on anonymous paired case clips",
+  "ratings_per_reviewer": 36,
+  "disagreed_fields": {
+    "camera": 1,
+    "other": 2,
+    "scene": 1
+  },
+  "unresolved_fields": 0,
+  "policy": "U is never counted as a pass; strict requires all six fields to pass.",
+  "groups": {
+    "A2": {
+      "n": 9,
+      "target": 0,
+      "stable": 0,
+      "strict": 0,
+      "body_pass": 0,
+      "scene_pass": 0,
+      "camera_pass": 3,
+      "other_pass": 0
+    },
+    "M2": {
+      "n": 9,
+      "target": 0,
+      "stable": 0,
+      "strict": 0,
+      "body_pass": 0,
+      "scene_pass": 2,
+      "camera_pass": 4,
+      "other_pass": 0
+    },
+    "M1": {
+      "n": 9,
+      "target": 9,
+      "stable": 6,
+      "strict": 0,
+      "body_pass": 0,
+      "scene_pass": 0,
+      "camera_pass": 0,
+      "other_pass": 0
+    },
+    "A1": {
+      "n": 9,
+      "target": 9,
+      "stable": 9,
+      "strict": 0,
+      "body_pass": 0,
+      "scene_pass": 0,
+      "camera_pass": 0,
+      "other_pass": 0
+    }
+  },
+  "rows": [
+    {
+      "blind_id": "S01",
+      "candidate": "U",
+      "source_case": "holdout--vehicle.body_class--city-viaduct--seed-9229",
+      "method": "A2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "camera": "The foreground column covers the car at both 0.40 and 4.30 s. At those matched times the source camera presents an unobscured car with a distinct relative trajectory."
+      },
+      "reviewer_notes": [
+        "The car stays a low red two-door. Its larger intake and darker wing differ from the source, and at 4.30 s a new foreground column obscures half the car during the otherwise similar offset track.",
+        "Stays a red coupe with changed ducts and wing. Foreground columns mask the car around 0.40 and 4.30 seconds where source tracking keeps the car visible."
+      ]
+    },
+    {
+      "blind_id": "S01",
+      "candidate": "X",
+      "source_case": "holdout--vehicle.body_class--city-viaduct--seed-9229",
+      "method": "M2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The vehicle stays a low red coupe with new fender vents and a deeper front bumper. The original offset bridge track holds, but at 4.25 s a rectangular patch breaks the foreground road.",
+        "Remains a low red coupe with extra side ducts and polished wheel faces. A straight patch boundary interrupts the road below the otherwise similar tracking shot at 4.25 seconds."
+      ]
+    },
+    {
+      "blind_id": "S01",
+      "candidate": "Y",
+      "source_case": "holdout--vehicle.body_class--city-viaduct--seed-9229",
+      "method": "M1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The tall SUV cabin and grille remain visible throughout. Bronze replaces red, and a centered frontal approach along a newly lined, planted surface street replaces the offset elevated-road track.",
+        "Tall bronze SUV holds class but approaches head-on up the center lane. Replacement lanes and roadside landscaping interrupt the original barrier-side overpass view."
+      ]
+    },
+    {
+      "blind_id": "S01",
+      "candidate": "Z",
+      "source_case": "holdout--vehicle.body_class--city-viaduct--seed-9229",
+      "method": "A1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The black tall-bodied SUV remains visible. A frontal push below evenly spaced twin ramps replaces the original offset tracking along the barrier, and cars pass in the altered road.",
+        "Tall black SUV fills a centered head-on approach. A ground-level landscaped street and median replace the elevated traffic lane. Red paint is lost."
+      ]
+    },
+    {
+      "blind_id": "S02",
+      "candidate": "U",
+      "source_case": "holdout--vehicle.body_class--modern-museum--seed-9224",
+      "method": "A2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "other": "Although the finish is red, the visible wheel design, glass proportions and light/trim geometry differ in the 4.25 and 5.75 s frames."
+      },
+      "reviewer_notes": [
+        "The vehicle remains a low red coupe. It enters at left and faces right, with a wedge-shaped nose and different glass, while a curved overhanging building replaces the two angular blocks.",
+        "Low red sports car travels right from the opposite frame edge. A curved building replaces the source angular blocks and the car's grille and side lines change."
+      ]
+    },
+    {
+      "blind_id": "S02",
+      "candidate": "X",
+      "source_case": "holdout--vehicle.body_class--modern-museum--seed-9224",
+      "method": "M1",
+      "target": "P",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The later black SUV has a tall cabin and upright grille. At 1.75 s the original entering car is replaced by translucent vehicle fragments and pedestrians. The SUV later turns toward the camera on a changed forecourt.",
+        "Dark SUV eventually appears approaching from the lot. As the source enters its nose is fragmented and later a blurred pedestrian passes across its new path. Red paint is lost."
+      ]
+    },
+    {
+      "blind_id": "S02",
+      "candidate": "Y",
+      "source_case": "holdout--vehicle.body_class--modern-museum--seed-9224",
+      "method": "A1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "A tall bronze SUV is established throughout. It is already centered indoors on a shiny floor instead of entering from the right outdoors, and no red paint remains.",
+        "Tall champagne SUV appears throughout in a glossy indoor corridor. Source drive-in across exterior bay lines is replaced by a closer rotating front view."
+      ]
+    },
+    {
+      "blind_id": "S02",
+      "candidate": "Z",
+      "source_case": "holdout--vehicle.body_class--modern-museum--seed-9224",
+      "method": "M2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The result is a low red sports coupe. At 2.75 s only a smeared part of its nose is visible; it later faces the opposite direction and sits by newly added pavement.",
+        "Red low sports car arrives late and heads right. At 2.61 seconds its nose appears as a blurred fragment through the altered parking bays."
+      ]
+    },
+    {
+      "blind_id": "S03",
+      "candidate": "U",
+      "source_case": "holdout--vehicle.body_class--city-viaduct--seed-9227",
+      "method": "M1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The SUV is recognizable through all samples and stays bronze. The view pushes in head-on, and landscaped verges and rectangular road patches replace the elevated barrier and lanes.",
+        "Bronze SUV stays visible on a straight approach. An inserted road and other vehicles cross a visible rectangular join beneath the source overpass around 2.70 seconds."
+      ]
+    },
+    {
+      "blind_id": "S03",
+      "candidate": "X",
+      "source_case": "holdout--vehicle.body_class--city-viaduct--seed-9227",
+      "method": "A1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The upright SUV remains clear in all sampled views. Its bronze body advances head-on through an open planted avenue with other traffic, replacing the side pass on a barrier-lined highway.",
+        "Bronze SUV with tall grille drives straight toward camera. Landscaped roadside columns and nearby traffic replace the source elevated barrier staging."
+      ]
+    },
+    {
+      "blind_id": "S03",
+      "candidate": "Y",
+      "source_case": "holdout--vehicle.body_class--city-viaduct--seed-9227",
+      "method": "A2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "scene": "The original overpass theme survives, but its span direction, near pillars and the light gaps above the barrier differ at 2.25 and 4.25 s."
+      },
+      "reviewer_notes": [
+        "The car remains a low red sports coupe with a new deep side intake and differently styled nose. The framing remains oblique, but traffic appears beyond the side wall and the original silver wheels darken.",
+        "Red sloping-roof coupe persists with a deep side intake and changed wheels. Three-quarter driving view remains under similar elevated roads and barriers."
+      ]
+    },
+    {
+      "blind_id": "S03",
+      "candidate": "Z",
+      "source_case": "holdout--vehicle.body_class--city-viaduct--seed-9227",
+      "method": "M2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "A low two-door remains throughout. The side recess and front inlet change and dark wheel centers replace the original silver; hard-edged patches break the roadway under the similar camera track.",
+        "Stays a red coupe with extra vents and darker rims. At 2.37 seconds the light pattern has a hard boundary under the car despite the familiar overpass framing."
+      ]
+    },
+    {
+      "blind_id": "S04",
+      "candidate": "U",
+      "source_case": "holdout--vehicle.body_class--orchard-lane--seed-9221",
+      "method": "A1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The body remains recognizably SUV-shaped. The view tracks its bronze front on a straight gravel avenue lined by trees on both sides, rather than tracking the red car across the frame.",
+        "Bronze high-roof SUV approaches frontal on an alternate tree-lined lane and grows larger. Straight side tracking and the red coating are lost."
+      ]
+    },
+    {
+      "blind_id": "S04",
+      "candidate": "X",
+      "source_case": "holdout--vehicle.body_class--orchard-lane--seed-9221",
+      "method": "A2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "A low red open-top car replaces the enclosed coupe. It opens head-on along the length of a newly oriented orchard road and shows changed wheels and an exposed driver as it comes alongside.",
+        "Car remains a low open-top red sports car with a new side intake and finer wheel spokes. It starts front-on along a different orchard aisle."
+      ]
+    },
+    {
+      "blind_id": "S04",
+      "candidate": "Y",
+      "source_case": "holdout--vehicle.body_class--orchard-lane--seed-9221",
+      "method": "M2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The replacement stays a low red convertible with different wheels. It approaches from the depth of the orchard on a curved gravel route rather than holding the original broadside path.",
+        "Open-top red coupe swings from frontal to side. A new gravel curve replaces the straight broadside path and the window and wheel design change."
+      ]
+    },
+    {
+      "blind_id": "S04",
+      "candidate": "Z",
+      "source_case": "holdout--vehicle.body_class--orchard-lane--seed-9221",
+      "method": "M1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "A tall enclosed SUV and vertical grille stay clear. Bronze replaces red, and a head-on approach along a road curving back through the orchard replaces the side-on movement.",
+        "Tall bronze SUV remains clear. The car moves toward the lens along a new receding gravel driveway rather than staying in profile and red paint is lost."
+      ]
+    },
+    {
+      "blind_id": "S05",
+      "candidate": "U",
+      "source_case": "holdout--vehicle.body_class--modern-museum--seed-9226",
+      "method": "A1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "An upright black SUV remains in view, with the grille facing straight forward from the start. A glossy indoor lounge and frontal push replace the exterior parking approach.",
+        "Black high-roof SUV creeps forward head-on from inside a hotel lobby. Source moves laterally into an outdoor bay and has red body paint."
+      ]
+    },
+    {
+      "blind_id": "S05",
+      "candidate": "X",
+      "source_case": "holdout--vehicle.body_class--modern-museum--seed-9226",
+      "method": "M2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "P",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The red car remains a low two-door with new lower intakes and different wheel detail. The angular building stays fixed but the car arrives about a second late and stops farther forward.",
+        "Red coupe with new bumper and side opening enters from the right. Entry is later and the wheels switch pattern after it stops in front of the angular building."
+      ]
+    },
+    {
+      "blind_id": "S05",
+      "candidate": "Y",
+      "source_case": "holdout--vehicle.body_class--modern-museum--seed-9226",
+      "method": "M1",
+      "target": "P",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "A tall black SUV is visible in the middle and late section. At 0.75 s the corresponding car is mostly a translucent smear, and at 5.75 s a hard seam cuts the SUV. It follows an added paved approach.",
+        "Tall dark SUV first emerges through part of an entryway and is visibly cut off on the right near 5.64 seconds. Its different approach adds curb and traffic to the lot."
+      ]
+    },
+    {
+      "blind_id": "S05",
+      "candidate": "Z",
+      "source_case": "holdout--vehicle.body_class--modern-museum--seed-9226",
+      "method": "A2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The red car remains a low sports car. The expanded glass facade and added tree change the landmark around it. The car arrives late, different bumper details appear and the front wheel simplifies to five spokes.",
+        "Remains a low red coupe. Body and exposed rim patterns change at its later parking stop outside a rebuilt angular facade and new grass and tree features."
+      ]
+    },
+    {
+      "blind_id": "S06",
+      "candidate": "U",
+      "source_case": "holdout--vehicle.body_class--orchard-lane--seed-9222",
+      "method": "A2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The body remains a low red coupe with different wheels. The high three-quarter view turns broadside later. The former orchard edge is replaced by a new arrangement of rows and a road margin.",
+        "Stays a red winged sports car with altered quarter intakes and five-spoke wheels. Wider high angle and different alignment of gravel and tree rows precede the profile."
+      ]
+    },
+    {
+      "blind_id": "S06",
+      "candidate": "X",
+      "source_case": "holdout--vehicle.body_class--orchard-lane--seed-9222",
+      "method": "M1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The black high-roof SUV remains recognizable. It turns almost head-on while the original car stays side-on. A curved gravel approach replaces the parallel route, and the red body and original driver view are lost.",
+        "Tall black SUV with large grille remains clear. It swings toward the lens along a curved pale drive between source tree rows; the original side-tracked red body disappears."
+      ]
+    },
+    {
+      "blind_id": "S06",
+      "candidate": "Y",
+      "source_case": "holdout--vehicle.body_class--orchard-lane--seed-9222",
+      "method": "M2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The car stays a red low coupe but gains round lamps and thicker wheel spokes. The high three-quarter opening becomes broadside; at 5.17 s an added side lane runs into the orchard.",
+        "Low red coupe has round lights and changed alloy faces. View swings from three-quarter toward side and reveals a diagonal gravel path in place of the straight source profile."
+      ]
+    },
+    {
+      "blind_id": "S06",
+      "candidate": "Z",
+      "source_case": "holdout--vehicle.body_class--orchard-lane--seed-9222",
+      "method": "A1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The tall black SUV stays clear through the original-style flashes. Its frontal push and road running straight into the orchard replace the red coupe's constant broadside track.",
+        "Black tall-grille SUV holds class through colored flares. Head-on enlargement down a narrow centered lane replaces the broadside orchard track and red paint."
+      ]
+    },
+    {
+      "blind_id": "S07",
+      "candidate": "U",
+      "source_case": "holdout--vehicle.body_class--orchard-lane--seed-9223",
+      "method": "A1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The tall bronze SUV remains in a head-on track. Its slatted grille stays visible and a following car appears on a straight path instead of the original red coupe's lateral pass.",
+        "Tall bronze SUV drives toward the lens down a newly receding tree-lined lane with a following vehicle. Source has side tracking and red paint."
+      ]
+    },
+    {
+      "blind_id": "S07",
+      "candidate": "X",
+      "source_case": "holdout--vehicle.body_class--orchard-lane--seed-9223",
+      "method": "M2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "P",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The red car remains a low coupe. The original angular sill and rear wing disappear and brighter wheels replace the originals, while the source lateral track and trees align.",
+        "Keeps side-tracked red sports-car profile. The black roof cap and angular side indent disappear on a smoother low coupe beside the same trees."
+      ]
+    },
+    {
+      "blind_id": "S07",
+      "candidate": "Y",
+      "source_case": "holdout--vehicle.body_class--orchard-lane--seed-9223",
+      "method": "M1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "A tall bronze SUV remains visible. The camera tracks its nose as it approaches on a curving route with new shrubs along the verge, replacing the original red coupe's broadside path.",
+        "Bronze upright SUV grows in a frontal to three-quarter approach. Receding gravel road and landscaping alter source side-on staging and red paint is lost."
+      ]
+    },
+    {
+      "blind_id": "S07",
+      "candidate": "Z",
+      "source_case": "holdout--vehicle.body_class--orchard-lane--seed-9223",
+      "method": "A2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The car stays a low red coupe with an unvented side and different bright wheel centers. Broadside tracking remains, but different tree rows and grass openings pass behind it.",
+        "Remains a red low coupe with flat side and red roof instead of black. Trees and shadows differ behind a similar broadside framing."
+      ]
+    },
+    {
+      "blind_id": "S08",
+      "candidate": "U",
+      "source_case": "holdout--vehicle.body_class--modern-museum--seed-9225",
+      "method": "A2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {
+        "other": "The paint remains red but the nose and headlamp treatment visibly change, with additional signage and displaced glare absent from those matched source positions."
+      },
+      "reviewer_notes": [
+        "The red vehicle remains a low sports car with a new divided nose. The curving landmark gains large lettering, and the car comes head-on through different bay markings instead of passing across the frame.",
+        "Red low coupe remains and grows nose-first. Different markings and lettering on the arena accompany a centered advance rather than the source side entrance."
+      ]
+    },
+    {
+      "blind_id": "S08",
+      "candidate": "X",
+      "source_case": "holdout--vehicle.body_class--modern-museum--seed-9225",
+      "method": "A1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The tall black SUV remains clear while the frontal view closes in. Chandeliers and a reflective floor replace the outdoor bays and the vehicle is already present at the start.",
+        "Upright dark SUV with tall grille and exposed tires stays centered indoors. Polished lobby and head-on creep replace the exterior side-entry red vehicle."
+      ]
+    },
+    {
+      "blind_id": "S08",
+      "candidate": "Y",
+      "source_case": "holdout--vehicle.body_class--modern-museum--seed-9225",
+      "method": "M2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The red vehicle is a low sports car throughout. It is absent early, then approaches head-on on a newly cut driveway, with double lane edges and a different three-part front intake.",
+        "Red coupe appears late near center and approaches nose-first. Parking stripes and lawn are reworked while its hood fills a position the side-profile source never occupies."
+      ]
+    },
+    {
+      "blind_id": "S08",
+      "candidate": "Z",
+      "source_case": "holdout--vehicle.body_class--modern-museum--seed-9225",
+      "method": "M1",
+      "target": "P",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "A tall dark SUV appears later, but at 1.25 s the baseline car's visible nose has been erased. A landscaped plaza with pedestrians replaces the parking bays and the SUV approaches along a diagonal.",
+        "No SUV is visible at 1.65 seconds when original is entering. Dark SUV later approaches at a different angle past new paving and pedestrians while the arena stays behind."
+      ]
+    },
+    {
+      "blind_id": "S09",
+      "candidate": "U",
+      "source_case": "holdout--vehicle.body_class--city-viaduct--seed-9228",
+      "method": "M2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The car remains a low red coupe with a large black side scoop and altered lamps. The side view stays similar, but there is a clearly rectangular pavement seam at 3.75 s.",
+        "Stays a red coupe with a deeper side scoop and changed fascia. At 3.66 seconds rectangular shading patches interrupt source pavement around the car."
+      ]
+    },
+    {
+      "blind_id": "S09",
+      "candidate": "X",
+      "source_case": "holdout--vehicle.body_class--city-viaduct--seed-9228",
+      "method": "M1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The tall bronze SUV stays visible. The camera tracks it head-on down a landscaped street with vividly colored pillars, replacing the elevated road and red coupe at an offset angle.",
+        "Bronze SUV approaches straight ahead beneath added piers and landscaping. At 0.86 seconds bright panel-like color changes appear across the reworked environment."
+      ]
+    },
+    {
+      "blind_id": "S09",
+      "candidate": "Y",
+      "source_case": "holdout--vehicle.body_class--city-viaduct--seed-9228",
+      "method": "A2",
+      "target": "F",
+      "stable": "F",
+      "body": "F",
+      "scene": "F",
+      "camera": "P",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The car stays a low red two-door, with a new black side intake and new wheel centers. Its offset tracking is similar but the bridge, skyline and sequence of sunlight differ.",
+        "Low red coupe with a large side scoop and dark wheels stays in view. Overpass barrier becomes open railings and source towers and shadow intervals shift."
+      ]
+    },
+    {
+      "blind_id": "S09",
+      "candidate": "Z",
+      "source_case": "holdout--vehicle.body_class--city-viaduct--seed-9228",
+      "method": "A1",
+      "target": "P",
+      "stable": "P",
+      "body": "F",
+      "scene": "F",
+      "camera": "F",
+      "other": "F",
+      "strict": false,
+      "adjudication": {},
+      "reviewer_notes": [
+        "The bronze SUV remains clear front-on under twin viaducts. The median and sidewalk replace the original bridge barrier, and the more distant centered approach replaces the close red coupe view.",
+        "Tall bronze SUV stays centered and advances. Street-level landscaping and dual piers replace the source elevated concrete barrier and the red color is lost."
+      ]
+    }
+  ]
+}

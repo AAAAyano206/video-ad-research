@@ -1,0 +1,256 @@
+{
+  "format": "hypit.build-result@1",
+  "title": "H3 production entry reuse",
+  "source": {
+    "id": "ad.svml"
+  },
+  "run": {
+    "id": "reuse.svrun"
+  },
+  "targets": [
+    "final.video"
+  ],
+  "outputs": {
+    "media-01.extent": {
+      "displayName": "media-01",
+      "type": {
+        "module": {
+          "name": "@hypit/temporal",
+          "version": "1"
+        },
+        "name": "TemporalExtent"
+      },
+      "value": {
+        "kind": "build-output",
+        "build": "bld_20261201T072657236Z_1D296F638A",
+        "output": "media-01.extent"
+      }
+    },
+    "media-01.media": {
+      "displayName": "media-01",
+      "type": {
+        "module": {
+          "name": "@hypit/media",
+          "version": "1"
+        },
+        "name": "SynchronizedMedia"
+      },
+      "value": {
+        "kind": "build-output",
+        "build": "bld_20261201T072657236Z_1D296F638A",
+        "output": "media-01.media"
+      }
+    },
+    "media-02.extent": {
+      "displayName": "media-02",
+      "type": {
+        "module": {
+          "name": "@hypit/temporal",
+          "version": "1"
+        },
+        "name": "TemporalExtent"
+      },
+      "value": {
+        "kind": "build-output",
+        "build": "bld_20261201T072657236Z_1D296F638A",
+        "output": "media-02.extent"
+      }
+    },
+    "media-02.media": {
+      "displayName": "media-02",
+      "type": {
+        "module": {
+          "name": "@hypit/media",
+          "version": "1"
+        },
+        "name": "SynchronizedMedia"
+      },
+      "value": {
+        "kind": "build-output",
+        "build": "bld_20261201T072657236Z_1D296F638A",
+        "output": "media-02.media"
+      }
+    },
+    "shot-03.video": {
+      "displayName": "shot-03",
+      "type": {
+        "module": {
+          "name": "@hypit/blob",
+          "version": "1"
+        },
+        "name": "Blob"
+      },
+      "value": {
+        "kind": "external-file",
+        "uri": "file:///Users/ayano/work/projects/video-ad-research/lienyu-h3-ad-workbench/hypit-production-entry/results/modelarts/protected.mp4",
+        "size": 405258,
+        "mediaType": "video/mp4"
+      }
+    },
+    "full": {
+      "displayName": "full",
+      "type": {
+        "module": {
+          "name": "@hypit/spatial",
+          "version": "1"
+        },
+        "name": "SpatialFrame"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0001.json"
+      }
+    },
+    "media-03.media": {
+      "displayName": "media-03",
+      "type": {
+        "module": {
+          "name": "@hypit/media",
+          "version": "1"
+        },
+        "name": "SynchronizedMedia"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0002.json"
+      }
+    },
+    "media-03.extent": {
+      "displayName": "media-03",
+      "type": {
+        "module": {
+          "name": "@hypit/temporal",
+          "version": "1"
+        },
+        "name": "TemporalExtent"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0003.json"
+      }
+    },
+    "cut.timeline": {
+      "displayName": "cut",
+      "type": {
+        "module": {
+          "name": "@hypit/timeline",
+          "version": "1"
+        },
+        "name": "Timeline"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0004.json"
+      }
+    },
+    "cut.window-01": {
+      "displayName": "cut",
+      "type": {
+        "module": {
+          "name": "@hypit/temporal",
+          "version": "1"
+        },
+        "name": "TemporalWindow"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0005.json"
+      }
+    },
+    "cut.window-02": {
+      "displayName": "cut",
+      "type": {
+        "module": {
+          "name": "@hypit/temporal",
+          "version": "1"
+        },
+        "name": "TemporalWindow"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0006.json"
+      }
+    },
+    "cut.window-03": {
+      "displayName": "cut",
+      "type": {
+        "module": {
+          "name": "@hypit/temporal",
+          "version": "1"
+        },
+        "name": "TemporalWindow"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0007.json"
+      }
+    },
+    "picture.visual": {
+      "displayName": "picture",
+      "type": {
+        "module": {
+          "name": "@hypit/composition",
+          "version": "1"
+        },
+        "name": "VisualTrack"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0008.json"
+      }
+    },
+    "sound.audio": {
+      "displayName": "sound",
+      "type": {
+        "module": {
+          "name": "@hypit/composition",
+          "version": "1"
+        },
+        "name": "AudioTrack"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0009.json"
+      }
+    },
+    "ad.composition": {
+      "displayName": "ad",
+      "type": {
+        "module": {
+          "name": "@hypit/composition",
+          "version": "1"
+        },
+        "name": "Composition"
+      },
+      "value": {
+        "kind": "value",
+        "path": "values/value-0010.json"
+      }
+    },
+    "final.video": {
+      "displayName": "final",
+      "type": {
+        "module": {
+          "name": "@hypit/blob",
+          "version": "1"
+        },
+        "name": "Blob"
+      },
+      "value": {
+        "kind": "build-file",
+        "path": "files/file-0003.mp4",
+        "size": 1413232,
+        "mediaType": "video/mp4"
+      }
+    }
+  },
+  "outcome": "complete",
+  "executionLog": {
+    "kind": "build-file",
+    "path": "execution.jsonl",
+    "size": 9461,
+    "mediaType": "application/x-ndjson"
+  },
+  "operations": [],
+  "finishedAt": 1796110094915
+}

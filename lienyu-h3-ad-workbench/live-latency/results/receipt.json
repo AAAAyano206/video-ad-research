@@ -1,0 +1,117 @@
+{
+  "rows": [
+    {
+      "job_id": "85ad04a6-c90f-4566-b340-c05d61b08f26",
+      "scene": "opening",
+      "strength": 2.5,
+      "h3_prompt_id": "1008362b-d02d-4dbd-ab9d-e16a7ff42a92",
+      "hypit_build_id": "bld_20261201T125619841Z_E8C27E6279",
+      "phases_s": {
+        "local_queue": 0.001,
+        "remote_before_h3": 18.34,
+        "h3_graph": 18.23,
+        "remote_after_h3": 13.207,
+        "other_local_remote": 1.87,
+        "after_download": 18.594
+      },
+      "service_s": 70.24,
+      "total_s": 70.241,
+      "h3_share_of_service": 0.259539,
+      "if_only_h3_time_halved_service_gain_s": 9.115
+    },
+    {
+      "job_id": "b0d6981b-1ca3-40a1-a626-1e40b13f9567",
+      "scene": "closing",
+      "strength": 3.5,
+      "h3_prompt_id": "a4902fed-6215-4d1a-92a1-11ecff7ef28e",
+      "hypit_build_id": "bld_20261201T125243096Z_C96771EBE7",
+      "phases_s": {
+        "local_queue": 0.001,
+        "remote_before_h3": 20.531,
+        "h3_graph": 18.411,
+        "remote_after_h3": 13.252,
+        "other_local_remote": 2.004,
+        "after_download": 23.19
+      },
+      "service_s": 77.388,
+      "total_s": 77.389,
+      "h3_share_of_service": 0.237905,
+      "if_only_h3_time_halved_service_gain_s": 9.206
+    },
+    {
+      "job_id": "9e44eb46-fa1f-4eac-9f4d-31fba4e167fd",
+      "scene": "closing",
+      "strength": 0.0,
+      "h3_prompt_id": "30baa58c-4f42-44e8-8dcf-8c35de27b755",
+      "hypit_build_id": "bld_20261201T134225883Z_5725C0D378",
+      "phases_s": {
+        "local_queue": 0.001,
+        "remote_before_h3": 15.921,
+        "h3_graph": 18.429,
+        "remote_after_h3": 12.841,
+        "other_local_remote": 2.52,
+        "after_download": 18.945
+      },
+      "service_s": 68.657,
+      "total_s": 68.658,
+      "h3_share_of_service": 0.268421,
+      "if_only_h3_time_halved_service_gain_s": 9.214
+    },
+    {
+      "job_id": "77eb0f9e-f584-4627-9314-9fe5f3af3487",
+      "scene": "closing",
+      "strength": 1.5,
+      "h3_prompt_id": "5d19a6b4-f2c4-4d37-9553-b9a422e5981b",
+      "hypit_build_id": "bld_20261201T134335819Z_EB1613DA0F",
+      "phases_s": {
+        "local_queue": 68.648,
+        "remote_before_h3": 17.293,
+        "h3_graph": 18.344,
+        "remote_after_h3": 13.198,
+        "other_local_remote": 2.238,
+        "after_download": 18.965
+      },
+      "service_s": 70.038,
+      "total_s": 138.686,
+      "h3_share_of_service": 0.261915,
+      "if_only_h3_time_halved_service_gain_s": 9.172
+    },
+    {
+      "job_id": "e948156b-33ca-49d0-8a61-49426494cfa6",
+      "scene": "closing",
+      "strength": 4.5,
+      "h3_prompt_id": "5213317b-5889-43b7-8236-c10cfcc5ca33",
+      "hypit_build_id": "bld_20261201T134447397Z_F9179FB7A8",
+      "phases_s": {
+        "local_queue": 138.685,
+        "remote_before_h3": 18.346,
+        "h3_graph": 18.263,
+        "remote_after_h3": 13.196,
+        "other_local_remote": 2.835,
+        "after_download": 18.984
+      },
+      "service_s": 71.624,
+      "total_s": 210.309,
+      "h3_share_of_service": 0.254984,
+      "if_only_h3_time_halved_service_gain_s": 9.132
+    }
+  ],
+  "range_service_s": [
+    68.657,
+    77.388
+  ],
+  "median_h3_share_of_service": 0.259539,
+  "median_s_by_phase": {
+    "local_queue": 0.001,
+    "remote_before_h3": 18.34,
+    "h3_graph": 18.344,
+    "remote_after_h3": 13.198,
+    "other_local_remote": 2.238,
+    "after_download": 18.965
+  },
+  "notes": [
+    "local queue excluded from the H3 share denominator",
+    "remote spans use only remote timestamps; the bridge is a residual, not an isolated transfer timer",
+    "the H3-only gain is a counterfactual with unchanged remaining stages; no optimization ran"
+  ]
+}

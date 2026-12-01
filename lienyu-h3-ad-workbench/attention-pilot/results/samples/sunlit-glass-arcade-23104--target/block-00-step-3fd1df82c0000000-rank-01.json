@@ -1,0 +1,47 @@
+{
+  "schema": "h3-token-qk-shadow.v1",
+  "request_id": "sunlit-glass-arcade-23104--target",
+  "source_model_sha256": "6e80371361f6c2fc14c01fa01c0bbe28057a4ac5e3d69ec1f6f730843f85bad9",
+  "active_sha256": "e905134bc39ad57f94bba20d1a5da090e5cb5e0a72f39e5775474a1d0426746c",
+  "block": 0,
+  "t_v": 0.27926701307296753,
+  "rank": 1,
+  "world_size": 2,
+  "shard": [
+    2548,
+    5096
+  ],
+  "layout_seq_len": 5096,
+  "video_grid_t_y_x": [
+    47,
+    8,
+    12
+  ],
+  "video_segments": [
+    [
+      584,
+      5096
+    ]
+  ],
+  "heads": [
+    0,
+    28
+  ],
+  "head_dim": 128,
+  "source_dtype": "bfloat16",
+  "stored_numeric_dtype": "float32",
+  "stored_exact_bits_dtype": "uint16",
+  "qk_axes": [
+    "selected_location_and_head",
+    "q_or_k",
+    "head_dimension"
+  ],
+  "relations": [
+    "self",
+    "time+1",
+    "y+1",
+    "x+1"
+  ],
+  "local_selected_locations": 128,
+  "npz_sha256": "374693c080bbc1ea96df2f9a334a8f3ea3d2259a54d9d573f44317228e7ca12f"
+}

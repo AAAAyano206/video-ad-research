@@ -1,0 +1,23 @@
+{
+  "review_method": "Preliminary single-reviewer visual comparison at 1, 3 and 5 seconds, using matching A0 and A2 samples.",
+  "body": {
+    "seeds": [9121, 9122, 9123],
+    "a1_suv_at_all_three_times": "3/3",
+    "a2_suv_at_any_sampled_time": "0/3",
+    "a1_original_red_paint_retained": "0/3",
+    "notes": "All three target edits produced tall SUVs on a salt-flat-like location but changed the red paint to a black, bronze or gray shade and moved the camera."
+  },
+  "wheel": {
+    "seeds": [9141, 9142, 9143],
+    "a1_mesh_wheel_on_original_vehicle": "0/3",
+    "a2_mesh_wheel_on_original_vehicle": "0/3",
+    "notes": "A0 showed a mounted silver five-spoke wheel. A1 overemphasized wire geometry, replacing the car and tire with an isolated wireframe object in each sample. A2 retained mounted five-spoke wheels with other minor changes."
+  },
+  "window": {
+    "seeds": [9161, 9162, 9163],
+    "a1_clear_near_vertical_trailing_edge_across_samples": "0/3",
+    "a2_clear_near_vertical_trailing_edge_across_samples": "0/3",
+    "notes": "A1 alters the quarter-window contour or aperture size toward a broader shape, but the rear edge remains visibly oblique or the original coupe's door and roof geometry also changes. A1 does not satisfy the prescribed localized edit."
+  },
+  "source_review": "../outputs/preview-local-edits"
+}
