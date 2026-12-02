@@ -8,6 +8,8 @@
 
 打开[双路线演示](汽车广告演示/index.html)，在同一个页面切换两版，分别看同组的母版和变体。两组均使用原 H3 实际生成的车镜和 Hypit 组片。
 
+**一键下载双路线离线整包。** 完整解压后，双击 `汽车广告双路线工作台/index.html`。两版各含 1 条母版和 50 条有声成片，素材与各自的独立 ZIP 一致。 [下载双路线 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/demo-dual-20261202/automotive-ad-dual-demo.zip) · [发布页](https://github.com/AAAAyano206/video-ad-research/releases/tag/demo-dual-20261202)
+
 - **中间段是提示语生成的。** 母版由三段提示语生成，50 个订单各用中间车镜参考视频与独立提示语生成新车镜。 [单独打开](汽车广告演示-中间段是提示语生成的/index.html) · [离线 ZIP](汽车广告演示-中间段是提示语生成的.zip) · [实测回执](h3-live-studio/evidence/native-delivery/README.md)
 - **中间段是潜空间生成的。** 同一海岸母版与 18 条已生成的原 H3 供体经 VAE 编码。按车型、车漆和环境组合，编辑、解码 50 个不同的 latent，再用 Hypit 组成 18 秒变体。 [单独打开](汽车广告演示-中间段是潜空间生成的/index.html) · [离线 ZIP](汽车广告演示-中间段是潜空间生成的.zip) · [批量实测](汽车广告演示-中间段是潜空间生成的/batch-evidence.json) · [早期逐步写回样本](汽车广告演示-中间段是潜空间生成的/research.html)
 
@@ -145,7 +147,7 @@ python3 h3-ad-template-extraction/extract_pixel_template.py source.mp4 --output 
 | 代码、脚本、配置、文档 | ✅ | 全部入库 |
 | `results/`、`r2/` 下的文本记录（`*.json`、`*.jsonl`、`*.csv`、`*.md`、`*.txt`、`*.py`） | ✅ | 指标、评估清单、标注与回执，约 15 MB |
 | 文档中链接的证据媒体（`*.mp4`、对比图 `*.jpg`、`*.png`） | ✅ | 用 `git add -f <path>` 显式入库，保证 README / 进度表里的链接可点 |
-| 汽车广告演示 ZIP | ✅ | 两组各有 51 份有声成片与工作台，均可解压离线播放 |
+| 汽车广告演示 ZIP | ✅ | 两个独立 ZIP 在仓库文件中，双路线整包在 Releases。两组各有 51 份成片。 |
 | `results/`、`r2/` 下其余音视频、`*.npz`、`*.pngstream`、`*.wav` 等实验产物 | ❌ | 体积大且可再生，以本地归档为准 |
 | 模型权重（`*.safetensors` / `*.pt` / `*.bin` 等） | ❌ | 不入库 |
 | 打包产物（`*.tar.gz` / `*.zip`）、虚拟环境、`node_modules/`、`__pycache__/`、`.runtime/` | ❌ | 不入库 |
