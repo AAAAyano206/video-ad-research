@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三色车漆精修｜同帧审片</title>
+<style>
+:root{color-scheme:dark;--base:#101619;--paper:#182125;--raised:#202b30;--line:#34434b;--ink:#edf4f4;--muted:#a6b5ba;--accent:#a2ded0;--selected:#29463f;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#101619 linear-gradient(#19282a 0,#101619 265px) no-repeat;color:var(--ink);line-height:1.55}main{max-width:1450px;margin:auto;padding:40px clamp(18px,4vw,58px) 64px}.head{display:flex;justify-content:space-between;align-items:end;gap:22px;margin-bottom:24px}h1{font-size:clamp(30px,4vw,54px);letter-spacing:-.045em;font-weight:700;line-height:1.15;margin:0 0 10px}.head p{margin:0;color:var(--muted);font-size:13px}.clock{font-size:12px;white-space:nowrap;color:var(--muted)}.tabs{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 20px}.tabs button{display:inline-flex;align-items:center;gap:9px}.dot{width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 1px #ffffff45 inset}.tabs [aria-selected="true"]{background:var(--selected);border-color:#77bdb0;color:#dbfff4}button,.download{color:var(--ink);background:var(--raised);border:1px solid var(--line);font:inherit;font-size:13px;border-radius:7px;padding:8px 12px;white-space:nowrap;cursor:pointer;text-decoration:none}button:hover,.download:hover{background:#30434a}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}button:disabled{opacity:.55;cursor:default}.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:13px}.panel{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--paper)}.panel[data-role="after"]{border-color:#86bdad}.panel header{padding:10px 11px 9px;display:flex;gap:6px;justify-content:space-between;align-items:baseline}.panel h2{font-size:14px;margin:0;white-space:nowrap}.panel small{font-size:11px;color:var(--muted);text-align:right}.panel video{display:block;width:100%;aspect-ratio:3/2;background:#090e11;object-fit:contain}.panel a{display:inline-block;padding:6px 10px 8px;color:var(--muted);font-size:11px;text-decoration:none}.panel a:hover{color:var(--accent)}.transport{display:grid;grid-template-columns:auto 1fr auto;gap:13px;align-items:center;border-radius:9px;border:1px solid var(--line);background:var(--paper);padding:12px}.transport .group,.transport .sound{display:flex;align-items:center;gap:8px}.transport .seek{display:flex;align-items:center;gap:11px;min-width:0}.group button,.sound button{padding:7px 9px}.group .primary{background:var(--accent);color:#0b2822;border-color:var(--accent);font-weight:700;min-width:74px}.seek input{min-width:70px;flex:1;accent-color:var(--accent);cursor:pointer}.seek output{font:12px ui-monospace,monospace;color:var(--accent);white-space:nowrap}.under{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:13px;flex-wrap:wrap}.markers,.exports{display:flex;flex-wrap:wrap;gap:8px}.markers button{font-variant-numeric:tabular-nums}.exports a{border:0;background:transparent;text-decoration:underline;color:var(--accent);padding:5px 4px}.hint{min-height:18px;margin:10px 0 0;font-size:12px;color:var(--muted)}.hint.error{color:#ffb9aa}.fig{margin:30px 0 0}.fig summary{cursor:pointer;font-weight:600;padding-bottom:10px}.fig a{display:block}.fig img{display:block;width:100%;height:auto;border-radius:7px;border:1px solid var(--line)}
+@media(max-width:1050px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.head{align-items:start}}
+@media(max-width:620px){main{padding-top:25px}.head{display:block}.clock{margin-top:8px}.panel header{display:block;padding:7px}.panel h2{font-size:13px}.panel small{font-size:10px}.gallery{gap:7px}.transport{grid-template-columns:1fr auto;gap:9px}.transport .seek{grid-row:2;grid-column:1/-1}.exports{gap:12px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+  <div class="head">
+    <section>
+      <h1>三色车漆精修</h1>
+      <p>同一母版的车漆修复。独立 H3 直出保留作对照。</p>
+    </section>
+    <div class="clock">6 秒 · 24 fps · 同一时间轴</div>
+  </div>
+  <div class="tabs" role="tablist" aria-label="选择车漆"></div>
+  <div class="gallery" id="gallery"></div>
+  <section class="transport" aria-label="四路同步播放">
+    <div class="group"><button id="play" class="primary" type="button" disabled>同步播放</button><button id="previous" type="button" aria-label="上一帧">‹ 帧</button><button id="next" type="button" aria-label="下一帧">帧 ›</button></div>
+    <label class="seek"><span hidden>共同帧号</span><input id="timeline" type="range" min="0" max="143" step="1" value="0" aria-label="四路共同帧号"><output id="time">0.00 秒 · 0 帧</output></label>
+    <div class="sound"><button id="sound" type="button" aria-pressed="false">听母版原声</button></div>
+  </section>
+  <div class="under">
+    <div class="markers" aria-label="同帧取样"></div>
+    <div class="exports" aria-label="下载"><a id="comparison" class="download" download>下载完整四路对照 MP4</a><a id="contact-link" class="download" download>下载同帧对照图</a></div>
+  </div>
+  <p id="status" class="hint" role="status" aria-live="polite"></p>
+  <details class="fig"><summary>展开精确同帧图</summary><a id="contact-open" target="_blank" rel="noopener"><img id="contact" width="1600" height="1228" alt="母版、修前、修后与 H3 直出的同帧对比"></a></details>
+</main>
+<script id="payload" type="application/json">__MANIFEST__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('payload').textContent);
+const fps=data.video.fps,last=data.video.frames-1;
+const roles=[
+  ['master','共同母版','原 H3 母版'],
+  ['before','修前','上一轮车漆版本'],
+  ['after','修后','本轮精修候选'],
+  ['direct','H3 直出','独立评估对照']
+];
+const tabs=document.querySelector('.tabs'), markers=document.querySelector('.markers');
+const gallery=document.getElementById('gallery'), timeline=document.getElementById('timeline');
+const diagnostic=document.getElementById('status'), play=document.getElementById('play');
+const sound=document.getElementById('sound');
+const entries={};
+let current=0,epoch=0,running=false,ready=false,animation=0;
+for (const [id,title,description] of roles) {
+  const panel=document.createElement('article');
+  panel.className='panel';panel.dataset.role=id;
+  const header=document.createElement('header');
+  const heading=document.createElement('h2');heading.textContent=title;
+  const tag=document.createElement('small');tag.textContent=description;
+  header.append(heading,tag);
+  const video=document.createElement('video');
+  video.preload='auto';video.muted=true;video.playsInline=true;video.setAttribute('aria-label',title);
+  const file=document.createElement('a');file.textContent='打开完整视频 ↗';file.target='_blank';file.rel='noopener';
+  video.addEventListener('error',()=>report('本地视频无法读取，请完整解压后从 index.html 打开。',true));
+  panel.append(header,video,file);gallery.append(panel);
+  entries[id]={video,file};
+}
+const videos=Object.values(entries).map(item=>item.video),master=entries.master.video;
+const readout=document.getElementById('time');
+const formatTime=(frame)=>(frame/fps).toFixed(2);
+function report(message,error=false){diagnostic.textContent=message;diagnostic.classList.toggle('error',error);}
+function frameUI(frame){timeline.value=frame;readout.textContent=formatTime(frame)+' 秒 · '+frame+' 帧';}
+function setFrame(frame){
+  const bounded=Math.min(last,Math.max(0,Math.round(frame)));
+  const target=bounded/fps;
+  for (const video of videos) if(video.readyState>=1) video.currentTime=target;
+  frameUI(bounded);
+}
+function pauseAll(){
+  running=false;
+  cancelAnimationFrame(animation);
+  for (const video of videos) video.pause();
+  play.textContent='同步播放';
+}
+function readClock(){
+  const frame=Math.min(last,Math.floor(master.currentTime*fps+0.001));
+  frameUI(frame);
+  for (const video of videos.slice(1)) {
+    if (!video.seeking && Math.abs(video.currentTime-master.currentTime)>0.09) video.currentTime=master.currentTime;
+  }
+  if (running) animation=requestAnimationFrame(readClock);
+}
+function loaded(video, source) {
+  if(video.dataset.path===source && video.readyState>=1) return Promise.resolve();
+  return new Promise((resolve,reject)=>{
+    const cancel=()=>{video.removeEventListener('loadedmetadata',ok);video.removeEventListener('error',fail)};
+    const ok=()=>{cancel();resolve()};
+    const fail=()=>{cancel();reject(new Error(source))};
+    video.addEventListener('loadedmetadata',ok,{once:true});
+    video.addEventListener('error',fail,{once:true});
+    video.dataset.path=source;video.src=source;video.load();
+  });
+}
+function link(id,file) { document.getElementById(id).href=file; }
+async function mount(index){
+  if (current===index && ready) return;
+  const seq=++epoch,frame=Number(timeline.value);
+  pauseAll();current=index;ready=false;play.disabled=true;
+  Array.from(tabs.children).forEach((button,i)=>button.setAttribute('aria-selected',String(i===index)));
+  const row=data.colors[index];
+  link('comparison',row.comparison);link('contact-link',row.contact);link('contact-open',row.contact);
+  document.getElementById('contact').src=row.contact;
+  report('正在加载 '+row.label+' 四路视频…');
+  try {
+    await Promise.all(Object.entries(entries).map(([role,item])=>{
+      const source=role==='master'?data.master.file:row.clips[role].file;
+      item.file.href=source;
+      return loaded(item.video,source);
+    }));
+    if(seq!==epoch) return;
+    setFrame(frame);ready=true;play.disabled=false;
+    report('');
+  } catch(error) {
+    if(seq===epoch) report('本地素材读取失败，请确认视频和 index.html 来自同一离线文件夹。',true);
+  }
+}
+for (let i=0;i<data.colors.length;i++){
+  const row=data.colors[i];
+  const button=document.createElement('button');button.type='button';button.setAttribute('role','tab');
+  const dot=document.createElement('span');dot.className='dot';dot.style.background=row.swatch;dot.setAttribute('aria-hidden','true');
+  button.append(dot,row.label);button.addEventListener('click',()=>mount(i));tabs.append(button);
+}
+for(const frame of data.sample_frames){
+  const button=document.createElement('button');button.type='button';button.textContent=formatTime(frame)+' 秒';
+  button.addEventListener('click',()=>{pauseAll();setFrame(frame)});markers.append(button);
+}
+play.addEventListener('click',async()=>{
+  if(!ready) return;
+  if(running){pauseAll();return;}
+  const seq=epoch;
+  if(Number(timeline.value)>=last) setFrame(0);
+  running=true;play.textContent='暂停';
+  try{
+    await Promise.all(videos.map(video=>video.play()));
+    if(seq===epoch && running) animation=requestAnimationFrame(readClock);
+  }catch(error){
+    if(seq===epoch && running){pauseAll();report('播放被浏览器中断，请再次点击同步播放。',true)}
+  }
+});
+master.addEventListener('ended',()=>{pauseAll();frameUI(last)});
+timeline.addEventListener('input',()=>{pauseAll();setFrame(Number(timeline.value))});
+document.getElementById('previous').addEventListener('click',()=>{pauseAll();setFrame(Number(timeline.value)-1)});
+document.getElementById('next').addEventListener('click',()=>{pauseAll();setFrame(Number(timeline.value)+1)});
+sound.addEventListener('click',()=>{
+  master.muted=!master.muted;
+  sound.setAttribute('aria-pressed',String(!master.muted));
+  sound.textContent=master.muted?'听母版原声':'关闭母版原声';
+});
+mount(0);
+</script>
+</body>
+</html>

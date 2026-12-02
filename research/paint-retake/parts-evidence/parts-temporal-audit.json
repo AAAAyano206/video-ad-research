@@ -1,0 +1,79 @@
+{
+  "frames": 144,
+  "adjacent_frame_pairs_with_high_confidence_car_flow": 143,
+  "high_confidence_flow_points_total": 20176,
+  "track_roundtrip_threshold_pixels": 0.75,
+  "per_part": {
+    "fender": {
+      "roundtrip_tracks_from_mask": 157,
+      "after_motion_inside_same_mask": 135,
+      "after_motion_inside_same_mask_pct": 85.99,
+      "box_aligned_mask_iou_p05": 0.7064,
+      "box_aligned_mask_iou_median": 0.8443
+    },
+    "door": {
+      "roundtrip_tracks_from_mask": 486,
+      "after_motion_inside_same_mask": 471,
+      "after_motion_inside_same_mask_pct": 96.91,
+      "box_aligned_mask_iou_p05": 0.8494,
+      "box_aligned_mask_iou_median": 0.9412
+    },
+    "shoulder": {
+      "roundtrip_tracks_from_mask": 606,
+      "after_motion_inside_same_mask": 593,
+      "after_motion_inside_same_mask_pct": 97.85,
+      "box_aligned_mask_iou_p05": 0.785,
+      "box_aligned_mask_iou_median": 0.9343
+    },
+    "glass": {
+      "roundtrip_tracks_from_mask": 4528,
+      "after_motion_inside_same_mask": 4488,
+      "after_motion_inside_same_mask_pct": 99.12,
+      "box_aligned_mask_iou_p05": 0.9473,
+      "box_aligned_mask_iou_median": 0.9859
+    },
+    "wheels": {
+      "roundtrip_tracks_from_mask": 6584,
+      "after_motion_inside_same_mask": 6546,
+      "after_motion_inside_same_mask_pct": 99.42,
+      "box_aligned_mask_iou_p05": 0.8957,
+      "box_aligned_mask_iou_median": 0.9664
+    },
+    "lamps": {
+      "roundtrip_tracks_from_mask": 2524,
+      "after_motion_inside_same_mask": 2491,
+      "after_motion_inside_same_mask_pct": 98.69,
+      "box_aligned_mask_iou_p05": 0.8959,
+      "box_aligned_mask_iou_median": 0.9434
+    },
+    "guard": {
+      "roundtrip_tracks_from_mask": 15374,
+      "after_motion_inside_same_mask": 15123,
+      "after_motion_inside_same_mask_pct": 98.37,
+      "box_aligned_mask_iou_p05": 0.8996,
+      "box_aligned_mask_iou_median": 0.9526
+    },
+    "paint": {
+      "roundtrip_tracks_from_mask": 3600,
+      "after_motion_inside_same_mask": 3339,
+      "after_motion_inside_same_mask_pct": 92.75,
+      "box_aligned_mask_iou_p05": 0.8621,
+      "box_aligned_mask_iou_median": 0.9307
+    },
+    "residual": {
+      "roundtrip_tracks_from_mask": 1249,
+      "after_motion_inside_same_mask": 1200,
+      "after_motion_inside_same_mask_pct": 96.08,
+      "box_aligned_mask_iou_p05": 0.8419,
+      "box_aligned_mask_iou_median": 0.9401
+    },
+    "car": {
+      "roundtrip_tracks_from_mask": 20176,
+      "after_motion_inside_same_mask": 20093,
+      "after_motion_inside_same_mask_pct": 99.59,
+      "box_aligned_mask_iou_p05": 0.9706,
+      "box_aligned_mask_iou_median": 0.993
+    }
+  },
+  "case_note": "Consistency on high-contrast optical feature points and shape changes after box alignment. Not independently annotated material-segmentation precision."
+}

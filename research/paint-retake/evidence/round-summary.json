@@ -1,0 +1,67 @@
+{
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "paired_frames_per_color": 144,
+  "default_proxy_pass": 0,
+  "final_proxy_pass": 2,
+  "delivery_profile": "hq",
+  "hypit_build_count": 2,
+  "hypit_local_operations": 12,
+  "hypit_local_wall_s": 10.733,
+  "original_audio_pcm_exact": true,
+  "new_t2v_calls": 0,
+  "encoder_jobs_unique": 14,
+  "vae_decode_jobs": 14,
+  "colors": {
+    "red": {
+      "door_before": 81.25,
+      "door_after": 100.0,
+      "hood_before": 100.0,
+      "hood_after": 100.0,
+      "hood_flash_before": 2.516671,
+      "hood_flash_after": 2.208017,
+      "glass_before": 5.74132,
+      "glass_after": 1.289931,
+      "wheel_before": 7.581597,
+      "wheel_after": 1.48206,
+      "background_texture_cosine_p05": 0.858811,
+      "background_translation_px_p95": 0.0,
+      "proxy_gate": true,
+      "failed_checks": []
+    },
+    "blue": {
+      "door_before": 64.409722,
+      "door_after": 100.0,
+      "hood_before": 100.0,
+      "hood_after": 98.263889,
+      "hood_flash_before": 1.969611,
+      "hood_flash_after": 2.651542,
+      "glass_before": 5.410301,
+      "glass_after": 1.326968,
+      "wheel_before": 7.191551,
+      "wheel_after": 1.496528,
+      "background_texture_cosine_p05": 0.861037,
+      "background_translation_px_p95": 0.0,
+      "proxy_gate": false,
+      "failed_checks": [
+        "hood_and_door_temporal_flash_guard"
+      ]
+    },
+    "green": {
+      "door_before": 49.131944,
+      "door_after": 100.0,
+      "hood_before": 100.0,
+      "hood_after": 98.611111,
+      "hood_flash_before": 2.027634,
+      "hood_flash_after": 2.226255,
+      "glass_before": 5.692708,
+      "glass_after": 1.345486,
+      "wheel_before": 7.237847,
+      "wheel_after": 1.554398,
+      "background_texture_cosine_p05": 0.861619,
+      "background_translation_px_p95": 0.0,
+      "proxy_gate": true,
+      "failed_checks": []
+    }
+  },
+  "word_status": "默认交付压低背景细纹，高保真交付用同批输入重跑后重新核验。冻结代理检查 2/3 过线。钴蓝机盖跨帧指标从 1.97 到 2.65，超预设增量 0.50。三条完整片留待审看，100 条仍停在整段确认门槛。"
+}

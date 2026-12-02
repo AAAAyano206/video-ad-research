@@ -1,0 +1,830 @@
+{
+  "scope": "Prior Hypit export vs each new raw VAE trial. Final Hypit delivery is measured separately. Every proxy uses 144 paired frames and fixed master boxes. No product acceptance or visual H3 parity claimed.",
+  "profiles": {
+    "coat": {
+      "red": {
+        "proxy_gate": {
+          "proxy_gate_pass": false,
+          "checks": {
+            "door_median_directional_coverage_improved": true,
+            "hood_median_directional_coverage_retained": true,
+            "glass_and_wheel_median_mae_guard": true,
+            "hood_and_door_temporal_flash_guard": false,
+            "background_camera_registration_guard": false
+          }
+        },
+        "before": {
+          "media": {
+            "file_sha256": "fa465667ee7de76039edf60bde2196e099f06b0043a6f07469e1e2c8da74e9c5",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "audio_pcm48k_samples_per_channel": 288000
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 81.25,
+              "p10_coverage_pct": 49.548611,
+              "flash_p95_rgb": 2.053488,
+              "flash_exceedances": 0
+            },
+            "hood": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 100.0,
+              "flash_p95_rgb": 2.516671,
+              "flash_exceedances": 4
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 5.74132,
+            "wheel": 7.581597
+          },
+          "camera_p95_translation_l1_px": 1.0,
+          "camera_p05_gradient_cosine": 0.752009
+        },
+        "after": {
+          "media": {
+            "file_sha256": "53cf561b14d82bbae7ffdb93e6403ea0e8fdaae42fdb33f341b01387ebdaf1ec",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": null,
+            "audio_pcm48k_samples_per_channel": 0
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 87.916667,
+              "flash_p95_rgb": 1.845413,
+              "flash_exceedances": 2
+            },
+            "hood": {
+              "median_coverage_pct": 99.131944,
+              "p10_coverage_pct": 53.680556,
+              "flash_p95_rgb": 5.376097,
+              "flash_exceedances": 14
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 4.186343,
+            "wheel": 6.361111
+          },
+          "camera_p95_translation_l1_px": 0.0,
+          "camera_p05_gradient_cosine": 0.775416
+        }
+      },
+      "blue": {
+        "proxy_gate": {
+          "proxy_gate_pass": false,
+          "checks": {
+            "door_median_directional_coverage_improved": true,
+            "hood_median_directional_coverage_retained": false,
+            "glass_and_wheel_median_mae_guard": true,
+            "hood_and_door_temporal_flash_guard": false,
+            "background_camera_registration_guard": false
+          }
+        },
+        "before": {
+          "media": {
+            "file_sha256": "88cbf645ab4d0180d0527951156fc28229ac94c2aabe8fa5d8b5bd802eb57da8",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "audio_pcm48k_samples_per_channel": 288000
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 64.409722,
+              "p10_coverage_pct": 47.326389,
+              "flash_p95_rgb": 2.170467,
+              "flash_exceedances": 1
+            },
+            "hood": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 47.986111,
+              "flash_p95_rgb": 1.969611,
+              "flash_exceedances": 3
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 5.410301,
+            "wheel": 7.191551
+          },
+          "camera_p95_translation_l1_px": 1.0,
+          "camera_p05_gradient_cosine": 0.753594
+        },
+        "after": {
+          "media": {
+            "file_sha256": "d7208456252304ab3bf45ea3949f0e7b5bcd5db3951861ada11184796a2adcc3",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": null,
+            "audio_pcm48k_samples_per_channel": 0
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 93.75,
+              "flash_p95_rgb": 1.936057,
+              "flash_exceedances": 0
+            },
+            "hood": {
+              "median_coverage_pct": 95.138889,
+              "p10_coverage_pct": 55.208333,
+              "flash_p95_rgb": 3.929635,
+              "flash_exceedances": 11
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 4.047454,
+            "wheel": 6.462384
+          },
+          "camera_p95_translation_l1_px": 0.0,
+          "camera_p05_gradient_cosine": 0.771164
+        }
+      },
+      "green": {
+        "proxy_gate": {
+          "proxy_gate_pass": false,
+          "checks": {
+            "door_median_directional_coverage_improved": true,
+            "hood_median_directional_coverage_retained": false,
+            "glass_and_wheel_median_mae_guard": true,
+            "hood_and_door_temporal_flash_guard": false,
+            "background_camera_registration_guard": false
+          }
+        },
+        "before": {
+          "media": {
+            "file_sha256": "fb8a2d6a0361dd178abae60c368d162d7e3aa8b075748e788e65f70ddbaa4f99",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "audio_pcm48k_samples_per_channel": 288000
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 49.131944,
+              "p10_coverage_pct": 39.6875,
+              "flash_p95_rgb": 2.110394,
+              "flash_exceedances": 0
+            },
+            "hood": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 93.402778,
+              "flash_p95_rgb": 2.027634,
+              "flash_exceedances": 2
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 5.692708,
+            "wheel": 7.237847
+          },
+          "camera_p95_translation_l1_px": 1.0,
+          "camera_p05_gradient_cosine": 0.752706
+        },
+        "after": {
+          "media": {
+            "file_sha256": "8e1d2162d523e3ae003c372e6e97b343b9c3f51a12f7d392ae803d439859dd63",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": null,
+            "audio_pcm48k_samples_per_channel": 0
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 87.847222,
+              "flash_p95_rgb": 1.402789,
+              "flash_exceedances": 0
+            },
+            "hood": {
+              "median_coverage_pct": 96.354167,
+              "p10_coverage_pct": 53.229167,
+              "flash_p95_rgb": 2.797306,
+              "flash_exceedances": 7
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 4.252893,
+            "wheel": 6.393518
+          },
+          "camera_p95_translation_l1_px": 0.0,
+          "camera_p05_gradient_cosine": 0.772441
+        }
+      }
+    },
+    "bright": {
+      "red": {
+        "proxy_gate": {
+          "proxy_gate_pass": false,
+          "checks": {
+            "door_median_directional_coverage_improved": true,
+            "hood_median_directional_coverage_retained": true,
+            "glass_and_wheel_median_mae_guard": true,
+            "hood_and_door_temporal_flash_guard": false,
+            "background_camera_registration_guard": false
+          }
+        },
+        "before": {
+          "media": {
+            "file_sha256": "fa465667ee7de76039edf60bde2196e099f06b0043a6f07469e1e2c8da74e9c5",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "audio_pcm48k_samples_per_channel": 288000
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 81.25,
+              "p10_coverage_pct": 49.548611,
+              "flash_p95_rgb": 2.053488,
+              "flash_exceedances": 0
+            },
+            "hood": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 100.0,
+              "flash_p95_rgb": 2.516671,
+              "flash_exceedances": 4
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 5.74132,
+            "wheel": 7.581597
+          },
+          "camera_p95_translation_l1_px": 1.0,
+          "camera_p05_gradient_cosine": 0.752009
+        },
+        "after": {
+          "media": {
+            "file_sha256": "c25494991f3b8642c5aadf73e38f8423500a861882b57b127f096c1b9ac78670",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": null,
+            "audio_pcm48k_samples_per_channel": 0
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 89.583333,
+              "flash_p95_rgb": 2.365154,
+              "flash_exceedances": 4
+            },
+            "hood": {
+              "median_coverage_pct": 99.305556,
+              "p10_coverage_pct": 53.784722,
+              "flash_p95_rgb": 5.869505,
+              "flash_exceedances": 19
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 4.237847,
+            "wheel": 6.572338
+          },
+          "camera_p95_translation_l1_px": 0.0,
+          "camera_p05_gradient_cosine": 0.779069
+        }
+      },
+      "blue": {
+        "proxy_gate": {
+          "proxy_gate_pass": false,
+          "checks": {
+            "door_median_directional_coverage_improved": true,
+            "hood_median_directional_coverage_retained": false,
+            "glass_and_wheel_median_mae_guard": true,
+            "hood_and_door_temporal_flash_guard": false,
+            "background_camera_registration_guard": false
+          }
+        },
+        "before": {
+          "media": {
+            "file_sha256": "88cbf645ab4d0180d0527951156fc28229ac94c2aabe8fa5d8b5bd802eb57da8",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "audio_pcm48k_samples_per_channel": 288000
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 64.409722,
+              "p10_coverage_pct": 47.326389,
+              "flash_p95_rgb": 2.170467,
+              "flash_exceedances": 1
+            },
+            "hood": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 47.986111,
+              "flash_p95_rgb": 1.969611,
+              "flash_exceedances": 3
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 5.410301,
+            "wheel": 7.191551
+          },
+          "camera_p95_translation_l1_px": 1.0,
+          "camera_p05_gradient_cosine": 0.753594
+        },
+        "after": {
+          "media": {
+            "file_sha256": "09aa0d2d91125de60d5ce8a340135560c77d5bf3592b9072fda5ad1f6cb06403",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": null,
+            "audio_pcm48k_samples_per_channel": 0
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 94.201389,
+              "flash_p95_rgb": 1.997313,
+              "flash_exceedances": 0
+            },
+            "hood": {
+              "median_coverage_pct": 96.180556,
+              "p10_coverage_pct": 56.25,
+              "flash_p95_rgb": 3.982382,
+              "flash_exceedances": 16
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 4.082755,
+            "wheel": 6.449074
+          },
+          "camera_p95_translation_l1_px": 0.0,
+          "camera_p05_gradient_cosine": 0.773148
+        }
+      },
+      "green": {
+        "proxy_gate": {
+          "proxy_gate_pass": false,
+          "checks": {
+            "door_median_directional_coverage_improved": true,
+            "hood_median_directional_coverage_retained": false,
+            "glass_and_wheel_median_mae_guard": true,
+            "hood_and_door_temporal_flash_guard": false,
+            "background_camera_registration_guard": false
+          }
+        },
+        "before": {
+          "media": {
+            "file_sha256": "fb8a2d6a0361dd178abae60c368d162d7e3aa8b075748e788e65f70ddbaa4f99",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "audio_pcm48k_samples_per_channel": 288000
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 49.131944,
+              "p10_coverage_pct": 39.6875,
+              "flash_p95_rgb": 2.110394,
+              "flash_exceedances": 0
+            },
+            "hood": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 93.402778,
+              "flash_p95_rgb": 2.027634,
+              "flash_exceedances": 2
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 5.692708,
+            "wheel": 7.237847
+          },
+          "camera_p95_translation_l1_px": 1.0,
+          "camera_p05_gradient_cosine": 0.752706
+        },
+        "after": {
+          "media": {
+            "file_sha256": "a6a80455da39926bc23e071ab5a3522fe39cb5845336a1a4023d3d848a181833",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": null,
+            "audio_pcm48k_samples_per_channel": 0
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 90.381944,
+              "flash_p95_rgb": 1.613831,
+              "flash_exceedances": 1
+            },
+            "hood": {
+              "median_coverage_pct": 96.701389,
+              "p10_coverage_pct": 52.986111,
+              "flash_p95_rgb": 3.753193,
+              "flash_exceedances": 11
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 4.27257,
+            "wheel": 6.367476
+          },
+          "camera_p95_translation_l1_px": 0.0,
+          "camera_p05_gradient_cosine": 0.77297
+        }
+      }
+    },
+    "tight": {
+      "red": {
+        "proxy_gate": {
+          "proxy_gate_pass": false,
+          "checks": {
+            "door_median_directional_coverage_improved": true,
+            "hood_median_directional_coverage_retained": true,
+            "glass_and_wheel_median_mae_guard": true,
+            "hood_and_door_temporal_flash_guard": true,
+            "background_camera_registration_guard": false
+          }
+        },
+        "before": {
+          "media": {
+            "file_sha256": "fa465667ee7de76039edf60bde2196e099f06b0043a6f07469e1e2c8da74e9c5",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "audio_pcm48k_samples_per_channel": 288000
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 81.25,
+              "p10_coverage_pct": 49.548611,
+              "flash_p95_rgb": 2.053488,
+              "flash_exceedances": 0
+            },
+            "hood": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 100.0,
+              "flash_p95_rgb": 2.516671,
+              "flash_exceedances": 4
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 5.74132,
+            "wheel": 7.581597
+          },
+          "camera_p95_translation_l1_px": 1.0,
+          "camera_p05_gradient_cosine": 0.752009
+        },
+        "after": {
+          "media": {
+            "file_sha256": "17457f1bc21ed007e8df50c594ab620fb6fe1cc54469e7001aade1700dfd8d31",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": null,
+            "audio_pcm48k_samples_per_channel": 0
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 87.604167,
+              "flash_p95_rgb": 1.951179,
+              "flash_exceedances": 3
+            },
+            "hood": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 87.013889,
+              "flash_p95_rgb": 1.816062,
+              "flash_exceedances": 4
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 4.247107,
+            "wheel": 7.083912
+          },
+          "camera_p95_translation_l1_px": 0.0,
+          "camera_p05_gradient_cosine": 0.775248
+        }
+      },
+      "blue": {
+        "proxy_gate": {
+          "proxy_gate_pass": false,
+          "checks": {
+            "door_median_directional_coverage_improved": true,
+            "hood_median_directional_coverage_retained": false,
+            "glass_and_wheel_median_mae_guard": true,
+            "hood_and_door_temporal_flash_guard": true,
+            "background_camera_registration_guard": false
+          }
+        },
+        "before": {
+          "media": {
+            "file_sha256": "88cbf645ab4d0180d0527951156fc28229ac94c2aabe8fa5d8b5bd802eb57da8",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "audio_pcm48k_samples_per_channel": 288000
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 64.409722,
+              "p10_coverage_pct": 47.326389,
+              "flash_p95_rgb": 2.170467,
+              "flash_exceedances": 1
+            },
+            "hood": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 47.986111,
+              "flash_p95_rgb": 1.969611,
+              "flash_exceedances": 3
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 5.410301,
+            "wheel": 7.191551
+          },
+          "camera_p95_translation_l1_px": 1.0,
+          "camera_p05_gradient_cosine": 0.753594
+        },
+        "after": {
+          "media": {
+            "file_sha256": "8b891a62a6ebaa0c5701ed15bbfef2be0d41e41a4279aea71e8f07dad5193963",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": null,
+            "audio_pcm48k_samples_per_channel": 0
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 94.444444,
+              "flash_p95_rgb": 1.702703,
+              "flash_exceedances": 2
+            },
+            "hood": {
+              "median_coverage_pct": 97.569444,
+              "p10_coverage_pct": 85.173611,
+              "flash_p95_rgb": 2.178451,
+              "flash_exceedances": 2
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 4.004051,
+            "wheel": 6.673611
+          },
+          "camera_p95_translation_l1_px": 0.0,
+          "camera_p05_gradient_cosine": 0.771044
+        }
+      },
+      "green": {
+        "proxy_gate": {
+          "proxy_gate_pass": false,
+          "checks": {
+            "door_median_directional_coverage_improved": true,
+            "hood_median_directional_coverage_retained": true,
+            "glass_and_wheel_median_mae_guard": true,
+            "hood_and_door_temporal_flash_guard": true,
+            "background_camera_registration_guard": false
+          }
+        },
+        "before": {
+          "media": {
+            "file_sha256": "fb8a2d6a0361dd178abae60c368d162d7e3aa8b075748e788e65f70ddbaa4f99",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "audio_pcm48k_samples_per_channel": 288000
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 49.131944,
+              "p10_coverage_pct": 39.6875,
+              "flash_p95_rgb": 2.110394,
+              "flash_exceedances": 0
+            },
+            "hood": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 93.402778,
+              "flash_p95_rgb": 2.027634,
+              "flash_exceedances": 2
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 5.692708,
+            "wheel": 7.237847
+          },
+          "camera_p95_translation_l1_px": 1.0,
+          "camera_p05_gradient_cosine": 0.752706
+        },
+        "after": {
+          "media": {
+            "file_sha256": "82ce778099af330a9fa46dea8c1d6f3d95faac4a0613c8a2b88abb46a4aca476",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": null,
+            "audio_pcm48k_samples_per_channel": 0
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 84.340278,
+              "flash_p95_rgb": 1.940737,
+              "flash_exceedances": 4
+            },
+            "hood": {
+              "median_coverage_pct": 98.958333,
+              "p10_coverage_pct": 84.479167,
+              "flash_p95_rgb": 1.694525,
+              "flash_exceedances": 0
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 4.283565,
+            "wheel": 6.822338
+          },
+          "camera_p95_translation_l1_px": 0.0,
+          "camera_p05_gradient_cosine": 0.777879
+        }
+      }
+    },
+    "motion": {
+      "red": {
+        "proxy_gate": {
+          "proxy_gate_pass": false,
+          "checks": {
+            "door_median_directional_coverage_improved": true,
+            "hood_median_directional_coverage_retained": true,
+            "glass_and_wheel_median_mae_guard": true,
+            "hood_and_door_temporal_flash_guard": true,
+            "background_camera_registration_guard": false
+          }
+        },
+        "before": {
+          "media": {
+            "file_sha256": "fa465667ee7de76039edf60bde2196e099f06b0043a6f07469e1e2c8da74e9c5",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "audio_pcm48k_samples_per_channel": 288000
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 81.25,
+              "p10_coverage_pct": 49.548611,
+              "flash_p95_rgb": 2.053488,
+              "flash_exceedances": 0
+            },
+            "hood": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 100.0,
+              "flash_p95_rgb": 2.516671,
+              "flash_exceedances": 4
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 5.74132,
+            "wheel": 7.581597
+          },
+          "camera_p95_translation_l1_px": 1.0,
+          "camera_p05_gradient_cosine": 0.752009
+        },
+        "after": {
+          "media": {
+            "file_sha256": "ee439ca101420ad6d1d2c76d11f0e835efc424f32c2a773b6ac37309b1cc7475",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": null,
+            "audio_pcm48k_samples_per_channel": 0
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 86.909722,
+              "flash_p95_rgb": 2.021118,
+              "flash_exceedances": 3
+            },
+            "hood": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 86.909722,
+              "flash_p95_rgb": 2.122977,
+              "flash_exceedances": 3
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 4.219908,
+            "wheel": 7.052662
+          },
+          "camera_p95_translation_l1_px": 0.0,
+          "camera_p05_gradient_cosine": 0.771526
+        }
+      },
+      "blue": {
+        "proxy_gate": {
+          "proxy_gate_pass": false,
+          "checks": {
+            "door_median_directional_coverage_improved": true,
+            "hood_median_directional_coverage_retained": false,
+            "glass_and_wheel_median_mae_guard": true,
+            "hood_and_door_temporal_flash_guard": true,
+            "background_camera_registration_guard": false
+          }
+        },
+        "before": {
+          "media": {
+            "file_sha256": "88cbf645ab4d0180d0527951156fc28229ac94c2aabe8fa5d8b5bd802eb57da8",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "audio_pcm48k_samples_per_channel": 288000
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 64.409722,
+              "p10_coverage_pct": 47.326389,
+              "flash_p95_rgb": 2.170467,
+              "flash_exceedances": 1
+            },
+            "hood": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 47.986111,
+              "flash_p95_rgb": 1.969611,
+              "flash_exceedances": 3
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 5.410301,
+            "wheel": 7.191551
+          },
+          "camera_p95_translation_l1_px": 1.0,
+          "camera_p05_gradient_cosine": 0.753594
+        },
+        "after": {
+          "media": {
+            "file_sha256": "408123666b144d3728df0bd3c14d012bf7bbc9614db7ec27019cd291e0002b46",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": null,
+            "audio_pcm48k_samples_per_channel": 0
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 93.506944,
+              "flash_p95_rgb": 1.934977,
+              "flash_exceedances": 0
+            },
+            "hood": {
+              "median_coverage_pct": 96.875,
+              "p10_coverage_pct": 85.868056,
+              "flash_p95_rgb": 2.265296,
+              "flash_exceedances": 2
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 4.019676,
+            "wheel": 6.573495
+          },
+          "camera_p95_translation_l1_px": 0.0,
+          "camera_p05_gradient_cosine": 0.777388
+        }
+      },
+      "green": {
+        "proxy_gate": {
+          "proxy_gate_pass": false,
+          "checks": {
+            "door_median_directional_coverage_improved": true,
+            "hood_median_directional_coverage_retained": true,
+            "glass_and_wheel_median_mae_guard": true,
+            "hood_and_door_temporal_flash_guard": true,
+            "background_camera_registration_guard": false
+          }
+        },
+        "before": {
+          "media": {
+            "file_sha256": "fb8a2d6a0361dd178abae60c368d162d7e3aa8b075748e788e65f70ddbaa4f99",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "audio_pcm48k_samples_per_channel": 288000
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 49.131944,
+              "p10_coverage_pct": 39.6875,
+              "flash_p95_rgb": 2.110394,
+              "flash_exceedances": 0
+            },
+            "hood": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 93.402778,
+              "flash_p95_rgb": 2.027634,
+              "flash_exceedances": 2
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 5.692708,
+            "wheel": 7.237847
+          },
+          "camera_p95_translation_l1_px": 1.0,
+          "camera_p05_gradient_cosine": 0.752706
+        },
+        "after": {
+          "media": {
+            "file_sha256": "8e743a227debadce2c67e98bf43aed34d9dadc2961fd52f532816a4970eb56ae",
+            "frames": 144,
+            "audio_pcm48k_stereo_sha256": null,
+            "audio_pcm48k_samples_per_channel": 0
+          },
+          "paint": {
+            "door": {
+              "median_coverage_pct": 100.0,
+              "p10_coverage_pct": 87.951389,
+              "flash_p95_rgb": 1.820736,
+              "flash_exceedances": 0
+            },
+            "hood": {
+              "median_coverage_pct": 98.784722,
+              "p10_coverage_pct": 85.277778,
+              "flash_p95_rgb": 1.694525,
+              "flash_exceedances": 0
+            }
+          },
+          "guard_median_rgb_mae": {
+            "glass": 4.288773,
+            "wheel": 6.655671
+          },
+          "camera_p95_translation_l1_px": 0.0,
+          "camera_p05_gradient_cosine": 0.777543
+        }
+      }
+    }
+  },
+  "protocol_sha256": "26532deb0f0161f681222ee65825164ae1f2c1d82aa1d95d75558140379abb5d"
+}

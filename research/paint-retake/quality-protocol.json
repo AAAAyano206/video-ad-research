@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "source_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "baseline_hypit_delivery": ".runtime/fresh100/material-retakes/delivery",
+  "baseline_cases": {
+    "red": {
+      "file": "variant-001.mp4",
+      "sha256": "fa465667ee7de76039edf60bde2196e099f06b0043a6f07469e1e2c8da74e9c5",
+      "target_rgb": [
+        170,
+        60,
+        45
+      ]
+    },
+    "blue": {
+      "file": "variant-002.mp4",
+      "sha256": "88cbf645ab4d0180d0527951156fc28229ac94c2aabe8fa5d8b5bd802eb57da8",
+      "target_rgb": [
+        60,
+        105,
+        170
+      ]
+    },
+    "green": {
+      "file": "variant-003.mp4",
+      "sha256": "fb8a2d6a0361dd178abae60c368d162d7e3aa8b075748e788e65f70ddbaa4f99",
+      "target_rgb": [
+        50,
+        135,
+        85
+      ]
+    }
+  },
+  "evaluation_only_direct": {
+    "red": {
+      "file": "direct-red.mp4",
+      "sha256": "fe4a2542966fcb9bc8852ddfb189b32742a461992db11b3ba53f1167e9c39e5a"
+    },
+    "blue": {
+      "file": "direct-blue.mp4",
+      "sha256": "7461afff40b138035a5aef647a0049bebdfe9582ca5ff4fd318fc00da848b96b"
+    },
+    "green": {
+      "file": "direct-green.mp4",
+      "sha256": "284cc75ac2e10021f3227c06ed9ef4ddc3f80be0d3a7e61caff5483fafa32010"
+    }
+  },
+  "frames": 144,
+  "fps": 24,
+  "width": 384,
+  "height": 256,
+  "regions_from_source_only": {
+    "0": {
+      "hood": [
+        153,
+        134,
+        193,
+        145
+      ],
+      "door": [
+        108,
+        135,
+        128,
+        146
+      ],
+      "glass": [
+        128,
+        119,
+        178,
+        129
+      ],
+      "wheel": [
+        120,
+        150,
+        129,
+        162
+      ]
+    },
+    "12": {
+      "hood": [
+        145,
+        136,
+        186,
+        146
+      ],
+      "door": [
+        87,
+        137,
+        107,
+        148
+      ],
+      "glass": [
+        108,
+        117,
+        155,
+        129
+      ],
+      "wheel": [
+        107,
+        151,
+        114,
+        166
+      ]
+    },
+    "36": {
+      "hood": [
+        170,
+        135,
+        214,
+        147
+      ],
+      "door": [
+        67,
+        137,
+        93,
+        151
+      ],
+      "glass": [
+        106,
+        110,
+        161,
+        125
+      ],
+      "wheel": [
+        109,
+        151,
+        121,
+        177
+      ]
+    },
+    "66": {
+      "hood": [
+        245,
+        143,
+        281,
+        159
+      ],
+      "door": [
+        78,
+        141,
+        128,
+        159
+      ],
+      "glass": [
+        150,
+        104,
+        190,
+        124
+      ],
+      "wheel": [
+        162,
+        161,
+        178,
+        194
+      ]
+    },
+    "102": {
+      "hood": [
+        285,
+        142,
+        320,
+        160
+      ],
+      "door": [
+        86,
+        143,
+        153,
+        161
+      ],
+      "glass": [
+        151,
+        105,
+        189,
+        125
+      ],
+      "wheel": [
+        205,
+        162,
+        224,
+        195
+      ]
+    },
+    "132": {
+      "hood": [
+        271,
+        138,
+        301,
+        155
+      ],
+      "door": [
+        76,
+        139,
+        145,
+        158
+      ],
+      "glass": [
+        152,
+        101,
+        189,
+        121
+      ],
+      "wheel": [
+        180,
+        155,
+        201,
+        190
+      ]
+    },
+    "143": {
+      "hood": [
+        273,
+        141,
+        303,
+        161
+      ],
+      "door": [
+        81,
+        141,
+        145,
+        159
+      ],
+      "glass": [
+        152,
+        99,
+        189,
+        119
+      ],
+      "wheel": [
+        181,
+        162,
+        202,
+        192
+      ]
+    }
+  },
+  "fixed_background_xyxy": [
+    [
+      44,
+      27,
+      339,
+      83
+    ],
+    [
+      242,
+      87,
+      370,
+      95
+    ],
+    [
+      48,
+      226,
+      355,
+      249
+    ]
+  ],
+  "method": "linearly interpolate frozen source-only boxes; normalize patches via bilinear resampling; target opponent-axis projection of candidate-minus-source RGB; compare identical frames to last Hypit material retake. Independent direct shots are for visual context only.",
+  "thresholds": {
+    "directional_paint_rgb_level": 10.0,
+    "min_door_coverage_gain_percentage_points": 5.0,
+    "minimum_retained_hood_coverage_within_percentage_points": 2.0,
+    "guard_rgb_mae_allowance_vs_baseline": 2.0,
+    "tint_flashes_second_difference_rgb_level": 3.0,
+    "flash_p95_allowance_vs_baseline_rgb": 0.5,
+    "max_p95_background_registration_l1_pixels": 1.0,
+    "min_p05_background_edge_cosine": 0.85
+  }
+}
