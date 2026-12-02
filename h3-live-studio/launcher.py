@@ -36,15 +36,15 @@ def main():
     runtime.mkdir(exist_ok=True)
     url = f"http://127.0.0.1:{args.port}/"
     version = online(url)
-    if version == 1:
+    if 0 < version < 3:
         # Older workstations can still have a live generation in progress.
         # Leave their queue and PID alone and give this version its own runtime.
         args.port += 1
-        runtime = ROOT / ".runtime" / "v2"
+        runtime = ROOT / ".runtime" / "v3"
         runtime.mkdir(exist_ok=True)
         url = f"http://127.0.0.1:{args.port}/"
         version = online(url)
-    if version < 2:
+    if version < 3:
         log = runtime / "server.log"
         with log.open("ab") as stream:
             proc = subprocess.Popen(
@@ -64,7 +64,7 @@ def main():
                 start_new_session=True,
             )
         for _ in range(80):
-            if online(url) >= 2:
+            if online(url) >= 3:
                 if proc.poll() is None:
                     (runtime / "server.pid").write_text(str(proc.pid))
                 break

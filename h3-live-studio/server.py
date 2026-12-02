@@ -26,8 +26,9 @@ BASELINE = (
 )
 SCENES = {"closing": "收尾 · 傍晚车间", "opening": "开场 · 展厅红车"}
 ID = r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
-SAMPLE = ROOT / "evidence" / "prompt50" / "batch.zip"
+SAMPLE = ROOT / "evidence" / "story50" / "batch.zip"
 RESEARCH_IMAGES = {
+    "story-h3": ROOT / "evidence/story-h3-pilot/comparison.jpg",
     "vehicle": REPO / "lienyu-h3-ad-workbench/vehicle-identity-gate/results/comparison.jpg",
     "cabin": REPO / "lienyu-h3-ad-workbench/cabin-reference-pilot/results/comparison.jpg",
     "orders": ROOT / "order_quality/evidence/batch50-review.jpg",
@@ -47,7 +48,7 @@ def settings(payload):
         raise ValueError("需要有效的 UUID 请求号。")
     if payload.get("mode") == "prompt50":
         from engine.prompt_batch import normalize
-        return key, normalize(payload)
+        return key, {**normalize(payload), "version": 2}
     if payload.get("mode") not in (None, "edit") or payload.get("scene") not in SCENES:
         raise ValueError("请选择开场或收尾镜头。")
     value = payload.get("strength")
@@ -95,6 +96,11 @@ class Studio:
 
     def submit(self, payload):
         key, options = settings(payload)
+        current = self.jobs.get(key)
+        if options.get("mode") == "prompt50" and current:
+            original = current["options"]
+            if original.get("mode") == "prompt50" and "version" not in original:
+                options.pop("version")
         job, fresh = self.jobs.create(key, options)
         if fresh:
             self.executor.submit(self.run, job)
@@ -112,8 +118,13 @@ class Studio:
         try:
             self.jobs.update(job, "starting", "开始制作", status="running")
             if options.get("mode") == "prompt50":
-                from engine.prompt_batch import run_batch
-                output = run_batch(work, options, emit)
+                if options.get("version") == 2:
+                    from engine.story_batch import run_story_batch
+                    output = run_story_batch(work, options, emit)
+                else:
+                    # Persisted legacy jobs keep their original artifact contract.
+                    from engine.prompt_batch import run_batch
+                    output = run_batch(work, options, emit)
                 for key, kind in (("master", "master"), ("manifest", "receipt"), ("bundle", "bundle")):
                     self.jobs.update(job, "archived", "保存母版、订单回执与可下载成片包。", artifact=(kind, output[key]))
                 self.jobs.update(job, "complete", "本批派生成片已完成，订单回执可查。", status="succeeded", artifact=("video", output["video"]))
@@ -309,7 +320,7 @@ class Handler(BaseHTTPRequestHandler):
                 200,
                 {
                     "app": "h3-live-studio",
-                    "version": 2,
+                    "version": 3,
                     "batch_limit": 50,
                     "baseline_url": "/media/baseline.mp4",
                     "shots": [{"id": k, "label": v} for k, v in SCENES.items()],

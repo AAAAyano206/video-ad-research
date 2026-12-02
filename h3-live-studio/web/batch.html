@@ -1,41 +1,89 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>H3 母版与批量制作</title>
-  <link rel="stylesheet" href="/static/styles.css"><link rel="stylesheet" href="/static/batch.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>H3 剧情派生工作台</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="stylesheet" href="/static/batch.css">
   <script defer src="/static/batch.js"></script>
 </head>
 <body class="batch-screen">
 <header class="topbar">
   <a class="brand" href="/"><span class="brand-mark batch-mark" aria-hidden="true">H3</span><span>汽车广告工作台</span></a>
-  <nav aria-label="制作方式"><a class="current" href="/" aria-current="page">母版批量制作</a><a href="/edit">单镜头替换</a></nav>
+  <nav aria-label="制作方式"><a class="current" href="/" aria-current="page">剧情派生</a><a href="/edit">单镜头替换</a></nav>
 </header>
 <main class="batch-main">
-  <header class="batch-heading"><div><h1>从一条母版生成<span>投放版本</span></h1><p>输入一条提示词，在 ModelArts 上用原 H3 生成母版。每批共享这条母版，最多导出 50 条视频。</p></div>
-  <div class="batch-nav"><a class="action-link" href="/sample/">播放已验证的 50 条样片</a><label class="history-label">查看最近批次<select id="history"><option value="">本次制作</option></select></label></div></header>
-  <div class="batch-grid">
-   <section class="brief-panel">
-    <h2>制作设置</h2>
-    <form id="batch-form"><label for="prompt">母版提示词</label><textarea id="prompt" name="prompt" minlength="1" maxlength="1200" rows="7" required spellcheck="false" placeholder="描述汽车外观、场景、机位和声音">A single continuous automotive commercial shot. One unbranded midnight blue fastback coupe with five split-spoke silver wheels and a narrow full-width rear light strip, parked on dry concrete in a quiet modern silver showroom. A smooth, slow camera moves from rear three-quarter view along the driver's side. Keep the exact same car and wheels visible throughout. Soft daylight, realistic proportions, no people, no writing or logos. Natural quiet ambient sound.</textarea>
-      <div class="input-row"><label>派生条数<input id="count" name="count" type="number" min="1" max="50" required value="50"></label><label>母版种子<input id="seed" name="seed" type="number" step="1" min="0" max="2147483647" required value="26001"></label></div>
-      <button type="submit" id="make" class="make">生成母版并开始制作 <span aria-hidden="true">→</span></button>
-      <div id="error" class="error" role="alert" hidden></div>
-    </form>
-    <div id="job-live" hidden><div class="run-line"><h3>批次进度</h3><span id="state"></span></div><progress id="progress" max="50" value="0" aria-label="派生进度"></progress><p id="stage" aria-live="polite"></p><button type="button" class="action-link" id="retry" hidden>继续这个批次</button><details><summary>运行记录</summary><small id="job-id"></small><ol id="events"></ol></details></div>
-   </section>
-   <section class="preview-panel"><div class="panel-head"><h2>视频预览</h2><div class="preview-switch"><button type="button" id="show-master" aria-pressed="true">母版</button><button type="button" id="show-variant" disabled aria-pressed="false">派生版</button></div></div>
-    <div class="screen"><video id="player" controls playsinline preload="metadata" hidden></video><div id="empty"><strong>母版预览</strong><span>H3 完成后在这里播放</span></div></div>
-    <div class="video-meta"><div><strong id="video-title">等待本批母版</strong><p id="video-detail">母版和订单视频均取自实际运行结果。</p></div><a id="download-one" class="action-link" hidden download>下载视频</a></div>
-   </section>
+  <header class="batch-heading">
+    <div><h1>同一剧情，<span>不同车型、车色和环境</span></h1><p>输入一条提示词，由 ModelArts 上的原 H3 生成母版，再从同一剧情制作最多 50 条替换车型、车色和环境的 3D 变体。</p></div>
+    <div class="batch-nav">
+      <a class="action-link" id="sample-link" href="/?sample=1">回放实测样批</a>
+      <label class="history-label">最近批次<select id="history"><option value="">选择已提交的批次</option></select></label>
+    </div>
+  </header>
+  <div id="sample-note" class="sample-note" hidden><span>正在回放已经生成的样片。</span><a href="/">创建新批次 →</a></div>
+  <div class="batch-grid" id="workspace">
+    <section class="brief-panel" id="brief-panel">
+      <h2>制作设置</h2>
+      <form id="batch-form">
+        <label for="prompt">母版提示词</label>
+        <textarea id="prompt" name="prompt" minlength="1" maxlength="1200" rows="7" required spellcheck="false" placeholder="描述汽车、环境、剧情动作和镜头顺序">A single continuous automotive commercial shot. One unbranded midnight blue fastback coupe parked on dry concrete in a quiet modern silver showroom. Start at a rear three-quarter angle, smoothly track along the driver's side, then settle on a clear side profile. Keep the same car, wheel design and paint across the shot. Soft daylight, natural quiet ambient sound.</textarea>
+        <p class="prompt-note">当前支持一段连续的停车展示镜头：从车辆后侧绕向驾驶员一侧，停在侧面。提示词可以描述母版的车和场景。</p>
+        <div class="input-row">
+          <label>派生条数<input id="count" name="count" type="number" min="1" max="50" required value="50"></label>
+          <label>母版种子<input id="seed" name="seed" type="number" step="1" min="0" max="2147483647" required value="26001"></label>
+        </div>
+        <button type="submit" id="make" class="make">生成母版并开始制作 <span aria-hidden="true">→</span></button>
+        <div id="error" class="error" role="alert" hidden></div>
+      </form>
+      <div id="job-live" hidden>
+        <div class="run-line"><h3>批次进度</h3><span id="state"></span></div>
+        <progress id="progress" max="50" value="0" aria-label="派生进度"></progress>
+        <p id="stage" aria-live="polite"></p>
+        <button type="button" class="action-link" id="retry" hidden>继续这个批次</button>
+        <details><summary>运行记录</summary><small id="job-id"></small><ol id="events"></ol></details>
+      </div>
+    </section>
+    <section class="preview-panel">
+      <div class="panel-head compare-head">
+        <div><h2>母版与变体对照</h2><p id="compare-note">选择一条变体，在同一秒查看车身、漆色、环境和剧情动作。</p></div>
+        <button class="action-link" type="button" id="compare-play" aria-pressed="false" disabled>同步播放</button>
+      </div>
+      <div id="compare-media" class="compare-media">
+        <div class="movie">
+          <h3>母版</h3>
+          <div class="screen"><video id="master-player" controls playsinline preload="metadata" aria-label="母版视频" hidden></video><div class="empty" id="master-empty"><strong>等待 H3 母版</strong></div></div>
+          <div class="video-meta"><p id="master-detail"></p><a id="download-master" class="action-link" hidden download>下载母版</a></div>
+        </div>
+        <div class="movie">
+          <h3 id="variant-title" aria-live="polite">画面变体</h3>
+          <div class="screen"><video id="variant-player" controls playsinline muted preload="metadata" aria-label="派生视频" hidden></video><div class="empty" id="variant-empty"><strong>等待派生视频</strong></div></div>
+          <div class="video-meta"><p id="variant-detail"></p><a id="download-one" class="action-link" hidden download>下载变体</a></div>
+        </div>
+      </div>
+      <div id="story-panel" class="story-panel" hidden>
+        <div class="panel-head"><h3>共享剧情</h3><p id="story-label"></p></div>
+        <ol id="story-beats" class="story-beats" aria-label="剧情段落"></ol>
+      </div>
+      <div id="play-feedback" class="play-feedback" role="status" hidden></div>
+    </section>
   </div>
-  <section class="order-panel"><div class="panel-head"><div><h2>本批成片 <span id="order-count"></span></h2><p id="order-info">导出完成后可逐条播放，或下载整批视频。</p></div><div class="downloads"><a id="manifest" hidden download="manifest.json">订单回执</a><a id="bundle" class="action-link" hidden download="variants.zip">下载整批 ZIP</a></div></div>
-    <ul id="orders" aria-label="订单列表"></ul>
+  <div id="sample-error" class="error" role="alert" hidden></div>
+  <section class="order-panel">
+    <div class="panel-head"><div><h2 id="order-heading">画面变体 <span id="order-count"></span></h2><p id="order-info">完成后可按车型、车色或环境筛选，并逐条对照母版。</p></div><div class="downloads"><a id="manifest" hidden download="manifest.json">制作回执</a><a id="bundle" class="action-link" hidden download="variants.zip">下载整批 ZIP</a></div></div>
+    <div id="variant-filters" class="variant-filters" hidden>
+      <label>车型<select id="vehicle-filter"><option value="">全部</option></select></label>
+      <label>车色<select id="paint-filter"><option value="">全部</option></select></label>
+      <label>环境<select id="environment-filter"><option value="">全部</option></select></label>
+      <output id="filter-result" aria-live="polite"></output>
+    </div>
+    <ul id="orders" aria-label="派生成片列表"></ul>
   </section>
-  <section class="order-panel research-panel"><h2>交付前要检查什么</h2><div class="research-grid">
-    <a href="/research/vehicle" target="_blank" rel="noopener"><strong>指定车型与车标</strong><span>同一母版能追踪素材来源，商品身份仍需对照参考车的灯、轮毂、标志及侧窗。</span><b>看车型对照图 ↗</b></a>
-    <a href="/research/cabin" target="_blank" rel="noopener"><strong>副驾从何时就坐</strong><span>对照座舱参考画面，检查首帧和后续时点的人数、就坐状态、驾驶员与方向盘位置。</span><b>看座舱对照图 ↗</b></a>
-    <a href="/research/orders" target="_blank" rel="noopener"><strong>投放承诺与成片</strong><span>本批城市字幕表示投放地区。当地取景需另有地点证据；文案、时长和原声按订单核对。</span><b>看订单抽帧图 ↗</b></a>
+  <section class="order-panel research-panel"><h2>怎么核对画面</h2><div class="research-grid">
+    <a href="/research/story-h3" target="_blank" rel="noopener"><strong>原 H3 按母版参考生成</strong><span>同刻对比母版、红色皮卡和白色 SUV，检查外观和轨迹。</span><b>原生参考对照图 ↗</b></a>
+    <a href="/research/vehicle" target="_blank" rel="noopener"><strong>指定车型与车标</strong><span>对照实物参考里的车灯、轮毂、标志和侧窗轮廓。</span><b>车型对照图 ↗</b></a>
+    <a href="/research/cabin" target="_blank" rel="noopener"><strong>副驾从何时就坐</strong><span>检查首帧和后续时点的人数、就坐状态、驾驶员与方向盘位置。</span><b>座舱对照图 ↗</b></a>
   </div></section>
 </main>
-</body></html>
+</body>
+</html>
