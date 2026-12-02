@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>汽车广告演示｜中间段是潜空间生成的</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; color: #eef3f1; background: #10191d; font: 16px/1.55 system-ui, sans-serif; }
+main { max-width: 1250px; margin: auto; padding: 24px; }
+h1 { font-size: clamp(1.55rem, 3vw, 2.35rem); margin: 0 0 10px; }
+h2 { margin: 0 0 10px; font-size: 1.18rem; }
+p { margin: 8px 0; }
+a { color: #a5e7d9; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 18px 0; }
+.card { padding: 14px; border: 1px solid #334946; background: #172629; border-radius: 10px; }
+video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #060c0d; }
+.controls { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+button, select { color: #eef3f1; background: #253d3d; border: 1px solid #577570; border-radius: 7px; padding: 7px 10px; font: inherit; cursor: pointer; }
+button.primary { background: #b7f1e2; color: #122622; font-weight: 650; }
+.muted, output { color: #bdcdce; }
+dt { font-weight: 700; } dd { margin: 0 0 10px; color: #bdcdce; }
+@media (max-width: 620px) { main { padding: 13px; } .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>中间段是潜空间生成的</h1>
+  <p>ModelArts 原 H3 的真实归档样本。中间 6 秒从保存的条件包、初始潜变量和噪声重放。定向版改了条件向量，并在每步采样后把车外区域的 latent 写回原轨迹。</p>
+  <p class="muted">林间红车换蓝的一个研究样例。派生图没有文字输入和文本编码节点。旧批 9/9 命中蓝漆，严格保护车身、场景、机位和细节合计 0/9。</p>
+  <div class="grid">
+    <section class="card">
+      <h2>T0 原样重放</h2>
+      <video id="original" src="original.mp4" controls playsinline preload="metadata" aria-label="T0 原样重放成片"></video>
+      <p><a href="original.mp4" download>下载原片</a></p>
+    </section>
+    <section class="card">
+      <h2 id="variant-title">M1 定向编辑＋逐步 latent 写回</h2>
+      <video id="variant" src="latent-target.mp4" controls playsinline preload="metadata" muted aria-label="选中的潜空间成片"></video>
+      <p><a id="download" href="latent-target.mp4" download>下载这条成片</a></p>
+    </section>
+  </div>
+  <div class="controls" aria-label="对照播放">
+    <label>对照方式
+      <select id="method">
+        <option value="target">M1 定向编辑</option>
+        <option value="random">M2 随机方向对照</option>
+      </select>
+    </label>
+    <button class="primary" id="play" type="button">同刻播放</button>
+    <button data-seek="6.5" type="button">6.5 秒</button>
+    <button data-seek="8.75" type="button">8.75 秒</button>
+    <button data-seek="11.5" type="button">11.5 秒</button>
+    <output id="notice" aria-live="polite"></output>
+  </div>
+  <dl>
+    <dt>三个中间镜头怎样比较</dt>
+    <dd>T0 原样重放，M1 改目标方向，M2 换成同等强度的随机方向。三路的初始潜变量、音画噪声及四步采样一致。</dd>
+    <dt>Hypit 怎样组回广告</dt>
+    <dd>共用开场和收尾，只重绑定 6–12 秒的车镜画面。两条变体的公共 288 帧与完整音轨通过一致性验证。</dd>
+  </dl>
+  <a href="evidence.json">查看实际生成回执、盲评与 Hypit 验证</a>
+</main>
+<script>
+  const original = document.getElementById("original");
+  const variant = document.getElementById("variant");
+  const play = document.getElementById("play");
+  const notice = document.getElementById("notice");
+  const pair = [original, variant];
+  const methods = {
+    target: { file: "latent-target.mp4", title: "M1 定向编辑＋逐步 latent 写回" },
+    random: { file: "latent-random.mp4", title: "M2 随机方向＋同样 latent 写回" }
+  };
+  let position = 0;
+  function pausePair() {
+    for (const video of pair) video.pause();
+    play.textContent = "同刻播放";
+  }
+  function seek(seconds) {
+    pausePair();
+    position = seconds;
+    for (const video of pair) if (video.readyState) video.currentTime = seconds;
+  }
+  for (const video of pair) {
+    video.addEventListener("loadedmetadata", () => { video.currentTime = position; });
+    video.addEventListener("ended", pausePair);
+  }
+  document.getElementById("method").addEventListener("change", event => {
+    pausePair();
+    position = original.currentTime;
+    const method = methods[event.target.value];
+    variant.src = method.file;
+    document.getElementById("variant-title").textContent = method.title;
+    document.getElementById("download").href = method.file;
+  });
+  for (const button of document.querySelectorAll("[data-seek]")) {
+    button.addEventListener("click", () => seek(Number(button.dataset.seek)));
+  }
+  play.addEventListener("click", async () => {
+    notice.textContent = "";
+    if (pair.some(video => !video.paused)) {
+      pausePair();
+      return;
+    }
+    const time = original.ended ? 0 : original.currentTime;
+    if (pair.some(video => !video.readyState)) {
+      notice.textContent = "视频正在加载";
+      return;
+    }
+    for (const video of pair) video.currentTime = time;
+    play.textContent = "暂停";
+    try {
+      await Promise.all(pair.map(video => video.play()));
+    } catch {
+      pausePair();
+      notice.textContent = "播放未能开始，请重试";
+    }
+  });
+</script>
+</body>
+</html>
