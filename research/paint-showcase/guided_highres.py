@@ -144,15 +144,17 @@ def examine(out,start,result,matte,locked, *, control_title='1.5x resized contro
         raise ValueError('Native paint escaped the protected registered geometry')
     squares=[]
     for a,b,m in zip(lum0,lum1,region,strict=True):
+        if not np.any(m):
+            continue
         av=cv2.GaussianBlur(a,(0,0),1.1)
         bv=cv2.GaussianBlur(b,(0,0),1.1)
         squares.append([np.median(np.abs((a-av)[m])),np.median(np.abs((b-bv)[m]))])
-    edges = np.median(squares,axis=0)
+    edges = np.median(squares,axis=0).tolist() if squares else [None,None]
     draw_review(out,before,after,control_title,candidate_title)
     return {'outside_paint_pre_encoding_changed_pixels':int(px),
             'rear_panel_pre_encoding_changed_pixels':0,
-            'control_luma_high_frequency_median':float(edges[0]),'candidate_luma_high_frequency_median':float(edges[1]),
-            'candidate_mean_abs_luma_change_in_paint':float(np.abs(lum1-lum0)[region].mean()),
+            'control_luma_high_frequency_median':edges[0],'candidate_luma_high_frequency_median':edges[1],
+            'candidate_mean_abs_luma_change_in_paint':float(np.abs(lum1-lum0)[region].mean()) if squares else None,
             'candidate_mean_abs_luma_difference_outside_after_encoding':float(np.abs(lum1-lum0)[matte==0].mean())}
 
 

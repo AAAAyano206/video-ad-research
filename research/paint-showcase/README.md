@@ -4,9 +4,9 @@
 
 ## 本机预演入口
 
-- 红车固定母版 `.runtime/paint-showcase/rehearsal-red-clearcoat/index.html`。原 H3 实跑的 576×384 宽倒影经轻柔过渡与同源暗部层，再进行 Hypit 交付。播放器含独立 H3 对照。未经柔边的宽倒影仍在 `.runtime/paint-showcase/rehearsal-red-reflection/index.html`。
+- 红车固定母版 `.runtime/paint-showcase/rehearsal-red-depth/index.html`。原 H3 实跑的 576×384 宽倒影经轻柔过渡，再实际编辑漆面暗红潜变量和投影，交给 Hypit。播放器含独立 H3 对照。柔边阶段在 `.runtime/paint-showcase/rehearsal-red-clearcoat/index.html`。
 - 蓝车备用 `.runtime/paint-showcase/rehearsal-blue/index.html`。使用另一条已归档 Ref2VA 酒红研究片作母版，实际做钴蓝材质潜变量变体。备用路线与固定银灰母版分开。
-- 离线包分别是同目录上一级的 `原H3同母版清漆红车离线演示.zip` 和 `备用蓝车离线审片.zip`。完整 MP4 保存在原实验电脑。播放器复制已读回的原始交付文件。
+- 离线包分别是同目录上一级的 `原H3同母版暗红层次离线演示.zip` 和 `备用蓝车离线审片.zip`。完整 MP4 保存在原实验电脑。播放器复制已读回的原始交付文件。
 
 ## 固定银车的实测
 
@@ -28,9 +28,11 @@
 
 **清漆柔边与暗部。** 使用上述秩三的真实解码变化，贴随同一车身做 2.1 像素竖向柔化、0.88 倍倒影，并叠加 0.64 倍真实暗部解码变化。合成前范围外及后轮前板无改动。实际 Hypit 2 次构建、9 个本地操作，母版原声逐样本一致。三处同秒对照中暖倒影保留、硬边减轻。成片门板色向波动 P95 **3.25→2.75**，机盖 **2.99→3.50**。更强柔边和另一路原 H3 三步局部采样削弱暖光，未选作主片。独立 H3 直出的倒影过渡仍更深、更柔。
 
+**暖反光下的暗红层次。** 以柔边候选为同编码对照。将原银灰车肩线运动和归档 Ref2VA 的对齐宽度统计用于参考，在原 H3 VAE 编码和解码，0.86 倍潜变量写入时分别有无新增隔离秩三。5.58 秒 973 个下门板中间调像素，预交付解码图相对柔边平均降低 **3.08、3.67** 个亮度级，暗红体积小幅增强且暖反光保留。新隔离投影的留出激活误差 **0.002638→0.002460**。最终实际 Hypit 版冻结原声与素材运镜，独立 H3 的暖反光和深暗过渡仍更有层次。
+
 **备用蓝车。** 另一条 Ref2VA 研究母版经原 H3 VAE 潜变量差值、隔离秩一权重和 Hypit 输出。144 帧固定漆面蓝减红逐帧中位从 **−12→24**，原声逐样本一致。它的暗侧门更深，单独与现有蓝色 H3 对照，不用于固定银灰母版性能结论。
 
-[红色清漆柔边成片对照](evidence/clearcoat-edge-comparison.jpg) · [配对参考图](evidence/wide-reflection-reference.jpg) · [宽倒影与新权重回执](evidence/wide-reflection-rank3.json) · [真实 Hypit 回执](evidence/clearcoat-edge-hypit.json) · [原生高分辨率实跑](evidence/native-red.json)
+[暗红层次同秒成片](evidence/clearcoat-depth-comparison.jpg) · [新配对参考图](evidence/clearcoat-depth-reference.jpg) · [原 H3 潜变量与新权重回执](evidence/clearcoat-depth-rank3.json) · [真实 Hypit 回执](evidence/clearcoat-depth-hypit.json) · [原生高分辨率实跑](evidence/native-red.json)
 
 ## 复跑顺序
 

@@ -1,0 +1,81 @@
+{
+  "method": "source ridge geometry and bounded measured material width; reshape old glow and deepen subjacent lower mids",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "native_source_sha256": "5a9474cf515a61ae63875ce47dd0412f132c445e0869317015a5a3c0aee360ae",
+  "native_lineage_sha256": "a39d5f3b24743916e27abbd79bb0f59abc568f52867be58aed7710d3ddb9dbb3",
+  "guide_sha256": "f6b99d9ac9d88d3bdb25c474e5155072f0b5f20895461e1fc82533d33959c28a",
+  "tracked_fields_sha256": "0161e9b3ab9e8a2822a0f7d1b61a79d3f146eb9d8e40ed049708cab499076f90",
+  "tracking_inputs": {
+    "lamp-window.npz": "06d65284e4b6499eb1cb867b50507efd41a244d91a5fe5ef0bf77b3bd26909ec",
+    "mirror-masks.npz": "0e5fb8fdbdaa602261d68c564d987ec93d5c260b3da21a8177b48d75e271068f"
+  },
+  "guide_usage": "source-conditioned Ref2VA smoothed per-column warmth and width only",
+  "h3_direct_used_as_input": false,
+  "codec": "576x384 H.264 qp 0 yuv420p 24 fps, 144 plus 14 tail frames",
+  "source_resolution": [
+    576,
+    384
+  ],
+  "source_frames": 144,
+  "padded_frames": 158,
+  "fps": 24,
+  "reference_sha256s": {
+    "neutral": "1b3774a0091ff04630f227e9d057771d52980f7bcdb9a920c4d4ae6ec80ea0fd",
+    "clearcoat": "b8401b48052254fb5bbd26ccee59687f4925be7ca3a56ee33c1accfd783c63d2"
+  },
+  "variants": {
+    "neutral": {
+      "sha256": "1b3774a0091ff04630f227e9d057771d52980f7bcdb9a920c4d4ae6ec80ea0fd",
+      "before_encoding_rgb_sha256": "6605d49e1a2567354a582a905840337d27e54ae0aeeafb630cdb7f516dfc8a26"
+    },
+    "clearcoat": {
+      "sha256": "b8401b48052254fb5bbd26ccee59687f4925be7ca3a56ee33c1accfd783c63d2",
+      "before_encoding_rgb_sha256": "d911e50807168e057b70d062c160830abe265eb4cd81231bcb18894288f52d11"
+    }
+  },
+  "pre_encode_mask_sha256": "5156ba75e46d29fc1cb4414169c8a2b96f2e99b3dba165fb4917bb8baaa3ff37",
+  "figure_sha256": "ada8847281042768c1682153da9205b57d5f82d8a7aededd97c294817b1d1136",
+  "outside_mask_pixels_changed_before_encoding": 0,
+  "protected_floor_or_glint_changes_before_encoding": 0,
+  "frame_metrics": {
+    "64": {
+      "silver_ridge_columns": 81,
+      "width_px_at_576_percentiles": [
+        5.0512,
+        5.384,
+        5.8154
+      ],
+      "touched_pixels": 1940,
+      "strong_lower_mid_pixels": 366,
+      "mean_lower_mid_luma_delta": -3.852916717529297,
+      "strong_clearcoat_pixels": 894,
+      "mean_clearcoat_abs_luma_delta": 3.1395556926727295
+    },
+    "104": {
+      "silver_ridge_columns": 108,
+      "width_px_at_576_percentiles": [
+        3.517,
+        5.1298,
+        6.3427
+      ],
+      "touched_pixels": 3118,
+      "strong_lower_mid_pixels": 607,
+      "mean_lower_mid_luma_delta": -3.224426746368408,
+      "strong_clearcoat_pixels": 1343,
+      "mean_clearcoat_abs_luma_delta": 4.997682571411133
+    },
+    "134": {
+      "silver_ridge_columns": 106,
+      "width_px_at_576_percentiles": [
+        3.4002,
+        5.0943,
+        6.0357
+      ],
+      "touched_pixels": 3035,
+      "strong_lower_mid_pixels": 973,
+      "mean_lower_mid_luma_delta": -4.257595062255859,
+      "strong_clearcoat_pixels": 1078,
+      "mean_clearcoat_abs_luma_delta": 4.694234371185303
+    }
+  }
+}
