@@ -101,7 +101,8 @@
     if (!source) return;
     const applyTime = () => {
       if (player.getAttribute("src") === source) {
-        player.currentTime = Math.max(0, Math.min(seconds, player.duration));
+        const target = Math.max(0, Math.min(seconds, player.duration));
+        if (Math.abs(player.currentTime - target) > 0.004) player.currentTime = target;
       }
     };
     if (player.readyState > 0) applyTime();
@@ -399,8 +400,8 @@
     updateSyncButton();
     try {
       await Promise.all([master.play(), variant.play()]);
-    } catch (error) {
-      if (!linked || error.name === "AbortError") return;
+    } catch {
+      if (!linked) return;
       stopComparison();
       feedback.textContent = "浏览器无法同时播放两个视频，可在两个播放器分别拖到同一时点。";
       feedback.hidden = false;

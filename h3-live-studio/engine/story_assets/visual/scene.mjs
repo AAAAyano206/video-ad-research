@@ -93,7 +93,7 @@ async function loadEnvironment(id) {
     return response.json();
   });
   const [hdr, panorama, concrete, normal] = await Promise.all([
-    hf.loadAsync(`/environments/${id}.hdr`),
+    hf.loadAsync(`/environments/${id === "studio" ? "studio-light" : id}.hdr`),
     tl.loadAsync(`/environments/${id}.jpg`),
     tl.loadAsync(`/environments/${id}-ground.jpg`),
     tl.loadAsync(`/environments/${id}-normal.jpg`),
@@ -168,6 +168,9 @@ async function select(job) {
     contact.texture.dispose();
     contact.material.dispose();
   }
+  const studio = env.studioLook;
+  const photo = studio && job.reflectionTrial !== "virtual";
+  const polished = photo && job.reflectionTrial !== "photo";
   for (const material of car.painted) {
     material.color.set(paintColors[job.paint_id]);
     material.metalness = .37;
@@ -175,21 +178,22 @@ async function select(job) {
     material.envMapIntensity = 1.23;
     if (material.isMeshPhysicalMaterial) {
       material.clearcoat = .96;
-      material.clearcoatRoughness = .18;
+      material.clearcoatRoughness = polished ? (job.photoRoughness ?? env.cfg.photoRoughness) : .18;
     }
   }
   currentCar = car;
   currentEnvironment = env;
   contact = shadowFootprints(car.footprints);
   scene.add(car.car, env.stage, contact.group);
-  const studio = env.studioLook;
-  scene.environment = studio?.environment.texture || env.specular.texture;
-  scene.environmentIntensity = env.cfg.reflectance || 1;
+  scene.environment = photo || !studio ? env.specular.texture : studio.environment.texture;
+  scene.environmentIntensity = photo ? (job.photoGain ?? env.cfg.photoGain) : env.cfg.reflectance || 1;
   const negative = job.camera[0].azimuth < 0;
   const yy = negative ? (env.cfg.rotation || 0) : (env.cfg.rightRotation ?? env.cfg.rotation ?? 0);
   const rotation = THREE.MathUtils.degToRad(yy);
   env.coastLook?.setSide(negative);
-  scene.environmentRotation.y = studio ? 0 : rotation;
+  scene.environmentRotation.y = photo
+    ? THREE.MathUtils.degToRad((job.photoAngle ?? env.cfg.photoAngle) * (negative ? 1 : -1))
+    : (studio ? 0 : rotation);
   scene.backgroundRotation.y = rotation;
   scene.background = studio?.background || env.panorama;
   scene.fog = studio?.fog || null;
@@ -200,6 +204,13 @@ async function select(job) {
   key.intensity = studio ? 1.8 : 2.30;
   bounce.position.set(-4.3 * side, 3.9, 2.2);
   bounce.intensity = studio ? .63 : .34;
+  if (!studio && job.reflectionTrial !== "virtual") {
+    // Rotate the light direction by the same amount as the photographed horizon.
+    key.position.fromArray(env.cfg.sunDirection)
+      .applyAxisAngle(new THREE.Vector3(0, 1, 0), rotation).multiplyScalar(9);
+    bounce.position.set(4.3 * side, 3.9, -2.2);
+    bounce.intensity = .72;
+  }
   lighting.intensity = studio ? .44 : .55;
   renderer.shadowMap.needsUpdate = true;
 }

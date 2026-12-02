@@ -67,6 +67,7 @@ def prepare_renderer():
         raise RuntimeError("请在 engine/story_assets/visual 运行 npm ci 安装本机渲染组件。")
     sources = [VISUAL / name for name in ("render.mjs", "scene.mjs", "studio-look.mjs", "coast-look.mjs", "render.html", "package-lock.json")]
     sources += [VISUAL / "models" / f"{key}.glb" for key in VEHICLES]
+    sources += [VISUAL / "environments" / "studio-light.hdr"]
     sources += [VISUAL / "environments" / f"{key}.{ext}" for key in ENVIRONMENTS for ext in ("json", "hdr", "jpg")]
     sources += [VISUAL / "environments" / f"{key}-{kind}.jpg" for key in ENVIRONMENTS for kind in ("ground", "normal")]
     for source in sources:
@@ -229,7 +230,7 @@ def run_story_batch(work, options, emit):
             "master": "master.mp4", "master_sha256": master["video_sha256"], "master_seconds": SECONDS,
             "h3_requests": master["graph_count"], "variant_h3_requests": 0,
             "camera_interpolation": "monotone_cubic_between_master_anchors",
-            "render_look": "studio_light_and_harbor_contact",
+            "render_look": "captured_studio_light",
             "credits": ["车身：vinish.dev，CC BY 4.0。重新着色。", "环境：Poly Haven，CC0。摄影环境重采样并用于反射。"],
             "prompt_id": master["prompt_id"], "story": story,
             "local_render_seconds": round(time.monotonic() - start, 3),

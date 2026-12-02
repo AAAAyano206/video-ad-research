@@ -12,6 +12,12 @@
 
 [图文研究手册](汽车视频广告技术验证报告.docx)从流程图开始，第 3 页可按原 16 个研究方向查证据。[研究学习路线](研究学习路线.md)按车型、座舱、声音与质量评估整理了论文、官方工程和练习。
 
+## 本地演示与研究文件
+
+- [最新可播成片、整批 ZIP、光照对照和成片回执](h3-live-studio/evidence/story50/README.md)集中在同一个目录。从[工作台样批](http://127.0.0.1:8765/?sample=1)或 ZIP 内的 index.html 打开。
+- 研究查看 [Word 手册](汽车视频广告技术验证报告.docx)和 [研究方向](PROJECT_PROGRESS.md)。原 H3 两条参考编辑记录在[原生 H3 对照](h3-live-studio/evidence/story-h3-pilot/README.md)。
+- 本地验证完成后的渲染缓存和候选灯光按轮次归档于 h3-live-studio/.runtime/archive/。根目录的《汽车广告演示》属于早期样例。
+
 ## 结论速览
 
 更新于 2026-12-02。按 16 个原始方向整理的证据、停做条件和后续实验见[研究手册](汽车视频广告技术验证报告.docx)与[研究总览](PROJECT_PROGRESS.md)。
