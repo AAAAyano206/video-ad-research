@@ -6,7 +6,7 @@
 
 ## 最新的原 H3＋Hypit 工作台
 
-一条 18 秒母版来自三段提示词生成的原 H3 素材。50 个订单只让原 H3 参考编辑中间车镜头。Hypit 把新镜头放回原时间线，每条保留相同的开场、收尾和完整母版声音。[本机工作台](http://127.0.0.1:8765/native-ad/) · [成片、离线包及复核证据](h3-live-studio/evidence/native-delivery/README.md)
+一条 18 秒母版来自三段提示词生成的原 H3 素材。50 个订单只让原 H3 参考编辑中间车镜头。Hypit 把新镜头放回原时间线，每条保留相同的开场、收尾和完整母版声音。[本机实时工作台](http://127.0.0.1:8765/native-ad/) · [离线演示入口](汽车广告演示/index.html) · [下载完整 ZIP](汽车广告演示.zip) · [复核证据](h3-live-studio/evidence/native-delivery/README.md)
 
 **51/51 个文件通过技术验收，49/50 条变体通过三个时点的目视筛查。** 022 深蓝皮卡的车头仍需留出构图余量，独立全片通过数待核定。[Word 手册](汽车视频广告技术验证报告.docx)第 4–6 页看本轮成片和数字，第 7–10 页看下一阶段的对照实验和门槛。[下一阶段工作单及 16 项台账](PROJECT_PROGRESS.md#下一阶段工作单)
 
@@ -30,7 +30,8 @@
 
 - [早期停车绕拍、整批 ZIP 和光照对照](h3-live-studio/evidence/story50/README.md)集中在同一个目录。从[工作台历史样批](http://127.0.0.1:8765/?sample=1)或 ZIP 内的 index.html 打开。
 - 研究查看 [Word 手册](汽车视频广告技术验证报告.docx)和 [研究方向](PROJECT_PROGRESS.md)。原 H3 两条参考编辑记录在[原生 H3 对照](h3-live-studio/evidence/story-h3-pilot/README.md)。
-- 本地验证完成后的渲染缓存和候选灯光按轮次归档于 h3-live-studio/.runtime/archive/。根目录的《汽车广告演示》属于早期样例。
+- 根目录的《汽车广告演示》对应最新原 H3＋Hypit 的 1＋50 成片。下载 ZIP 并解压后，双击 `index.html` 即可离线筛选和同刻播放。[历史四版工作台](汽车广告演示/历史四版对照.html)
+- 本地验证完成后的渲染缓存和候选灯光按轮次归档于 h3-live-studio/.runtime/archive/。
 
 ## 结论速览
 
@@ -101,7 +102,7 @@ video-ad-research/
 ├── lienyu-h3-localized-edit/    区域约束与原镜头潜变量回注
 ├── lienyu-h3-ad-workbench/      部件换色工作台与成本对照
 ├── h3-live-studio/              实时广告工作台（ModelArts 生成 + Hypit 导出）
-├── 汽车广告演示/                 四版对照台、车型编辑对照与离线演示
+├── 汽车广告演示/                 原 H3＋Hypit 母版与 50 条变体的离线工作台
 └── hypit-upstream-main/         Hypit 上游快照（见下方合规说明）
 ```
 
@@ -139,7 +140,7 @@ python3 h3-ad-template-extraction/extract_pixel_template.py source.mp4 --output 
 | 代码、脚本、配置、文档 | ✅ | 全部入库 |
 | `results/`、`r2/` 下的文本记录（`*.json`、`*.jsonl`、`*.csv`、`*.md`、`*.txt`、`*.py`） | ✅ | 指标、评估清单、标注与回执，约 15 MB |
 | 文档中链接的证据媒体（`*.mp4`、对比图 `*.jpg`、`*.png`） | ✅ | 用 `git add -f <path>` 显式入库，保证 README / 进度表里的链接可点 |
-| 演示包 `汽车广告演示.zip` | ✅ | 完整离线演示的整包下载入口，约 18 MB |
+| 演示包 `汽车广告演示.zip` | ✅ | 原 H3＋Hypit 的 1＋50 条成片、离线工作台与核验记录，约 51 MiB |
 | `results/`、`r2/` 下其余音视频、`*.npz`、`*.pngstream`、`*.wav` 等实验产物 | ❌ | 体积大且可再生，以本地归档为准 |
 | 模型权重（`*.safetensors` / `*.pt` / `*.bin` 等） | ❌ | 不入库 |
 | 打包产物（`*.tar.gz` / `*.zip`）、虚拟环境、`node_modules/`、`__pycache__/`、`.runtime/` | ❌ | 不入库 |
@@ -157,7 +158,7 @@ python3 h3-ad-template-extraction/extract_pixel_template.py source.mp4 --output 
 | [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md) | 总览、工程地图、已验证链路、待验证清单 |
 | [汽车视频广告技术验证报告.docx](汽车视频广告技术验证报告.docx) | 用于理解实验并制作 PPT 的图文研究手册 |
 | [h3-live-studio/README.md](h3-live-studio/README.md) | 实时工作台：ModelArts 生成 + Hypit 导出 |
-| [汽车广告演示/index.html](汽车广告演示/index.html) | 四版对照台与离线演示 |
+| [汽车广告演示/index.html](汽车广告演示/index.html) | 母版与 50 条变体的离线工作台 |
 | [h3-ad-template-extraction/TEMPLATE_SCHEMA.md](h3-ad-template-extraction/TEMPLATE_SCHEMA.md) | 可编辑模板的数据结构 |
 | [h3-hypit-vehicle-edit-lab/docs/experiment-protocol.md](h3-hypit-vehicle-edit-lab/docs/experiment-protocol.md) | 车辆实验协议与组别定义 |
 | [h3-hypit-vehicle-edit-lab/docs/hypit-integration.md](h3-hypit-vehicle-edit-lab/docs/hypit-integration.md) | Hypit 接入设计 |
