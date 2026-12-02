@@ -1,0 +1,51 @@
+{
+  "route": "temporally_stabilize_original_ref2va_chroma_only",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "ref2va_lineage_sha256": "be4215748e1d01355ba94db6df921c13e2ef9c774dfbd9d02e74abb8646f743c",
+  "prior_rank_three": {
+    "projection": "post_quant_conv",
+    "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+    "rank": 3,
+    "relative_weight_delta": 0.0075358187690436895,
+    "equivalent_forward_max_abs_error": 1.157186183334269e-08,
+    "training_cells": 740,
+    "heldout_latent_time_cells": [
+      19,
+      30,
+      39
+    ],
+    "heldout_editable_cells": 84,
+    "heldout_activation_rmse_before": 0.0026382977288686954,
+    "heldout_activation_rmse_after": 0.002459911863932058,
+    "production_weight_written": false
+  },
+  "retained_ref2va_mix": 0.84,
+  "checks": {
+    "outside_paint_pre_encoding_changed_pixels": 0,
+    "rear_panel_pre_encoding_changed_pixels": 0,
+    "control_luma_high_frequency_median": 1.818502426147461,
+    "candidate_luma_high_frequency_median": 1.7890586853027344,
+    "candidate_mean_abs_luma_change_in_paint": 1.3769536018371582,
+    "candidate_mean_abs_luma_difference_outside_after_encoding": 0.45744040608406067
+  },
+  "panel_chroma_correction": [
+    {
+      "raw_p95": 0.34712659418582914,
+      "smooth_p95": 0.028481895659603504,
+      "largest_chroma_shift": 0.20758965611457825,
+      "largest_luma_shift_before_rounding": 5.820766091346741e-09
+    },
+    {
+      "raw_p95": 0.3718232810497281,
+      "smooth_p95": 0.04871934161395574,
+      "largest_chroma_shift": 0.27807801961898804,
+      "largest_luma_shift_before_rounding": 5.820766091346741e-09
+    }
+  ],
+  "selected_picture_sha256": "112751925a514ca2e69eaa4d99ed8eb4e6152bc27a2105c3c29a7201408f9557",
+  "resized_control_sha256": "234a5f8f93253c254f73ead88a94f3a448e1bb8d20fca1fbfd78906829a7a542",
+  "h3_direct_used_as_input": false,
+  "new_text_to_video_calls": 0,
+  "new_main_model_steps": 0,
+  "new_vae_decodes": 0
+}

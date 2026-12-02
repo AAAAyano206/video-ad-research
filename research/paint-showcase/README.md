@@ -4,9 +4,9 @@
 
 ## 本机预演入口
 
-- 红车固定母版 `.runtime/paint-showcase/rehearsal-red-depth/index.html`。原 H3 实跑的 576×384 宽倒影经轻柔过渡，再实际编辑漆面暗红潜变量和投影，交给 Hypit。播放器含独立 H3 对照。柔边阶段在 `.runtime/paint-showcase/rehearsal-red-clearcoat/index.html`。
+- 红车固定母版 `.runtime/paint-showcase/rehearsal-red-continuous-ref/index.html`。以已有 576×384 暗红潜变量为起点，原 H3 Ref2VA 连续条件做两步局部采样，再由 Hypit 完整导出。播放器含独立 H3 对照。更稳的暗红版可打开 `.runtime/paint-showcase/rehearsal-red-depth/index.html`。
 - 蓝车备用 `.runtime/paint-showcase/rehearsal-blue/index.html`。使用另一条已归档 Ref2VA 酒红研究片作母版，实际做钴蓝材质潜变量变体。备用路线与固定银灰母版分开。
-- 离线包分别是同目录上一级的 `原H3同母版暗红层次离线演示.zip` 和 `备用蓝车离线审片.zip`。完整 MP4 保存在原实验电脑。播放器复制已读回的原始交付文件。
+- 离线包分别是同目录上一级的 `原H3连续参考红车离线演示.zip` 和 `备用蓝车离线审片.zip`。完整 MP4 保存在原实验电脑。播放器复制已读回的原始交付文件。
 
 ## 固定银车的实测
 
@@ -30,9 +30,11 @@
 
 **暖反光下的暗红层次。** 以柔边候选为同编码对照。将原银灰车肩线运动和归档 Ref2VA 的对齐宽度统计用于参考，在原 H3 VAE 编码和解码，0.86 倍潜变量写入时分别有无新增隔离秩三。5.58 秒 973 个下门板中间调像素，预交付解码图相对柔边平均降低 **3.08、3.67** 个亮度级，暗红体积小幅增强且暖反光保留。新隔离投影的留出激活误差 **0.002638→0.002460**。最终实际 Hypit 版冻结原声与素材运镜，独立 H3 的暖反光和深暗过渡仍更有层次。
 
+**原 H3 连续参考局部采样。** 从真实暗红潜变量出发，以同母版整段材料为条件，原 H3 Ref2VA 只在规定漆面运行两步 **28.48 秒**，匹配原 H3 VAE 解码 **8.10 秒**。5.58 秒同一 2,396 像素中符合暖色阈值的像素由 **1,339→1,557**，最暗一成基本持平。输入独立 H3 直出为 0，新增完整文生视频为 0。Hypit 的候选为 **576×384、144 帧、6 秒**，原声 PCM 逐样本一致、144 帧背景无平移。复看机盖和门板的材质更细，色向波动 P95 比稳定暗红版高，后者保留作对照。独立 H3 直出的通透反射、暗面纵深仍更丰富。
+
 **备用蓝车。** 另一条 Ref2VA 研究母版经原 H3 VAE 潜变量差值、隔离秩一权重和 Hypit 输出。144 帧固定漆面蓝减红逐帧中位从 **−12→24**，原声逐样本一致。它的暗侧门更深，单独与现有蓝色 H3 对照，不用于固定银灰母版性能结论。
 
-[暗红层次同秒成片](evidence/clearcoat-depth-comparison.jpg) · [新配对参考图](evidence/clearcoat-depth-reference.jpg) · [原 H3 潜变量与新权重回执](evidence/clearcoat-depth-rank3.json) · [真实 Hypit 回执](evidence/clearcoat-depth-hypit.json) · [原生高分辨率实跑](evidence/native-red.json)
+[连续参考成片对照](evidence/native-continuous-comparison.jpg) · [原 H3 连续参考回执](evidence/native-continuous.json) · [实际 Hypit 回执](evidence/native-continuous-hypit.json) · [暗红层次前一候选](evidence/clearcoat-depth-comparison.jpg) · [隔离新权重回执](evidence/clearcoat-depth-rank3.json)
 
 ## 复跑顺序
 

@@ -1,0 +1,627 @@
+{
+  "route": "native_continuous_same_shot_ref2va_masked_saved_latent",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "backbone_clearcoat_receipt_sha256": "f79aa760696dec9a6fd732e087a130681cf435721e7593d275b648932c8e75f8",
+  "prior_rank_three": {
+    "projection": "post_quant_conv",
+    "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+    "rank": 3,
+    "relative_weight_delta": 0.0075358187690436895,
+    "equivalent_forward_max_abs_error": 1.157186183334269e-08,
+    "training_cells": 740,
+    "heldout_latent_time_cells": [
+      19,
+      30,
+      39
+    ],
+    "heldout_editable_cells": 84,
+    "heldout_activation_rmse_before": 0.0026382977288686954,
+    "heldout_activation_rmse_after": 0.002459911863932058,
+    "production_weight_written": false
+  },
+  "original_model_sampling": {
+    "status": "ok",
+    "prompt_id": "29344470-8865-4f98-bfef-fa2f6943b489",
+    "checkpoint": {
+      "filename": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "bytes": 20970379616,
+      "header_sha256": "c1a65ff59085cbed8a6ea7c935ae7e58b1d2f870239df54c58a68fb7989e1cd8",
+      "selected_shapes": {
+        "blocks.0.adaln_proj.linear.weight": [
+          96768,
+          8
+        ]
+      }
+    },
+    "graph": {
+      "1": {
+        "class_type": "UNETLoader",
+        "inputs": {
+          "unet_name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+          "weight_dtype": "default"
+        }
+      },
+      "2": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+          "type": "minimax",
+          "device": "default"
+        }
+      },
+      "3": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "4": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+        }
+      },
+      "5": {
+        "class_type": "MultiNPUParallelConfig",
+        "inputs": {
+          "model": [
+            "6",
+            0
+          ],
+          "clip": [
+            "2",
+            0
+          ],
+          "video_vae": [
+            "3",
+            0
+          ],
+          "audio_vae": [
+            "4",
+            0
+          ],
+          "npu_count": "2"
+        }
+      },
+      "6": {
+        "class_type": "LoraLoaderModelOnly",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+          "strength_model": 1.0
+        }
+      },
+      "7": {
+        "class_type": "MiniMaxH3ReferenceToVideo",
+        "inputs": {
+          "clip": [
+            "5",
+            1
+          ],
+          "vae": [
+            "5",
+            2
+          ],
+          "audio_vae": [
+            "5",
+            3
+          ],
+          "prompt": "Use <Video 1> as the continuous reference for the existing dark metallic burgundy car, the color and luminance of the reflected coastal sky, warm roadside highlights and cool road reflection. Preserve the already edited shot, exact car pose, movement, silhouette, shutlines, glass, wheels, lights and location, while recovering natural paint finish in the existing painted area. Allow broad soft reflected light to bend across the paint with the car motion. Live-action car commercial. Use <Picture 1>, <Picture 2> and <Picture 3> only as small swatches of the same deep wine metallic paint and the warm-to-dark reflection transition across its coat. Do not transfer their crop framing, geometry or motion. Use the continuous <Video 1> for the shot timing and preserve the existing paint body structure.",
+          "width": 576,
+          "height": 384,
+          "length": 158,
+          "ref_image_size": "match",
+          "ref_videos.ref_video_0": [
+            "41",
+            0
+          ],
+          "ref_images.ref_image_0": [
+            "42",
+            0
+          ],
+          "ref_images.ref_image_1": [
+            "43",
+            0
+          ],
+          "ref_images.ref_image_2": [
+            "44",
+            0
+          ]
+        }
+      },
+      "8": {
+        "class_type": "RandomNoise",
+        "inputs": {
+          "noise_seed": 778307403
+        }
+      },
+      "9": {
+        "class_type": "MiniMaxH3TurboSampler",
+        "inputs": {}
+      },
+      "10": {
+        "class_type": "BasicScheduler",
+        "inputs": {
+          "model": [
+            "5",
+            0
+          ],
+          "scheduler": "beta",
+          "steps": 4,
+          "denoise": 1.0
+        }
+      },
+      "11": {
+        "class_type": "BasicGuider",
+        "inputs": {
+          "model": [
+            "5",
+            0
+          ],
+          "conditioning": [
+            "7",
+            0
+          ]
+        }
+      },
+      "12": {
+        "class_type": "SamplerCustomAdvanced",
+        "inputs": {
+          "noise": [
+            "8",
+            0
+          ],
+          "guider": [
+            "11",
+            0
+          ],
+          "sampler": [
+            "9",
+            0
+          ],
+          "sigmas": [
+            "29",
+            1
+          ],
+          "latent_image": [
+            "28",
+            0
+          ]
+        }
+      },
+      "13": {
+        "class_type": "MiniMaxH3VAEDecodeParallel",
+        "inputs": {
+          "samples": [
+            "30",
+            0
+          ],
+          "vae": [
+            "5",
+            2
+          ],
+          "model": [
+            "5",
+            0
+          ]
+        }
+      },
+      "15": {
+        "class_type": "CreateVideo",
+        "inputs": {
+          "images": [
+            "31",
+            0
+          ],
+          "fps": 24,
+          "bit_depth": 8
+        }
+      },
+      "16": {
+        "class_type": "SaveVideo",
+        "inputs": {
+          "video": [
+            "15",
+            0
+          ],
+          "filename_prefix": "h3-paint-mask-ab/e44fb7a486c573059e751cb8/raw",
+          "format": "mp4",
+          "codec": "h264"
+        }
+      },
+      "20": {
+        "class_type": "LoadLatent",
+        "inputs": {
+          "latent": "paint-mask-ab-e44fb7a486c573059e751cb8.latent"
+        }
+      },
+      "21": {
+        "class_type": "LoadVideo",
+        "inputs": {
+          "file": "paint-mask-ab-e44fb7a486c573059e751cb8.mkv"
+        }
+      },
+      "22": {
+        "class_type": "GetVideoComponents",
+        "inputs": {
+          "video": [
+            "21",
+            0
+          ]
+        }
+      },
+      "23": {
+        "class_type": "ImageToMask",
+        "inputs": {
+          "image": [
+            "22",
+            0
+          ],
+          "channel": "red"
+        }
+      },
+      "24": {
+        "class_type": "SetLatentNoiseMask",
+        "inputs": {
+          "samples": [
+            "20",
+            0
+          ],
+          "mask": [
+            "23",
+            0
+          ]
+        }
+      },
+      "25": {
+        "class_type": "LTXVSeparateAVLatent",
+        "inputs": {
+          "av_latent": [
+            "7",
+            1
+          ]
+        }
+      },
+      "26": {
+        "class_type": "SolidMask",
+        "inputs": {
+          "value": 0.0,
+          "width": 263,
+          "height": 2
+        }
+      },
+      "27": {
+        "class_type": "SetLatentNoiseMask",
+        "inputs": {
+          "samples": [
+            "25",
+            1
+          ],
+          "mask": [
+            "26",
+            0
+          ]
+        }
+      },
+      "28": {
+        "class_type": "LTXVConcatAVLatent",
+        "inputs": {
+          "video_latent": [
+            "24",
+            0
+          ],
+          "audio_latent": [
+            "27",
+            0
+          ]
+        }
+      },
+      "29": {
+        "class_type": "SplitSigmas",
+        "inputs": {
+          "sigmas": [
+            "10",
+            0
+          ],
+          "step": 2
+        }
+      },
+      "30": {
+        "class_type": "LTXVSeparateAVLatent",
+        "inputs": {
+          "av_latent": [
+            "12",
+            0
+          ]
+        }
+      },
+      "31": {
+        "class_type": "ImageFromBatch",
+        "inputs": {
+          "image": [
+            "13",
+            0
+          ],
+          "batch_index": 0,
+          "length": 144
+        }
+      },
+      "32": {
+        "class_type": "SaveLatent",
+        "inputs": {
+          "samples": [
+            "30",
+            0
+          ],
+          "filename_prefix": "h3-paint-mask-ab/e44fb7a486c573059e751cb8/video"
+        }
+      },
+      "33": {
+        "class_type": "SaveLatent",
+        "inputs": {
+          "samples": [
+            "30",
+            1
+          ],
+          "filename_prefix": "h3-paint-mask-ab/e44fb7a486c573059e751cb8/empty-audio"
+        }
+      },
+      "40": {
+        "class_type": "LoadVideo",
+        "inputs": {
+          "file": "h3-ref2va-research-e44fb7a486c573059e751cb8-guide.mp4"
+        }
+      },
+      "41": {
+        "class_type": "GetVideoComponents",
+        "inputs": {
+          "video": [
+            "40",
+            0
+          ]
+        }
+      },
+      "42": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "h3-ref2va-research-e44fb7a486c573059e751cb8-still-0.png"
+        }
+      },
+      "43": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "h3-ref2va-research-e44fb7a486c573059e751cb8-still-1.png"
+        }
+      },
+      "44": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "h3-ref2va-research-e44fb7a486c573059e751cb8-still-2.png"
+        }
+      }
+    },
+    "base_workflow_sha256": "b701ece45b83cd6145b115d74921c3990df9eb99027efdba7f1bce67da1ed480",
+    "processes_unchanged": true,
+    "seconds": 27.117,
+    "stock_scheduler": "4-step beta tail",
+    "actual_main_model_steps": 2,
+    "output_sha256": {
+      "video": "b6054972588b810fcb35f2ec8e744e5e909f452a337fd07da20b14b89b8d131e",
+      "latent": "c3dbb471b2443cc3f2ab59384a6499972a6db7ac5a10fb4ec6433d0c71bf54aa",
+      "audio_latent": "9c990027b5c0aeda46dc42285253aa3d88c58db3d57f7b0b6d3cd05ef7ef5aac"
+    },
+    "clock": {
+      "fps": 24,
+      "delivered_video_frames": 144,
+      "aligned_internal_frames": 158,
+      "shape_padded_audio": [
+        1,
+        32,
+        2,
+        263
+      ]
+    },
+    "h3_full_video_regenerations": 0,
+    "h3_masked_dit_runs": 1,
+    "worker": 4,
+    "seed": 778307403,
+    "skipped_sigmas": 2,
+    "latent_sha256": "aefe6d1406a0f5abaa3671f9cb444453c1015d4f3f8c9e1650d8285a3d675845",
+    "mask_sha256": "b2fc36f6799513d0010af5e650f53ebc6b50ecdfd55d27bffb6c05fb0c844118",
+    "prompt": "Use <Video 1> as the continuous reference for the existing dark metallic burgundy car, the color and luminance of the reflected coastal sky, warm roadside highlights and cool road reflection. Preserve the already edited shot, exact car pose, movement, silhouette, shutlines, glass, wheels, lights and location, while recovering natural paint finish in the existing painted area. Allow broad soft reflected light to bend across the paint with the car motion. Live-action car commercial. Use <Picture 1>, <Picture 2> and <Picture 3> only as small swatches of the same deep wine metallic paint and the warm-to-dark reflection transition across its coat. Do not transfer their crop framing, geometry or motion. Use the continuous <Video 1> for the shot timing and preserve the existing paint body structure.",
+    "guide_sha256": "9dcc17d3d61637ee7d7fadb53e66dcc2e1fcb2ecd6f17bf5bfbe7d8dea4f69e4",
+    "still_sha256s": [
+      "6b312178170b7c0705370cc42be226e24f13b37d39508592c6be611a60400638",
+      "721eaed30d26355121f69745fd9fdfed74fddffc302fdb066a59feb72feb5a5a",
+      "e054ff09157f2352ec3c288051bd50470d4f560f9f643c5a15317722e691ec22"
+    ],
+    "reference_graph_sha256": "b701ece45b83cd6145b115d74921c3990df9eb99027efdba7f1bce67da1ed480",
+    "archived_model_proof": "bdb17784-d3c9-45f4-af2f-ac67d6f15acb",
+    "native_memory_precedents": [
+      "33ac7f29-209f-48fc-8cab-57343f187b56",
+      "3e24b964-b091-4953-a1f0-3abc3c20f7ab"
+    ],
+    "preflight_free_vram": [
+      61647549952,
+      64473713152
+    ],
+    "processes_unchanged_across_preflight": true,
+    "target_canvas": [
+      576,
+      384
+    ],
+    "reference_canvas": [
+      384,
+      256
+    ],
+    "continuous_reference_frames": 158,
+    "worker_4_bucket_proofs": [
+      "99121f38-1570-4ebd-9cf6-c44c17104835",
+      "b91e5933-ca0d-4c20-ae27-ee3a35f7c0ee"
+    ],
+    "still_canvas": [
+      160,
+      64
+    ]
+  },
+  "local_mix_strength": 0.68,
+  "guide_normalization": {
+    "source_576_path_sha256": "b8401b48052254fb5bbd26ccee59687f4925be7ca3a56ee33c1accfd783c63d2",
+    "wire_384_path_sha256": "9dcc17d3d61637ee7d7fadb53e66dcc2e1fcb2ecd6f17bf5bfbe7d8dea4f69e4"
+  },
+  "actual_original_vae_decode": {
+    "operation": "inside_original_native_sample_graph",
+    "output_sha256": "b6054972588b810fcb35f2ec8e744e5e909f452a337fd07da20b14b89b8d131e",
+    "prompt_id": "29344470-8865-4f98-bfef-fa2f6943b489",
+    "graph_node": {
+      "class_type": "MiniMaxH3VAEDecodeParallel",
+      "inputs": {
+        "samples": [
+          "30",
+          0
+        ],
+        "vae": [
+          "5",
+          2
+        ],
+        "model": [
+          "5",
+          0
+        ]
+      }
+    },
+    "paired_decoder_precedent_sha256": "be4215748e1d01355ba94db6df921c13e2ef9c774dfbd9d02e74abb8646f743c"
+  },
+  "actual_original_vae_preflight_memory": null,
+  "matched_source_decode": {
+    "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+    "operation": "decode",
+    "worker": 4,
+    "input_sha256": "aefe6d1406a0f5abaa3671f9cb444453c1015d4f3f8c9e1650d8285a3d675845",
+    "output_sha256": "590ae082f749bc48f71e78198025128cea1d4fb310f7e57bd9b4b8fa3e5e3fa3",
+    "prompt_id": "d6476c90-972b-4815-ac3c-22d1e8699ddc",
+    "graph": {
+      "1": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoadLatent",
+        "inputs": {
+          "latent": "latent-ad-decode-aefe6d1406a0f5abaa3671f9cb444453c1015d4f3f8c9e1650d8285a3d675845.latent"
+        }
+      },
+      "3": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "vae": [
+            "1",
+            0
+          ],
+          "samples": [
+            "2",
+            0
+          ]
+        }
+      },
+      "4": {
+        "class_type": "ImageFromBatch",
+        "inputs": {
+          "image": [
+            "3",
+            0
+          ],
+          "batch_index": 0,
+          "length": 144
+        }
+      },
+      "5": {
+        "class_type": "CreateVideo",
+        "inputs": {
+          "images": [
+            "4",
+            0
+          ],
+          "fps": 24.0
+        }
+      },
+      "6": {
+        "class_type": "SaveVideo",
+        "inputs": {
+          "video": [
+            "5",
+            0
+          ],
+          "filename_prefix": "lienyu-vae-latent-ad/latent-ad-decode-aefe6d1406a0f5abaa3671f9cb444453c1015d4f3f8c9e1650d8285a3d675845",
+          "format": "mp4",
+          "codec": "h264"
+        }
+      }
+    },
+    "seconds": 8.086
+  },
+  "parallel_same_latent_decoded_RGB_max_abs_error": null,
+  "latent_outside_max_abs_error": 4.76837158203125e-07,
+  "audio_latent_max_abs": 2.9802322387695312e-08,
+  "new_main_model_steps": 2,
+  "new_text_to_video_calls": 0,
+  "h3_direct_used_as_input": false,
+  "selected_picture_sha256": "417f75475066e86d30193cdc22a754cef6928113f2267415559000add4c60ace",
+  "resized_control_sha256": "234a5f8f93253c254f73ead88a94f3a448e1bb8d20fca1fbfd78906829a7a542",
+  "verified_geometry": {
+    "control.mp4": {
+      "width": 576,
+      "height": 384,
+      "avg_frame_rate": "24/1",
+      "nb_frames": "144"
+    },
+    "red.mp4": {
+      "width": 576,
+      "height": 384,
+      "avg_frame_rate": "24/1",
+      "nb_frames": "144"
+    }
+  },
+  "checks": {
+    "outside_paint_pre_encoding_changed_pixels": 0,
+    "rear_panel_pre_encoding_changed_pixels": 0,
+    "control_luma_high_frequency_median": 1.818502426147461,
+    "candidate_luma_high_frequency_median": 1.8101091384887695,
+    "candidate_mean_abs_luma_change_in_paint": 2.263753890991211,
+    "candidate_mean_abs_luma_difference_outside_after_encoding": 0.4673071503639221
+  },
+  "material_crop_source": {
+    "source_conditioned_archive_sha256": "f6b99d9ac9d88d3bdb25c474e5155072f0b5f20895461e1fc82533d33959c28a",
+    "frame_crop_boxes": {
+      "64": [
+        58,
+        124,
+        130,
+        165
+      ],
+      "104": [
+        82,
+        127,
+        204,
+        174
+      ],
+      "134": [
+        62,
+        122,
+        173,
+        172
+      ]
+    },
+    "stills_sha256s": [
+      "6b312178170b7c0705370cc42be226e24f13b37d39508592c6be611a60400638",
+      "721eaed30d26355121f69745fd9fdfed74fddffc302fdb066a59feb72feb5a5a",
+      "e054ff09157f2352ec3c288051bd50470d4f560f9f643c5a15317722e691ec22"
+    ]
+  },
+  "continuous_only_base_receipt_sha256": "be4215748e1d01355ba94db6df921c13e2ef9c774dfbd9d02e74abb8646f743c"
+}
