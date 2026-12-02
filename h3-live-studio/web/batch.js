@@ -424,7 +424,7 @@
     }
   });
 
-  async function loadSample() {
+  async function loadSample(variantId) {
     sample = true;
     el("brief-panel").hidden = true;
     el("workspace").classList.add("replay");
@@ -433,6 +433,8 @@
     el("history").closest("label").hidden = true;
     const saved = await request("/sample/manifest.json");
     setManifest(saved);
+    const index = saved.variants.findIndex(item => item.id === variantId);
+    if (index >= 0) selectMedia(index);
     setLink("manifest", "/sample/manifest.json");
     setLink("bundle", "/sample-batch.zip");
   }
@@ -441,7 +443,7 @@
     try {
       const params = new URL(location.href).searchParams;
       if (params.get("sample") === "1") {
-        await loadSample();
+        await loadSample(params.get("variant"));
         return;
       }
       const pending = sessionStorage.getItem(pendingKey);

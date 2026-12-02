@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import fcntl
+import hashlib
 import json
 import shutil
 import subprocess
@@ -16,10 +17,11 @@ from .prompt_archive import package
 from .prompt_batch import get_master, normalize, sha
 
 ASSETS = Path(__file__).with_name("story_assets")
+VISUAL = ASSETS / "visual"
 VEHICLES = {"coupe": "双门轿跑", "suv": "SUV", "pickup": "皮卡", "wagon": "旅行车", "sedan": "四门轿车"}
 PAINTS = {"blue": "深蓝", "red": "赛车红", "silver": "银灰", "green": "墨绿", "black": "曜石黑"}
 ENVIRONMENTS = {"studio": "室内展厅", "coast": "海岸停车台"}
-WIDTH, HEIGHT, FPS, SECONDS = 480, 320, 24, 15
+WIDTH, HEIGHT, FPS, SECONDS = 768, 512, 24, 15
 BEATS = [
     {"start": 0, "end": 3, "label": "从车尾斜侧开场", "description": "车辆停驻，机位从车尾斜侧开始。"},
     {"start": 3, "end": 12, "label": "沿驾驶员侧缓慢绕拍", "description": "单镜头沿车侧持续移行，逐步展示轮廓。"},
@@ -55,26 +57,43 @@ def execute(argv, **kwargs):
     return subprocess.run(argv, check=True, capture_output=True, **kwargs).stdout
 
 
-def build_renderer(work):
-    source = ASSETS / "render.swift"
-    if not source.is_file() or not shutil.which("swiftc"):
-        raise RuntimeError("实景变体需要 macOS Swift 工具链，可从首页打开已完成的离线样批。")
-    for binary in ("ffmpeg", "ffprobe"):
-        if not shutil.which(binary):
-            raise RuntimeError(f"请安装 {binary}。")
-    renderer = work / "story-render"
-    source_hash = sha(source)
-    stamp = work / "renderer.json"
-    if not renderer.is_file() or not stamp.is_file() or json.loads(stamp.read_text()) != source_hash:
-        executable = work / "story-render.build"
-        try:
-            execute(["swiftc", "-O", str(source), "-o", str(executable)], timeout=120)
-        except subprocess.CalledProcessError as error:
-            raise RuntimeError(error.stderr.decode(errors="replace")[-850:]) from error
-        executable.replace(renderer)
-        save(stamp, source_hash)
-    return renderer
+def prepare_renderer():
+    for command in ("node", "ffmpeg", "ffprobe"):
+        if not shutil.which(command):
+            raise RuntimeError(f"画面派生需要 {command}，已做好样批可离线回放。")
+    if not (VISUAL / "node_modules/three/package.json").is_file() or not (
+        VISUAL / "node_modules/playwright-core/package.json"
+    ).is_file():
+        raise RuntimeError("请在 engine/story_assets/visual 运行 npm ci 安装本机渲染组件。")
+    sources = [VISUAL / name for name in ("render.mjs", "scene.mjs", "render.html", "package-lock.json")]
+    sources += [VISUAL / "models" / f"{key}.glb" for key in VEHICLES]
+    sources += [VISUAL / "environments" / f"{key}.{ext}" for key in ENVIRONMENTS for ext in ("json", "hdr", "jpg")]
+    sources += [VISUAL / "environments" / f"{key}-{kind}.jpg" for key in ENVIRONMENTS for kind in ("ground", "normal")]
+    for source in sources:
+        if not source.is_file():
+            raise RuntimeError(f"画面素材缺失：{source.name}")
+    return hashlib.sha256("".join(sha(source) for source in sources).encode()).hexdigest()
 
+
+def render_pictures(root, recipe, camera, rows, emit):
+    raw = root / f"pictures-{recipe[:16]}"
+    raw.mkdir(exist_ok=True)
+    missing = [dict(row, target=f'{row["id"]}.h264') for row in rows if not (raw / f'{row["id"]}.h264').is_file()]
+    if not missing:
+        return raw
+    spec = raw / "spec.json"
+    save(spec, {"width": WIDTH, "height": HEIGHT, "fps": FPS, "seconds": SECONDS, "camera": camera, "rows": missing})
+    with (raw / "render.log").open("w") as log:
+        cmd = ["node", str(VISUAL / "render.mjs"), str(spec)]
+        with subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=log, text=True) as process:
+            for line in process.stdout:
+                event = json.loads(line)
+                done = sum((raw / f'{row["id"]}.h264').is_file() for row in rows)
+                emit("rendering", f"已完成画面渲染 {done}/{len(rows)} 条。", done=done, total=len(rows), variant=event["id"])
+            if process.wait():
+                detail = (raw / "render.log").read_text().splitlines()[-14:]
+                raise RuntimeError("写实画面渲染失败。 " + "\n".join(detail)[-850:])
+    return raw
 
 def storyboard(source_bytes_hash):
     profile = ASSETS / "camera-reference.json"
@@ -124,7 +143,7 @@ def picture_fingerprint(path):
     ], timeout=20).decode().strip().partition("=")[2]
 
 
-def render_variant(row, root, renderer, camera_file, master_audio, cache_source):
+def render_variant(row, root, raw, camera_file, master_audio, cache_source):
     output = root / "variants" / (row["id"] + ".mp4")
     receipt = output.with_suffix(".json")
     if output.exists() and receipt.exists():
@@ -132,29 +151,12 @@ def render_variant(row, root, renderer, camera_file, master_audio, cache_source)
         if record["facts"]["render_recipe"] == cache_source and record["file_sha256"] == sha(output):
             return record
     partial = output.with_suffix(".part.mp4")
-    cmd = [
-        str(renderer), "--vehicle", row["vehicle_id"], "--paint", row["paint_id"],
-        "--environment", row["environment_id"], "--width", str(WIDTH), "--height", str(HEIGHT),
-        "--fps", str(FPS), "--seconds", str(SECONDS), "--camera", str(camera_file),
-    ]
-    ffmpeg = [
-        "ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pixel_format", "bgra",
-        "-video_size", f"{WIDTH}x{HEIGHT}", "-framerate", str(FPS), "-i", "pipe:0",
+    picture = raw / (row["id"] + ".h264")
+    execute([
+        "ffmpeg", "-y", "-v", "error", "-r", str(FPS), "-i", str(picture),
         "-i", str(root / "master.mp4"), "-map", "0:v:0", "-map", "1:a:0",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-threads", "2",
-        "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(partial),
-    ]
-    with output.with_suffix(".render.log").open("wb") as render_log:
-        with subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=render_log) as images:
-            try:
-                execute(ffmpeg, stdin=images.stdout, timeout=600)
-            except BaseException:
-                images.kill()
-                raise
-            finally:
-                images.stdout.close()
-            if images.wait(timeout=15):
-                raise RuntimeError(f"{row['title']} 本地渲染失败，请查看任务日志。")
+        "-c", "copy", "-movflags", "+faststart", str(partial),
+    ], timeout=60)
     image = inspect_video(partial)
     frames = int(image.get("nb_read_frames", 0))
     media_ok = (image["width"], image["height"], image["r_frame_rate"], frames) == (
@@ -171,7 +173,7 @@ def render_variant(row, root, renderer, camera_file, master_audio, cache_source)
         "picture_sha256": picture,
         "facts": {
             "frames": frames, "audio_pcm_sha256": audio, "camera_sha256": sha(camera_file),
-            "renderer": "SceneKit", "render_recipe": cache_source,
+            "renderer": "Three.js / WebCodecs", "render_recipe": cache_source,
         },
         "quality": {
             "technical_pass": True, "business_status": "pending_review",
@@ -179,7 +181,7 @@ def render_variant(row, root, renderer, camera_file, master_audio, cache_source)
                 {"key": "media", "status": "pass", "detail": f"{frames} 帧，15 秒完整解码。"},
                 {"key": "camera", "status": "pass", "detail": "使用同一份连续镜头轨迹。"},
                 {"key": "audio", "status": "pass", "detail": "与母版全轨解码声音一致。"},
-                {"key": "appearance", "status": "review", "detail": "车型造型和材质由本地资产绘制，需审创意效果。"},
+                {"key": "appearance", "status": "review", "detail": "车身和材质由公开授权资产及实拍环境渲染，商品身份与业务画质待审。"},
             ],
         },
     }
@@ -197,7 +199,7 @@ def run_story_batch(work, options, emit):
         if binding.is_file() and json.loads(binding.read_text()) != settings:
             raise ValueError("任务号已绑定不同母版参数。")
         save(binding, settings)
-        renderer = build_renderer(work)
+        renderer_digest = prepare_renderer()
         master = get_master(work, settings, emit)
         emit("master_ready", "原 H3 母版已回传，可以先播放。", prompt_id=master["prompt_id"])
         start = time.monotonic()
@@ -206,11 +208,14 @@ def run_story_batch(work, options, emit):
         save(camera, story["camera"])
         (work / "variants").mkdir(exist_ok=True)
         master_audio = audio_fingerprint(work / "master.mp4")
-        recipe = ":".join([master["video_sha256"], sha(camera), sha(ASSETS / "render.swift"), "2"])
+        recipe = hashlib.sha256(
+            ":".join([master["video_sha256"], sha(camera), renderer_digest, f"{WIDTH}x{HEIGHT}", "3"]).encode()
+        ).hexdigest()
         rows = plan(settings["count"])
         emit("rendering", "已绑定统一剧情，开始绘制车型、车漆和环境。", done=0, total=len(rows))
+        raw = render_pictures(work, recipe, story["camera"], rows, emit)
         with ThreadPoolExecutor(max_workers=2) as workers:
-            jobs = [workers.submit(render_variant, row, work, renderer, camera, master_audio, recipe) for row in rows]
+            jobs = [workers.submit(render_variant, row, work, raw, camera, master_audio, recipe) for row in rows]
             ready = []
             for job in as_completed(jobs):
                 ready.append(job.result())
@@ -223,6 +228,8 @@ def run_story_batch(work, options, emit):
             **settings, "platform": master["provider"], "model": master["model"],
             "master": "master.mp4", "master_sha256": master["video_sha256"], "master_seconds": SECONDS,
             "h3_requests": master["graph_count"], "variant_h3_requests": 0,
+            "render_look": "detail_glb_pbr_panorama",
+            "credits": ["车身：vinish.dev，CC BY 4.0。重新着色。", "环境：Poly Haven，CC0。摄影环境重采样并用于反射。"],
             "prompt_id": master["prompt_id"], "story": story,
             "local_render_seconds": round(time.monotonic() - start, 3),
             "technical_pass": len(variants), "unique_pictures": unique, "variants": variants,
