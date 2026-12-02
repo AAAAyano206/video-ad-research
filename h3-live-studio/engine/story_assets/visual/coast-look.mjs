@@ -117,5 +117,11 @@ export function makeCoast({ stage, floor }) {
       shore.position.x = side * 5.96;
       floor.position.x = -side * 6.12;
     },
+    setDrive() {
+      shore.rotation.y = Math.PI / 2;
+      shore.position.set(0, 0, -8.8);
+      floor.position.set(0, 0, 56.22);
+      markings.visible = false;
+    },
   };
 }

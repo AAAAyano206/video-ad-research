@@ -4,11 +4,15 @@
 
 本仓库是研究过程的归档，包含大量负结果和未达标结论。数字口径以 [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md) 为准，各工程的细节和证据在对应目录的 README 里。
 
-## 最新的 15 秒真车对照
+## 最新的 1＋50 条完整广告
+
+这一轮有 **1 条原 H3 带声行驶母版、50 条同剧情变体**，全部导出为 15 秒有声 MP4。车迎面驶来、左转掠过镜头，最后以斜后方收尾。五种车身、五种车漆在城市街道和海岸车道各做一遍。工作台可双窗同步看、筛选变体和下载整包。[本机交付工作台](http://127.0.0.1:8765/delivery/) · [下载说明、同刻抽帧和核验](h3-live-studio/evidence/delivery50/README.md)
+
+## 真车光影的修前与修后
 
 同屏看真车实拍、修前和修后。沿实拍标记修车的朝向、轮胎位置和路面阴影，再调整车漆、车窗和座舱。跳到第 10 秒看玻璃，第 12.5 秒看车头入光与接地。本轮只修一个镜头。[打开工作台对照](http://127.0.0.1:8765/realcar/) · [本轮视频、放大图和实验记录](h3-live-studio/evidence/realcar-refine/README.md) · [上轮包含原 H3 的对照](h3-live-studio/evidence/realcar-pilot/README.md)
 
-## 演示一条提示词怎样派生 50 个画面版本
+## 早期停车绕拍的 50 条演示
 
 双击 [打开实时工作台.command](h3-live-studio/打开实时工作台.command)。ModelArts 原 H3 从提示词生成一条 15 秒母版。车辆停驻，摄影机由尾部斜侧绕到侧面。工作台使用同一组镜头轨迹和母版原声，派生 **5 种车身 × 5 种车漆 × 2 个环境**。50 条实际成片可按属性筛选，与母版同秒播放。[实时工作台](h3-live-studio/README.md) · [母版、50 条离线包及逐条回执](h3-live-studio/evidence/story50/README.md)
 
@@ -18,7 +22,7 @@
 
 ## 本地演示与研究文件
 
-- [上一轮可播成片、整批 ZIP、光照对照和成片回执](h3-live-studio/evidence/story50/README.md)集中在同一个目录。从[工作台样批](http://127.0.0.1:8765/?sample=1)或 ZIP 内的 index.html 打开。
+- [早期停车绕拍、整批 ZIP 和光照对照](h3-live-studio/evidence/story50/README.md)集中在同一个目录。从[工作台历史样批](http://127.0.0.1:8765/?sample=1)或 ZIP 内的 index.html 打开。
 - 研究查看 [Word 手册](汽车视频广告技术验证报告.docx)和 [研究方向](PROJECT_PROGRESS.md)。原 H3 两条参考编辑记录在[原生 H3 对照](h3-live-studio/evidence/story-h3-pilot/README.md)。
 - 本地验证完成后的渲染缓存和候选灯光按轮次归档于 h3-live-studio/.runtime/archive/。根目录的《汽车广告演示》属于早期样例。
 

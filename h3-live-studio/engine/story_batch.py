@@ -67,7 +67,7 @@ def prepare_renderer():
         raise RuntimeError("请在 engine/story_assets/visual 运行 npm ci 安装本机渲染组件。")
     sources = [VISUAL / name for name in (
         "render.mjs", "scene.mjs", "studio-look.mjs", "coast-look.mjs", "realcar-track.mjs",
-        "realcar-light.mjs", "realcar-reflection.mjs", "render.html", "package-lock.json",
+        "realcar-light.mjs", "realcar-reflection.mjs", "delivery-set.mjs", "render.html", "package-lock.json",
     )]
     sources += [VISUAL / "models" / f"{key}.glb" for key in VEHICLES]
     sources += [VISUAL / "environments" / "studio-light.hdr"]
@@ -79,14 +79,14 @@ def prepare_renderer():
     return hashlib.sha256("".join(sha(source) for source in sources).encode()).hexdigest()
 
 
-def render_pictures(root, recipe, camera, rows, emit):
+def render_pictures(root, recipe, camera, rows, emit, *, width=WIDTH, height=HEIGHT):
     raw = root / f"pictures-{recipe[:16]}"
     raw.mkdir(exist_ok=True)
     missing = [dict(row, target=f'{row["id"]}.h264') for row in rows if not (raw / f'{row["id"]}.h264').is_file()]
     if not missing:
         return raw
     spec = raw / "spec.json"
-    save(spec, {"width": WIDTH, "height": HEIGHT, "fps": FPS, "seconds": SECONDS, "camera": camera, "rows": missing})
+    save(spec, {"width": width, "height": height, "fps": FPS, "seconds": SECONDS, "camera": camera, "rows": missing})
     with (raw / "render.log").open("w") as log:
         cmd = ["node", str(VISUAL / "render.mjs"), str(spec)]
         with subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=log, text=True) as process:

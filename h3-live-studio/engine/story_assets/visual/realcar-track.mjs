@@ -2,7 +2,7 @@ import * as THREE from "three";
 
 // The study's subject moves. These keys approximate the visible screen geometry
 // of the reference, and use the same time clock as its silent 15-second segment.
-export function projectRealCar({ seconds, keys, car, contact, camera, scene, key, bounce, shadow }) {
+export function projectRealCar({ seconds, keys, car, contact, camera, scene, key, bounce, shadow, coastSun }) {
   const index = keys.findIndex(point => point.time >= seconds);
   const hi = keys[index < 0 ? keys.length - 1 : index];
   const lo = keys[Math.max(0, (index < 0 ? keys.length - 1 : index) - 1)];
@@ -19,9 +19,9 @@ export function projectRealCar({ seconds, keys, car, contact, camera, scene, key
   contact.group.position.set(x, 0, z);
   contact.group.rotation.y = heading;
 
-  for (const { node, rest } of car.wheels) {
+  for (const { node, rest, radius } of car.wheels) {
     node.quaternion.copy(rest);
-    node.rotateX(-val("travel") / .35);
+    node.rotateX(-val("travel") / (car.delivery ? radius : .35));
   }
   camera.clearViewOffset();
   camera.position.set(x - frameRadius * Math.sin(azimuth + heading), val("height"),
@@ -35,6 +35,15 @@ export function projectRealCar({ seconds, keys, car, contact, camera, scene, key
     shadow ? offsetY : Math.round((.5 - val("centerY")) * 1000 / camera.aspect), 1000, viewHeight);
 
   if (shadow) {
+    if (coastSun) {
+      key.position.copy(car.rig.position).addScaledVector(coastSun, 12);
+      key.target.position.copy(car.rig.position);
+      key.intensity = 2.9;
+      bounce.intensity = .58;
+      scene.environmentIntensity = 1.08;
+      shadow.clear();
+      return;
+    }
     const direction = new THREE.Vector3(-.78, .83, -.51);
     key.position.copy(car.rig.position).addScaledVector(direction, 13);
     key.target.position.copy(car.rig.position);
@@ -92,6 +101,31 @@ export function streetGlazing(opacity) {
   });
   material.userData.streetGlazing = true;
   return material;
+}
+
+export function addDriveSilhouette(rig, steering) {
+  const cloth = new THREE.MeshStandardMaterial({ color: 0x3b454a, roughness: .94 });
+  const skin = new THREE.MeshStandardMaterial({ color: 0x705b4d, roughness: .86 });
+  const hair = new THREE.MeshStandardMaterial({ color: 0x211d1d, roughness: .92 });
+  const sphere = new THREE.SphereGeometry(1, 18, 12);
+  function part(material, dx, dy, dz, scale, incline = 0) {
+    const mesh = new THREE.Mesh(sphere, material);
+    mesh.position.copy(steering).add(new THREE.Vector3(dx, dy, dz));
+    mesh.scale.fromArray(scale);
+    mesh.rotation.x = incline;
+    mesh.receiveShadow = true;
+    rig.add(mesh);
+  }
+  part(cloth, 0, .045, -.43, [.17, .215, .123], -.14);
+  part(skin, 0, .268, -.398, [.054, .107, .059]);
+  part(skin, 0, .335, -.386, [.081, .105, .087], .06);
+  part(skin, 0, .318, -.311, [.039, .024, .027]);
+  part(hair, 0, .376, -.418, [.083, .069, .071], -.17);
+  for (const x of [-.122, .122]) {
+    part(cloth, x, .055, -.26, [.044,.054,.19], -.1);
+    part(cloth, x, .045, -.106, [.039,.040,.13], .06);
+    part(skin, x, .038, -.014, [.037,.035,.045]);
+  }
 }
 
 function cabinDetail(rig) {

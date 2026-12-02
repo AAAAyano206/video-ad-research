@@ -15,6 +15,11 @@ export function streetShadow() {
   const sunSlope = { value: new THREE.Vector2() };
 
   return {
+    clear() {
+      line.value.set(0, 0, 1);
+      sunSlope.value.set(0, 0);
+    },
+
     attach(material) {
       material.onBeforeCompile = shader => {
         Object.assign(shader.uniforms, { streetShadeLine: line, streetSunSlope: sunSlope });

@@ -29,6 +29,7 @@ ID = r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
 SAMPLE = ROOT / "evidence" / "story50" / "batch.zip"
 REALCAR_PILOT = ROOT / "evidence" / "realcar-pilot"
 REALCAR_REFINEMENT = ROOT / "evidence" / "realcar-refine"
+DELIVERY = ROOT / ".runtime" / "archive" / "delivery50" / "31" / "final"
 RESEARCH_IMAGES = {
     "reflection": ROOT / "evidence/story50/reflection-control.jpg",
     "visual-upgrade": ROOT / "evidence/story50/visual-finish.jpg",
@@ -302,6 +303,22 @@ class Handler(BaseHTTPRequestHandler):
         studio = self.server.studio
         if path == "/sample-batch.zip":
             return self.send_file(SAMPLE, "prompt50", True)
+        if path == "/delivery":
+            self.send_response(302)
+            self.send_header("Location", "/delivery/")
+            self.end_headers()
+            return
+        if path.startswith("/delivery/"):
+            member = path.removeprefix("/delivery/") or "index.html"
+            if not (DELIVERY / "package-receipt.json").is_file():
+                return self.json(404, {"error": "整批交付包尚未完成"})
+            if member == "batch.zip":
+                return self.send_file(DELIVERY / member, "h3-driving-ad-1-plus-50", True)
+            if member in {"index.html", "master.mp4", "manifest.json", "master-receipt.json", "package-receipt.json", "NOTICE.md"}:
+                return self.send_file(DELIVERY / member)
+            if re.fullmatch(r"variants/variant-0(?:0[1-9]|[1-4][0-9]|50)\.mp4", member):
+                return self.send_file(DELIVERY / member)
+            return self.json(404, {"error": "没有找到该交付文件"})
         if path == "/realcar":
             self.send_response(302)
             self.send_header("Location", "/realcar/")

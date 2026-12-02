@@ -2,9 +2,10 @@ import * as THREE from "three";
 import { HDRLoader } from "three/addons/loaders/HDRLoader.js";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { DRACOLoader } from "three/addons/loaders/DRACOLoader.js";
-import { projectRealCar, closeFerrariCabin, streetGlazing, streetShade } from "./realcar-track.mjs";
+import { projectRealCar, closeFerrariCabin, streetGlazing, streetShade, addDriveSilhouette } from "./realcar-track.mjs";
 import { streetShadow, addStreetContact } from "./realcar-light.mjs";
 import { makeStreetReflection } from "./realcar-reflection.mjs";
+import { makeDeliverySet } from "./delivery-set.mjs";
 import { makeStudio } from "./studio-look.mjs";
 import { makeCoast } from "./coast-look.mjs";
 
@@ -57,6 +58,7 @@ async function loadCar(id, refinement) {
   const loaded = await lf.loadAsync(`/models/${id}.glb`);
   const car = loaded.scene;
   const matching = id === "ferrari-458";
+  const delivery = refinement === "delivery";
   const finished = refinement === "final";
   if (matching) car.rotation.y = Math.PI;
   const sourceBounds = new THREE.Box3().setFromObject(car);
@@ -77,7 +79,7 @@ async function loadCar(id, refinement) {
       const bounds = new THREE.Box3().setFromObject(node);
       const center = bounds.getCenter(new THREE.Vector3());
       const size = bounds.getSize(new THREE.Vector3());
-      wheels.push({ node, rest: node.quaternion.clone(), center });
+      wheels.push({ node, rest: node.quaternion.clone(), center, radius: Math.max(.2, size.y / 2) });
       footprints.push({ x: center.x, z: center.z, width: Math.max(.16, size.x) * 1.26, length: Math.max(.39, size.z * .76) });
     }
     if (!node.isMesh) return;
@@ -105,6 +107,11 @@ async function loadCar(id, refinement) {
         transparent: true, opacity: .50, side: THREE.DoubleSide, depthWrite: false,
       });
     }
+    if (delivery && /^glass/i.test(node.material?.name || "")) {
+      const glass = streetGlazing(.43);
+      glass.name = node.material.name;
+      node.material = glass;
+    }
     const surfaces = Array.isArray(node.material) ? node.material : [node.material];
     node.castShadow = surfaces.some(surface => !surface.transparent && !/^Glass/i.test(surface.name));
     node.receiveShadow = true;
@@ -122,6 +129,10 @@ async function loadCar(id, refinement) {
   });
   if (!painted.size) throw new Error(`Missing named paint material for ${id}`);
   if (matching) closeFerrariCabin(rig, painted.values().next().value, finished);
+  if (delivery) {
+    const wheel = car.getObjectByName("Steering_Wheel");
+    if (wheel) addDriveSilhouette(rig, rig.worldToLocal(wheel.getWorldPosition(new THREE.Vector3())));
+  }
   if (refinement) {
     const materials = new Set();
     rig.traverse(node => {
@@ -131,13 +142,13 @@ async function loadCar(id, refinement) {
       if (material.isMeshStandardMaterial) realcarShadow.attach(material);
     }
   }
-  const item = { rig, dimensions, painted, footprints, wheels };
+  const item = { rig, dimensions, painted, footprints, wheels, delivery };
   cars.set(cacheKey, item);
   return item;
 }
 
-async function loadEnvironment(id, aligned) {
-  const cacheKey = aligned ? id + ":aligned" : id;
+async function loadEnvironment(id, aligned, delivery) {
+  const cacheKey = delivery ? id + ":delivery" : aligned ? id + ":aligned" : id;
   if (environments.has(cacheKey)) return environments.get(cacheKey);
   const cfg = await fetch(`/environments/${id}.json`).then(response => {
     if (!response.ok) throw new Error("Missing photographic environment configuration");
@@ -169,16 +180,17 @@ async function loadEnvironment(id, aligned) {
     roughness: id === "studio" ? .48 : .9, metalness: 0,
     clearcoat: id === "studio" ? .32 : 0, normalScale: new THREE.Vector2(.25, .25),
   });
-  const floorWidth = id === "street" ? 180 : 24;
+  const floorWidth = id === "street" ? 180 : delivery ? 110 : 24;
   const floorGeometry = id === "studio" ? new THREE.CircleGeometry(95, 96) : new THREE.PlaneGeometry(floorWidth, 130);
   const floor = new THREE.Mesh(floorGeometry, floorMaterial);
   floor.rotation.x = -Math.PI / 2;
   stage.add(floor);
-  if (aligned) realcarShadow.attach(floorMaterial);
+  if (aligned && id === "street") realcarShadow.attach(floorMaterial);
   else if (id === "street") stage.add(streetShade());
   floor.receiveShadow = true;
   const studioLook = id === "studio" ? makeStudio({ stage, floor, renderer }) : null;
   const coastLook = id === "coast" ? makeCoast({ stage, floor }) : null;
+  if (delivery) makeDeliverySet({ id, stage });
   const item = { stage, panorama, specular, cfg, studioLook, coastLook };
   environments.set(cacheKey, item);
   return item;
@@ -213,8 +225,12 @@ async function select(job) {
   renderer.setSize(job.width, job.height, false);
   camera.aspect = job.width / job.height;
   camera.updateProjectionMatrix();
-  const refinement = job.vehicle_id === "ferrari-458" && job.environment_id === "street" ? job.refinement : undefined;
-  const [car, env] = await Promise.all([loadCar(job.vehicle_id, refinement), loadEnvironment(job.environment_id, !!refinement)]);
+  const delivery = job.motion === "delivery";
+  const refinement = delivery ? "delivery" :
+    job.vehicle_id === "ferrari-458" && job.environment_id === "street" ? job.refinement : undefined;
+  const [car, env] = await Promise.all([
+    loadCar(job.vehicle_id, refinement), loadEnvironment(job.environment_id, !!refinement, delivery),
+  ]);
   if (currentCar) scene.remove(currentCar.rig);
   key.target.position.set(0, 0, 0);
   camera.clearViewOffset();
@@ -232,12 +248,12 @@ async function select(job) {
   const polished = photo && job.reflectionTrial !== "photo";
   for (const material of car.painted) {
     material.color.set(paintColors[job.paint_id]);
-    material.metalness = refinement === "final" ? .70 : job.vehicle_id === "ferrari-458" ? .54 : .37;
-    material.roughness = refinement === "final" ? .21 : .26;
+    material.metalness = delivery ? .65 : refinement === "final" ? .70 : job.vehicle_id === "ferrari-458" ? .54 : .37;
+    material.roughness = delivery ? .23 : refinement === "final" ? .21 : .26;
     material.envMapIntensity = 1.23;
     if (material.isMeshPhysicalMaterial) {
       material.clearcoat = .96;
-      material.clearcoatRoughness = refinement === "final" ? .09 : job.vehicle_id === "ferrari-458" ? .075 :
+      material.clearcoatRoughness = delivery ? .105 : refinement === "final" ? .09 : job.vehicle_id === "ferrari-458" ? .075 :
         (polished ? (job.photoRoughness ?? env.cfg.photoRoughness) : .18);
     }
   }
@@ -253,14 +269,19 @@ async function select(job) {
   const negative = job.camera[0].azimuth < 0;
   const yy = negative ? (env.cfg.rotation || 0) : (env.cfg.rightRotation ?? env.cfg.rotation ?? 0);
   const rotation = THREE.MathUtils.degToRad(yy);
-  env.coastLook?.setSide(negative);
+  if (delivery) env.coastLook?.setDrive();
+  else env.coastLook?.setSide(negative);
   scene.environmentRotation.y = photo
     ? THREE.MathUtils.degToRad((job.photoAngle ?? env.cfg.photoAngle) * (negative ? 1 : -1))
     : (studio ? 0 : rotation);
-  if (refinement === "final") {
+  if (refinement === "final" || (delivery && job.environment_id === "street")) {
     streetReflection ??= makeStreetReflection(renderer);
     scene.environment = streetReflection.texture;
     scene.environmentRotation.y = 0;
+  }
+  if (delivery && env.coastLook) {
+    env.driveSun = new THREE.Vector3().fromArray(env.cfg.sunDirection)
+      .applyAxisAngle(new THREE.Vector3(0, 1, 0), rotation);
   }
   scene.backgroundRotation.y = rotation;
   scene.background = studio?.background || env.panorama;
@@ -310,9 +331,10 @@ function pose(time, keys) {
 }
 
 function draw(seconds, job) {
-  if (job.vehicle_id === "ferrari-458") {
+  if (job.vehicle_id === "ferrari-458" || currentCar.delivery) {
     projectRealCar({ seconds, keys: job.camera, car: currentCar, contact, camera, scene, key, bounce,
-      shadow: contact.underbody ? realcarShadow : undefined });
+      shadow: contact.underbody ? realcarShadow : undefined,
+      coastSun: currentCar.delivery ? currentEnvironment.driveSun : undefined });
     renderer.shadowMap.needsUpdate = true;
     renderer.render(scene, camera);
     return;
@@ -352,8 +374,8 @@ window.renderVariant = async function (job) {
   let fault;
   const chunks = [];
   const config = {
-    codec: "avc1.420020", width: job.width, height: job.height, framerate: job.fps,
-    bitrate: 825000, latencyMode: "realtime",
+    codec: currentCar.delivery ? "avc1.42001f" : "avc1.420020", width: job.width, height: job.height, framerate: job.fps,
+    bitrate: currentCar.delivery ? 2100000 : 825000, latencyMode: "realtime",
     hardwareAcceleration: "prefer-hardware", avc: { format: "annexb" },
   };
   if (!(await VideoEncoder.isConfigSupported(config)).supported) config.hardwareAcceleration = "no-preference";
