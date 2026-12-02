@@ -1,0 +1,164 @@
+{
+  "master": {
+    "file": "media/master.mp4",
+    "file_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+    "frames": 144,
+    "fps": 24,
+    "seconds": 6,
+    "width": 384,
+    "height": 256
+  },
+  "video": {
+    "fps": 24,
+    "frames": 144
+  },
+  "sample_frames": [
+    110,
+    112,
+    113,
+    114,
+    116
+  ],
+  "guard_frames": [
+    110,
+    113,
+    116
+  ],
+  "hood_crop_xyxy": [
+    238,
+    115,
+    355,
+    189
+  ],
+  "guard_crop_xyxy": [
+    138,
+    91,
+    237,
+    215
+  ],
+  "colors": [
+    {
+      "id": "blue",
+      "label": "钴蓝",
+      "swatch": "#6d98d5",
+      "clips": {
+        "before": {
+          "file": "media/before.mp4",
+          "file_sha256": "1dbe89c5d937482b825ea7e465c8b4e9a0b1971b162826ae1b51f267fa84cc77",
+          "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6,
+          "width": 384,
+          "height": 256
+        },
+        "after": {
+          "file": "media/after.mp4",
+          "file_sha256": "e098027fab0448444a330617a85c2bf6dc55e55462a771dfda02c1a5623867ca",
+          "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6,
+          "width": 384,
+          "height": 256
+        },
+        "direct": {
+          "file": "media/direct.mp4",
+          "file_sha256": "7461afff40b138035a5aef647a0049bebdfe9582ca5ff4fd318fc00da848b96b",
+          "pcm48k_sha256": "cf771f7020afdf8515301b16cab3a5087d6ac7247ae55bba198c82de90b0c954",
+          "frames": 144,
+          "fps": 24,
+          "seconds": 6,
+          "width": 384,
+          "height": 256
+        }
+      },
+      "comparison": "media/blue-comparison.mp4",
+      "comparison_receipt": {
+        "file_sha256": "1d8170b2f5e857dc057a70d8a40a4383d1b78be6ec68a497fa08bd59654e48f1",
+        "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "frames": 144,
+        "fps": 24,
+        "seconds": 6,
+        "width": 816,
+        "height": 632
+      },
+      "contact": "frames/whole-same-time.jpg",
+      "hood_zoom": "frames/hood-zoom.jpg",
+      "guard_zoom": "frames/guard-zoom.jpg",
+      "comparison_image_sha256": {
+        "contact": "6d1866360e7780a920ce05ce43b8321ac92b424c648734b54d41b615066e9a1b",
+        "hood_zoom": "0a0dd72780121adbba58109b401c63c5be2bd0d10e579ac5a263656de679f5bc",
+        "guard_zoom": "2b97ebc3b13e255a2e68d6e70ad4342f53862749a195dd7a5e99b7a41b378173"
+      }
+    }
+  ],
+  "hypit": {
+    "builds": [
+      {
+        "name": "mother",
+        "build_id": "bld_20261202T121231610Z_007E272369",
+        "targets": [
+          "master"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 2.371,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      },
+      {
+        "name": "group-001",
+        "build_id": "bld_20261202T121235223Z_C218B826F4",
+        "targets": [
+          "variant-001"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 2.029,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      }
+    ],
+    "local_operations": 6,
+    "external_requests": 0,
+    "wall_s": 10.108,
+    "pcm_matches_source": true,
+    "provider_video_profile": {
+      "codec": "libx264",
+      "crf": 8,
+      "applied_calls": [
+        {
+          "operation": "normalize",
+          "crf": 8
+        },
+        {
+          "operation": "transform",
+          "crf": 8
+        },
+        {
+          "operation": "normalize",
+          "crf": 8
+        },
+        {
+          "operation": "transform",
+          "crf": 8
+        }
+      ]
+    },
+    "raw_edit_sha256": "71762359439d6e9cd7845e10c90166a8358d8a7060408b26252d4f6174c3e29d"
+  },
+  "offline_zip": {
+    "file": "汽车广告演示-蓝车机盖精修.zip",
+    "file_sha256": "9366df931cb1da8a4bac3e9659a3875c29c328a721e93aa4e8bb2d8ca98e1c8a",
+    "files": 11,
+    "bytes": 6109534
+  }
+}
