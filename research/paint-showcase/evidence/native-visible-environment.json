@@ -1,0 +1,95 @@
+{
+  "method": "fixed reflected-angle luminance proxy from source-visible sky, rail and road; estimated ordinary video camera geometry",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "native_source_sha256": "c9907747a3f28ac8fa220c2e37c9444e2b1c9ae7f20298d76a4a4fa0200609f5",
+  "native_lineage_sha256": "dad765e98f0210c06442eb8f403b117ef963a7a924951f3f572963f222c4315d",
+  "h3_direct_used_as_input": false,
+  "original_geometry_receipt_sha256": "2e25456a573ef243e8304345d638e9d6daeeb62e4fff1ba78b1412a96818cfb3",
+  "geometry_parameters": [
+    0.36,
+    0.39,
+    0.088
+  ],
+  "assumed_focal_length_lowres_px": 309.0,
+  "azimuth_center_rad": -0.6979992389678955,
+  "scene_layer_support_counts": {
+    "1": 2772,
+    "2": 903,
+    "3": 7848
+  },
+  "atlas_training_frames": [
+    2,
+    8,
+    14,
+    20,
+    26,
+    32,
+    38,
+    44,
+    50,
+    56,
+    74,
+    80,
+    86,
+    92,
+    98,
+    110,
+    116,
+    122,
+    128,
+    140
+  ],
+  "atlas_heldout_frames": [
+    64,
+    104,
+    134
+  ],
+  "heldout": {
+    "64": {
+      "atlas_holdout_overlap_pixels": 6046,
+      "atlas_holdout_median_abs_linear_luma": 0.007492745295166969,
+      "atlas_holdout_scene_luma_pearson": 0.9142169418470009,
+      "atlas_holdout_within_layer_band_pearson": 0.19359040431005733,
+      "paint_proxy_supported_fraction": 0.08826382153249272,
+      "paint_proxy_supported_pixels": 91,
+      "paint_actual_outward_camera_direction_overlap_fraction": 0.0,
+      "heldout_silver_residual_texture_pearson": -0.5240638596841872,
+      "native_luma_mean_abs_delta_in_active_edit": 0.20717813074588776,
+      "native_pixels_changed": 85
+    },
+    "104": {
+      "atlas_holdout_overlap_pixels": 7364,
+      "atlas_holdout_median_abs_linear_luma": 0.0060631344094872475,
+      "atlas_holdout_scene_luma_pearson": 0.9962227770629618,
+      "atlas_holdout_within_layer_band_pearson": 0.9498064738628241,
+      "paint_proxy_supported_fraction": 0.05268703898840885,
+      "paint_proxy_supported_pixels": 100,
+      "paint_actual_outward_camera_direction_overlap_fraction": 0.0,
+      "heldout_silver_residual_texture_pearson": 0.6035009586482271,
+      "native_luma_mean_abs_delta_in_active_edit": 0.7324310541152954,
+      "native_pixels_changed": 119
+    },
+    "134": {
+      "atlas_holdout_overlap_pixels": 7625,
+      "atlas_holdout_median_abs_linear_luma": 0.0035974569618701935,
+      "atlas_holdout_scene_luma_pearson": 0.9945714687710586,
+      "atlas_holdout_within_layer_band_pearson": 0.9268887482400998,
+      "paint_proxy_supported_fraction": 0.058905058905058906,
+      "paint_proxy_supported_pixels": 85,
+      "paint_actual_outward_camera_direction_overlap_fraction": 0.0,
+      "heldout_silver_residual_texture_pearson": -0.007411982722388014,
+      "native_luma_mean_abs_delta_in_active_edit": 0.4175248444080353,
+      "native_pixels_changed": 67
+    }
+  },
+  "scene_support_passed": false,
+  "paint_evidence_passed": false,
+  "native_effect_passed": false,
+  "projection_limit": "Source-facing observations form an angular proxy. They do not observe the outward hemisphere directly.",
+  "pre_encode_mask_sha256": null,
+  "reference_sha256s": {},
+  "atlas_sha256": "312fe4af334b089f614875d0b028d8499d2b993344ba66beb31b67bf81efe16c",
+  "outside_matte_rgb_changed_before_encode": 0,
+  "focus_sha256": "8c0613d82d4f8673560b48eb9ee9b68bc0ee014ca410ac309454bc19fdc9cecc",
+  "output_requested": false
+}

@@ -115,7 +115,7 @@ if __name__ == '__main__':
     cli.add_argument('--target', type=Path, default=WORK / 'highres-clearcoat-source')
     cli.add_argument('--out', type=Path, default=WORK / 'highres-clearcoat')
     cli.add_argument('--worker', type=int, choices=(2, 3, 4), default=4)
-    cli.add_argument('--target-kind', choices=('clearcoat', 'normal'), default='clearcoat')
+    cli.add_argument('--target-kind', choices=('clearcoat', 'normal', 'medium'), default='clearcoat')
     cli.add_argument('--stock-budget', action='store_true', help='Check the installed H3 VAE tiled memory estimator before dispatch')
     args = cli.parse_args()
     cv2.setNumThreads(2)
