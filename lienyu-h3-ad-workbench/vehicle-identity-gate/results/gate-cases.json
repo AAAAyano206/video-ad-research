@@ -1,0 +1,524 @@
+[
+  {
+    "case": "approved_red_views",
+    "expected": "pass",
+    "status": "pass",
+    "reasons": [],
+    "shots": [
+      {
+        "shot": 0,
+        "status": "pass",
+        "asset_id": "red-front",
+        "source_sha256": "7429815a319b559e89c8bf26cda57218ec61c62889ad3993ea6230b8608c2541",
+        "window": [
+          0,
+          1
+        ],
+        "view": "front-three-quarter",
+        "visible": [
+          "近水平细前灯",
+          "下保险杠外侧纵向开口",
+          "黑色轮圈",
+          "引擎盖车标"
+        ]
+      },
+      {
+        "shot": 1,
+        "status": "pass",
+        "asset_id": "red-badge",
+        "source_sha256": "2db2b290b2fc39fe04a819feebe8bf116319e7c0dba204137ea4dbe580435aae",
+        "window": [
+          0,
+          1
+        ],
+        "view": "badge-detail",
+        "visible": [
+          "后盖上矩形放射纹标识"
+        ]
+      },
+      {
+        "shot": 2,
+        "status": "pass",
+        "asset_id": "red-rear",
+        "source_sha256": "72544f0e87c7f17bdc835c6eba812479327f6e1748445cd57528ef636e4521b9",
+        "window": [
+          0,
+          1
+        ],
+        "view": "rear-three-quarter",
+        "visible": [
+          "右后侧 C 形尾灯",
+          "行李厢小尾翼",
+          "后门与侧窗轮廓",
+          "黑色多辐后轮"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "approved_red_views_with_river",
+    "expected": "pass",
+    "status": "pass",
+    "reasons": [],
+    "shots": [
+      {
+        "shot": 0,
+        "status": "pass",
+        "asset_id": "red-front",
+        "source_sha256": "7429815a319b559e89c8bf26cda57218ec61c62889ad3993ea6230b8608c2541",
+        "window": [
+          0,
+          1
+        ],
+        "view": "front-three-quarter",
+        "visible": [
+          "近水平细前灯",
+          "下保险杠外侧纵向开口",
+          "黑色轮圈",
+          "引擎盖车标"
+        ]
+      },
+      {
+        "shot": 1,
+        "status": "pass",
+        "asset_id": "old-hypit-master",
+        "source_sha256": "d8e22c9c8f3cfc7fcf3cef61d1934db048e6c2f989fba30a38f299cecc1ad28b",
+        "window": [
+          144,
+          288
+        ],
+        "view": "river",
+        "visible": [
+          "雾桥与河面"
+        ]
+      },
+      {
+        "shot": 2,
+        "status": "pass",
+        "asset_id": "red-rear",
+        "source_sha256": "72544f0e87c7f17bdc835c6eba812479327f6e1748445cd57528ef636e4521b9",
+        "window": [
+          0,
+          1
+        ],
+        "view": "rear-three-quarter",
+        "visible": [
+          "右后侧 C 形尾灯",
+          "行李厢小尾翼",
+          "后门与侧窗轮廓",
+          "黑色多辐后轮"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "same_sku_different_paint",
+    "expected": "reject",
+    "status": "reject",
+    "reasons": [
+      "hero_finish_conflict",
+      "missing_requested_view"
+    ],
+    "shots": [
+      {
+        "shot": 0,
+        "status": "reject",
+        "reason": "hero_finish_conflict"
+      },
+      {
+        "shot": 1,
+        "status": "pass",
+        "asset_id": "red-rear",
+        "source_sha256": "72544f0e87c7f17bdc835c6eba812479327f6e1748445cd57528ef636e4521b9",
+        "window": [
+          0,
+          1
+        ],
+        "view": "rear-three-quarter",
+        "visible": [
+          "右后侧 C 形尾灯",
+          "行李厢小尾翼",
+          "后门与侧窗轮廓",
+          "黑色多辐后轮"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "same_year_red_other_trim",
+    "expected": "reject",
+    "status": "reject",
+    "reasons": [
+      "missing_requested_view",
+      "vehicle_model_conflict"
+    ],
+    "shots": [
+      {
+        "shot": 0,
+        "status": "reject",
+        "reason": "vehicle_model_conflict"
+      },
+      {
+        "shot": 1,
+        "status": "pass",
+        "asset_id": "red-rear",
+        "source_sha256": "72544f0e87c7f17bdc835c6eba812479327f6e1748445cd57528ef636e4521b9",
+        "window": [
+          0,
+          1
+        ],
+        "view": "rear-three-quarter",
+        "visible": [
+          "右后侧 C 形尾灯",
+          "行李厢小尾翼",
+          "后门与侧窗轮廓",
+          "黑色多辐后轮"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "old_wing_to_rectangular_lights",
+    "expected": "reject",
+    "status": "reject",
+    "reasons": [
+      "vehicle_model_conflict"
+    ],
+    "shots": [
+      {
+        "shot": 0,
+        "status": "pass",
+        "asset_id": "old-hypit-master",
+        "source_sha256": "d8e22c9c8f3cfc7fcf3cef61d1934db048e6c2f989fba30a38f299cecc1ad28b",
+        "window": [
+          0,
+          144
+        ],
+        "view": "rear-three-quarter",
+        "visible": [
+          "高支架尾翼",
+          "圆形尾灯组"
+        ]
+      },
+      {
+        "shot": 1,
+        "status": "pass",
+        "asset_id": "old-hypit-master",
+        "source_sha256": "d8e22c9c8f3cfc7fcf3cef61d1934db048e6c2f989fba30a38f299cecc1ad28b",
+        "window": [
+          144,
+          288
+        ],
+        "view": "river",
+        "visible": [
+          "雾桥与河面"
+        ]
+      },
+      {
+        "shot": 2,
+        "status": "reject",
+        "reason": "vehicle_model_conflict"
+      }
+    ]
+  },
+  {
+    "case": "known_source_cut_into_two_windows",
+    "expected": "pass",
+    "status": "pass",
+    "reasons": [],
+    "shots": [
+      {
+        "shot": 0,
+        "status": "pass",
+        "asset_id": "old-hypit-master",
+        "source_sha256": "d8e22c9c8f3cfc7fcf3cef61d1934db048e6c2f989fba30a38f299cecc1ad28b",
+        "window": [
+          0,
+          72
+        ],
+        "view": "rear-three-quarter",
+        "visible": [
+          "高支架尾翼",
+          "圆形尾灯组"
+        ]
+      },
+      {
+        "shot": 1,
+        "status": "pass",
+        "asset_id": "old-hypit-master",
+        "source_sha256": "d8e22c9c8f3cfc7fcf3cef61d1934db048e6c2f989fba30a38f299cecc1ad28b",
+        "window": [
+          144,
+          288
+        ],
+        "view": "river",
+        "visible": [
+          "雾桥与河面"
+        ]
+      },
+      {
+        "shot": 2,
+        "status": "pass",
+        "asset_id": "old-hypit-master",
+        "source_sha256": "d8e22c9c8f3cfc7fcf3cef61d1934db048e6c2f989fba30a38f299cecc1ad28b",
+        "window": [
+          72,
+          144
+        ],
+        "view": "rear-three-quarter",
+        "visible": [
+          "高支架尾翼",
+          "圆形尾灯组"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "car_mislabeled_as_insert",
+    "expected": "reject",
+    "status": "reject",
+    "reasons": [
+      "source_role_conflicts_with_order"
+    ],
+    "shots": [
+      {
+        "shot": 0,
+        "status": "pass",
+        "asset_id": "red-front",
+        "source_sha256": "7429815a319b559e89c8bf26cda57218ec61c62889ad3993ea6230b8608c2541",
+        "window": [
+          0,
+          1
+        ],
+        "view": "front-three-quarter",
+        "visible": [
+          "近水平细前灯",
+          "下保险杠外侧纵向开口",
+          "黑色轮圈",
+          "引擎盖车标"
+        ]
+      },
+      {
+        "shot": 1,
+        "status": "reject",
+        "reason": "source_role_conflicts_with_order"
+      },
+      {
+        "shot": 2,
+        "status": "pass",
+        "asset_id": "red-rear",
+        "source_sha256": "72544f0e87c7f17bdc835c6eba812479327f6e1748445cd57528ef636e4521b9",
+        "window": [
+          0,
+          1
+        ],
+        "view": "rear-three-quarter",
+        "visible": [
+          "右后侧 C 形尾灯",
+          "行李厢小尾翼",
+          "后门与侧窗轮廓",
+          "黑色多辐后轮"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "detail_only",
+    "expected": "review",
+    "status": "review",
+    "reasons": [
+      "no_identity_bearing_vehicle_view"
+    ],
+    "shots": [
+      {
+        "shot": 0,
+        "status": "pass",
+        "asset_id": "red-badge",
+        "source_sha256": "2db2b290b2fc39fe04a819feebe8bf116319e7c0dba204137ea4dbe580435aae",
+        "window": [
+          0,
+          1
+        ],
+        "view": "badge-detail",
+        "visible": [
+          "后盖上矩形放射纹标识"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "unregistered_reencode",
+    "expected": "review",
+    "status": "review",
+    "reasons": [
+      "missing_requested_view",
+      "unreviewed_source_bytes"
+    ],
+    "shots": [
+      {
+        "shot": 0,
+        "status": "review",
+        "reason": "unreviewed_source_bytes"
+      },
+      {
+        "shot": 1,
+        "status": "pass",
+        "asset_id": "red-rear",
+        "source_sha256": "72544f0e87c7f17bdc835c6eba812479327f6e1748445cd57528ef636e4521b9",
+        "window": [
+          0,
+          1
+        ],
+        "view": "rear-three-quarter",
+        "visible": [
+          "右后侧 C 形尾灯",
+          "行李厢小尾翼",
+          "后门与侧窗轮廓",
+          "黑色多辐后轮"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "one_window_crosses_two_identities",
+    "expected": "review",
+    "status": "review",
+    "reasons": [
+      "no_identity_bearing_vehicle_view",
+      "window_crosses_reviewed_shot_boundary"
+    ],
+    "shots": [
+      {
+        "shot": 0,
+        "status": "review",
+        "reason": "window_crosses_reviewed_shot_boundary"
+      }
+    ]
+  },
+  {
+    "case": "missing_rear_angle",
+    "expected": "review",
+    "status": "review",
+    "reasons": [
+      "missing_requested_view"
+    ],
+    "shots": [
+      {
+        "shot": 0,
+        "status": "pass",
+        "asset_id": "red-front",
+        "source_sha256": "7429815a319b559e89c8bf26cda57218ec61c62889ad3993ea6230b8608c2541",
+        "window": [
+          0,
+          1
+        ],
+        "view": "front-three-quarter",
+        "visible": [
+          "近水平细前灯",
+          "下保险杠外侧纵向开口",
+          "黑色轮圈",
+          "引擎盖车标"
+        ]
+      },
+      {
+        "shot": 1,
+        "status": "pass",
+        "asset_id": "red-badge",
+        "source_sha256": "2db2b290b2fc39fe04a819feebe8bf116319e7c0dba204137ea4dbe580435aae",
+        "window": [
+          0,
+          1
+        ],
+        "view": "badge-detail",
+        "visible": [
+          "后盖上矩形放射纹标识"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "model_only_no_finish_promise",
+    "expected": "pass",
+    "status": "pass",
+    "reasons": [],
+    "shots": [
+      {
+        "shot": 0,
+        "status": "pass",
+        "asset_id": "white-front",
+        "source_sha256": "2712375ee989fb5aade253b27221ead5891dfbd6d6994264c20adf07ca16562b",
+        "window": [
+          0,
+          1
+        ],
+        "view": "front-three-quarter",
+        "visible": [
+          "细长灯带",
+          "外侧纵向切口",
+          "前保下缘与轮圈"
+        ]
+      },
+      {
+        "shot": 1,
+        "status": "pass",
+        "asset_id": "red-rear",
+        "source_sha256": "72544f0e87c7f17bdc835c6eba812479327f6e1748445cd57528ef636e4521b9",
+        "window": [
+          0,
+          1
+        ],
+        "view": "rear-three-quarter",
+        "visible": [
+          "右后侧 C 形尾灯",
+          "行李厢小尾翼",
+          "后门与侧窗轮廓",
+          "黑色多辐后轮"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "unknown_product",
+    "expected": "review",
+    "status": "review",
+    "reasons": [
+      "unknown_target_sku"
+    ],
+    "shots": [
+      {
+        "shot": 0,
+        "status": "pass",
+        "asset_id": "red-front",
+        "source_sha256": "7429815a319b559e89c8bf26cda57218ec61c62889ad3993ea6230b8608c2541",
+        "window": [
+          0,
+          1
+        ],
+        "view": "front-three-quarter",
+        "visible": [
+          "近水平细前灯",
+          "下保险杠外侧纵向开口",
+          "黑色轮圈",
+          "引擎盖车标"
+        ]
+      },
+      {
+        "shot": 1,
+        "status": "pass",
+        "asset_id": "red-rear",
+        "source_sha256": "72544f0e87c7f17bdc835c6eba812479327f6e1748445cd57528ef636e4521b9",
+        "window": [
+          0,
+          1
+        ],
+        "view": "rear-three-quarter",
+        "visible": [
+          "右后侧 C 形尾灯",
+          "行李厢小尾翼",
+          "后门与侧窗轮廓",
+          "黑色多辐后轮"
+        ]
+      }
+    ]
+  }
+]

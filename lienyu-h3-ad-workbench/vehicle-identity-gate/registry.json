@@ -1,0 +1,188 @@
+{
+  "catalog": {
+    "tesla-model3-performance-2024": "2024 Tesla Model 3 Performance",
+    "tesla-model3-long-range-rwd-2024": "2024 Tesla Model 3 Long Range RWD",
+    "research-showroom-wing": "工程展厅带高尾翼研究车",
+    "research-garage-coupe": "工程暗室矩形尾灯研究车"
+  },
+  "assets": [
+    {
+      "id": "red-front",
+      "path": "references/red-front.jpg",
+      "sha256": "7429815a319b559e89c8bf26cda57218ec61c62889ad3993ea6230b8608c2541",
+      "frames": 1,
+      "spans": [
+        {
+          "start": 0,
+          "end": 1,
+          "role": "vehicle",
+          "sku": "tesla-model3-performance-2024",
+          "finish": "red",
+          "view": "front-three-quarter",
+          "visible": [
+            "近水平细前灯",
+            "下保险杠外侧纵向开口",
+            "黑色轮圈",
+            "引擎盖车标"
+          ],
+          "body": true
+        }
+      ]
+    },
+    {
+      "id": "red-rear",
+      "path": "references/red-rear.jpg",
+      "sha256": "72544f0e87c7f17bdc835c6eba812479327f6e1748445cd57528ef636e4521b9",
+      "frames": 1,
+      "spans": [
+        {
+          "start": 0,
+          "end": 1,
+          "role": "vehicle",
+          "sku": "tesla-model3-performance-2024",
+          "finish": "red",
+          "view": "rear-three-quarter",
+          "visible": [
+            "右后侧 C 形尾灯",
+            "行李厢小尾翼",
+            "后门与侧窗轮廓",
+            "黑色多辐后轮"
+          ],
+          "body": true
+        }
+      ]
+    },
+    {
+      "id": "red-badge",
+      "path": "references/red-badge.jpg",
+      "sha256": "2db2b290b2fc39fe04a819feebe8bf116319e7c0dba204137ea4dbe580435aae",
+      "frames": 1,
+      "spans": [
+        {
+          "start": 0,
+          "end": 1,
+          "role": "vehicle",
+          "sku": "tesla-model3-performance-2024",
+          "finish": "red",
+          "view": "badge-detail",
+          "visible": [
+            "后盖上矩形放射纹标识"
+          ],
+          "body": false
+        }
+      ]
+    },
+    {
+      "id": "grey-front",
+      "path": "references/grey-front.jpg",
+      "sha256": "8189bb75c637d3555b8f89b800ff2f44d90e1f43bdeb3ca4f7ad7fc028ab8378",
+      "frames": 1,
+      "spans": [
+        {
+          "start": 0,
+          "end": 1,
+          "role": "vehicle",
+          "sku": "tesla-model3-performance-2024",
+          "finish": "grey",
+          "view": "front-three-quarter",
+          "visible": [
+            "近水平细前灯",
+            "外侧开口和下扰流件",
+            "五组轮辐"
+          ],
+          "body": true
+        }
+      ]
+    },
+    {
+      "id": "white-front",
+      "path": "references/white-front.jpg",
+      "sha256": "2712375ee989fb5aade253b27221ead5891dfbd6d6994264c20adf07ca16562b",
+      "frames": 1,
+      "spans": [
+        {
+          "start": 0,
+          "end": 1,
+          "role": "vehicle",
+          "sku": "tesla-model3-performance-2024",
+          "finish": "white",
+          "view": "front-three-quarter",
+          "visible": [
+            "细长灯带",
+            "外侧纵向切口",
+            "前保下缘与轮圈"
+          ],
+          "body": true
+        }
+      ]
+    },
+    {
+      "id": "red-long-range",
+      "path": "references/red-long-range.jpg",
+      "sha256": "923356101b78f21ae8a74dad15173e0176d0a23f57a02092ceda4bc98f9c3d60",
+      "frames": 1,
+      "spans": [
+        {
+          "start": 0,
+          "end": 1,
+          "role": "vehicle",
+          "sku": "tesla-model3-long-range-rwd-2024",
+          "finish": "red",
+          "view": "front-three-quarter",
+          "visible": [
+            "细长大灯",
+            "外侧没有性能版相同的竖向开口",
+            "下方横向开口较窄"
+          ],
+          "body": true
+        }
+      ]
+    },
+    {
+      "id": "old-hypit-master",
+      "path": "../../汽车广告演示/media/red-red.mp4",
+      "sha256": "d8e22c9c8f3cfc7fcf3cef61d1934db048e6c2f989fba30a38f299cecc1ad28b",
+      "frames": 432,
+      "spans": [
+        {
+          "start": 0,
+          "end": 144,
+          "role": "vehicle",
+          "sku": "research-showroom-wing",
+          "finish": "red",
+          "view": "rear-three-quarter",
+          "visible": [
+            "高支架尾翼",
+            "圆形尾灯组"
+          ],
+          "body": true
+        },
+        {
+          "start": 144,
+          "end": 288,
+          "role": "non_vehicle",
+          "sku": null,
+          "finish": null,
+          "view": "river",
+          "visible": [
+            "雾桥与河面"
+          ],
+          "body": false
+        },
+        {
+          "start": 288,
+          "end": 432,
+          "role": "vehicle",
+          "sku": "research-garage-coupe",
+          "finish": "red",
+          "view": "rear-three-quarter",
+          "visible": [
+            "矩形尾灯",
+            "不同的侧窗和尾部轮廓"
+          ],
+          "body": true
+        }
+      ]
+    }
+  ]
+}
