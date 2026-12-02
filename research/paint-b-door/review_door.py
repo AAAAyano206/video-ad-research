@@ -23,15 +23,15 @@ DIRECT = ROOT/'汽车广告演示-三色精修/media/red-direct.mp4'
 FOCUS = 134
 
 
-def three_way(clips, out):
+def three_way(clips, out, *, title='门板反光  ·  完整六秒对照',
+              labels=('修前  ·  上一版 B','修后  ·  门板强度调整','H3 直出  ·  独立材质对照')):
     width, height = 1196, 326
     positions = (14, 406, 798)
     overlay = Image.new('RGBA',(width,height))
     draw = ImageDraw.Draw(overlay)
     for y0,y1 in ((0,55),(312,height)):
         draw.rectangle((0,y0,width,y1),fill='#101a20')
-    draw.text((14,4),'门板反光  ·  完整六秒对照',font=shared.font(21,True),fill='#edf6f3')
-    labels = ('修前  ·  上一版 B','修后  ·  门板强度调整','H3 直出  ·  独立材质对照')
+    draw.text((14,4),title,font=shared.font(21,True),fill='#edf6f3')
     for x,label in zip(positions,labels,strict=True):
         draw.text((x,32),label,font=shared.font(15,True),fill='#d2eae6')
     plate = out/'triptych-overlay.png'

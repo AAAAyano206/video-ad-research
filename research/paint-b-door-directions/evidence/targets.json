@@ -1,0 +1,70 @@
+{
+  "method": "two RGB auxiliary targets from one frozen red reference with identical codec control",
+  "sources_sha256": {
+    "master": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "reference": "8d3c26840ddca1f91244faa748a57a1170dfc7377da4f7470fd55d9a59a0f506",
+    "prior_door_scope": "c26866cc903925e97f8c15c09752d29fd0cc0ff6c8dec128f82f78d09fe3059d"
+  },
+  "source_reference_sha256": "8d3c26840ddca1f91244faa748a57a1170dfc7377da4f7470fd55d9a59a0f506",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "door_scope_sha256": "c26866cc903925e97f8c15c09752d29fd0cc0ff6c8dec128f82f78d09fe3059d",
+  "reference_sha256s": {
+    "neutral": "c2cd4550fc064e29369a2b8ccc221de297e53f5234f77dd5632451e2455ba22e",
+    "pigment": "b97600ef9cb720532a102e1f98996cd10e696fc535bf1dd2d31933dc7491c1e2",
+    "reflection": "8d20044dd1a4a372924e749d986ef819037c55b5bba675ff396a6ca28eb4c5f8"
+  },
+  "fields_sha256": "aed3c582acec1f35703cf97c0ce5cd88cd3ba534b34945207f528a008bd73826",
+  "files": {
+    "neutral": {
+      "file": "neutral.mp4",
+      "sha256": "c2cd4550fc064e29369a2b8ccc221de297e53f5234f77dd5632451e2455ba22e",
+      "rgb_sha256_before_local_encoding": "9b6852f8b90a689e528819e8e35fed349d62bca1e052b969aa7cf0c24cf46022"
+    },
+    "pigment": {
+      "file": "pigment.mp4",
+      "sha256": "b97600ef9cb720532a102e1f98996cd10e696fc535bf1dd2d31933dc7491c1e2",
+      "rgb_sha256_before_local_encoding": "9fbc1d1736c9ef8dc5b117a74549f7e619cc29497b5713ae275cc8cb93c1d992"
+    },
+    "reflection": {
+      "file": "reflection.mp4",
+      "sha256": "8d20044dd1a4a372924e749d986ef819037c55b5bba675ff396a6ca28eb4c5f8",
+      "rgb_sha256_before_local_encoding": "699cce9c41853015bf35eba89eb574191747efd41f500ed4c757715660e1cfa1"
+    }
+  },
+  "target_focus_sha256": "1c26aa7ed905985653ce3d64651249ab9061de712cf325aedc2366c2bad135dd",
+  "frame_count": 144,
+  "tail_padding": 14,
+  "fps": 24,
+  "shapes": [
+    144,
+    256,
+    384
+  ],
+  "local_reference_codec": "h264 yuv420p qp=0, same RGB decode/re-encode and last-frame padding on all targets",
+  "field_definitions": {
+    "door": "preceding frozen actual write-back matte",
+    "pigment_scope": "gated dark/mid red chroma attenuation, preserving 709 weighted luma until RGB rounding",
+    "reflection_band": "positive local vertical silver luma ridge and absolute light evidence inside door"
+  },
+  "pigment_strength": 0.36,
+  "reflection_peak_luma_rgb": 26.0,
+  "focus_frame": 134,
+  "focus_metrics": {
+    "pigment": {
+      "focus_support_pixels_alpha_gt_030": 1238,
+      "focus_mean_luma_change_rgb": -0.0039,
+      "focus_mean_red_minus_cyan_change_rgb": -14.16115,
+      "focus_changed_pixels": 1392,
+      "outside_door_changed_pixels_before_local_encoding": 0
+    },
+    "reflection": {
+      "focus_support_pixels_alpha_gt_030": 373,
+      "focus_mean_luma_change_rgb": 20.82603,
+      "focus_mean_red_minus_cyan_change_rgb": 2.83244,
+      "focus_changed_pixels": 514,
+      "outside_door_changed_pixels_before_local_encoding": 0
+    }
+  },
+  "h3_direct_used_as_input": false,
+  "seconds": 2.311
+}
