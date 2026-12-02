@@ -1,0 +1,223 @@
+{
+  "frames_each": 144,
+  "cases": {
+    "red": {
+      "source_clock_and_protection": {
+        "clock_6s_144_frames_24fps": true,
+        "original_pcm_matches_sample_for_sample": true,
+        "background_registered_zero_translation_all_frames": true,
+        "background_p05_texture_meets_frozen_floor": true,
+        "glass_and_wheel_median_mae_meet_frozen_guard": true
+      },
+      "raw_to_delivery_verified": true,
+      "frozen_checks_passed_before_after": [
+        5,
+        5
+      ],
+      "background_zero_translation_frames": 144,
+      "background_p05_gradient_cosine_before_after": [
+        0.858811,
+        0.860026
+      ],
+      "glass_wheel_median_rgb_mae_before_after": {
+        "glass": [
+          1.289931,
+          1.331018
+        ],
+        "wheel": [
+          1.48206,
+          1.468171
+        ]
+      },
+      "paint": {
+        "door": {
+          "coverage_pct_median_before_after": [
+            100.0,
+            100.0
+          ],
+          "flash_p95_rgb_before_after": [
+            2.036215,
+            2.220977
+          ]
+        },
+        "hood": {
+          "coverage_pct_median_before_after": [
+            100.0,
+            100.0
+          ],
+          "flash_p95_rgb_before_after": [
+            2.208017,
+            1.949028
+          ]
+        }
+      },
+      "shoulder_weak_target_chroma_fraction_pct_median_before_after": [
+        1.179681,
+        0.0
+      ],
+      "shoulder_source_bright_minus_shadow_rgb_before_after": [
+        62.893295,
+        44.439953
+      ]
+    },
+    "blue": {
+      "source_clock_and_protection": {
+        "clock_6s_144_frames_24fps": true,
+        "original_pcm_matches_sample_for_sample": true,
+        "background_registered_zero_translation_all_frames": true,
+        "background_p05_texture_meets_frozen_floor": true,
+        "glass_and_wheel_median_mae_meet_frozen_guard": true
+      },
+      "raw_to_delivery_verified": true,
+      "frozen_checks_passed_before_after": [
+        5,
+        5
+      ],
+      "background_zero_translation_frames": 144,
+      "background_p05_gradient_cosine_before_after": [
+        0.858191,
+        0.854549
+      ],
+      "glass_wheel_median_rgb_mae_before_after": {
+        "glass": [
+          1.321759,
+          1.314236
+        ],
+        "wheel": [
+          1.585069,
+          1.373264
+        ]
+      },
+      "paint": {
+        "door": {
+          "coverage_pct_median_before_after": [
+            100.0,
+            100.0
+          ],
+          "flash_p95_rgb_before_after": [
+            1.821508,
+            2.118257
+          ]
+        },
+        "hood": {
+          "coverage_pct_median_before_after": [
+            98.263889,
+            100.0
+          ],
+          "flash_p95_rgb_before_after": [
+            2.336155,
+            1.957885
+          ]
+        }
+      },
+      "shoulder_weak_target_chroma_fraction_pct_median_before_after": [
+        18.409744,
+        12.222563
+      ],
+      "shoulder_source_bright_minus_shadow_rgb_before_after": [
+        58.502899,
+        46.936852
+      ],
+      "focal_4_71_and_4_75_seconds": {
+        "hood_p95_cap_rgb": 2.469611,
+        "moving_box_abs_max_rgb_before_after": [
+          0.767166,
+          2.237595
+        ],
+        "fixed_box_abs_max_rgb_before_after": [
+          1.576965,
+          1.08683
+        ],
+        "post_hoc_master_motion_registered": {
+          "113": {
+            "time_seconds": 4.708333,
+            "consistent_pixel_count": 561,
+            "previous": {
+              "bright_luma_median_abs_second_difference_rgb": 2.955521,
+              "target_chroma_median_abs_second_difference_rgb": 1.510414,
+              "target_chroma_pixel_abs_second_difference_p95_rgb": 15.385353
+            },
+            "after": {
+              "bright_luma_median_abs_second_difference_rgb": 2.125587,
+              "target_chroma_median_abs_second_difference_rgb": 1.390587,
+              "target_chroma_pixel_abs_second_difference_p95_rgb": 7.50795
+            }
+          },
+          "114": {
+            "time_seconds": 4.75,
+            "consistent_pixel_count": 594,
+            "previous": {
+              "bright_luma_median_abs_second_difference_rgb": 2.229874,
+              "target_chroma_median_abs_second_difference_rgb": 1.946594,
+              "target_chroma_pixel_abs_second_difference_p95_rgb": 15.339072
+            },
+            "after": {
+              "bright_luma_median_abs_second_difference_rgb": 2.70562,
+              "target_chroma_median_abs_second_difference_rgb": 0.227173,
+              "target_chroma_pixel_abs_second_difference_p95_rgb": 6.912076
+            }
+          }
+        }
+      }
+    },
+    "green": {
+      "source_clock_and_protection": {
+        "clock_6s_144_frames_24fps": true,
+        "original_pcm_matches_sample_for_sample": true,
+        "background_registered_zero_translation_all_frames": true,
+        "background_p05_texture_meets_frozen_floor": true,
+        "glass_and_wheel_median_mae_meet_frozen_guard": true
+      },
+      "raw_to_delivery_verified": true,
+      "frozen_checks_passed_before_after": [
+        5,
+        5
+      ],
+      "background_zero_translation_frames": 144,
+      "background_p05_gradient_cosine_before_after": [
+        0.861619,
+        0.863485
+      ],
+      "glass_wheel_median_rgb_mae_before_after": {
+        "glass": [
+          1.345486,
+          1.326389
+        ],
+        "wheel": [
+          1.554398,
+          1.413773
+        ]
+      },
+      "paint": {
+        "door": {
+          "coverage_pct_median_before_after": [
+            100.0,
+            95.3125
+          ],
+          "flash_p95_rgb_before_after": [
+            2.064875,
+            2.027639
+          ]
+        },
+        "hood": {
+          "coverage_pct_median_before_after": [
+            98.611111,
+            100.0
+          ],
+          "flash_p95_rgb_before_after": [
+            2.226255,
+            1.808317
+          ]
+        }
+      },
+      "shoulder_weak_target_chroma_fraction_pct_median_before_after": [
+        4.771151,
+        0.752279
+      ],
+      "shoulder_source_bright_minus_shadow_rgb_before_after": [
+        57.672401,
+        50.19865
+      ]
+    }
+  }
+}
