@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>灰色 458｜实拍、修前、修后</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, "Noto Sans SC", sans-serif;
+      background: #101a1a;
+      color: #f9f7ef;
+    }
+    * { box-sizing: border-box; }
+    body { max-width: 1472px; margin: auto; padding: clamp(18px, 4vw, 52px); }
+    a { color: #a4e5cb; text-underline-offset: 3px; }
+    nav, .links { display: flex; gap: 12px 24px; flex-wrap: wrap; line-height: 1.65; }
+    h1 { margin: .55em 0 .12em; line-height: 1.15; font-size: clamp(1.85rem, 5vw, 3.3rem); }
+    p { color: #c3d4cd; line-height: 1.65; margin: .65em 0 1em; }
+    video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #080e0e;
+      border: 1px solid #48625a;
+      border-radius: 12px;
+    }
+    .points { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 12px; }
+    button {
+      background: #233734;
+      border: 1px solid #57766b;
+      border-radius: 8px;
+      padding: 11px 14px;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+    }
+    button:hover, button[aria-pressed="true"] { background: #38574d; }
+    :focus-visible { outline: 2px solid #aee7f7; outline-offset: 3px; }
+    footer { margin-top: 20px; border-top: 1px solid #344a45; padding-top: 8px; font-size: .88rem; }
+  </style>
+</head>
+<body>
+  <nav aria-label="其他页面">
+    <a href="/">返回汽车广告工作台</a>
+    <a href="/realcar/baseline/">查看上一轮实拍、渲染、原 H3 对照</a>
+  </nav>
+  <main>
+    <h1>实拍、修前、修后</h1>
+    <p id="intro">用同一条灰色 458 街拍对照。上排连续播放 15 秒，下排放大两个时点的同一观察区域。</p>
+    <video id="comparison" controls playsinline preload="metadata" src="comparison.mp4" aria-label="实拍、修前、修后三路同屏" aria-describedby="intro"></video>
+    <div class="points" aria-label="跳到观察时点">
+      <button type="button" data-second="10" aria-pressed="false">第 10 秒　侧窗和门板</button>
+      <button type="button" data-second="12.5" aria-pressed="false">第 12.5 秒　车头入光和轮胎</button>
+    </div>
+    <div class="links" aria-label="保存与复核">
+      <a href="comparison.mp4" download>下载 15 秒对照片</a>
+      <a href="comparison.jpg">打开两处放大图</a>
+      <a href="comparison.jpg" download>下载放大图 JPG</a>
+      <a href="comparison-receipt.json">核对时长与帧数</a>
+      <a href="review.json">轮位和路面测量</a>
+    </div>
+  </main>
+  <footer>
+    <p>实拍素材 Jarod Barton / Pexels。<a href="https://www.pexels.com/video/sports-car-driving-in-the-streets-of-zurich-16976173/">素材原页</a> · <a href="https://www.pexels.com/license/">素材许可</a></p>
+  </footer>
+  <script>
+    const video = document.querySelector("#comparison");
+    const buttons = [...document.querySelectorAll("[data-second]")];
+    let pending = null;
+
+    function seek() {
+      if (pending === null || video.readyState === 0) return;
+      video.pause();
+      video.currentTime = pending;
+      pending = null;
+    }
+
+    function updateSelection() {
+      for (const button of buttons) {
+        const selected = Math.abs(video.currentTime - Number(button.dataset.second)) < 1 / 24;
+        button.setAttribute("aria-pressed", String(video.paused && selected));
+      }
+    }
+
+    for (const button of buttons) {
+      button.addEventListener("click", () => {
+        pending = Number(button.dataset.second);
+        seek();
+      });
+    }
+    video.addEventListener("loadedmetadata", seek);
+    for (const event of ["seeked", "pause", "play"]) video.addEventListener(event, updateSelection);
+  </script>
+</body>
+</html>

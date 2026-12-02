@@ -1,0 +1,169 @@
+{
+  "round": 30,
+  "date": "2026-12-02",
+  "scope": {
+    "reference_shots": 1,
+    "revised_individual_clips": 1,
+    "new_h3_jobs": 0,
+    "new_batch_variants": 0,
+    "verified_native_dimensions": [
+      960,
+      640
+    ]
+  },
+  "inputs": {
+    "reference_sha256": "cb58d0901e6d8648a28fab6a0bfeb67ec557124839672284d02d1285d16471f1",
+    "before_sha256": "cf749a69ae4e31cfe483637eca722499805585828678cadad930e537cfd5cd77",
+    "after_sha256": "bb94a12dcab6811d38929d6f45102972e21641fbb7fb9abb1b6e11f1e25e0a38",
+    "reference_round": 29,
+    "fit_track": "camera-track.json",
+    "refinement_stages": [
+      "alignment",
+      "final"
+    ],
+    "observed_landmarks": "landmarks.json"
+  },
+  "measurements": {
+    "notes": "这里的两个重点时点用于调参，轮心标注误差通常约 4 像素，像素读数不代表独立验证精度。手工标注参考轮毂中心与接地点。修前和修后的轮心是同一车模位置的 2D 投影；前后轮轴线角是画面里前、后轮心连线与水平线的夹角，可看朝向变化，不等于实测三维角度。路面沿原标点竖直搜索 ±28 像素，记录 加权 RGB 亮度前后 6 像素均值差最大的上升点，低于 13 记为无可辨亮暗线。公开实拍阴阳线与局部车影重叠，13.5 秒前轮受遮挡，未纳入两帧比较。",
+    "frames": [
+      {
+        "second": 10,
+        "reference": {
+          "wheel_center_rmse_px": 0.0,
+          "wheel_center_error_px": [
+            0.0,
+            0.0
+          ],
+          "wheel_axis_angle_deg": 0.13,
+          "wheel_axis_abs_error_deg": 0.0,
+          "sun_edges": [
+            {
+              "x": 100,
+              "y": 452,
+              "luma_step": 158.28
+            },
+            {
+              "x": 900,
+              "y": 539,
+              "luma_step": 91.29
+            }
+          ]
+        },
+        "before": {
+          "wheel_center_rmse_px": 23.75,
+          "wheel_center_error_px": [
+            31.66,
+            11.23
+          ],
+          "wheel_axis_angle_deg": -0.55,
+          "wheel_axis_abs_error_deg": 0.68,
+          "sun_edges": [
+            {
+              "x": 100,
+              "y": null,
+              "luma_step": null,
+              "note": "修前车头下沿侵入采样窗"
+            },
+            {
+              "x": 900,
+              "y": null,
+              "luma_step": 0.6
+            }
+          ]
+        },
+        "after": {
+          "wheel_center_rmse_px": 1.26,
+          "wheel_center_error_px": [
+            0.47,
+            1.73
+          ],
+          "wheel_axis_angle_deg": -0.0,
+          "wheel_axis_abs_error_deg": 0.13,
+          "sun_edges": [
+            {
+              "x": 100,
+              "y": 453,
+              "luma_step": 79.05
+            },
+            {
+              "x": 900,
+              "y": 538,
+              "luma_step": 61.14
+            }
+          ]
+        }
+      },
+      {
+        "second": 12.5,
+        "reference": {
+          "wheel_center_rmse_px": 0.0,
+          "wheel_center_error_px": [
+            0.0,
+            0.0
+          ],
+          "wheel_axis_angle_deg": 4.18,
+          "wheel_axis_abs_error_deg": 0.0,
+          "sun_edges": [
+            {
+              "x": 800,
+              "y": 521,
+              "luma_step": 113.07
+            },
+            {
+              "x": 940,
+              "y": 544,
+              "luma_step": 109.22
+            }
+          ]
+        },
+        "before": {
+          "wheel_center_rmse_px": 30.85,
+          "wheel_center_error_px": [
+            32.19,
+            29.45
+          ],
+          "wheel_axis_angle_deg": 0.54,
+          "wheel_axis_abs_error_deg": 3.64,
+          "sun_edges": [
+            {
+              "x": 800,
+              "y": null,
+              "luma_step": 0.0
+            },
+            {
+              "x": 940,
+              "y": null,
+              "luma_step": 0.47
+            }
+          ]
+        },
+        "after": {
+          "wheel_center_rmse_px": 1.54,
+          "wheel_center_error_px": [
+            0.52,
+            2.12
+          ],
+          "wheel_axis_angle_deg": 4.0,
+          "wheel_axis_abs_error_deg": 0.18,
+          "sun_edges": [
+            {
+              "x": 800,
+              "y": 532,
+              "luma_step": 63.74
+            },
+            {
+              "x": 940,
+              "y": 541,
+              "luma_step": 61.93
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "manual_review": {
+    "10s": "修后近侧两轮处于同一片建筑阴影。门板反光有天空冷色和较暖的路面层次，侧窗后能分出驾驶员、座椅和方向盘轮廓。人物细节和窗框仍属近似。",
+    "12.5s": "修后左前翼和风挡左框受光，后轮仍在暗处，车底阴影接地。精确车影轮廓、亮暗比和实拍有差距，尾部仍有偏亮反光。",
+    "limits": "同一实拍镜头的两处重点观察，未做盲评。三维轮廓、背景光源、交通遮挡及玻璃材质为近似。保留上一轮实拍、修前源片。未扩量。"
+  }
+}

@@ -1,6 +1,6 @@
 # 三路 15 秒真车对照
 
-[工作台里播放](http://127.0.0.1:8765/realcar/) · [下载并排视频](comparison.mp4) · [同秒抽帧](comparison.jpg) · [反光、玻璃和车影放大](detail.jpg)
+[工作台里播放](http://127.0.0.1:8765/realcar/baseline/) · [下载并排视频](comparison.mp4) · [同秒抽帧](comparison.jpg) · [反光、玻璃和车影放大](detail.jpg)
 
 一条苏黎世街拍，车由正面、前侧转为侧面和斜后方。用原镜头做时间和位置参照，中间列用工作台的渲染器和同车系公开车模近似复现；右列把整段视频交给 ModelArts 原 H3 Ref2VA，做一次新生成。三路视频都是 24 fps、360 帧，对照片静音。原片从第 0.25 秒取 9 秒，裁为 3:2 并以 60% 原速播放。这个时间轴三路共用。详见[回执](h3-receipt.json)、[对齐轨迹](camera-track.json)、[实验记录](review.json)和[素材许可](NOTICE.md)。
 

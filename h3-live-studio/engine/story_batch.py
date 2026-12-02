@@ -65,7 +65,10 @@ def prepare_renderer():
         VISUAL / "node_modules/playwright-core/package.json"
     ).is_file():
         raise RuntimeError("请在 engine/story_assets/visual 运行 npm ci 安装本机渲染组件。")
-    sources = [VISUAL / name for name in ("render.mjs", "scene.mjs", "studio-look.mjs", "coast-look.mjs", "realcar-track.mjs", "render.html", "package-lock.json")]
+    sources = [VISUAL / name for name in (
+        "render.mjs", "scene.mjs", "studio-look.mjs", "coast-look.mjs", "realcar-track.mjs",
+        "realcar-light.mjs", "realcar-reflection.mjs", "render.html", "package-lock.json",
+    )]
     sources += [VISUAL / "models" / f"{key}.glb" for key in VEHICLES]
     sources += [VISUAL / "environments" / "studio-light.hdr"]
     sources += [VISUAL / "environments" / f"{key}.{ext}" for key in ENVIRONMENTS for ext in ("json", "hdr", "jpg")]

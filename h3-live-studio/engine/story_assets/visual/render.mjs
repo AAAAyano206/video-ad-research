@@ -8,7 +8,7 @@ import { chromium } from "playwright-core";
 const root = path.dirname(fileURLToPath(import.meta.url));
 const specPath = process.argv[2];
 const spec = JSON.parse(readFileSync(specPath, "utf8"));
-const allowed = ["/render.html", "/scene.mjs", "/studio-look.mjs", "/coast-look.mjs", "/realcar-track.mjs", "/node_modules/three/", "/models/", "/environments/"];
+const allowed = ["/render.html", "/scene.mjs", "/studio-look.mjs", "/coast-look.mjs", "/realcar-track.mjs", "/realcar-light.mjs", "/realcar-reflection.mjs", "/node_modules/three/", "/models/", "/environments/"];
 const types = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".json": "application/json", ".jpg": "image/jpeg", ".wasm": "application/wasm" };
 
 const server = createServer((request, response) => {
@@ -56,7 +56,7 @@ try {
     if (!file.startsWith(path.dirname(path.resolve(specPath)) + path.sep)) throw new Error("Invalid output path");
     writeFileSync(file + ".part", Buffer.from(encoded.data, "base64"));
     renameSync(file + ".part", file);
-    process.stdout.write(JSON.stringify({ id: row.id, frames: encoded.frames }) + "\n");
+    process.stdout.write(JSON.stringify({ id: row.id, frames: encoded.frames, wheels: encoded.wheels, dimensions: encoded.dimensions }) + "\n");
   }
 } finally {
   if (browser) await browser.close();
