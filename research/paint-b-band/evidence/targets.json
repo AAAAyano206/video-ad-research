@@ -1,0 +1,84 @@
+{
+  "method": "prior reflection-only RGB increment stabilized before original H3 VAE encoding",
+  "source_reference_sha256": "8d3c26840ddca1f91244faa748a57a1170dfc7377da4f7470fd55d9a59a0f506",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "door_scope_sha256": "c26866cc903925e97f8c15c09752d29fd0cc0ff6c8dec128f82f78d09fe3059d",
+  "fields_sha256": "aed3c582acec1f35703cf97c0ce5cd88cd3ba534b34945207f528a008bd73826",
+  "previous_targets_receipt_sha256": "c8c9086ff5c4cd45a28ca02af3a00b075e852a496f56385ef81f734ce1062a15",
+  "previous_neutral_sha256": "c2cd4550fc064e29369a2b8ccc221de297e53f5234f77dd5632451e2455ba22e",
+  "previous_reflection_sha256": "8d20044dd1a4a372924e749d986ef819037c55b5bba675ff396a6ca28eb4c5f8",
+  "previous_pigment_sha256": "b97600ef9cb720532a102e1f98996cd10e696fc535bf1dd2d31933dc7491c1e2",
+  "reference_sha256s": {
+    "temporal": "76786a639353306f7cfb422312f4da4b6c287a12342f113035ad0c752115e580",
+    "conservative": "0d72f4988c2d582aaf1066430c1811a7f7202264bca46a801b1780e6717fb64e"
+  },
+  "files": {
+    "temporal": {
+      "file": "temporal.mp4",
+      "sha256": "76786a639353306f7cfb422312f4da4b6c287a12342f113035ad0c752115e580",
+      "rgb_sha256_before_local_encoding": "3bc91307755bfbaac08dcf0d6e8185d9c6bf21d23a5db686327b65cfe638f598"
+    },
+    "conservative": {
+      "file": "conservative.mp4",
+      "sha256": "0d72f4988c2d582aaf1066430c1811a7f7202264bca46a801b1780e6717fb64e",
+      "rgb_sha256_before_local_encoding": "029a4d074272d9e542589a27f7a3b79e0f42fc9914316782bc73c7b28f25303e"
+    }
+  },
+  "target_focus_sha256": "a8726b500bc3c07f5f37798fa8930c5058d06884d2b68330d3280e2fa2c60914",
+  "frame_count": 144,
+  "fps": 24,
+  "tail_padding": 14,
+  "focus_frame": 134,
+  "temporal_support": "2 passes using silver master bidirectional optical flow and current/neighbor ridge evidence",
+  "conservative_support": "fit band-wide gain to motion-aligned full-target luma second differences, robust and temporally regularized, clipped to [0.86,1.14]",
+  "conservative_gain_range": [
+    0.8600000143051147,
+    1.0321886539459229
+  ],
+  "measurements_pre_encoding": {
+    "previous": {
+      "motion_samples": 142,
+      "focus_gain_rgb": 20.82602882385254,
+      "focus_positive_pixels": 514,
+      "median_positive_pixels": 401.5,
+      "focus_width_vertical_rms_px": 1.4403400421142578,
+      "median_width_vertical_rms_px": 1.3714320659637451,
+      "focus_increment_motion_p95_rgb": 4.821380138397217,
+      "median_increment_motion_p95_rgb": 5.437682151794434,
+      "focus_reference_motion_p95_rgb": 13.646502494812012,
+      "median_reference_motion_p95_rgb": 17.745333671569824,
+      "outside_door_changed_before_local_encoding": 0,
+      "outside_original_ridge_changed_before_local_encoding": 0
+    },
+    "temporal": {
+      "motion_samples": 142,
+      "focus_gain_rgb": 20.346832275390625,
+      "focus_positive_pixels": 514,
+      "median_positive_pixels": 401.5,
+      "focus_width_vertical_rms_px": 1.443941593170166,
+      "median_width_vertical_rms_px": 1.379939317703247,
+      "focus_increment_motion_p95_rgb": 2.948425769805908,
+      "median_increment_motion_p95_rgb": 3.029281735420227,
+      "focus_reference_motion_p95_rgb": 13.772717475891113,
+      "median_reference_motion_p95_rgb": 16.62753200531006,
+      "outside_door_changed_before_local_encoding": 0,
+      "outside_original_ridge_changed_before_local_encoding": 0
+    },
+    "conservative": {
+      "motion_samples": 142,
+      "focus_gain_rgb": 19.88616371154785,
+      "focus_positive_pixels": 514,
+      "median_positive_pixels": 401.5,
+      "focus_width_vertical_rms_px": 1.4422961473464966,
+      "median_width_vertical_rms_px": 1.375633716583252,
+      "focus_increment_motion_p95_rgb": 4.786783218383789,
+      "median_increment_motion_p95_rgb": 5.075087785720825,
+      "focus_reference_motion_p95_rgb": 14.153656005859375,
+      "median_reference_motion_p95_rgb": 17.65501880645752,
+      "outside_door_changed_before_local_encoding": 0,
+      "outside_original_ridge_changed_before_local_encoding": 0
+    }
+  },
+  "h3_direct_used_as_input": false,
+  "seconds": 7.463
+}

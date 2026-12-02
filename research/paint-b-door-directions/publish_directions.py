@@ -76,7 +76,7 @@ def decision(scores, raw):
             'focus_baseline_band_pixels':original['reflection']['focus_134_core_pixels']}
 
 
-def photograph(path, videos, names, alpha, subtitle, heading):
+def photograph(path, videos, names, alpha, subtitle, heading, *, labels=LABELS):
     yy,xx = np.nonzero(alpha[FOCUS]>0)
     x0,x1 = max(0,int(xx.min())-20),min(384,int(xx.max())+18)
     y0,y1 = max(2,int(yy.min())-29),min(256,int(yy.max())+12)
@@ -91,7 +91,7 @@ def photograph(path, videos, names, alpha, subtitle, heading):
         x = gap+j*(width+gap)
         shift = 2 if name=='direct' else 0
         im = Image.fromarray(videos[name][FOCUS]).crop((x0,y0-shift,x1,y1-shift))
-        draw.text((x,99),LABELS[name],font=shared.font(16,True),fill='#173645')
+        draw.text((x,99),labels[name],font=shared.font(16,True),fill='#173645')
         canvas.paste(im.resize((width,height),Image.Resampling.LANCZOS),(x,125))
     canvas.save(path,quality=94,subsampling=0)
 
@@ -111,7 +111,7 @@ def run(trials, targets, out):
     for name,(p,r) in CASES.items():
         proof = load(trials/name/'lineage.json')
         if (proof['case']!=name or (proof['pigment_gain'],proof['reflection_gain'])!=(p,r)
-                or proof['targets_receipt_sha256']!=run_proof['targets_receipt_sha256']):
+                or any(proof.get(k)!=v for k,v in run_proof.items() if k!='cases')):
             raise ValueError('Candidate lineage differs from the declared case')
     lanes = {key:delivery.prepare_lane(key,LABELS[key],trials/key/'red.mp4',None,trials/key/'lineage.json') for key in CASES}
     if not all(value['method_selected_input_verified'] for value in lanes.values()):
