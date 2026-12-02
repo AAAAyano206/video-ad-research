@@ -49,8 +49,8 @@
     "camera_sha256": "a5113f6f5fa92e703b6c122679d87a39623c55fed5e8ca2d6d9f75f4fbb3d438"
   },
   "verification": {
-    "zip_sha256": "5e4a4d7ce44dcd456731d1d0bfdcb75c3536f27fdb58d3579e9fd2cef006d4cd",
-    "zip_size_bytes": 218377730,
+    "zip_sha256": "ba464967eeae533fdde57ca738aff268365cac0d9fb8c389eec1a10696313a01",
+    "zip_size_bytes": 218377804,
     "video_files": 51,
     "local_seconds_including_packaging": 140.946,
     "archive_crc_ok": true,
@@ -68,5 +68,13 @@
     "variant_once_at_12_5s": 50,
     "vehicle_environment_pairs_enlarged": 10,
     "observations": "12.5 秒的 50 张变体样帧里车身均完整入画。SUV 浅色座椅透过车窗较显眼，部分皮卡接地阴影的贴合感偏弱。母版 10 秒车尾紧靠右边缘。逐条全片画质待审。"
+  },
+  "pipeline": {
+    "h3_master_input": "text_prompt_only",
+    "variant_picture": "Three.js / WebCodecs; generic vehicle meshes, paint, environments and manually calibrated camera track",
+    "variant_h3_requests": 0,
+    "hypit_builds": 0,
+    "variant_audio": "Original H3 audio copied by FFmpeg",
+    "media_note": "本次修订了播放器上的流程标注，51 个 MP4 的 SHA-256 与原清单一致。"
   }
 }

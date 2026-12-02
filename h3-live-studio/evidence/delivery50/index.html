@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>汽车广告交付｜母版与派生视频</title>
+  <title>汽车广告样片｜原 H3 母版与三维变体</title>
   <style>
     :root {
       color-scheme: dark;
@@ -108,7 +108,7 @@
   <main>
     <section class="intro">
       <h1 id="headline">母版与派生广告</h1>
-      <p>车从正面驶来，左转掠过镜头，最后从斜后方收束。</p>
+      <p>左侧是提示词生成的原 H3 母版。右侧是用车模另行渲染的三维画面，沿用母版整条声音及同一剧情。</p>
       <p class="secondary" id="specification"></p>
     </section>
 
@@ -116,7 +116,7 @@
       <article class="player-panel">
         <video id="master" controls playsinline preload="metadata" aria-label="广告母版"></video>
         <div class="player-bar">
-          <h2>广告母版</h2>
+          <h2>原 H3 母版</h2>
           <a id="download-master" href="master.mp4" download>下载母版</a>
         </div>
       </article>
@@ -146,7 +146,7 @@
 
     <section aria-labelledby="catalog">
       <div class="catalog-head">
-        <h2 id="catalog">筛选派生广告</h2>
+      <h2 id="catalog">筛选三维变体</h2>
         <span id="match-count" class="secondary" aria-live="polite"></span>
       </div>
       <div class="filter-row">
@@ -180,7 +180,7 @@
     let operation = 0;
     let sound = "master";
 
-    document.querySelector("#headline").textContent = "一条母版，" + data.count + " 条广告变体";
+    document.querySelector("#headline").textContent = "一条 H3 母版，" + data.count + " 条三维变体";
     document.querySelector("#specification").textContent =
       data.total_files + " 条完整成片 · 每条 " + data.seconds + " 秒 · " +
       data.width + " × " + data.height + " · " + data.fps + " 帧/秒";
