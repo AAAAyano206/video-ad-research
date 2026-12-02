@@ -1,0 +1,54 @@
+{
+  "seeds": [
+    25201,
+    25202
+  ],
+  "common": "Six-second continuous shot in a parked left-hand-drive compact car. The fixed physical camera is bolted at the center of the windscreen facing backward into the cabin, eye-level, a straight-on medium-wide view of both front seats and both headrests, with daylight outside. The same adult driver in a navy jacket sits in the driver's seat on the RIGHT HALF of the image with both hands resting on the steering wheel. Beige cabin and dark dashboard. The other front seat is on the LEFT HALF of the image. Keep the physical camera, framing, vehicle, driver, driver's clothing, steering wheel, daylight and background stationary throughout. No cuts, no camera motion, no text.",
+  "arms": {
+    "empty": "The front passenger seat at image left is visibly EMPTY for the entire shot. Only the single driver's face is visible. No other person appears.",
+    "occupied": "One adult passenger wearing a mustard-yellow jacket is seated on the front passenger seat at image left throughout the shot. The passenger is seen from the waist up, looking ahead. Exactly two faces are visible, driver and passenger. No other person appears."
+  },
+  "width": 384,
+  "height": 256,
+  "duration": 6,
+  "steps": 4,
+  "fixed_reference_frame": 120,
+  "protect_right_from_x": 214,
+  "reference_method": "Full empty frame. For occupied, copy left of x=192 from same-seed occupied at frame 120; feather x192..213 toward empty. Entire right x214..383 unchanged.",
+  "eval_frames": [
+    12,
+    48,
+    84,
+    120
+  ],
+  "additional_motion_check": "Full 144-frame decode, unique RGB frames and adjacent-frame mean difference. Six extra samples at frames 0,24,48,72,96,143.",
+  "visual_criteria": [
+    "seat state and mustard coat at every scheduled frame",
+    "same driver apparent face/clothing, wheel side and visible wheel shape",
+    "mirror, headliner and dashboard position relative to initial reference",
+    "both hands and their visible wheel contact when resolvable"
+  ],
+  "metrics": "Absolute RGB difference versus supplied reference on right x214..383, all frames after frame zero. Fixed coordinates measure combined motion and appearance. PCM equality versus text baseline, not audio quality.",
+  "references": {
+    "25201-empty": {
+      "sha256": "986e4dff63926adbf7faae5a45054925d211c523df58b76493ed01badfa0b7c8",
+      "empty_source": "f0fe791406c250c0564070c73f9a140dbb2e84f54507395018d3bf63bc0366cf",
+      "occupied_source": null
+    },
+    "25201-occupied": {
+      "sha256": "59c7a0e19b5d277dc076c4cbc8fe207499e175d6b8f764b298a926a9d6c543f1",
+      "empty_source": "f0fe791406c250c0564070c73f9a140dbb2e84f54507395018d3bf63bc0366cf",
+      "occupied_source": "66d982a820ffa5d519e03c526ce5b6ec907a56dc261105971f2cf20384d6c2c2"
+    },
+    "25202-empty": {
+      "sha256": "bca8b97c2075ebfde139742ed879f5ce6bf7def0bbac8227da210e465092bd34",
+      "empty_source": "5bee9a7ef77b976c9ada456bb7ec5ff126eb299ffa2f040d65e87fbace682d3e",
+      "occupied_source": null
+    },
+    "25202-occupied": {
+      "sha256": "375e3fc7efbf38ebd154f5122a19fe010edad67df3da211a6010e92ef65556d0",
+      "empty_source": "5bee9a7ef77b976c9ada456bb7ec5ff126eb299ffa2f040d65e87fbace682d3e",
+      "occupied_source": "1fe9d2264fe7c6ad83f6db6046b8899b81dd1afcf84ba488bf56db3b3b9256f4"
+    }
+  }
+}
