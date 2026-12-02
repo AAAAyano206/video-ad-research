@@ -4,9 +4,9 @@
 
 ## 本机预演入口
 
-- 红车固定母版 `.runtime/paint-showcase/rehearsal-red-geometry/index.html`。在原 H3 连续参考试片上写入曲面反光，底稿继承隔离秩三，再由 Hypit 完整导出。播放器含独立 H3 对照。原连续参考版可打开 `.runtime/paint-showcase/rehearsal-red-continuous-ref/index.html`。
+- 红车固定母版 `.runtime/paint-showcase/rehearsal-red-hdri/index.html`。在原 H3 曲面试片上写入全景光照的亮度过渡，底稿继承隔离秩三，再由 Hypit 完整导出。播放器含独立 H3 对照。原曲面版可打开 `.runtime/paint-showcase/rehearsal-red-geometry/index.html`。
 - 蓝车备用 `.runtime/paint-showcase/rehearsal-blue/index.html`。使用另一条已归档 Ref2VA 酒红研究片作母版，实际做钴蓝材质潜变量变体。备用路线与固定银灰母版分开。
-- 离线包分别是同目录上一级的 `原H3曲面反光红车离线演示.zip` 和 `备用蓝车离线审片.zip`。完整 MP4 保存在原实验电脑。播放器复制已读回的原始交付文件。
+- 离线包分别是同目录上一级的 `原H3全景光照红车离线演示.zip` 和 `备用蓝车离线审片.zip`。完整 MP4 保存在原实验电脑。播放器复制已读回的原始交付文件。
 
 ## 固定银车的实测
 
@@ -34,9 +34,13 @@
 
 **估计门板曲面。** 用原银灰轮心、肩线和窗线估计门板表面法线，原片天空、地面和假设的暖环境光决定不同面向的反射变化。三个留出时刻的银灰亮度相关性 **0.77、0.79、0.73**。原 H3 VAE 实跑成对编码、解码与写入对照，0.86 倍局部亮度高频中位 **2.025→2.135**。这条继承前序的隔离秩三，额外加一层秩三没有可重复的肉眼优势。复看曲面版，门板暖反光下的深红过渡更连续，与独立 H3 的多层反射仍有差别。
 
+**海岸全景亮度。** 用另一处海岸的实拍 CC0 全景估计原片看不到的照明方向，拟合 23 帧银灰，留出 3 帧的局部亮度预测误差相对解析光照下降 **32.9%、55.3%、49.2%**。用真实 H3 VAE 编码差写回潜变量，0.86 倍的正式 Hypit 成片保留原声，门板波动 P95 **3.00→2.50**，机盖 **2.74→3.00**，144 帧背景零位移。门板暗部过渡更宽，独立 H3 的多层反射仍更丰富。全景的冷暖代理在晚段未通过留出核验。[全景来源](https://polyhaven.com/a/sundowner_overlook) · [CC0 授权](https://polyhaven.com/license)
+
+**原 H3 权重隔离复核。** 独立进程的未干预版本和原 VAE 服务的 **95,551,488 个 RGB 通道值**完全一致。四层注意力倍率统一 ±5%均真实解码、Hypit 导出，变化量小。四次单层响应拟合全景目标，三个留出时段合计误差仅降 0.180%，未运行组合成片。生产权重文件只读。
+
 **备用蓝车。** 另一条 Ref2VA 研究母版经原 H3 VAE 潜变量差值、隔离秩一权重和 Hypit 输出。144 帧固定漆面蓝减红逐帧中位从 **−12→24**，原声逐样本一致。它的暗侧门更深，单独与现有蓝色 H3 对照，不用于固定银灰母版性能结论。
 
-[曲面反光成片对照](evidence/native-normal-comparison.jpg) · [曲面估计和输入图](evidence/native-normal-reference.jpg) · [实际 Hypit 回执](evidence/native-normal-hypit.json) · [原 H3 连续参考回执](evidence/native-continuous.json) · [隔离权重回执](evidence/clearcoat-depth-rank3.json)
+[全景光照成片对照](evidence/native-hdri-comparison.jpg) · [全景照明与输入图](evidence/native-hdri-reference.jpg) · [实际 Hypit 回执](evidence/native-hdri-hypit.json) · [解码权重未干预基线](evidence/native-layerscale-baseline.json) · [四层拟合证据](evidence/native-layerscale-hdri-fit.json)
 
 ## 复跑顺序
 

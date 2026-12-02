@@ -1,0 +1,153 @@
+{
+  "method": "same HDRI and yaw, directionally varying RGB clearcoat chroma at fixed linear luminance and same source normals",
+  "asset": {
+    "provider": "Poly Haven",
+    "asset_slug": "sundowner_overlook",
+    "title": "Sundowner Overlook",
+    "asset_page": "https://polyhaven.com/a/sundowner_overlook",
+    "license": "CC0-1.0",
+    "license_page": "https://polyhaven.com/license",
+    "asset_api": "https://api.polyhaven.com/files/sundowner_overlook",
+    "official_file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/sundowner_overlook_1k.hdr",
+    "official_md5": "d313a75d829a2123b163f7b41d4aa0db",
+    "file_sha256": "e7d80054b4f0fb98104386ffd3765ae94e10221c7ae0cb6ed3566eb7431933f7",
+    "download_manifest_sha256": "7c5fabce75131d75720095d79e3564b1ed1a2c607e8bcad593af82b0dce9029b",
+    "bytes": 1677419,
+    "radiance_shape": [
+      512,
+      1024,
+      3
+    ],
+    "original_rgb_luminance_clip_p9975": 2.6033406257629395,
+    "roughness_sigma_degrees": [
+      4.5,
+      15.0
+    ],
+    "exposure_scale_radiance": 0.19294127821922302
+  },
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "native_source_sha256": "21eb481129096ac5ac542a5e617f24afdcfaa440f1a0e3aee2ae7f7eb9ec0fd4",
+  "native_lineage_sha256": "91fdce39b4fe0c58b091d9772da932176d4e8a22617be5f5dbccd25cde4a7ac7",
+  "luminance_guide_receipt_sha256": "8f6c4197678bd48893d30c2fa40c3d02499c77270b9a4cbea6fae2ac1788d5b5",
+  "h3_direct_used_as_input": false,
+  "frozen_horizon_yaw_degrees": 180,
+  "frozen_primary_roughness_degrees": 4.5,
+  "train_frames": [
+    2,
+    7,
+    12,
+    17,
+    22,
+    27,
+    32,
+    37,
+    42,
+    47,
+    52,
+    57,
+    72,
+    77,
+    82,
+    87,
+    92,
+    97,
+    112,
+    117,
+    122,
+    127,
+    142
+  ],
+  "train_highlight_count": 3689,
+  "heldout_frames": [
+    64,
+    104,
+    134
+  ],
+  "train_constant_green_blue": [
+    0.007967373356223106,
+    -0.010341860353946686
+  ],
+  "train_hdr_green_blue_center": [
+    0.03222065418958664,
+    0.2599019706249237
+  ],
+  "train_nonnegative_green_blue_gain": [
+    0.014425351284444332,
+    0.2667047381401062
+  ],
+  "heldout": {
+    "64": {
+      "heldout_silver_highlight_pixels": 661,
+      "baseline_mse_green_blue": [
+        0.002407355234026909,
+        0.08751171082258224
+      ],
+      "directional_mse_green_blue": [
+        0.002400277880951762,
+        0.06547409296035767
+      ],
+      "relative_total_mse_reduction": 0.2451615333557129,
+      "signed_residual_correlation_green_blue": [
+        0.4585720300564773,
+        0.5218021046551982
+      ],
+      "native_local_mean_abs_rgb_delta": 1.3986928462982178,
+      "native_changed_pixels": 1569,
+      "max_abs_linear_luma_delta_before_rounding": 5.820766091346741e-11
+    },
+    "104": {
+      "heldout_silver_highlight_pixels": 1165,
+      "baseline_mse_green_blue": [
+        0.0018691851291805506,
+        0.08608082681894302
+      ],
+      "directional_mse_green_blue": [
+        0.0018671889556571841,
+        0.06217779219150543
+      ],
+      "relative_total_mse_reduction": 0.27180248498916626,
+      "signed_residual_correlation_green_blue": [
+        0.12582705369511948,
+        0.5433321592647675
+      ],
+      "native_local_mean_abs_rgb_delta": 1.0445176362991333,
+      "native_changed_pixels": 2881,
+      "max_abs_linear_luma_delta_before_rounding": 5.820766091346741e-11
+    },
+    "134": {
+      "heldout_silver_highlight_pixels": 798,
+      "baseline_mse_green_blue": [
+        0.0009493402321822941,
+        0.03801041841506958
+      ],
+      "directional_mse_green_blue": [
+        0.0009484238107688725,
+        0.04517638310790062
+      ],
+      "relative_total_mse_reduction": -0.18390893936157227,
+      "signed_residual_correlation_green_blue": [
+        0.10720934331795895,
+        0.20070580876933647
+      ],
+      "native_local_mean_abs_rgb_delta": 1.1342861652374268,
+      "native_changed_pixels": 1982,
+      "max_abs_linear_luma_delta_before_rounding": 5.820766091346741e-11
+    }
+  },
+  "fit_gate_passed": false,
+  "native_effect_gate_passed": true,
+  "motion_gate_passed": false,
+  "motion": {
+    "checked": false,
+    "valid_pairs": 0
+  },
+  "pre_encode_mask_sha256": null,
+  "reference_sha256s": {},
+  "focus_sha256": "51aefc32461cfd6e950e5087bab3699c721b3989dadfb0d46b15948232113c7f",
+  "outside_matte_rgb_changed_before_encode": 0,
+  "native_resolution": [
+    576,
+    384
+  ],
+  "codec": "H.264 qp 0 yuv420p 576x384 24fps 158 frames"
+}

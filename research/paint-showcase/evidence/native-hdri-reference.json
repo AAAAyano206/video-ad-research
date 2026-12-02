@@ -1,0 +1,236 @@
+{
+  "method": "licensed HDRI directional luminance with same-sphere roughness, plus existing analytic guide",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "native_source_sha256": "c9907747a3f28ac8fa220c2e37c9444e2b1c9ae7f20298d76a4a4fa0200609f5",
+  "native_lineage_sha256": "dad765e98f0210c06442eb8f403b117ef963a7a924951f3f572963f222c4315d",
+  "geometry_receipt_sha256": "2e25456a573ef243e8304345d638e9d6daeeb62e4fff1ba78b1412a96818cfb3",
+  "h3_direct_used_as_input": false,
+  "asset": {
+    "provider": "Poly Haven",
+    "asset_slug": "sundowner_overlook",
+    "title": "Sundowner Overlook",
+    "asset_page": "https://polyhaven.com/a/sundowner_overlook",
+    "license": "CC0-1.0",
+    "license_page": "https://polyhaven.com/license",
+    "asset_api": "https://api.polyhaven.com/files/sundowner_overlook",
+    "official_file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/sundowner_overlook_1k.hdr",
+    "official_md5": "d313a75d829a2123b163f7b41d4aa0db",
+    "file_sha256": "e7d80054b4f0fb98104386ffd3765ae94e10221c7ae0cb6ed3566eb7431933f7",
+    "download_manifest_sha256": "7c5fabce75131d75720095d79e3564b1ed1a2c607e8bcad593af82b0dce9029b",
+    "bytes": 1677419,
+    "radiance_shape": [
+      512,
+      1024,
+      3
+    ],
+    "original_rgb_luminance_clip_p9975": 2.6033406257629395,
+    "roughness_sigma_degrees": [
+      4.5,
+      15.0
+    ],
+    "exposure_scale_radiance": 0.19294127821922302
+  },
+  "atlas_is_proxy_for_unmeasured_lighting": true,
+  "known_analytic_fit_used_as_comparison": true,
+  "fitted_yaw_degrees": 180,
+  "fitted_positive_gain": 0.32768064737319946,
+  "train_frame_indices": [
+    2,
+    7,
+    12,
+    17,
+    22,
+    27,
+    32,
+    37,
+    42,
+    47,
+    52,
+    57,
+    72,
+    77,
+    82,
+    87,
+    92,
+    97,
+    112,
+    117,
+    122,
+    127,
+    142
+  ],
+  "train_sample_count": 4437,
+  "train_analytic_mse": 0.0018479475984349847,
+  "train_augmented_mse": 0.0010380911407992244,
+  "coarse_orientation_sweep": [
+    {
+      "yaw": 0,
+      "fit_gain": 0.0,
+      "train_augmented_mse": 0.0018479475984349847
+    },
+    {
+      "yaw": 15,
+      "fit_gain": 0.0,
+      "train_augmented_mse": 0.0018479475984349847
+    },
+    {
+      "yaw": 30,
+      "fit_gain": 0.0,
+      "train_augmented_mse": 0.0018479475984349847
+    },
+    {
+      "yaw": 45,
+      "fit_gain": 0.2009333223104477,
+      "train_augmented_mse": 0.0012839165283367038
+    },
+    {
+      "yaw": 60,
+      "fit_gain": 0.18623550236225128,
+      "train_augmented_mse": 0.0010952326701954007
+    },
+    {
+      "yaw": 75,
+      "fit_gain": 0.17725110054016113,
+      "train_augmented_mse": 0.0010950460564345121
+    },
+    {
+      "yaw": 90,
+      "fit_gain": 0.1958417147397995,
+      "train_augmented_mse": 0.001091538812033832
+    },
+    {
+      "yaw": 105,
+      "fit_gain": 0.21476690471172333,
+      "train_augmented_mse": 0.0012569434475153685
+    },
+    {
+      "yaw": 120,
+      "fit_gain": 0.21565914154052734,
+      "train_augmented_mse": 0.0013514372985810041
+    },
+    {
+      "yaw": 135,
+      "fit_gain": 0.264238566160202,
+      "train_augmented_mse": 0.0011909273453056812
+    },
+    {
+      "yaw": 150,
+      "fit_gain": 0.29899832606315613,
+      "train_augmented_mse": 0.001160711981356144
+    },
+    {
+      "yaw": 165,
+      "fit_gain": 0.32477274537086487,
+      "train_augmented_mse": 0.001116634695790708
+    },
+    {
+      "yaw": 180,
+      "fit_gain": 0.32768064737319946,
+      "train_augmented_mse": 0.0010380911407992244
+    },
+    {
+      "yaw": 195,
+      "fit_gain": 0.24190805852413177,
+      "train_augmented_mse": 0.0015083607286214828
+    },
+    {
+      "yaw": 210,
+      "fit_gain": 0.0,
+      "train_augmented_mse": 0.0018479475984349847
+    },
+    {
+      "yaw": 225,
+      "fit_gain": 0.2874052822589874,
+      "train_augmented_mse": 0.0014806013787165284
+    },
+    {
+      "yaw": 240,
+      "fit_gain": 0.0,
+      "train_augmented_mse": 0.0018479475984349847
+    },
+    {
+      "yaw": 255,
+      "fit_gain": 0.0,
+      "train_augmented_mse": 0.0018479475984349847
+    },
+    {
+      "yaw": 270,
+      "fit_gain": 0.0,
+      "train_augmented_mse": 0.0018479475984349847
+    },
+    {
+      "yaw": 285,
+      "fit_gain": 0.0,
+      "train_augmented_mse": 0.0018479475984349847
+    },
+    {
+      "yaw": 300,
+      "fit_gain": 0.0,
+      "train_augmented_mse": 0.0018479475984349847
+    },
+    {
+      "yaw": 315,
+      "fit_gain": 0.0,
+      "train_augmented_mse": 0.0018479475984349847
+    },
+    {
+      "yaw": 330,
+      "fit_gain": 0.040014490485191345,
+      "train_augmented_mse": 0.0018428642069920897
+    },
+    {
+      "yaw": 345,
+      "fit_gain": 0.0,
+      "train_augmented_mse": 0.0018479475984349847
+    }
+  ],
+  "heldout_frames": [
+    64,
+    104,
+    134
+  ],
+  "heldout": {
+    "64": {
+      "paint_observation_pixels": 1031,
+      "baseline_analytic_mse": 0.00193886854685843,
+      "augmented_hdri_mse": 0.0013002706691622734,
+      "relative_mse_reduction": 0.329366257826444,
+      "positive_gain_residual_texture_pearson": 0.5839487453163246,
+      "native_luma_mean_abs_delta_inside_edit": 4.606124401092529,
+      "native_pixels_changed": 2295
+    },
+    "104": {
+      "paint_observation_pixels": 1898,
+      "baseline_analytic_mse": 0.0019091326976194978,
+      "augmented_hdri_mse": 0.000853317731525749,
+      "relative_mse_reduction": 0.5530338291362602,
+      "positive_gain_residual_texture_pearson": 0.7704903677922642,
+      "native_luma_mean_abs_delta_inside_edit": 5.5558600425720215,
+      "native_pixels_changed": 4152
+    },
+    "134": {
+      "paint_observation_pixels": 1443,
+      "baseline_analytic_mse": 0.0015592551790177822,
+      "augmented_hdri_mse": 0.0007916397880762815,
+      "relative_mse_reduction": 0.4922961945363188,
+      "positive_gain_residual_texture_pearson": 0.710345325264183,
+      "native_luma_mean_abs_delta_inside_edit": 5.609285354614258,
+      "native_pixels_changed": 3243
+    }
+  },
+  "heldout_gate_passed": true,
+  "native_effect_gate_passed": true,
+  "pre_encode_mask_sha256": "a38668dfee8a532480c767cab4b6533f770bf562b0f13dfc067bfcfb2a876516",
+  "reference_sha256s": {
+    "neutral": "77e74b94cc35e1d3c00fc32ac7e1f7cf5b7487dc254565cfe064280dcef5cc31",
+    "normal": "40dfbb042bfd5167fab55613137919daf1464a51180f6dc19746b14eee642dcb"
+  },
+  "focus_sha256": "ae2d57b2fdce815261cf4ae64e9f25782d7576840e4a135706186e2f8ed7de42",
+  "outside_matte_rgb_changed_before_encode": 0,
+  "rgb_channel_operation": "One shared linear RGB scale per pixel, bounded",
+  "native_resolution": [
+    576,
+    384
+  ],
+  "codec": "H.264 qp 0 yuv420p 576x384 24fps 158 frames"
+}

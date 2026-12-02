@@ -1,0 +1,76 @@
+{
+  "source_sha256": "36f2ae9bdb7757101a2f900984bc14ac78f1e08f06cef45ad05589b53975edcb",
+  "old_decoded_mp4_sha256": "56c0013a5bbb4eb36bd83844a074752db784ec1492c1fa07085e3a39e8b500df",
+  "new_decoded_mp4_sha256": "a50cd2e0be22f2523e5e7c7077f59b41a31e7e4e56df64a549b85d842f9b6214",
+  "tested_8bit_channels": 95551488,
+  "changed_rgb_samples": 0,
+  "maximum_absolute_error": 0,
+  "mean_absolute_error": 0.0,
+  "identical_decoded_RGB": true,
+  "new_decode": {
+    "model": "MiniMaxH3VideoVAE",
+    "dtype": "torch.float16",
+    "local_memory_mode": "VRAMState.NORMAL_VRAM",
+    "aimdo_enabled": false,
+    "effective_scale_receipts": [
+      {
+        "index": 32,
+        "dtype": "torch.float16",
+        "sha256": "7b165b82987e72b0a723fe240e47ce1778c6a5cb1651abc9657874c18e8bcd30"
+      },
+      {
+        "index": 33,
+        "dtype": "torch.float16",
+        "sha256": "c845b15fe99043be0f546c79c417f68bbc1d03593eb3df342438c6a420555371"
+      },
+      {
+        "index": 34,
+        "dtype": "torch.float16",
+        "sha256": "035c2fa918b561fa03282bce9c76dfaa603bc95f3e43c86da3b0eb8cb4a1932f"
+      },
+      {
+        "index": 35,
+        "dtype": "torch.float16",
+        "sha256": "930430ad75fc6478e4f0c10ed7d4146303f2908cecbefd3a52fcfbc1bab88f7d"
+      }
+    ],
+    "private_weight_deltas": [],
+    "video_sha256": "a50cd2e0be22f2523e5e7c7077f59b41a31e7e4e56df64a549b85d842f9b6214",
+    "source_sha256": "36f2ae9bdb7757101a2f900984bc14ac78f1e08f06cef45ad05589b53975edcb",
+    "gain": 1.0,
+    "codec": {
+      "implementation": "installed VideoFromComponents.save_to",
+      "fps": 24,
+      "frames": 144,
+      "pixel_format": "yuv420p",
+      "codec": "h264",
+      "bit_depth": 8,
+      "crf": null
+    },
+    "elapsed_seconds": 9.249,
+    "checkpoint": "minimax_h3_video_vae_int8_convrot.safetensors",
+    "checkpoint_metadata": {
+      "header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "file_bytes": 2811065184,
+      "sd_code_sha256": "f4f7599f363655741466fe105c35e4112161060229ce119978889f3acf6d0b23",
+      "decode_memory_bound_bytes": 16945714606,
+      "minimum_free_before_new_context": 59055800320
+    },
+    "preserved_production_fingerprints": true,
+    "checkpoint_disk_identity_unchanged": true,
+    "worker_queue_submissions": 0,
+    "isolated_physical_card": {
+      "package": 1,
+      "chip": 1,
+      "phy": 3
+    },
+    "device_context": {
+      "device_count": 1,
+      "device": "npu:0",
+      "torch": "2.7.1+cpu",
+      "torch_npu": "2.7.1.post2"
+    },
+    "physical_free_bytes_before": 64545095680,
+    "physical_free_bytes_after": 64541949952
+  }
+}

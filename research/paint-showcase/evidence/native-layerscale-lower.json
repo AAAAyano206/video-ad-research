@@ -1,0 +1,138 @@
+{
+  "route": "isolated_original_h3_late_attention_layerscale",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "starting_lineage_sha256": "dad765e98f0210c06442eb8f403b117ef963a7a924951f3f572963f222c4315d",
+  "signed_layer_change": -0.050000000000000044,
+  "baseline_decode_pair_receipt_sha256": "bbe9bb7eaa11333bbf0dc5a51d1abfddfd7aa4dc9c2515bcf9154ce49bb71e83",
+  "actual_private_decoder": {
+    "model": "MiniMaxH3VideoVAE",
+    "dtype": "torch.float16",
+    "local_memory_mode": "VRAMState.NORMAL_VRAM",
+    "aimdo_enabled": false,
+    "effective_scale_receipts": [
+      {
+        "index": 32,
+        "dtype": "torch.float16",
+        "sha256": "28c961ddfd6b7a40ff87151be3f3e1d6bd830f2847ae6333e8266f4a6c20c2bf"
+      },
+      {
+        "index": 33,
+        "dtype": "torch.float16",
+        "sha256": "9ff612e42216b2afe38cda3f0ec09965c83654fe781910b8a2a9648322a4aa96"
+      },
+      {
+        "index": 34,
+        "dtype": "torch.float16",
+        "sha256": "d7252a7ed4a27f97f773c1fda25aceba179441a6de1da6e86bd3fecf0deb0f89"
+      },
+      {
+        "index": 35,
+        "dtype": "torch.float16",
+        "sha256": "482a015c646967d69c5519ddacce94dd05c94a5479633b6d17d4ad2e6e7c12b5"
+      }
+    ],
+    "private_weight_deltas": [
+      {
+        "key": "decoder.transformer_blocks.32.scale1",
+        "before_sha256": "c175fbf80be8f208e2c02990363e5e864b7923d50317575537b0d30afbf9105a",
+        "after_sha256": "7c084d770a9150f86aad9d4854f700e4d9118473423322d326e7ca4d5716415f",
+        "relative_l2": 0.05000001937150955
+      },
+      {
+        "key": "decoder.transformer_blocks.33.scale1",
+        "before_sha256": "c5403191c4bf896055b6e927c7ff33a1aca72139dd6337a67a5e3e1478882bbc",
+        "after_sha256": "43511e91ecc1b2e7ee65021012c6fe68103914dd58103b199c4deb6f749167e7",
+        "relative_l2": 0.05000000074505806
+      },
+      {
+        "key": "decoder.transformer_blocks.34.scale1",
+        "before_sha256": "d2d91a22026bacd71512d8c92200ef5c84cb976823b7bad8589a26fdab2d783f",
+        "after_sha256": "9224e29c771103b91586a61c27e7679ea28419c37d8856655abb0aeac42f7116",
+        "relative_l2": 0.05000000819563866
+      },
+      {
+        "key": "decoder.transformer_blocks.35.scale1",
+        "before_sha256": "a46d38abc472c0c9d3cc6bd4995479d29a5f56fecac52d28259e43c790f37a1d",
+        "after_sha256": "de8edcc4853c82b35498cfdd03ed2f9b5b5a4849499c54ca1a78d651dacaa881",
+        "relative_l2": 0.05000000819563866
+      }
+    ],
+    "video_sha256": "d2d05d83df473f89b86f88c6b8616d1feefab5f114c66e203954ca2cab0031d2",
+    "source_sha256": "36f2ae9bdb7757101a2f900984bc14ac78f1e08f06cef45ad05589b53975edcb",
+    "gain": 0.95,
+    "codec": {
+      "implementation": "installed VideoFromComponents.save_to",
+      "fps": 24,
+      "frames": 144,
+      "pixel_format": "yuv420p",
+      "codec": "h264",
+      "bit_depth": 8,
+      "crf": null
+    },
+    "elapsed_seconds": 9.412,
+    "checkpoint": "minimax_h3_video_vae_int8_convrot.safetensors",
+    "checkpoint_metadata": {
+      "header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "file_bytes": 2811065184,
+      "sd_code_sha256": "f4f7599f363655741466fe105c35e4112161060229ce119978889f3acf6d0b23",
+      "decode_memory_bound_bytes": 16945714606,
+      "minimum_free_before_new_context": 59055800320
+    },
+    "preserved_production_fingerprints": true,
+    "checkpoint_disk_identity_unchanged": true,
+    "worker_queue_submissions": 0,
+    "isolated_physical_card": {
+      "package": 1,
+      "chip": 1,
+      "phy": 3
+    },
+    "device_context": {
+      "device_count": 1,
+      "device": "npu:0",
+      "torch": "2.7.1+cpu",
+      "torch_npu": "2.7.1.post2"
+    },
+    "physical_free_bytes_before": 64545095680,
+    "physical_free_bytes_after": 64541949952
+  },
+  "checks": {
+    "outside_paint_pre_encoding_changed_pixels": 0,
+    "rear_panel_pre_encoding_changed_pixels": 0,
+    "control_luma_high_frequency_median": 1.839406967163086,
+    "candidate_luma_high_frequency_median": 1.893411636352539,
+    "candidate_mean_abs_luma_change_in_paint": 1.665543794631958,
+    "candidate_mean_abs_luma_difference_outside_after_encoding": 0.5101571679115295
+  },
+  "decoded_original_frame_check": {
+    "36": {
+      "luma_mean": -0.2387707531452179,
+      "luma_mean_abs": 2.8508386611938477
+    },
+    "64": {
+      "luma_mean": -0.1265791803598404,
+      "luma_mean_abs": 2.5498039722442627
+    },
+    "104": {
+      "luma_mean": -0.1985323131084442,
+      "luma_mean_abs": 2.359816551208496
+    },
+    "113": {
+      "luma_mean": -0.10113514214754105,
+      "luma_mean_abs": 2.194425582885742
+    },
+    "134": {
+      "luma_mean": 0.14013367891311646,
+      "luma_mean_abs": 2.1438217163085938
+    },
+    "143": {
+      "luma_mean": 0.06498471647500992,
+      "luma_mean_abs": 2.4568915367126465
+    }
+  },
+  "latent_was_modified": false,
+  "new_text_to_video_calls": 0,
+  "new_main_model_steps": 0,
+  "h3_direct_used_as_input": false,
+  "selected_picture_sha256": "58962e4b5f3ace80fb8f7920592c9c12849eccafe732b60cc8f777663f093e35",
+  "resized_control_sha256": "a295f305cb34d83bba717b4f056f414e7934a56e14c16755dc35b869c24c1dcd"
+}
