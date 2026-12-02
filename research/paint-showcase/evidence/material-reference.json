@@ -1,0 +1,68 @@
+{
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "frozen_reference_sha256": "8d3c26840ddca1f91244faa748a57a1170dfc7377da4f7470fd55d9a59a0f506",
+  "prior_mask_sha256": "baf70ac4ac52bfdafbef7df2afb68431bd07c47d290c423af64570427447ac85",
+  "method": "silver-observed diffuse and continuous clearcoat decomposition",
+  "codec": "h264 qp=0 yuv420p, 144 source frames plus 14 copies of final frame, 24 fps",
+  "pre_encode_mask_sha256": "a75116cff2877ed0b142b998ff3c6d7a13271ee97cc27a4b9c946ca2ef891b1e",
+  "tracking_inputs": {
+    "lamp-window.npz": "06d65284e4b6499eb1cb867b50507efd41a244d91a5fe5ef0bf77b3bd26909ec",
+    "mirror-masks.npz": "0e5fb8fdbdaa602261d68c564d987ec93d5c260b3da21a8177b48d75e271068f"
+  },
+  "outside_matte_pixels_changed_before_encoding": 0,
+  "h3_direct_used_as_input": false,
+  "variants": {
+    "neutral": {
+      "filename": "neutral.mp4",
+      "sha256": "c2cd4550fc064e29369a2b8ccc221de297e53f5234f77dd5632451e2455ba22e",
+      "before_encoding_rgb_sha256": "9b6852f8b90a689e528819e8e35fed349d62bca1e052b969aa7cf0c24cf46022",
+      "frame_134": {
+        "median_red_excess": 63.5,
+        "luma_percentiles": [
+          16.143,
+          53.3254,
+          127.2312
+        ],
+        "changed_paint_pixels_at_134": 0,
+        "changed_pixels_outside_before_encode": 0
+      }
+    },
+    "coated": {
+      "filename": "coated.mp4",
+      "sha256": "8b57fc63afd0701ebe687c66e1c063aaae84892e0f0f589274773379097c4616",
+      "before_encoding_rgb_sha256": "12c50451e0e8dcb02bd29053ce0913d5d6b9e0d24ead976a894edd15561c65d8",
+      "frame_134": {
+        "median_red_excess": 41.5,
+        "luma_percentiles": [
+          20.3872,
+          59.2654,
+          135.7392
+        ],
+        "changed_paint_pixels_at_134": 6992,
+        "changed_pixels_outside_before_encode": 0
+      }
+    },
+    "soft": {
+      "filename": "soft.mp4",
+      "sha256": "7063e8c7b9cf853addd775de7973a1e1993ae6141d0fa63bc737d1e3990237ac",
+      "before_encoding_rgb_sha256": "8252e2d5dbb726fd5c63f313afd19ecba384d74f38eb4a9e4693534bbe5faf6b",
+      "frame_134": {
+        "median_red_excess": 46.5,
+        "luma_percentiles": [
+          17.9568,
+          53.8478,
+          123.453
+        ],
+        "changed_paint_pixels_at_134": 6988,
+        "changed_pixels_outside_before_encode": 0
+      }
+    }
+  },
+  "reference_sha256s": {
+    "neutral": "c2cd4550fc064e29369a2b8ccc221de297e53f5234f77dd5632451e2455ba22e",
+    "coated": "8b57fc63afd0701ebe687c66e1c063aaae84892e0f0f589274773379097c4616",
+    "soft": "7063e8c7b9cf853addd775de7973a1e1993ae6141d0fa63bc737d1e3990237ac"
+  },
+  "figure_sha256": "482384d1b93c31a66717cbc11c253000f2fcadb880a0d208fa7bab37c8788dc1",
+  "runtime_seconds": 4.332
+}

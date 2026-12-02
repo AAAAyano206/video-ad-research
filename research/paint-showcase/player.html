@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>$title</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #111213;
+      --surface: #1b1c1f;
+      --ink: #f6f5f2;
+      --muted: #c0c0c4;
+      --line: #38393d;
+      --accent: #f5b2a2;
+      font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+      font-synthesis: none;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--ink); }
+    main { width: min(1240px, calc(100% - 64px)); margin: 0 auto; padding: 46px 0 76px; }
+    a { color: inherit; text-underline-offset: .2em; }
+    .top { display: flex; justify-content: space-between; gap: 22px; align-items: center; }
+    .status { color: var(--muted); font-size: 14px; margin: 0; }
+    nav { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; }
+    nav a { text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    h1 { font-size: clamp(30px, 4vw, 48px); letter-spacing: -.035em; line-height: 1.14; margin: 20px 0 12px; }
+    h2 { margin: 0; font-size: 23px; font-weight: 670; letter-spacing: -.02em; }
+    h3 { margin: 0; font-size: 16px; font-weight: 620; }
+    .spec { color: var(--muted); margin: 0 0 29px; font-size: 14px; font-variant-numeric: tabular-nums; }
+    section { scroll-margin-top: 20px; }
+    .pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+    .panel { background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+    .panel-head, .panel-foot { display: flex; gap: 12px; justify-content: space-between; align-items: center; padding: 11px 14px; }
+    .panel-foot { color: var(--muted); font-size: 13px; }
+    .panel-head button { border: 0; padding: 5px 7px; min-height: 32px; font-size: 13px; }
+    video { display: block; width: 100%; background: #080909; object-fit: contain; }
+    .pair video { aspect-ratio: $pixel_w / $pixel_h; }
+    .aux .comparison video { aspect-ratio: $comparison_w / $comparison_h; }
+    .aux .direct video { aspect-ratio: $direct_w / $direct_h; }
+    .transport { display: grid; grid-template-columns: max-content max-content max-content minmax(120px,1fr) max-content max-content;
+                 align-items: center; gap: 10px; margin-top: 13px; padding: 12px; border: 1px solid var(--line); background: var(--surface); }
+    button { min-height: 39px; padding: 0 12px; border: 1px solid #626367; background: transparent; color: var(--ink);
+             border-radius: 4px; font-family: inherit; font-size: 14px; font-weight: 600; line-height: 1.2; cursor: pointer; }
+    button:hover { background: #333438; }
+    button.primary { background: var(--accent); color: #241715; border-color: var(--accent); }
+    button.primary:hover { background: #ffd1c0; }
+    button:disabled { color: var(--muted); opacity: .56; cursor: default; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    input[type="range"] { width: 100%; min-width: 0; margin: 0; accent-color: var(--accent); cursor: pointer; }
+    output { color: var(--muted); min-width: 7.5ch; font-variant-numeric: tabular-nums; font-size: 14px; text-align: right; }
+    #notice { color: var(--accent); margin: 12px 0 0; font-size: 14px; }
+    .divider { border-top: 1px solid var(--line); padding-top: 25px; margin-top: 38px; }
+    figure { margin: 16px 0 0; }
+    figure img { display: block; width: 100%; height: auto; }
+    figure figcaption, .description { margin: 10px 0 0; color: var(--muted); font-size: 14px; line-height: 1.55; }
+    .aux { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 14px; margin-top: 16px; }
+    .evidence { display: flex; gap: 13px 22px; flex-wrap: wrap; margin-top: 15px; font-size: 14px; }
+    @media (max-width: 830px) {
+      main { width: calc(100% - 32px); padding-top: 26px; }
+      .transport { grid-template-columns: repeat(4, minmax(0, max-content)); }
+      .transport input { grid-row: 2; grid-column: 1 / 4; }
+      .transport output { grid-row: 2; grid-column: 4; }
+    }
+    @media (max-width: 545px) {
+      .top { align-items: start; flex-direction: column; gap: 10px; }
+      .pair, .aux { grid-template-columns: 1fr; }
+      .transport { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .transport input { grid-column: 1; grid-row: 3; }
+      .transport output { grid-row: 3; grid-column: 2; }
+      .panel-head { padding-inline: 9px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="top">
+        <p class="status">$status</p>
+        <nav aria-label="演示导航"><a href="#sync">同刻播放</a><a href="#focus">同刻放大</a><a href="#separate">独立对照</a><a href="#evidence">核验文件</a></nav>
+      </div>
+      <h1>$title</h1>
+      <p class="spec">$pair_seconds 秒 / $pair_frames 帧 / $fps_text fps</p>
+    </header>
+
+    <section id="sync" aria-label="同步审片">
+      <div class="pair">
+        <article class="panel">
+          <header class="panel-head"><h3>$master_label</h3><button type="button" data-fullscreen="master" aria-label="全屏显示左侧母版">全屏</button></header>
+          <video id="master" src="media/master.mp4" poster="media/master.jpg" preload="auto" playsinline muted controls aria-label="$master_label"></video>
+          <div class="panel-foot"><a href="media/master.mp4" download>下载左侧片段</a></div>
+        </article>
+        <article class="panel">
+          <header class="panel-head"><h3>$candidate_label</h3><button type="button" data-fullscreen="candidate" aria-label="全屏显示右侧派生片">全屏</button></header>
+          <video id="candidate" src="media/candidate.mp4" poster="media/candidate.jpg" preload="auto" playsinline muted controls aria-label="$candidate_label"></video>
+          <div class="panel-foot"><a href="media/candidate.mp4" download>下载右侧片段</a></div>
+        </article>
+      </div>
+      <div class="transport" aria-label="同步播放控制" hidden>
+        <button class="primary" id="toggle" type="button">同步播放</button>
+        <button id="replay" type="button">从头播</button>
+        <button id="jump" type="button">到 $focus_text 秒</button>
+        <input id="position" type="range" min="0" max="$pair_seconds" value="0" step="any" aria-label="同步播放进度">
+        <output id="time" for="position">0.00 / $pair_seconds</output>
+        <button id="volume" type="button" aria-pressed="false">开启原声</button>
+      </div>
+      <p id="notice" role="status" hidden></p>
+    </section>
+
+    <section class="divider" id="focus">
+      <h2>$focus_text 秒放大</h2>
+      <figure>
+        <img src="$figure_file" alt="$focus_text 秒同刻局部审片放大图" decoding="async">
+        <figcaption><a href="$figure_file" download>保存原图</a></figcaption>
+      </figure>
+    </section>
+
+    <section class="divider" id="separate">
+      <h2>整片与独立对照</h2>
+      <p class="description">独立 H3 直出有自己的构图和时序，单独播放供材质观感对照。</p>
+      <div class="aux">
+        <article class="panel comparison">
+          <header class="panel-head"><h3>整段并排</h3></header>
+          <video id="comparison" src="media/comparison.mp4" poster="media/comparison.jpg" preload="metadata" playsinline controls aria-label="整段并排视频"></video>
+          <div class="panel-foot"><a href="media/comparison.mp4" download>下载整段对照</a></div>
+        </article>
+        <article class="panel direct">
+          <header class="panel-head"><h3>$direct_label</h3></header>
+          <video id="direct" src="media/direct.mp4" poster="media/direct.jpg" preload="metadata" playsinline controls aria-label="$direct_label"></video>
+          <div class="panel-foot"><a href="media/direct.mp4" download>下载独立 H3 对照</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="divider" id="evidence">
+      <h2>核验文件</h2>
+      <div class="evidence">
+        <a href="evidence/pack.json" download>片段规格与哈希</a>
+        <a href="evidence/source-review.json" download>源研究清单</a>
+      </div>
+    </section>
+  </main>
+  <script id="settings" type="application/json">$settings</script>
+  <script>
+    'use strict';
+    const config = JSON.parse(document.getElementById('settings').textContent);
+    const master = document.getElementById('master');
+    const candidate = document.getElementById('candidate');
+    const pair = [master, candidate];
+    const unsynced = ['comparison', 'direct'].map(id => document.getElementById(id));
+    const toggle = document.getElementById('toggle');
+    const replay = document.getElementById('replay');
+    const jump = document.getElementById('jump');
+    const volume = document.getElementById('volume');
+    const position = document.getElementById('position');
+    const time = document.getElementById('time');
+    const notice = document.getElementById('notice');
+    const transport = document.querySelector('.transport');
+    let playing = false;
+    let attempt = 0;
+    let requestedTime = 0;
+
+    function report(message) {
+      notice.textContent = message;
+      notice.hidden = !message;
+    }
+
+    function paintTime(seconds) {
+      position.value = String(seconds);
+      time.textContent = seconds.toFixed(2) + ' / ' + config.seconds.toFixed(2);
+      position.setAttribute('aria-valuetext', seconds.toFixed(2) + ' 秒');
+    }
+
+    function pausePair() {
+      attempt += 1;
+      playing = false;
+      pair.forEach(clip => clip.pause());
+      toggle.textContent = '同步播放';
+    }
+
+    function seek(seconds) {
+      requestedTime = Math.max(0, Math.min(config.seconds, seconds));
+      pair.forEach(clip => {
+        if (clip.readyState) clip.currentTime = requestedTime;
+      });
+      paintTime(requestedTime);
+    }
+
+    async function playPair() {
+      unsynced.forEach(clip => clip.pause());
+      report('');
+      if (master.ended || requestedTime >= config.seconds - .02) seek(0);
+      const current = ++attempt;
+      playing = true;
+      toggle.textContent = '暂停';
+      const result = await Promise.allSettled(pair.map(clip => clip.play()));
+      if (current !== attempt) return;
+      if (result.some(entry => entry.status === 'rejected')) {
+        pausePair();
+        report('同步播放暂不可用。可以打开单个 MP4 文件播放。');
+      }
+    }
+
+    function followClock() {
+      if (playing && !master.paused && !master.seeking) {
+        requestedTime = Math.min(config.seconds, master.currentTime);
+        if (!candidate.seeking && Math.abs(candidate.currentTime - requestedTime) > .075) {
+          candidate.currentTime = requestedTime;
+        }
+        paintTime(requestedTime);
+      }
+      window.requestAnimationFrame(followClock);
+    }
+
+    pair.forEach(clip => {
+      clip.controls = false;
+      clip.addEventListener('loadedmetadata', () => { clip.currentTime = requestedTime; });
+      clip.addEventListener('error', () => {
+        pausePair();
+        report('无法载入视频。请保留解压后的 media 文件夹，重新打开 index.html。');
+      });
+      clip.addEventListener('ended', () => {
+        pausePair();
+        paintTime(Math.min(config.seconds, master.currentTime));
+      });
+    });
+    unsynced.forEach(clip => clip.addEventListener('play', () => {
+      pausePair();
+      unsynced.filter(other => other !== clip).forEach(other => other.pause());
+    }));
+    toggle.addEventListener('click', () => { if (playing) pausePair(); else void playPair(); });
+    replay.addEventListener('click', () => { seek(0); void playPair(); });
+    jump.addEventListener('click', () => { pausePair(); seek(config.focus); });
+    position.addEventListener('input', () => { pausePair(); seek(Number(position.value)); });
+    volume.disabled = !config.candidateAudio;
+    volume.addEventListener('click', () => {
+      candidate.muted = !candidate.muted;
+      volume.textContent = candidate.muted ? '开启原声' : '关闭原声';
+      volume.setAttribute('aria-pressed', String(!candidate.muted));
+    });
+    document.querySelectorAll('[data-fullscreen]').forEach(button => button.addEventListener('click', async () => {
+      const clip = document.getElementById(button.dataset.fullscreen);
+      try {
+        if (clip.webkitEnterFullscreen) clip.webkitEnterFullscreen();
+        else if (clip.requestFullscreen) await clip.requestFullscreen();
+        else report('此播放器暂时无法切换全屏。可打开对应的单个 MP4。');
+      } catch (error) {
+        report('此播放器暂时无法切换全屏。可打开对应的单个 MP4。');
+      }
+    }));
+    transport.hidden = false;
+    window.requestAnimationFrame(followClock);
+  </script>
+</body>
+</html>

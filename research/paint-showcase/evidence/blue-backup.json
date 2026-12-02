@@ -1,0 +1,319 @@
+{
+  "source_kind": "archived source-conditioned Ref2VA research shot; independent direct H3 is comparison only",
+  "finish": "spectral",
+  "reference_only_appearance_clip_sha256": "7461afff40b138035a5aef647a0049bebdfe9582ca5ff4fd318fc00da848b96b",
+  "source_sha256": "f6b99d9ac9d88d3bdb25c474e5155072f0b5f20895461e1fc82533d33959c28a",
+  "source_receipt_sha256": "4432c712b0c69650f8f0da7e35940f45d34817675ad38256e9db75d332520954",
+  "anchors_sha256": "2f6ed6080371ad4a45cb4a37b9d3508a4fc4c3a3e51dc2fe7142b258e9097823",
+  "mask_sources": {
+    "lamp-window.npz": "06d65284e4b6499eb1cb867b50507efd41a244d91a5fe5ef0bf77b3bd26909ec",
+    "mirror-masks.npz": "0e5fb8fdbdaa602261d68c564d987ec93d5c260b3da21a8177b48d75e271068f"
+  },
+  "scope_sha256": "367bd04f4dd4dab349457c369e65e437c951848e4d60ec50e848ccb3ee2d1c60",
+  "original_vae_jobs": {
+    "source": {
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "operation": "encode",
+      "worker": 3,
+      "input_sha256": "67017956dcc59f8e1d222cbf142a690486eb0327b73e760229d231db4aab4168",
+      "output_sha256": "abda0fbae4859bbe64b140a6263d32d879a06f257c69e65c290ac6397da08e98",
+      "prompt_id": "51269405-8715-4f74-a650-3680af9ecba1",
+      "graph": {
+        "1": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+          }
+        },
+        "2": {
+          "class_type": "LoadVideo",
+          "inputs": {
+            "file": "latent-ad-encode-67017956dcc59f8e1d222cbf142a690486eb0327b73e760229d231db4aab4168.mp4"
+          }
+        },
+        "3": {
+          "class_type": "GetVideoComponents",
+          "inputs": {
+            "video": [
+              "2",
+              0
+            ]
+          }
+        },
+        "4": {
+          "class_type": "VAEEncode",
+          "inputs": {
+            "vae": [
+              "1",
+              0
+            ],
+            "pixels": [
+              "3",
+              0
+            ]
+          }
+        },
+        "5": {
+          "class_type": "SaveLatent",
+          "inputs": {
+            "samples": [
+              "4",
+              0
+            ],
+            "filename_prefix": "lienyu-vae-latent-ad/latent-ad-encode-67017956dcc59f8e1d222cbf142a690486eb0327b73e760229d231db4aab4168"
+          }
+        }
+      },
+      "seconds": 3.032
+    },
+    "guide": {
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "operation": "encode",
+      "worker": 3,
+      "input_sha256": "9dafe8c1e89ba303765a9f6900091cf6361e838fdd058d51188f8e059ce7ccd3",
+      "output_sha256": "4bbf12321f8f81e97186ffa99637af43122a2d423e21be602815c59416ddf28b",
+      "prompt_id": "b6fb59c2-52ce-4c50-984e-ca4a5b971358",
+      "graph": {
+        "1": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+          }
+        },
+        "2": {
+          "class_type": "LoadVideo",
+          "inputs": {
+            "file": "latent-ad-encode-9dafe8c1e89ba303765a9f6900091cf6361e838fdd058d51188f8e059ce7ccd3.mp4"
+          }
+        },
+        "3": {
+          "class_type": "GetVideoComponents",
+          "inputs": {
+            "video": [
+              "2",
+              0
+            ]
+          }
+        },
+        "4": {
+          "class_type": "VAEEncode",
+          "inputs": {
+            "vae": [
+              "1",
+              0
+            ],
+            "pixels": [
+              "3",
+              0
+            ]
+          }
+        },
+        "5": {
+          "class_type": "SaveLatent",
+          "inputs": {
+            "samples": [
+              "4",
+              0
+            ],
+            "filename_prefix": "lienyu-vae-latent-ad/latent-ad-encode-9dafe8c1e89ba303765a9f6900091cf6361e838fdd058d51188f8e059ce7ccd3"
+          }
+        }
+      },
+      "seconds": 2.24
+    },
+    "source_decode": {
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "operation": "decode",
+      "worker": 3,
+      "input_sha256": "abda0fbae4859bbe64b140a6263d32d879a06f257c69e65c290ac6397da08e98",
+      "output_sha256": "fdd47fe276c37f6384a6d2d5b17ec236132d12cf0767cd7c8e6b0ec78506016a",
+      "prompt_id": "e16ca85b-2d6d-4ca3-906f-0aa46f603178",
+      "graph": {
+        "1": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+          }
+        },
+        "2": {
+          "class_type": "LoadLatent",
+          "inputs": {
+            "latent": "latent-ad-decode-abda0fbae4859bbe64b140a6263d32d879a06f257c69e65c290ac6397da08e98.latent"
+          }
+        },
+        "3": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "vae": [
+              "1",
+              0
+            ],
+            "samples": [
+              "2",
+              0
+            ]
+          }
+        },
+        "4": {
+          "class_type": "ImageFromBatch",
+          "inputs": {
+            "image": [
+              "3",
+              0
+            ],
+            "batch_index": 0,
+            "length": 144
+          }
+        },
+        "5": {
+          "class_type": "CreateVideo",
+          "inputs": {
+            "images": [
+              "4",
+              0
+            ],
+            "fps": 24.0
+          }
+        },
+        "6": {
+          "class_type": "SaveVideo",
+          "inputs": {
+            "video": [
+              "5",
+              0
+            ],
+            "filename_prefix": "lienyu-vae-latent-ad/latent-ad-decode-abda0fbae4859bbe64b140a6263d32d879a06f257c69e65c290ac6397da08e98",
+            "format": "mp4",
+            "codec": "h264"
+          }
+        }
+      },
+      "seconds": 4.029
+    },
+    "edited_decode": {
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "operation": "decode",
+      "worker": 3,
+      "input_sha256": "0b554e6bb8d0cc74d960dbe4f4f33208cd4af77a8333917236c2f25243a0cadf",
+      "output_sha256": "a3b7864dd646d8a8b9bf5b667b8479d6fb5299c9981703a4557282aa17c1c51e",
+      "prompt_id": "2eca6610-fbf9-46cf-a2e5-ec0c170ab886",
+      "graph": {
+        "1": {
+          "class_type": "VAELoader",
+          "inputs": {
+            "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+          }
+        },
+        "2": {
+          "class_type": "LoadLatent",
+          "inputs": {
+            "latent": "latent-ad-decode-0b554e6bb8d0cc74d960dbe4f4f33208cd4af77a8333917236c2f25243a0cadf.latent"
+          }
+        },
+        "3": {
+          "class_type": "VAEDecode",
+          "inputs": {
+            "vae": [
+              "1",
+              0
+            ],
+            "samples": [
+              "2",
+              0
+            ]
+          }
+        },
+        "4": {
+          "class_type": "ImageFromBatch",
+          "inputs": {
+            "image": [
+              "3",
+              0
+            ],
+            "batch_index": 0,
+            "length": 144
+          }
+        },
+        "5": {
+          "class_type": "CreateVideo",
+          "inputs": {
+            "images": [
+              "4",
+              0
+            ],
+            "fps": 24.0
+          }
+        },
+        "6": {
+          "class_type": "SaveVideo",
+          "inputs": {
+            "video": [
+              "5",
+              0
+            ],
+            "filename_prefix": "lienyu-vae-latent-ad/latent-ad-decode-0b554e6bb8d0cc74d960dbe4f4f33208cd4af77a8333917236c2f25243a0cadf",
+            "format": "mp4",
+            "codec": "h264"
+          }
+        }
+      },
+      "seconds": 4.017
+    }
+  },
+  "new_t2v_jobs": 0,
+  "new_video_denoising_jobs": 0,
+  "isolated_rank_one_projection": {
+    "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+    "projection": "post_quant_conv",
+    "rank": 1,
+    "relative_change": 0.014000000000000002,
+    "test_cells": 689,
+    "guard_activation_rmse_before": 0.012016657968862967,
+    "guard_activation_rmse_after": 0.011754764146025186,
+    "equivalence_abs_max": 1.4173995595279099e-08
+  },
+  "processes_unchanged": true,
+  "candidate_source_sha256": "45bb8e8a4f71ef570bc10c6e572c9f49c6bc5e995448f06a0972ba2c09a186fb",
+  "candidate": {
+    "file_sha256": "a5adb519e5b60b7fdfa67ae26aad83985fae3f71eb408b663086287f93b83504",
+    "hypit_picture_archive_sha256": "67b3fa4cc45a890b6dd8622096f32e7303370eb30922a95894815901040d2ae7",
+    "decoded_rgb_frames_sha256": "1431389bb5982a5671c801bf6fb69fabed785afa9f939bf02927c19319f2f82a",
+    "decoded_pcm_sha256": "c4cd1cf08b555988e0ef537b92a45eca07e3caaaf2c2b1678792658379efbf11",
+    "decoded_frames": 144,
+    "id": "variant-001",
+    "file": "variants/variant-001.mp4",
+    "source_sha256": "45bb8e8a4f71ef570bc10c6e572c9f49c6bc5e995448f06a0972ba2c09a186fb",
+    "hypit_build_id": "bld_20261202T152622103Z_5CA2FC4FBC",
+    "changed_frames_vs_master": 144
+  },
+  "comparison": {
+    "file": "red-door-comparison.mp4",
+    "file_sha256": "a36516daeb96771c43675de94e7fddbf5ae4e83e9d55a83265f70b0b4f735cae",
+    "pcm48k_sha256": "c4cd1cf08b555988e0ef537b92a45eca07e3caaaf2c2b1678792658379efbf11",
+    "frames": 144,
+    "fps": 24,
+    "seconds": 6,
+    "width": 1196,
+    "height": 326
+  },
+  "audio": {
+    "source_decoded_pcm_sha256": "c4cd1cf08b555988e0ef537b92a45eca07e3caaaf2c2b1678792658379efbf11",
+    "delivery_decoded_pcm_sha256": "c4cd1cf08b555988e0ef537b92a45eca07e3caaaf2c2b1678792658379efbf11",
+    "pcm_identical_to_source": true,
+    "source_samples_per_channel": 288000,
+    "delivery_decode_samples_per_channel": 288000,
+    "timeline_samples_per_channel": 288000,
+    "verification_pcm_sample_rate": 48000,
+    "delivery_aac_sample_rate": 32000,
+    "audio_mode": "copy original AAC packets"
+  },
+  "focus_558_median_blue_minus_red_before": -14.0,
+  "focus_558_median_blue_minus_red_after": 24.0,
+  "focus_558_pixels": 4413,
+  "paint_color_measured_frames": 144,
+  "paint_color_median_blue_minus_red_by_frame": [
+    -12.0,
+    24.0
+  ],
+  "outside_tracked_paint_changed_before_encoding": 0
+}
