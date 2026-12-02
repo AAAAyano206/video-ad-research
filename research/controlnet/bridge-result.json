@@ -1,0 +1,86 @@
+{
+  "gitee_commit": "f5ca67ffa757473022b3e24ed40a5a4d24fce3cb",
+  "scope": "Local CPU. Upstream bridge and the official Diffusers classes run with narrow randomly initialized Image architecture and an artificial adapter fixture. This is not a quality or video test.",
+  "software": {
+    "torch": "2.15.0",
+    "diffusers": "0.43.0"
+  },
+  "text_encoder_calls": 0,
+  "generated_video_count": 0,
+  "noise_seed": 82419,
+  "nonempty_text_embedding_rows": 0,
+  "control_layers": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45
+  ],
+  "synthetic_checkpoint_tensor_count": 144,
+  "condition_source": [
+    "openpose-f00.png",
+    "openpose-f23.png"
+  ],
+  "input_condition_sha256": [
+    "d2cf31b75b98a033cba7072f407208318c8afa397964967bc486f96c4e075e83",
+    "e9d6dc736ba5c8faf14345534f61b08fe0452bbc2a11d2c2fa7e781d23f847dd"
+  ],
+  "control_shape": [
+    1,
+    16,
+    196
+  ],
+  "padded_100_channels_zero": true,
+  "alternate_input_control_row_mean_absolute_change": 0.016359498724341393,
+  "output_shape": [
+    1,
+    16,
+    96
+  ],
+  "no_control_branch_matches_base_exactly": true,
+  "scale_zero_matches_base_exactly": true,
+  "actual_control_block_forwards": {
+    "no_control_rows": 0,
+    "pose_a_scale_0.0": 10,
+    "pose_a_scale_0.5": 10,
+    "pose_a_scale_1.0": 10,
+    "pose_b_scale_1.0": 10
+  },
+  "mean_abs_change_vs_base": {
+    "0.0": 0.0,
+    "0.5": 0.14651590585708618,
+    "1.0": 0.2726821303367615
+  },
+  "scale_1_pose_a_vs_b_mean_abs_change": 0.012980823405086994,
+  "incorrect_control_row_count_rejected": true,
+  "optimizer_scope_ablation": {
+    "output_projections_only": {
+      "trainable_parameters": 6000,
+      "updated_control_modules": [
+        "control_after_projs"
+      ],
+      "frozen_main_weights_identical": true,
+      "main_gradient_tensor_count": 0,
+      "synthetic_target_one_step_loss_before": 0.06571216881275177,
+      "synthetic_target_one_step_loss_after": 0.04975438117980957
+    },
+    "full_control_branch": {
+      "trainable_parameters": 177648,
+      "updated_control_modules": [
+        "control_proj_in",
+        "control_blocks",
+        "control_before_proj",
+        "control_after_projs"
+      ],
+      "frozen_main_weights_identical": true,
+      "main_gradient_tensor_count": 0,
+      "synthetic_target_one_step_loss_before": 0.06571216881275177,
+      "synthetic_target_one_step_loss_after": 0.04607750102877617
+    }
+  }
+}

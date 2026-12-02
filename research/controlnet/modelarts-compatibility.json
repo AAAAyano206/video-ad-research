@@ -1,0 +1,33 @@
+{
+  "scope": "Read-only checkpoint header preflight, not an inference or installation test. The production ModelArts video safetensors payloads were not loaded and no production files were changed.",
+  "public_control_metadata": "public-union-header.json",
+  "public_control": {
+    "control_input_projection": [5376, 196],
+    "block0_query": [7168, 5376],
+    "block0_adaln_projection": [96768, 2688]
+  },
+  "modelarts_header_inventory": {
+    "original_h3_fl2va_int8": {
+      "video_patch_projection": [5376, 96],
+      "audio_projection": [5376, 32],
+      "conditioning_projection": [5376, 5120],
+      "block0_qkv_fused": [21504, 5376],
+      "block0_attention_output": [5376, 7168],
+      "block0_adaln_projection": [96768, 2688]
+    },
+    "original_h3_ref2va_pruned_int8": {
+      "video_patch_projection": [5376, 96],
+      "audio_projection": [5376, 32],
+      "conditioning_projection": [5376, 5120],
+      "block0_qkv_fused": [21504, 5376],
+      "block0_attention_output": [5376, 7168],
+      "block0_adaln_projection": [96768, 8]
+    }
+  },
+  "interpretation": {
+    "control_input_separate_from_main_patch": "The 196-column control input is a dedicated auxiliary projection, while the 96-column video patch input is a main-stream projection.",
+    "ref2va_pruned_direct_clone_and_load": "The AdaLN matrix shape differs in the raw files. Cloning the pruned block as-is and loading the unconverted full-width Union AdaLN weight cannot pass a tensor shape check. The result does not rule out an explicitly ported control branch.",
+    "fl2va_shape_candidate": "The sampled AdaLN dimensions match and the fused QKV count is three times the public query width. Time/position layout, shared embeddings, quantization, weight-key mapping, attention layout and output injection have not been tested together.",
+    "new_h3_model_invocations": 0
+  }
+}

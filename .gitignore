@@ -56,6 +56,9 @@
 **/.runtime/
 **/.ruff_cache/
 
+# 本机保留历次完整演示包和离线素材。
+/.research-archive/
+
 # === 系统 / IDE ===
 .DS_Store
 **/.DS_Store
@@ -65,4 +68,12 @@
 
 # 说明：文档（README / PROJECT_PROGRESS 等）里链接的证据媒体（mp4、对比图）用
 #   git add -f <path>
-# 显式入库，避免把整目录的实验输出都带进来。入库范围与理由见 README「仓库内容与入库规则」。
+# 显式入库，避免把整目录的实验输出都带进来。入库范围见 README「本机运行与研究归档」。
+
+# 历史提示语或三维演示的媒体仅保留在本机，运行入口仍可读取。
+/h3-live-studio/evidence/prompt50/
+/h3-live-studio/evidence/story-h3-pilot/
+/h3-live-studio/evidence/story50/
+/h3-live-studio/evidence/delivery50/
+/h3-live-studio/evidence/realcar-pilot/
+/h3-live-studio/evidence/realcar-refine/

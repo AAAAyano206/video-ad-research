@@ -1,0 +1,77 @@
+<?svml using="@hypit/markup@1"?>
+<svml>
+  <import as="asset" from="@hypit/media@1"/>
+  <import as="time" from="@hypit/timeline-author@1"/>
+  <import as="space" from="@hypit/spatial@1"/>
+  <import as="media" from="@hypit/media-operations@1"/>
+  <import as="visual" from="@hypit/visual-track@1"/>
+  <import as="audio" from="@hypit/audio-track@1"/>
+  <import as="film" from="@hypit/film@1"/>
+  <import as="html" from="@hypit/html-video@1"/>
+  <import as="style" source="./look.svs"/>
+
+  <asset:Video id="master-file" src="./assets/master.mp4"/>
+  <asset:Video id="hero-file" src="./assets/HERO.mp4"/>
+  <asset:Image id="badge" src="./assets/HERO.png"/>
+  <asset:Audio id="cue-file" src="./assets/cue.wav"/>
+
+  <time:Clock id="clock" frame-rate="24"/>
+  <media:Normalize id="master" source={master-file} clock={clock}
+    video="primary-moving" audio="default" span-authority="video"/>
+  <media:Normalize id="hero" source={hero-file} clock={clock}
+    video="primary-moving" audio="none" span-authority="video"/>
+  <media:Normalize id="cue" source={cue-file} clock={clock}
+    video="none" audio="default" span-authority="audio"/>
+
+  <time:Timeline id="cut" clock={clock} end="432f">
+    <time:Window id="all" from="0f" for="432f"/>
+    <time:Window id="replace" from="132f" for="168f"/>
+    <time:Window id="badge" from="138f" for="42f"/>
+    <time:Window id="cue" from="138f" for="24f"/>
+  </time:Timeline>
+  <space:Canvas id="canvas" width="768" height="432"/>
+  <space:Frame id="full" within={canvas.bounds} left="0%" top="0%" right="100%" bottom="100%"/>
+  <space:Frame id="badge-frame" within={canvas.bounds} left="4%" top="74%" right="40%" bottom="91%"/>
+  <space:Extent id="badge-size" width="540" height="144"/>
+
+  <visual:Motion id="dissolve">
+    <visual:Pose at="start" opacity="0" easing="linear"/>
+    <visual:Pose at="12f" opacity="1" easing="linear"/>
+    <visual:Pose at="156f" opacity="1" easing="linear"/>
+    <visual:Pose at="end" opacity="0"/>
+  </visual:Motion>
+  <visual:Motion id="badge-reveal">
+    <visual:Pose at="start" x="-15" opacity="0" easing="ease-out"/>
+    <visual:Pose at="8f" x="0" opacity="1"/>
+    <visual:Pose at="32f" x="0" opacity="1" easing="ease-in"/>
+    <visual:Pose at="end" x="-8" opacity="0"/>
+  </visual:Motion>
+  <visual:Track id="picture" timeline={cut.timeline}>
+    <visual:Clip id="retained-picture" media={master.media} during={cut.all}
+      frame={full} fit="contain" z="0"/>
+    <visual:Clip id="latent-picture" media={hero.media} during={cut.replace}
+      frame={full} fit="contain" z="10" motion={dissolve}>
+      <visual:Map target-from="0f" target-until="12f" source-at="144f" rate="0"/>
+      <visual:Map target-from="12f" target-until="156f" target-at="12f" source-at="144f" rate="1"/>
+      <visual:Map target-from="156f" target-until="end" target-at="156f" source-at="287f" rate="0"/>
+    </visual:Clip>
+    <visual:Clip id="picture-badge" image={badge} extent={badge-size} during={cut.badge}
+      frame={badge-frame} fit="contain" z="20" motion={badge-reveal}/>
+  </visual:Track>
+  <audio:Track id="sound" timeline={cut.timeline}>
+    <audio:Clip id="retained-sound" source={master.media} during={cut.all}/>
+    <audio:Clip id="cue-overlay" source={cue.media} during={cut.cue}
+      gain="0.55" fade-in="6f" fade-out="8f"/>
+  </audio:Track>
+  <film:Film id="ad" canvas={canvas.canvas} timeline={cut.timeline} appearance={style.film.ad}>
+    <film:Track source={picture.visual}/>
+    <film:Track source={sound.audio}/>
+  </film:Film>
+  <html:Video id="full-export" composition={ad.composition} timeline={cut.timeline}/>
+  <html:Video id="head" composition={ad.composition} timeline={cut.timeline}
+    start-frame="0" end-frame-exclusive="132"/>
+  <html:Video id="patch" composition={ad.composition} timeline={cut.timeline}
+    start-frame="132" end-frame-exclusive="300"/>
+  <html:Video id="tail" composition={ad.composition} timeline={cut.timeline}
+    start-frame="300" end-frame-exclusive="432"/>
+</svml>

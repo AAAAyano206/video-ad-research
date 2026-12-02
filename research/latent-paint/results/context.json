@@ -1,0 +1,113 @@
+{
+  "scope": "Two vehicle families, single camera path and correlated time-of-day and physical setting",
+  "frames_per_arm": 144,
+  "new_decodes": 4,
+  "new_text_tokens": 0,
+  "new_denoiser_jobs": 0,
+  "cases": {
+    "12": {
+      "orders": [
+        15,
+        16
+      ],
+      "arms": {
+        "sky": {
+          "decode": {
+            "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+            "input_sha256": "644d094035719e4b261ccda140e586818e205df69a61413fa94f5272147208f6",
+            "output_sha256": "0ff13106e2a9c66a74911290e768d3d9731d0ee99f411c9df489cae0d92be2d9",
+            "prompt_id": "1d354d6f-96cf-407d-bcd1-f48f26914239",
+            "seconds": 4.331
+          },
+          "metrics": {
+            "vehicle_roi_source_mae": 4.755,
+            "sky_roi_target_mae": 1.999,
+            "wall_roi_target_mae": 50.945
+          }
+        },
+        "wall": {
+          "decode": {
+            "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+            "input_sha256": "4171fe4e5483e5a45cd84240ea36c112ea67077e5df37d6eab5f8f3653f3fd05",
+            "output_sha256": "14e1acf1bcfe85e0843d8bcd8310df2b5bad271f077bba57b860d73af3b1af55",
+            "prompt_id": "40b114c1-347b-4d62-9b14-0bd19af0bc8e",
+            "seconds": 4.018
+          },
+          "metrics": {
+            "vehicle_roi_source_mae": 3.293,
+            "sky_roi_target_mae": 20.576,
+            "wall_roi_target_mae": 9.761
+          }
+        },
+        "source": {
+          "video_sha256": "c6e50ef3a5415f6969b519ce4d2996e766ef0699aa166d0da3166ef1343c7c75",
+          "metrics": {
+            "vehicle_roi_source_mae": 0.0,
+            "sky_roi_target_mae": 20.503,
+            "wall_roi_target_mae": 51.29
+          }
+        },
+        "full": {
+          "video_sha256": "3642665fa012fe1ad9db279c9a51a5473e3611d7f418d0a68897d28cf347817d",
+          "metrics": {
+            "vehicle_roi_source_mae": 43.996,
+            "sky_roi_target_mae": 0.0,
+            "wall_roi_target_mae": 0.0
+          }
+        }
+      }
+    },
+    "24": {
+      "orders": [
+        25,
+        26
+      ],
+      "arms": {
+        "sky": {
+          "decode": {
+            "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+            "input_sha256": "72d2acdf386c8978b621baf2a837747a1a1d0631c186aafcb59ae00f8f0b1bc2",
+            "output_sha256": "644cee3175a912a5fa090924ed873a76b098fee92084e23328b6bdc84afd9650",
+            "prompt_id": "64e0bb1c-7d5a-4a06-bd7a-a15aa163cf3a",
+            "seconds": 4.086
+          },
+          "metrics": {
+            "vehicle_roi_source_mae": 4.281,
+            "sky_roi_target_mae": 2.271,
+            "wall_roi_target_mae": 53.953
+          }
+        },
+        "wall": {
+          "decode": {
+            "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+            "input_sha256": "d502c7422bc38be00bb0814f9e0b3d4d00fb5dbe884152e3532671c424be79a7",
+            "output_sha256": "4a63cb1bcaef272fb6bdd54f660389f95405154278777c3c1732de0646fcbbf4",
+            "prompt_id": "2be35bc3-1c80-4040-a41e-68f0b51b9fcb",
+            "seconds": 4.019
+          },
+          "metrics": {
+            "vehicle_roi_source_mae": 3.063,
+            "sky_roi_target_mae": 21.889,
+            "wall_roi_target_mae": 16.461
+          }
+        },
+        "source": {
+          "video_sha256": "1d75516e182d5e9ebf9c4c81f52a1092db9fbbbd8ea0d4c78b4d5286b6dc676f",
+          "metrics": {
+            "vehicle_roi_source_mae": 0.0,
+            "sky_roi_target_mae": 21.839,
+            "wall_roi_target_mae": 53.754
+          }
+        },
+        "full": {
+          "video_sha256": "b9b2460103165bc01c43e10f82967292ba1319c5f1c32ddc2eeab21b7258ba32",
+          "metrics": {
+            "vehicle_roi_source_mae": 45.594,
+            "sky_roi_target_mae": 0.0,
+            "wall_roi_target_mae": 0.0
+          }
+        }
+      }
+    }
+  }
+}

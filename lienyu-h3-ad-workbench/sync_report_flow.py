@@ -124,6 +124,15 @@ def evidence_intro(document):
 
 def add_evidence_table(document, intro, rows):
     """Replace the native Word table that follows the flow diagram."""
+    page_anchors = {}
+    for paragraph in document.paragraphs:
+        if paragraph.style.style_id != "TOC1":
+            continue
+        for link in paragraph.hyperlinks:
+            _, separator, page = link.text.rpartition("\t")
+            if separator and page.isdecimal() and link.fragment:
+                page_anchors[page] = link.fragment
+
     table_name = "首页研究步骤与证据"
     previous = intro._p.getnext()
     if previous is not None and previous.tag == qn("w:tbl"):
@@ -185,6 +194,13 @@ def add_evidence_table(document, intro, rows):
             run.font.color.rgb = RGBColor.from_string(
                 "FFFFFF" if index == 0 else "17394C"
             )
+            if index and col == len(COLUMNS) - 1 and value in page_anchors:
+                link = OxmlElement("w:hyperlink")
+                link.set(qn("w:anchor"), page_anchors[value])
+                run.underline = True
+                run.font.color.rgb = RGBColor.from_string("126A66")
+                p._p.append(link)
+                link.append(run._r)
 
 
 def sync_flow(document, markdown):

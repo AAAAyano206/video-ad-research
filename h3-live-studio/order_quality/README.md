@@ -26,6 +26,6 @@ unzip -q h3-live-studio/evidence/prompt50/batch.zip -d /tmp/h3-reviewed-50
 python3 h3-live-studio/order_quality/review_batch.py /tmp/h3-reviewed-50 --out /tmp/h3-order-audit
 ```
 
-controls.py 使用仓库里已归档的 18 秒母版、15 秒旧音轨成片和修正片，重新解码媒体、合成临时音乐并修改订单承诺，在新克隆中即可复算。review_batch.py 需要一个实跑完成的任务目录，里面有 `master.mp4`、`manifest.json` 和 `variants/`。可以运行实时 Demo 获得这些文件；示例使用[本次 50 份完整样批](../evidence/prompt50/batch.zip)，解包即具备所需结构。只取得本仓库精选样片时，能复核对应样片和报告，无法重新检查全部十条原文件。为保留已发布的审查记录，复查其他批次可传 `--out <另一个目录>`。
+controls.py 使用仓库里已归档的 18 秒母版、15 秒旧音轨成片和修正片，重新解码媒体、合成临时音乐并修改订单承诺，在新克隆中即可复算。review_batch.py 需要一个实跑完成的任务目录，里面有 `master.mp4`、`manifest.json` 和 `variants/`。可以运行实时 Demo 获得这些文件；示例中的历史 50 份完整样批存于原实验电脑的 h3-live-studio/evidence/prompt50/batch.zip。复算该批需先恢复本机归档文件，可换成结构一致的其他实跑任务目录。只取得本仓库精选样片时，能复核对应样片和报告，无法重新检查全部十条原文件。为保留已发布的审查记录，复查其他批次可传 `--out <另一个目录>`。
 
 macOS 上的两条命令会使用 `swiftc` 编译少量 Vision OCR 检查代码，读取实际解码的 PNG。其他系统仍可执行 FFmpeg、像素及声音对照，已有 OCR JSON 仅作为归档转录；新批次如要得到新的 OCR 结果，应使用 macOS Vision 或另做读字核对。零噪音／过低振幅窗口记作不可判断。10 条为有目的的分层抽样，识别同一母版的不足时不应将样本视作 10 次独立创意生成。

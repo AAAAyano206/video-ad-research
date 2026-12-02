@@ -1,0 +1,59 @@
+{
+  "scope": "Public checkpoint metadata only. No tensor payload was read and no model was loaded or run.",
+  "repository": "alibaba-pai/MiniMax-H3-Fun-Controlnet-Union-2.0",
+  "revision": "7d2c95de2e351ed6a0b360af45f62daa04c26f88",
+  "accessed_url": "https://huggingface.co/alibaba-pai/MiniMax-H3-Fun-Controlnet-Union-2.0/resolve/7d2c95de2e351ed6a0b360af45f62daa04c26f88/MiniMax-H3-Fun-Controlnet-Union-2.0.safetensors",
+  "checkpoint_size_bytes": 13551637688,
+  "header_size_bytes": 16048,
+  "tensor_payload_read_bytes": 0,
+  "tensor_count": 144,
+  "control_block_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "compatibility_probe_tensors": {
+    "control_proj_in.weight": {
+      "dtype": "F32",
+      "shape": [
+        5376,
+        196
+      ]
+    },
+    "control_blocks.0.before_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        5376,
+        5376
+      ]
+    },
+    "control_blocks.0.after_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        5376,
+        5376
+      ]
+    },
+    "control_blocks.0.adaln_proj.linear.weight": {
+      "dtype": "BF16",
+      "shape": [
+        96768,
+        2688
+      ]
+    },
+    "control_blocks.0.attn.to_q.weight": {
+      "dtype": "BF16",
+      "shape": [
+        7168,
+        5376
+      ]
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "experiment": "Native Hypit ranged rebuild with visual overlaps and independent audio",
+  "hypit_version": "0.3.3",
+  "source_files": {
+    "master": {
+      "file": "master.mp4",
+      "sha256": "68bcc335dcdc1a4ea988e9ddfa7d7937ca439efec04be0cc54002e1a9d1f2945"
+    },
+    "A": {
+      "file": "variants/variant-007.mp4",
+      "sha256": "79eb41e1607afcfd5f93e762daa2f161390ea8a1b20d79f51adbed1cf29cb987"
+    },
+    "B": {
+      "file": "variants/variant-014.mp4",
+      "sha256": "e4193c17c0897f263819cf99eb52f486c91f7d7ddb1ff77d8c3c13d3af2c16cf"
+    }
+  },
+  "h3_generation_calls": 0,
+  "dimensions": [
+    768,
+    432
+  ],
+  "fps": 24,
+  "whole_frames": 432,
+  "edited_source_range": [
+    144,
+    288
+  ],
+  "planned_rebuild_range": [
+    132,
+    300
+  ],
+  "graphic_window": [
+    138,
+    180
+  ],
+  "cue_window": [
+    138,
+    162
+  ],
+  "rendered_new_frames": 168,
+  "reused_output_frames": 264,
+  "raster_frames_avoided_fraction": 0.6111111111111112,
+  "runs": {
+    "frozen_A": {
+      "build_id": "bld_20261202T093346096Z_07A6E7DBA2",
+      "local_operations": 15,
+      "provider_requests": 0,
+      "unresolved_requests": 0,
+      "capabilities": [
+        "inspect-media",
+        "inspect-media",
+        "inspect-media",
+        "mux-program-media",
+        "mux-program-media",
+        "mux-program-media",
+        "normalize-media",
+        "normalize-media",
+        "normalize-media",
+        "rasterize-visual",
+        "rasterize-visual",
+        "rasterize-visual",
+        "render-timeline-audio",
+        "render-timeline-audio",
+        "render-timeline-audio"
+      ],
+      "retained_outputs": [],
+      "retained_from_build": null,
+      "build_wall_s": 16.699,
+      "published_sha256": {
+        "full-export.video": "04234e8446445be7dac0ebbea5ba3d360c06a8895bb9c8c1bc988e8824be37eb",
+        "head.video": "91730d2a8bfa0e56f6908411255dd858b7d8625bcc797d559d3c2d2216084940",
+        "tail.video": "726915373e62ffe5a3dcb175b0e4a02d09f264e7f9f7b5d0b47aed5fbea8e2c2"
+      },
+      "renderer_log": {
+        "full-export": {
+          "rasterized_frames": 432,
+          "source_unique_frames": 576,
+          "source_decodes": 576
+        },
+        "head": {
+          "rasterized_frames": 132,
+          "source_unique_frames": 132,
+          "source_decodes": 132
+        },
+        "tail": {
+          "rasterized_frames": 132,
+          "source_unique_frames": 132,
+          "source_decodes": 132
+        }
+      },
+      "artifact_forwarding": {}
+    },
+    "full_B": {
+      "build_id": "bld_20261202T093405171Z_4BA034C46A",
+      "local_operations": 5,
+      "provider_requests": 0,
+      "unresolved_requests": 0,
+      "capabilities": [
+        "inspect-media",
+        "mux-program-media",
+        "normalize-media",
+        "rasterize-visual",
+        "render-timeline-audio"
+      ],
+      "retained_outputs": [
+        "master.media",
+        "cue.media"
+      ],
+      "retained_from_build": "bld_20261202T093346096Z_07A6E7DBA2",
+      "build_wall_s": 13.468,
+      "published_sha256": {
+        "full-export.video": "b3ccf08f6c7803b5bc53b9d38f0688670eafaad7e95eba34c4949f3fcafa1af1"
+      },
+      "renderer_log": {
+        "full-export": {
+          "rasterized_frames": 432,
+          "source_unique_frames": 576,
+          "source_decodes": 576
+        }
+      },
+      "artifact_forwarding": {
+        "cue.media": {
+          "build": "bld_20261202T093346096Z_07A6E7DBA2",
+          "output": "cue.media"
+        },
+        "master.media": {
+          "build": "bld_20261202T093346096Z_07A6E7DBA2",
+          "output": "master.media"
+        }
+      }
+    },
+    "range_B": {
+      "build_id": "bld_20261202T093420288Z_3BBBFB2789",
+      "local_operations": 5,
+      "provider_requests": 0,
+      "unresolved_requests": 0,
+      "capabilities": [
+        "inspect-media",
+        "mux-program-media",
+        "normalize-media",
+        "rasterize-visual",
+        "render-timeline-audio"
+      ],
+      "retained_outputs": [
+        "master.media",
+        "cue.media",
+        "head.video",
+        "tail.video"
+      ],
+      "retained_from_build": "bld_20261202T093346096Z_07A6E7DBA2",
+      "build_wall_s": 9.161,
+      "published_sha256": {
+        "head.video": "91730d2a8bfa0e56f6908411255dd858b7d8625bcc797d559d3c2d2216084940",
+        "patch.video": "3bf73818ed9b320634c5136674be5813e8bb215bb76aad62b9b64d82246089d6",
+        "tail.video": "726915373e62ffe5a3dcb175b0e4a02d09f264e7f9f7b5d0b47aed5fbea8e2c2"
+      },
+      "renderer_log": {
+        "patch": {
+          "rasterized_frames": 168,
+          "source_unique_frames": 312,
+          "source_decodes": 312
+        }
+      },
+      "artifact_forwarding": {
+        "cue.media": {
+          "build": "bld_20261202T093346096Z_07A6E7DBA2",
+          "output": "cue.media"
+        },
+        "head.video": {
+          "build": "bld_20261202T093346096Z_07A6E7DBA2",
+          "output": "head.video"
+        },
+        "master.media": {
+          "build": "bld_20261202T093346096Z_07A6E7DBA2",
+          "output": "master.media"
+        },
+        "tail.video": {
+          "build": "bld_20261202T093346096Z_07A6E7DBA2",
+          "output": "tail.video"
+        }
+      }
+    }
+  },
+  "quality": {
+    "retained_output_digests_match": true,
+    "byte_for_byte_pcm_between_full_A_and_full_B": true,
+    "joined_pcm_sample_frames_per_channel": 864000,
+    "joined_pcm_vs_full_rmse_pcm16": 97.973,
+    "full_A_to_B_outside_mean_abs_rgb": 0.56903,
+    "full_A_to_B_inside_mean_abs_rgb": 26.681205,
+    "range_to_full_mean_abs_rgb": 0.734197,
+    "range_to_full_max_per_frame_mean_abs_rgb": 1.597045,
+    "range_to_full_per_part_mean_abs_rgb": {
+      "head.video": 0.163523,
+      "patch.video": 0.971025,
+      "tail.video": 1.003452
+    },
+    "cue_1170hz_pcm16_amplitude": {
+      "outside_mean": 1.095,
+      "fade_in_first_frame": 325.832,
+      "plateau_mean": 3961.704,
+      "fade_out_last_frame": 249.642
+    }
+  },
+  "notes": [
+    "A and B are existing latent-generated full-ad inputs; the original ad supplies the unchanged picture and bed.",
+    "The picture badge and the fixed test tone are local authored controls.",
+    "The output ranges are native Hypit build artifacts. Arrays are concatenated for alignment verification.",
+    "Pixel/PCM deviations versus full B include independent H.264 and AAC encoding."
+  ],
+  "final_packaging": {
+    "method": "stream copy picture subranges and a single continuous Hypit mix",
+    "encoded_video_frames": 432,
+    "timeline_start_s": [
+      0,
+      0
+    ],
+    "duration_s": 18,
+    "stream_copy_wall_s": 0.093,
+    "mp4_sha256": "a248c776deaded165641f47c59ddd673f3a497f84d9bdb24334c26ba95082b7d",
+    "decoded_picture_identical_to_range_concat": true,
+    "pcm_is_identical_to_full_B": true,
+    "pcm16_sha256": "22a3b83c28d5513e97e6dadd2fd5e9139fd00525bbf8ec4baaa1f16bb43f009d"
+  },
+  "same_order_replay": {
+    "full_build_id": "bld_20261202T093802939Z_B382C84AD5",
+    "range_build_id": "bld_20261202T093817512Z_220CEF3FFE",
+    "full_build_wall_s": 13.042,
+    "range_build_wall_s": 9.228,
+    "full_raster_frames": 432,
+    "range_raster_frames": 168,
+    "final_mp4_sha256": "a248c776deaded165641f47c59ddd673f3a497f84d9bdb24334c26ba95082b7d"
+  }
+}

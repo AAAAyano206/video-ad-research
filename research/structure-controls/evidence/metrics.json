@@ -1,0 +1,98 @@
+{
+  "evidence": "Local deterministic 3D geometry and structural condition rasterization",
+  "h3_generation_calls": 0,
+  "frames": 48,
+  "fps": 24,
+  "dimensions_px": [
+    384,
+    224
+  ],
+  "body_joint_observations": 576,
+  "masked_by_cabin_occlusion_count": 218,
+  "masked_by_cabin_counts_by_joint": {
+    "right_elbow": 48,
+    "right_hip": 48,
+    "left_ankle": 48,
+    "right_ankle": 48,
+    "right_wrist": 26
+  },
+  "reappear_when_door_and_wheel_removed": 122,
+  "modalities_ablation": {
+    "arm_only": {
+      "white": {
+        "changed_frames": 48,
+        "median_nonidentical_pixels_over_all_frames": 122.0
+      },
+      "skeleton": {
+        "changed_frames": 34,
+        "median_nonidentical_pixels_over_all_frames": 37.0
+      },
+      "face": {
+        "changed_frames": 0,
+        "median_nonidentical_pixels_over_all_frames": 0.0
+      },
+      "combined": {
+        "changed_frames": 48,
+        "median_nonidentical_pixels_over_all_frames": 122.0
+      }
+    },
+    "yaw_only": {
+      "white": {
+        "changed_frames": 0,
+        "median_nonidentical_pixels_over_all_frames": 0.0
+      },
+      "skeleton": {
+        "changed_frames": 0,
+        "median_nonidentical_pixels_over_all_frames": 0.0
+      },
+      "face": {
+        "changed_frames": 48,
+        "median_nonidentical_pixels_over_all_frames": 140.0
+      },
+      "combined": {
+        "changed_frames": 48,
+        "median_nonidentical_pixels_over_all_frames": 140.0
+      }
+    },
+    "door_and_wheel_removed": {
+      "white": {
+        "changed_frames": 48,
+        "median_nonidentical_pixels_over_all_frames": 14440.0
+      },
+      "skeleton": {
+        "changed_frames": 48,
+        "median_nonidentical_pixels_over_all_frames": 426.0
+      },
+      "face": {
+        "changed_frames": 0,
+        "median_nonidentical_pixels_over_all_frames": 0.0
+      },
+      "combined": {
+        "changed_frames": 48,
+        "median_nonidentical_pixels_over_all_frames": 14702.0
+      }
+    }
+  },
+  "aligned_wrist_marker": {
+    "visible_frames": 22,
+    "median_error_px": 0.708,
+    "max_error_px": 1.178
+  },
+  "injected_time_offset": {
+    "frames": 4,
+    "paired_frames": 44,
+    "right_wrist_drift_px_median": 5.197,
+    "right_wrist_drift_px_p95": 6.913,
+    "yaw_deg_delta_median": 6.817,
+    "yaw_deg_delta_p95": 9.151
+  },
+  "checks": {
+    "skeleton_only_facing_invariant": true,
+    "white_only_yaw_invariant_for_this_featureless_head": true,
+    "facing_only_pose_invariant": true,
+    "at_least_one_occlusion_restored": true,
+    "combined_reacts_to_each_control": true,
+    "visible_wrist_markers_within_1_5_pixels": true
+  },
+  "upstream_pose_renderer_sha256": "1b1970359be39e2eb4335e7473fb33c1e09a4e7b19c851535064c80320306b65"
+}

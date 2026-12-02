@@ -1,0 +1,214 @@
+{
+  "scope": "three preselected development failures, manual regions; one six-second camera path",
+  "frames_per_case_arm": 144,
+  "denoiser_jobs": 0,
+  "text_tokens": 0,
+  "new_vae_decodes": 6,
+  "measurement_units": "8-bit RGB levels",
+  "cases": {
+    "12": {
+      "neutral": 16,
+      "paint": "blue",
+      "reference_sha256": "3642665fa012fe1ad9db279c9a51a5473e3611d7f418d0a68897d28cf347817d",
+      "source_latent_sha256": "bef9c26de7fe6952df7fbe4b6c65aca29537a4a77a1d0bc24f57e11e0d8def9c",
+      "arms": {
+        "wide": {
+          "metrics": {
+            "target_colour_margin_gain": 30.035,
+            "glass_wheel_rgb_mae": 26.155,
+            "upper_background_rgb_mae": 1.207
+          },
+          "video_sha256": "8e4f932b6ce99ccba14075d008614cf1b45bd7e9e6f8705f7ad87a304f8ee926",
+          "delta_l2": 215.1469,
+          "changed_latent_values": 324634
+        },
+        "protected": {
+          "metrics": {
+            "target_colour_margin_gain": 26.465,
+            "glass_wheel_rgb_mae": 6.996,
+            "upper_background_rgb_mae": 1.162
+          },
+          "video_sha256": "3520b6e09d2de602f7c4d0c757aa36e00d1e663aae3aff9d7db791c56d8fddec",
+          "delta_l2": 130.7798,
+          "changed_latent_values": 97451,
+          "decode": {
+            "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+            "input_sha256": "932654132d9c14583d0f049c1bd874afec26a50a24f734b1aaa5963d6abad26c",
+            "output_sha256": "3520b6e09d2de602f7c4d0c757aa36e00d1e663aae3aff9d7db791c56d8fddec",
+            "prompt_id": "54361d56-4326-428f-bc2b-113012fe1c60",
+            "seconds": 5.02,
+            "nodes": [
+              "VAELoader",
+              "LoadLatent",
+              "VAEDecode",
+              "ImageFromBatch",
+              "CreateVideo",
+              "SaveVideo"
+            ]
+          }
+        },
+        "boosted": {
+          "metrics": {
+            "target_colour_margin_gain": 29.084,
+            "glass_wheel_rgb_mae": 7.244,
+            "upper_background_rgb_mae": 1.173
+          },
+          "video_sha256": "4d122182d353be39e54f1c681d65fb2b2d7e0683e6f3de39ed0899320b82ca2b",
+          "delta_l2": 118.3366,
+          "changed_latent_values": 97487,
+          "decode": {
+            "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+            "input_sha256": "b3fa79548883a3740a18256dc1f88d2a3fca6f2ad25c6d4e5e774bfcdad2254e",
+            "output_sha256": "4d122182d353be39e54f1c681d65fb2b2d7e0683e6f3de39ed0899320b82ca2b",
+            "prompt_id": "d3b7e8e6-e05a-4efe-9757-6670f7687c33",
+            "seconds": 5.02,
+            "nodes": [
+              "VAELoader",
+              "LoadLatent",
+              "VAEDecode",
+              "ImageFromBatch",
+              "CreateVideo",
+              "SaveVideo"
+            ]
+          }
+        }
+      }
+    },
+    "24": {
+      "neutral": 26,
+      "paint": "red",
+      "reference_sha256": "b9b2460103165bc01c43e10f82967292ba1319c5f1c32ddc2eeab21b7258ba32",
+      "source_latent_sha256": "b17f298cae0cc7950c5350dbe08b41405a3bab5449279cdaacad3d890fcf853f",
+      "arms": {
+        "wide": {
+          "metrics": {
+            "target_colour_margin_gain": 12.055,
+            "glass_wheel_rgb_mae": 19.562,
+            "upper_background_rgb_mae": 1.141
+          },
+          "video_sha256": "6eb8d603869af239101754f33b745c1a342efd1e9cefa8fd9eeaed3942904ccb",
+          "delta_l2": 191.8375,
+          "changed_latent_values": 324581
+        },
+        "protected": {
+          "metrics": {
+            "target_colour_margin_gain": 9.921,
+            "glass_wheel_rgb_mae": 6.07,
+            "upper_background_rgb_mae": 1.086
+          },
+          "video_sha256": "e02749d0b4babf03c5977e6cc74847e8a6e78f9cd6b77aa7f8918a6c344d9dcc",
+          "delta_l2": 124.2609,
+          "changed_latent_values": 102907,
+          "decode": {
+            "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+            "input_sha256": "79d253ed907459682d3e2808ce1778c1f7b29b77482d03c2e1fdae4b4e378d43",
+            "output_sha256": "e02749d0b4babf03c5977e6cc74847e8a6e78f9cd6b77aa7f8918a6c344d9dcc",
+            "prompt_id": "87c1abc5-c463-4f19-b9b4-8564df2c2f33",
+            "seconds": 4.239,
+            "nodes": [
+              "VAELoader",
+              "LoadLatent",
+              "VAEDecode",
+              "ImageFromBatch",
+              "CreateVideo",
+              "SaveVideo"
+            ]
+          }
+        },
+        "boosted": {
+          "metrics": {
+            "target_colour_margin_gain": 15.047,
+            "glass_wheel_rgb_mae": 6.367,
+            "upper_background_rgb_mae": 1.134
+          },
+          "video_sha256": "96f019aa8d63c24779b00c65bfc2f446e9ceacf95cb526f52af9cbe90b6fdf4a",
+          "delta_l2": 119.9819,
+          "changed_latent_values": 102958,
+          "decode": {
+            "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+            "input_sha256": "1ebe6adde81cc453f86f2034416cfdcaf175404cb900b5cb8091cdde37e3e284",
+            "output_sha256": "96f019aa8d63c24779b00c65bfc2f446e9ceacf95cb526f52af9cbe90b6fdf4a",
+            "prompt_id": "6b8913db-f160-4dbc-845d-fbf445786861",
+            "seconds": 4.019,
+            "nodes": [
+              "VAELoader",
+              "LoadLatent",
+              "VAEDecode",
+              "ImageFromBatch",
+              "CreateVideo",
+              "SaveVideo"
+            ]
+          }
+        }
+      }
+    },
+    "44": {
+      "neutral": 46,
+      "paint": "red",
+      "reference_sha256": "4ae19f5f44cf7368fc3f03c55b89a80178d2bdd8f58bdef80abfe9ec4e2690b0",
+      "source_latent_sha256": "d1693105e57af974eda282ecdf485c491549fead98c661c3e8cac6f5494e7359",
+      "arms": {
+        "wide": {
+          "metrics": {
+            "target_colour_margin_gain": 5.943,
+            "glass_wheel_rgb_mae": 27.784,
+            "upper_background_rgb_mae": 1.177
+          },
+          "video_sha256": "7ee3f1c1df71667fe9870aa051463ef53f39484bf6eee2aad0c1336f56fcbb63",
+          "delta_l2": 191.8375,
+          "changed_latent_values": 324560
+        },
+        "protected": {
+          "metrics": {
+            "target_colour_margin_gain": 6.212,
+            "glass_wheel_rgb_mae": 7.507,
+            "upper_background_rgb_mae": 1.096
+          },
+          "video_sha256": "8359491f54ea63a0c1dde695bf7e7a390d51651228ca2a7ac30631f9dd59c6da",
+          "delta_l2": 115.8375,
+          "changed_latent_values": 95760,
+          "decode": {
+            "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+            "input_sha256": "cef19ab3f8f68734cae299fb3c75c7d4e68ee56b1807424899f55539e1d4ead9",
+            "output_sha256": "8359491f54ea63a0c1dde695bf7e7a390d51651228ca2a7ac30631f9dd59c6da",
+            "prompt_id": "b124abdd-c9a9-4cef-973d-aaf1c490160a",
+            "seconds": 4.186,
+            "nodes": [
+              "VAELoader",
+              "LoadLatent",
+              "VAEDecode",
+              "ImageFromBatch",
+              "CreateVideo",
+              "SaveVideo"
+            ]
+          }
+        },
+        "boosted": {
+          "metrics": {
+            "target_colour_margin_gain": 8.701,
+            "glass_wheel_rgb_mae": 8.024,
+            "upper_background_rgb_mae": 1.103
+          },
+          "video_sha256": "287c8a0692fa7c935638ab0bb35a17973aba22f1978316df8a4c8549d7cad125",
+          "delta_l2": 107.5995,
+          "changed_latent_values": 95805,
+          "decode": {
+            "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+            "input_sha256": "94a0fe73bf6d880a99896de5c1356b76d5c0c446013447fdcb25fb49933613bf",
+            "output_sha256": "287c8a0692fa7c935638ab0bb35a17973aba22f1978316df8a4c8549d7cad125",
+            "prompt_id": "f96b2eee-d597-41f9-976a-94d61b29d43b",
+            "seconds": 4.018,
+            "nodes": [
+              "VAELoader",
+              "LoadLatent",
+              "VAEDecode",
+              "ImageFromBatch",
+              "CreateVideo",
+              "SaveVideo"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -3,18 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>汽车广告演示｜两条生成路线</title>
+<title>汽车广告潜空间工作台</title>
 <style>
 * { box-sizing: border-box; }
 body { margin: 0; color: #eaf0f1; background: #10191d; font: 16px/1.55 system-ui, sans-serif; }
 header { border-bottom: 1px solid #314245; background: #172327; }
 .shell { max-width: 1550px; margin: auto; padding: 18px 24px; }
-h1 { margin: 0 0 12px; font-size: clamp(1.3rem, 3vw, 2rem); }
-nav { display: flex; gap: 10px; flex-wrap: wrap; }
-a { color: #99e2d2; }
-nav a { padding: 8px 14px; border: 1px solid #476662; border-radius: 8px; text-decoration: none; }
-nav a[aria-current="page"] { background: #b7f1e2; color: #112623; border-color: #b7f1e2; font-weight: 650; }
-p { margin: 10px 0 0; color: #bbcccf; }
+h1 { margin: 0 0 9px; font-size: clamp(1.3rem, 3vw, 2rem); }
+nav { display: flex; gap: 10px 22px; flex-wrap: wrap; }
+a { color: #99e2d2; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid #b7f1e2; outline-offset: 4px; }
+p { margin: 0 0 10px; color: #bbcccf; }
 iframe { display: block; width: 100%; height: 77vh; min-height: 560px; border: 0; }
 @media (max-width: 620px) { .shell { padding: 12px; } }
 </style>
@@ -22,23 +21,15 @@ iframe { display: block; width: 100%; height: 77vh; min-height: 560px; border: 0
 <body>
 <header>
   <div class="shell">
-    <h1>同一套广告工作台，两种车镜生成方式</h1>
-    <nav aria-label="切换生成路线">
-      <a href="../汽车广告演示-中间段是提示语生成的/index.html" target="advertisement" aria-current="page">中间段是提示语生成的</a>
-      <a href="../汽车广告演示-中间段是潜空间生成的/index.html" target="advertisement">中间段是潜空间生成的</a>
+    <h1>汽车广告潜空间工作台</h1>
+    <p>1 条母版派生 50 条变体。原 H3 视频 VAE 解码新车镜，Hypit 保留公共镜头与原声。三时点抽查已标记 20 条画面问题。</p>
+    <nav aria-label="潜空间样片资料">
+      <a href="../汽车广告演示-中间段是潜空间生成的/index.html">独立打开工作台</a>
+      <a href="../汽车广告演示-中间段是潜空间生成的.zip" download>下载离线 ZIP</a>
+      <a href="../汽车广告演示-中间段是潜空间生成的/batch-evidence.json">查看批量回执</a>
     </nav>
-    <p>两版各有 1 条母版和 50 条变体，沿用同一海岸剧情及订单组合。提示语版用文字与参考视频生成车镜，潜空间版用原 H3 视频 VAE 解码编辑后的 latent。</p>
   </div>
 </header>
-<iframe name="advertisement" title="汽车广告播放与生成证据" src="../汽车广告演示-中间段是提示语生成的/index.html"></iframe>
-<script>
-  const routes = document.querySelectorAll("nav a");
-  for (const route of routes) {
-    route.addEventListener("click", () => {
-      for (const other of routes) other.removeAttribute("aria-current");
-      route.setAttribute("aria-current", "page");
-    });
-  }
-</script>
+<iframe title="母版与潜空间变体同步播放" src="../汽车广告演示-中间段是潜空间生成的/index.html"></iframe>
 </body>
 </html>
