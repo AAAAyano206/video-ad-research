@@ -1,0 +1,581 @@
+{
+  "scope": "one frozen six-second H3 master; ten paint materials × ten whole-scene color treatments",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "original_h3_post_quant_projection": {
+    "projection": "post_quant_conv",
+    "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+    "rank": 3,
+    "weight_relative_frobenius": 0.034,
+    "held_out_colors": [
+      "cobalt",
+      "plum",
+      "teal"
+    ],
+    "held_out_time_cells": [
+      2,
+      6,
+      10,
+      14,
+      18,
+      22,
+      26,
+      30,
+      34,
+      38,
+      42,
+      46
+    ],
+    "held_out_activation_rmse_before": 0.02751741489913855,
+    "held_out_activation_rmse_after": 0.026624544469313557,
+    "production_weight_written": false
+  },
+  "genuine_hypit_variants": 100,
+  "unique_decoded_pictures": 100,
+  "new_text_to_video_calls": 0,
+  "local_hypit_operations": 303,
+  "external_hypit_requests": 0,
+  "original_pcm_sample_exact": true,
+  "delivery": {
+    "frame_width": 576,
+    "frame_height": 384,
+    "fps": 24,
+    "frames_per_video": 144,
+    "seconds": 6
+  },
+  "primary_automatic_qualification": 100,
+  "legacy_reflection_formula_pass_count": 85,
+  "additional_color_stress_pass_under_red_calibration": 75,
+  "visual_review": {
+    "candidate_video_count": 100,
+    "matched_source_frames_inspected_per_variant": 8,
+    "color_stress_peak_frame_windows_inspected": 30,
+    "obvious_visual_blockers": 0
+  },
+  "independently_measured_pair_counts": {
+    "within_paint_across_lights": 450,
+    "within_light_across_paints": 450
+  },
+  "pair_failures": {
+    "within_paint_across_lights": 0,
+    "within_light_across_paints": 0
+  },
+  "variant_015_delivery_ablation": {
+    "crf8_peak_rgb": 6.121407,
+    "crf1_peak_rgb": 2.639359,
+    "threshold_rgb": 4.048012
+  },
+  "proof_sha256": {
+    "quality.json": "35b2da45b8fc4c43062448de7a201048b1704235bcd61a963726e36bd4d041e1",
+    "quality-color-stress.json": "ed0af112331699177a7c0395a2c3b0dcf1f0991ed7b6f87708aff3accca4b714",
+    "delivery/delivery.json": "c8da6972ff281bd5e6d737caf363d92846771a5bda228e44e6ff5636829aa854",
+    "decoded/receipts.json": "5251bb1cf6acbec4fed094d90012dce2d6d5467fe79217bdc512552b1f4157d4",
+    "selection.json": "df4ef41cd9d1a788b20d57f6acd13be75797a3e999d2096dc35e134b84671a00"
+  },
+  "selected_files": [
+    {
+      "order_id": "variant-001",
+      "mp4_sha256": "4548f7611a42abef4ffd7630758ca4c9f9d2d69129dc6834d1c0619621760540",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-002",
+      "mp4_sha256": "66933fb08035db2bc9aca866562d9836160a8e25c54ab5a83c420e1cf7091353",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-003",
+      "mp4_sha256": "e959a23c321111bada84f6e318dfc9d0ffb26f9c3d167f19d9882627732c53e4",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-004",
+      "mp4_sha256": "e5523f3b04d930ff14691b6e3bd598a6f198263646a1c7257a85183ad19d4222",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-005",
+      "mp4_sha256": "555ba214073be35245cec0684153cb21f6bd2307e5fa7d41011a1c54ac1ebeb4",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-006",
+      "mp4_sha256": "17a36d259294443b9662b488c25af3a34b79ec6a479fccf566db0ce6b5c161ff",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-007",
+      "mp4_sha256": "ade61b6da9a59349bbee02c76878a68135552ba317df771a60007669197c8e32",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-008",
+      "mp4_sha256": "a3b605adab856a3fd1d366a3412bcf3c54d215bf1dec1029a18d6a431a122e64",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-009",
+      "mp4_sha256": "7d2236ae935f37b10e8115b8846156f1c089401c8bdb659609a85c098eead726",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-010",
+      "mp4_sha256": "17e2760bcd14f7a091fea2951365c64dc06273f5f5564f287d8427ef930f8f8b",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-011",
+      "mp4_sha256": "98abe54c7ecbf94dec1a126d08b90681967f2292a37651f000a77c919d3e1893",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-012",
+      "mp4_sha256": "879f2e4fe9be6b57a3ab2f628627ce0e98bf83a470828724ec28fc72bab31959",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-013",
+      "mp4_sha256": "76cb0aa694ffdadae0ea0ca686c8c2ed5cb1225fe5fd8b8fda256d49e776669a",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-014",
+      "mp4_sha256": "d9835aa25f1eb47fd430421a4c23a86f51563efe7b221cbab56fa77a9d1e4c02",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-015",
+      "mp4_sha256": "302f3d5e2a60a6d7af8b1dac82f2f1b8a5d34e6fd801f4a9b218fb201d3a404e",
+      "encoded_crf": 1
+    },
+    {
+      "order_id": "variant-016",
+      "mp4_sha256": "615bb2ad0d096ed4e71c8c1714c50abcee7e14e0bf4851cc5ba247f71570c0e6",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-017",
+      "mp4_sha256": "8936c029a65d5c43b05011a487856eae5392d5281a5ab9ca33e91f87b589c1ce",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-018",
+      "mp4_sha256": "3476972cd1466f3986143c6363e15679f60d9f3a453a72a747678a4c59b9a5f4",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-019",
+      "mp4_sha256": "ac9ac2940f4ea6a6ca73fcbb85cb7fcb2b15221a78eb10a6910e9ac1c7c57b21",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-020",
+      "mp4_sha256": "d89fd4e6aa7252ac8c74212852ac303f5a9a0d0cf2dc64515b099f0a1620b8cf",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-021",
+      "mp4_sha256": "3cfc3b55f1d060d0553b2284ca855713de1c7103b7c82fce6faa38c2a14a7200",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-022",
+      "mp4_sha256": "5ee05bab9db51ba729aec12bf8677d181e9b042363fd26db4c49cfbda82097bc",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-023",
+      "mp4_sha256": "3ee8e2ba74f66d50171f4dcd138e5e341fdae973a37c4af2691bdc80ed653eeb",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-024",
+      "mp4_sha256": "cbe48d32120c5ffb7396d47aac46b02fb3f35a04c4be86aa654baef6e7e1baac",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-025",
+      "mp4_sha256": "1e356dcbf8b9e434a309552c92ea425a23784612ea6ddef0ef5898d3ae0fb5be",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-026",
+      "mp4_sha256": "4a8de1aa946a7216bf5b2177b42796ff1fcab69d220c9635d789156809f104d5",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-027",
+      "mp4_sha256": "e905bb61e1d3d1e5de1388461e366da5ec41b19793da07842f48cbaf70e8a64e",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-028",
+      "mp4_sha256": "1604c0044f036178df904fdb94b720b2a842a54bae00372a80811f4d86850291",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-029",
+      "mp4_sha256": "cbedb77fcaf4ddf3956f37d1b87087e8b96d06081447f888c8298f4fa52de703",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-030",
+      "mp4_sha256": "909e88587b0fed1e8485f642b92bfa1c417408cbb29dd52b2fbc2ff8e0b2d3cc",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-031",
+      "mp4_sha256": "3733604a63f890fcd1c9c38057aa9f1287a54075a86381ce656669e1b6cec4c6",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-032",
+      "mp4_sha256": "5e0c6838fd890ddef5b776772c166a3118667dcbb59ac06f42d8ba413c69d13c",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-033",
+      "mp4_sha256": "6551c6b743d236fdb8a8ac6f5b661b796d30f0b2517971e754beb239b75f80e9",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-034",
+      "mp4_sha256": "ac71210b8137d7a438698a84288f7703865b383dbcbeff71287a214d5fa20bb2",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-035",
+      "mp4_sha256": "c61f7458c249d60fffeb76e63bcd120468e1668238ff5ada67dfcc1ce538868b",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-036",
+      "mp4_sha256": "f0d9fd39c633067f38daa1850c90e9253adf8483c7434c0a6550066c860cb7ef",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-037",
+      "mp4_sha256": "606d104997249dcfc7a77457ce065155233976dd9b6f28982d34e1d2c7b0f5aa",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-038",
+      "mp4_sha256": "fec48601209ab12019c52e9b9b682fcc397020cbf981e8e19bdddeefaa080aab",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-039",
+      "mp4_sha256": "29117ddfdc3be0d8221147f6d1cdf37b1751299384a4079b393b9091b612b368",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-040",
+      "mp4_sha256": "b25e5b39f6bdb7b3fdf16771513ff23898dda17bffdb6f12ff823849ecf671ca",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-041",
+      "mp4_sha256": "8c47e6b94df462b70b995514364c8b75ba8db0fdbde2b0cd9010c19ae49b8067",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-042",
+      "mp4_sha256": "6a9b2ab59f2a050821102f02f769d10e737159b38943435beed9a87d380da889",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-043",
+      "mp4_sha256": "f1e64c94a3b3274f7fc5c6137e607e32860f6ba2f8042af7abd7e9710500cbe6",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-044",
+      "mp4_sha256": "386b1c2749e5d7a8d66cc2daea5b86c299354554b5010c43f3824f26358a10f0",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-045",
+      "mp4_sha256": "99942710068d2592f07e4a7e6d89b18221cf39add872fb14245213f9c298948c",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-046",
+      "mp4_sha256": "23d728342ee685949ba836a19e75762c390593f2560cf7e3ef818bbffbd77f59",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-047",
+      "mp4_sha256": "fd88487d80859073ab1ce7d69de1aeb65d215ff4c08839ef0785b56c17f56d2a",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-048",
+      "mp4_sha256": "dd84c969651b635816ba79d7e1157a0bbd1bd4f0c3df9fc92cb5979fbd2b96c6",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-049",
+      "mp4_sha256": "195063ce58e38e15a8dcfaa82a33cddcb768127da677095fe6f17f7b1bd059b9",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-050",
+      "mp4_sha256": "17b66324b1cb186c7de270c7004231fb127676740ae3237811490a47476f00b1",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-051",
+      "mp4_sha256": "129365046988a4f88745f048e54d6b76447ba0187afd1fac04362933df48e66d",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-052",
+      "mp4_sha256": "a50112a32535e80b867ceb42c724b5463cfc2ccbdb4e1def4d42a6a324ceb67f",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-053",
+      "mp4_sha256": "b3584d4eee9f3c8b767c90639c92d293431a198d6cb4c89eeb54f19c2f277443",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-054",
+      "mp4_sha256": "cfe761cd4b7f6bd09a2763e5c1b529a3202d967fd71efe41034f82970254908a",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-055",
+      "mp4_sha256": "b66601c9d86a21a4dfd36866c0b472730c42d94cf32edca84ce0b48f95bf35b8",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-056",
+      "mp4_sha256": "bb28befa900902c50c7bf150def5c5913d1c949da507f040dec7fb48cb4356df",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-057",
+      "mp4_sha256": "4749c038f445d2794e95e30605b8635291b8d07837858f55789d02c8d287cf08",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-058",
+      "mp4_sha256": "c0bb957a0bd867d4fe6256e7c1e61bc9abd16b84649f4454413395b48fdd8bbd",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-059",
+      "mp4_sha256": "af4fe68e4cea43d4d4fde7b15f6418f48a43f311f229d73ba3f2f92637dc38a4",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-060",
+      "mp4_sha256": "2ff7261b049bedb0197070165f835a3af93691639ab8c907bd61998fc7666542",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-061",
+      "mp4_sha256": "1e7f1216daab17b4580c55c61a9c72799dda96d3784cf1f9cde6c4398ae490fa",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-062",
+      "mp4_sha256": "9fd09a02ceb1a27f3ffa27f8a49c9cf80ea6e874447a566ae86597705863b977",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-063",
+      "mp4_sha256": "76f695b491dc27cbe125405bb1a223ef4690b09f23c5c0123d13f26d04429b8f",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-064",
+      "mp4_sha256": "dfe2a8fd8150e58e5c8ed024338bfb9a635f25c5a3f8b89f29d7b1b895028a43",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-065",
+      "mp4_sha256": "b5fa9c1b75ed25612a467eebba1cc904ef25cc39a52d7212b499252050b0039b",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-066",
+      "mp4_sha256": "3cc62ee93594ea1d73da8fffc4b3546d1d52595149182d629d55303a6a13a5ac",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-067",
+      "mp4_sha256": "f17034264c9263848ae5e658b3b3f153ea35a315ff05b84581be12429a74d99a",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-068",
+      "mp4_sha256": "19b1d2e03a21e6cca53ad43e8503b9d24b40e26416f3bcc929b1bec30205a8d3",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-069",
+      "mp4_sha256": "5b6a24e923df58ba0a05d0b09bc9f211813d761df1b060d8f759e08c223ae18c",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-070",
+      "mp4_sha256": "512ce215ea4175c449f3abd2a2bf36f5bfcfdf0a7450a6d1c2aa1fa3e3506ad4",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-071",
+      "mp4_sha256": "bc50435b5efbc152898a1101cb9fa301a073b684a5ca949724f0d87a6682d652",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-072",
+      "mp4_sha256": "8a4ca412fabd3676a53d6ccbb99e22ae0ae487ecbc15a09f08966d32565ca929",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-073",
+      "mp4_sha256": "524f691e65f9b03d4a8ac4cf5784e45f610c5e7bd83882fe1af33ff3a020c6cf",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-074",
+      "mp4_sha256": "470ef63f64cebe8bf634492e5998c166548e4164a068ad173aa591cd09e681f9",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-075",
+      "mp4_sha256": "a1d6c277763435591db6cf55e11bc45beaf487cf506271e92e9b4cf70a4d230d",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-076",
+      "mp4_sha256": "67fbb01c0a8e6b8d90de1c34d816b84b9a5e2ad51eb828f2e4e3b5ebc125b3d4",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-077",
+      "mp4_sha256": "be41f2f0f7a80bfa0a7b1fbfc765fd1ca9589b4e97b9af0d74d7ffa770f4b103",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-078",
+      "mp4_sha256": "bf27e08c3fe6a091bc17a1d80be2ce8bd12bc6062ad0b935a85862722c0aa320",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-079",
+      "mp4_sha256": "2a39cb80de4395ef91ffefdd70df19b3f55754828c452722bebd6532e0f39037",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-080",
+      "mp4_sha256": "24e329fdb07b42a0c6b84da067538adca883d27deb86ed69979e194e1efd2b22",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-081",
+      "mp4_sha256": "f2d3c49084edd3f7eb81412c2d1949045b0057c3bf5bb4f25e3d5d5f82628471",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-082",
+      "mp4_sha256": "92eba31140f0179c307539e3ff98f93b98266e2e0ca3566a6b7104d347c51e0f",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-083",
+      "mp4_sha256": "42a1b1af3012abbbb5ad1a02076a52027c5c25040136d6481e9f82f68377e685",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-084",
+      "mp4_sha256": "25c8963cd45d722df0bdd35d64156e085a7309d355b492c0afe5c3f5c87e8532",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-085",
+      "mp4_sha256": "9ca1ab2c2b5b02b3d1dce2ec07205dbd58d5e5d44181da766deba3acbff3a552",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-086",
+      "mp4_sha256": "dec5ffca75e0bff51f72f6472c9d46c0dd9a91b1e0f3c62a3702dadbfbd6d31c",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-087",
+      "mp4_sha256": "52ae13abcc1d3876cc751b980564a5b66c19965f63b123154f9386e152745eb9",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-088",
+      "mp4_sha256": "647b878511cd824babecebfbaa30aef2e6d69f3af72b693ffafb0dd4467b7c6e",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-089",
+      "mp4_sha256": "a72559bbd3830345e5e60635930ff1800636181bc9f0a0c0244d2f1b17f1360b",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-090",
+      "mp4_sha256": "d601d43df9d5bee87ebec585703628f9e918cd57fbd28547b342210617ed7064",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-091",
+      "mp4_sha256": "13f3d5b6520407bad93f84a53db0b70a9da905b4b05089897c82bd142e75d164",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-092",
+      "mp4_sha256": "4562022f92b8c067c6db3f5a72409631f7587c3013ca61b4f526209faf9e3476",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-093",
+      "mp4_sha256": "190d12baa32cf92a165ded2ca7c38cc749ffec07cccc7c3c84a6273f0b93457e",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-094",
+      "mp4_sha256": "ba1c2adf8b3be31a955cb6d8f49546b89fb67c4321b7c4beadb12e8e258a0736",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-095",
+      "mp4_sha256": "0e2ee74f7871c419d6ca2b7d1c76750865ba10bd1a127958e008d2368fe46c61",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-096",
+      "mp4_sha256": "617305d34b5d601f70ceeabb8fcabe1a37bbb03414797370480b34fa20c0607c",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-097",
+      "mp4_sha256": "06361f2b6ff66dab52a565ade09e0430e4d8d1e91203acbaa99df4236ed37770",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-098",
+      "mp4_sha256": "8970744409e6a52719dc8cc4cb9a796e8e0d490e24f04b6c017c1028bc4376eb",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-099",
+      "mp4_sha256": "483859f1486a20b1dc04d334d17ad31df4276b461e1e6aa27d8a31239823b1e0",
+      "encoded_crf": 8
+    },
+    {
+      "order_id": "variant-100",
+      "mp4_sha256": "e5abe89fef82b6a33b62c77ce87f9f388aebbdbb2f38d15f9626b69be6bf6da0",
+      "encoded_crf": 8
+    }
+  ],
+  "limitations": [
+    "same master, camera, vehicle geometry and driver",
+    "ten scene treatments adjust color/exposure instead of simulating new weather or sun direction",
+    "commercial and paint-catalog acceptance unmeasured"
+  ]
+}
