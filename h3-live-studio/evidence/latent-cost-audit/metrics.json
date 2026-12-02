@@ -1,0 +1,1650 @@
+{
+  "rounds": {
+    "prompt_ref2va": 32,
+    "vae_latent": 34,
+    "audit": 35
+  },
+  "scope": "Same 50 combinations. Published six-second car-shot jobs and corresponding Hypit builds. Setup and revisions shown separately. Observational measurements on existing runs; no new NPU job.",
+  "time_definitions": {
+    "graph": "ComfyUI server execution_success minus execution_start, same event fields on both routes.",
+    "server_request": "Server-side submission through MP4 readback, based on original wrappers, not device-active time. Polling steps differ.",
+    "hypit": "Local plan, build, export, and validation. Batch environments and submission concurrency differed.",
+    "first_pass_span": "First execution_start to last execution_success in the batch. 50 new Ref2VA executions; 49 new VAE decodes and one exact cache hit. No basis encoding, mother, Hypit or revisions.",
+    "sum": "Task seconds summed across jobs; concurrent tasks overlap. No ModelArts billing, human QA labor, or comparable fully logged production wall clock."
+  },
+  "tokenizer": {
+    "class": "Qwen2Tokenizer",
+    "transformers": "4.53.1",
+    "hashes": {
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "tokenizer_config.json": "49292bd4a58a43382bf01311bc3ed7a151a7f16fe07d155e900ea1af281555db"
+    },
+    "prompt_tokens": {
+      "n": 50,
+      "sum": 10775,
+      "mean": 215.5,
+      "p50": 212.5,
+      "p95_nearest_rank": 272,
+      "min": 197,
+      "max": 294
+    },
+    "vae_new_prompt_tokens": 0,
+    "cold_donor_prompt_tokens": 3935,
+    "ref2va_first_plus_retake_prompt_tokens": 11728,
+    "counts_by_layout": {
+      "assumption": "Deployed H3 Ref2VA single 384×256 silent reference; its 144 frames trimmed to 141 for reference VAE; Qwen samples at 2 fps. Four-step schedule.",
+      "qwen_video_tokens_per_reference": 576,
+      "text_labels_and_timestamp_tokens": 42,
+      "vision_boundary_tokens": 12,
+      "qwen_video_tokens_batch": 28800,
+      "qwen_total_sequence_positions_batch": 42275,
+      "dit_video_target_rows_per_step": 4512,
+      "dit_video_reference_rows_per_step": 4032,
+      "dit_video_target_and_reference_row_visits_batch": 1708800,
+      "dit_denoising_steps": {
+        "prompt_ref2va": 200,
+        "vae_latent": 0
+      },
+      "vae_tensor_shape": [
+        1,
+        24,
+        47,
+        16,
+        24
+      ],
+      "vae_grid_positions": 18048
+    }
+  },
+  "matched": {
+    "graph_s": {
+      "prompt": {
+        "n": 50,
+        "sum": 1100.091,
+        "mean": 22.002,
+        "p50": 21.985,
+        "p95_nearest_rank": 22.546,
+        "min": 21.19,
+        "max": 26.502
+      },
+      "latent": {
+        "n": 50,
+        "sum": 172.441,
+        "mean": 3.449,
+        "p50": 3.717,
+        "p95_nearest_rank": 3.807,
+        "min": 2.789,
+        "max": 3.857
+      }
+    },
+    "server_request_s": {
+      "prompt": {
+        "n": 50,
+        "sum": 1143.566,
+        "mean": 22.871,
+        "p50": 22.303,
+        "p95_nearest_rank": 23.848,
+        "min": 22.138,
+        "max": 28.128
+      },
+      "latent": {
+        "n": 50,
+        "sum": 185.078,
+        "mean": 3.702,
+        "p50": 4.015,
+        "p95_nearest_rank": 4.048,
+        "min": 3.012,
+        "max": 4.063
+      }
+    },
+    "hypit_s": {
+      "prompt": {
+        "n": 50,
+        "sum": 1982.411,
+        "mean": 39.648,
+        "p50": 39.434,
+        "p95_nearest_rank": 46.316,
+        "min": 16.599,
+        "max": 52.587
+      },
+      "latent": {
+        "n": 50,
+        "sum": 1244.906,
+        "mean": 24.898,
+        "p50": 23.459,
+        "p95_nearest_rank": 32.618,
+        "min": 19.342,
+        "max": 36.652
+      }
+    },
+    "sum_phases_per_order_s": {
+      "prompt": {
+        "n": 50,
+        "sum": 3125.977,
+        "mean": 62.52,
+        "p50": 62.657,
+        "p95_nearest_rank": 68.907,
+        "min": 40.438,
+        "max": 76.427
+      },
+      "latent": {
+        "n": 50,
+        "sum": 1429.984,
+        "mean": 28.6,
+        "p50": 26.975,
+        "p95_nearest_rank": 35.887,
+        "min": 22.968,
+        "max": 40.678
+      }
+    },
+    "hypit_held_at_prompt_mean_s": {
+      "prompt": 62.52,
+      "latent": 43.35
+    }
+  },
+  "first_50_wall": {
+    "prompt": {
+      "start_utc": "2026-12-02T05:19:48.265000+00:00",
+      "finish_utc": "2026-12-02T05:27:22.190000+00:00",
+      "span_s": 453.925,
+      "new_execution_count": 50
+    },
+    "latent": {
+      "start_utc": "2026-12-02T06:49:37.039000+00:00",
+      "finish_utc": "2026-12-02T06:51:16.112000+00:00",
+      "span_s": 99.073,
+      "new_execution_count": 49
+    }
+  },
+  "cost_proxy": {
+    "unit": "server request seconds, summed",
+    "setup_19_encode_s": 41.502,
+    "setup_mother_decode_s": 3.015,
+    "cold_18_donors_s": 418.761,
+    "donors": [
+      {
+        "key": "reference",
+        "source_id": "variant-005",
+        "prompt_tokens": 202,
+        "model_server_s": 22.318,
+        "graph_id": "01fce7a5-e2b8-4cf1-97c3-25495375b0f1"
+      },
+      {
+        "key": "suv",
+        "source_id": "variant-015",
+        "prompt_tokens": 203,
+        "model_server_s": 23.837,
+        "graph_id": "ebf0a170-cdd3-468d-91c9-3b2c01b54a1b"
+      },
+      {
+        "key": "pickup",
+        "source_id": "variant-025",
+        "prompt_tokens": 201,
+        "model_server_s": 22.149,
+        "graph_id": "6415c0c2-6e06-4d0a-b14f-9dd91ab591e0"
+      },
+      {
+        "key": "wagon",
+        "source_id": "variant-035",
+        "prompt_tokens": 206,
+        "model_server_s": 23.843,
+        "graph_id": "5765df85-0324-4acd-a7fe-b59c34e54f05"
+      },
+      {
+        "key": "sedan",
+        "source_id": "variant-045",
+        "prompt_tokens": 202,
+        "model_server_s": 23.838,
+        "graph_id": "5f410f38-27a6-4ebd-a76a-6333bdb81734"
+      },
+      {
+        "key": "blue",
+        "source_id": "variant-001",
+        "prompt_tokens": 204,
+        "model_server_s": 28.128,
+        "graph_id": "c08f8ace-a307-4abf-9dd8-54b8d6eef09c"
+      },
+      {
+        "key": "red",
+        "source_id": "variant-003",
+        "prompt_tokens": 198,
+        "model_server_s": 23.84,
+        "graph_id": "6790d747-82f8-4bbd-a11d-d5a88efc23ab"
+      },
+      {
+        "key": "green",
+        "source_id": "variant-007",
+        "prompt_tokens": 205,
+        "model_server_s": 22.138,
+        "graph_id": "59061703-74b9-495e-9bab-150a4d2b198c"
+      },
+      {
+        "key": "black",
+        "source_id": "variant-009",
+        "prompt_tokens": 198,
+        "model_server_s": 23.838,
+        "graph_id": "8b9f6bba-9469-4a87-9e38-e4f41c834238"
+      },
+      {
+        "key": "stone",
+        "source_id": "variant-006",
+        "prompt_tokens": 221,
+        "model_server_s": 23.838,
+        "graph_id": "721cfd3a-f6fa-42b0-b203-195bb65f5b58"
+      },
+      {
+        "key": "suv_stone",
+        "source_id": "variant-016",
+        "prompt_tokens": 222,
+        "model_server_s": 22.145,
+        "graph_id": "898c163d-49e6-487c-8474-947b2f81b7ea"
+      },
+      {
+        "key": "pickup_stone",
+        "source_id": "variant-026",
+        "prompt_tokens": 220,
+        "model_server_s": 22.364,
+        "graph_id": "01a286a4-c569-40bc-a3f8-e4dc72190bd0"
+      },
+      {
+        "key": "wagon_stone",
+        "source_id": "variant-036",
+        "prompt_tokens": 225,
+        "model_server_s": 22.368,
+        "graph_id": "fa462bcd-df04-4416-8109-77cb550166d4"
+      },
+      {
+        "key": "sedan_stone",
+        "source_id": "variant-046",
+        "prompt_tokens": 221,
+        "model_server_s": 22.141,
+        "graph_id": "6b920811-b7c6-4e9f-8fb3-d6a3a042eb65"
+      },
+      {
+        "key": "blue_stone",
+        "source_id": "variant-002",
+        "prompt_tokens": 294,
+        "model_server_s": 23.848,
+        "graph_id": "54d92658-1e23-4aab-b619-efa7cd77b99f"
+      },
+      {
+        "key": "red_stone",
+        "source_id": "variant-004",
+        "prompt_tokens": 217,
+        "model_server_s": 22.141,
+        "graph_id": "9b1b574f-838d-4ae6-8b67-cb87528e988c"
+      },
+      {
+        "key": "green_stone",
+        "source_id": "variant-008",
+        "prompt_tokens": 224,
+        "model_server_s": 23.842,
+        "graph_id": "ded9ad18-5992-4589-9cb5-b285cdb74da0"
+      },
+      {
+        "key": "black_stone",
+        "source_id": "variant-010",
+        "prompt_tokens": 272,
+        "model_server_s": 22.145,
+        "graph_id": "d1f50f34-a371-4a50-a5cc-8059d4e81ff5"
+      }
+    ],
+    "prompt_50_s": 1143.566,
+    "latent_steady_50_s": 185.078,
+    "latent_warm_first_50_s": 229.595,
+    "latent_cold_first_50_s": 648.356,
+    "latent_warm_first_saving_pct": 79.923,
+    "latent_cold_first_saving_pct": 43.304,
+    "first_strictly_faster_order_count_with_basis_reused": 3,
+    "first_strictly_faster_order_count_with_new_basis": 25,
+    "what_if_20_flagged_use_matched_prompt_s": 453.587,
+    "what_if_20_flagged_reassemble_using_matched_prompt_hypit_s": 813.768,
+    "what_if_warm_plus_20_retries_remote_s": 683.182,
+    "what_if_cold_plus_20_retries_remote_s": 1101.943,
+    "what_if_warm_plus_20_saving_pct": 40.259,
+    "what_if_cold_plus_20_saving_pct": 3.64,
+    "what_if_cold_plus_20_after_assembly_fixed_hypit": {
+      "prompt_total_s": 3125.977,
+      "latent_total_s": 3898.122,
+      "latent_increase_pct": 24.701,
+      "hypit_cost_held_at_ref2va_original_50_then_add_matched_20": true
+    },
+    "archive_actual_no_common_mother_prompt": {
+      "ref2va_50_first_plus_4_retake": {
+        "n": 54,
+        "sum": 1236.618,
+        "mean": 22.9,
+        "p50": 22.29,
+        "p95_nearest_rank": 25.908,
+        "min": 22.137,
+        "max": 28.128
+      },
+      "latent_50_first_plus_3_retake_plus_1_mother": {
+        "n": 54,
+        "sum": 199.314,
+        "mean": 3.691,
+        "p50": 4.015,
+        "p95_nearest_rank": 4.054,
+        "min": 3.012,
+        "max": 4.19
+      },
+      "latent_setup_19_encodes": 41.502
+    }
+  },
+  "payload": {
+    "prompt_reference_bytes_per_variant": 184081,
+    "latent_tensor_file_bytes_per_variant": 1732776,
+    "video_bytes_51_outputs": {
+      "prompt": 52818687,
+      "latent": 52248654
+    }
+  },
+  "quality": {
+    "prompt_sample_pass": 49,
+    "latent_flagged_issues": 20,
+    "latent_full_review_pending": 30,
+    "commercial_acceptances": "not measured for a matched cost comparison"
+  },
+  "per_order": {
+    "variant-001": {
+      "shot_prompt": {
+        "graph_id": "c08f8ace-a307-4abf-9dd8-54b8d6eef09c",
+        "worker": 2,
+        "tokens": 204,
+        "prompt_sha256": "721acd86ac6c6d6521f4eb9b07e3821c687f4c82989c3f237d813a20c05f2b32",
+        "execution_start_ms": 1796188788266,
+        "execution_success_ms": 1796188814768,
+        "graph_s": 26.502,
+        "server_request_s": 28.128,
+        "hypit_s": 38.709,
+        "hypit_build_id": "bld_20261202T052254563Z_D14B891FA1"
+      },
+      "shot_latent": {
+        "graph_id": "197db4b8-c24a-4f32-be84-1205a74038e3",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194177989,
+        "execution_success_ms": 1796194181687,
+        "graph_s": 3.698,
+        "server_request_s": 4.016,
+        "hypit_s": 30.473,
+        "hypit_build_id": "bld_20261202T065136500Z_DD15F50D3F",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-002": {
+      "shot_prompt": {
+        "graph_id": "54d92658-1e23-4aab-b619-efa7cd77b99f",
+        "worker": 3,
+        "tokens": 294,
+        "prompt_sha256": "d0159ab7b94b2d6842f3abe19d80c7b0f8e793e072e73dbe2e0ab01f276de55b",
+        "execution_start_ms": 1796189351267,
+        "execution_success_ms": 1796189373425,
+        "graph_s": 22.158,
+        "server_request_s": 23.848,
+        "hypit_s": 22.743,
+        "hypit_build_id": "bld_20261202T053424005Z_D816CFE4F4"
+      },
+      "shot_latent": {
+        "graph_id": "287951c0-663b-49b5-ac04-0c77728e6f8d",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194177039,
+        "execution_success_ms": 1796194180846,
+        "graph_s": 3.807,
+        "server_request_s": 4.014,
+        "hypit_s": 19.342,
+        "hypit_build_id": "bld_20261202T065136500Z_13F91909E1",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-003": {
+      "shot_prompt": {
+        "graph_id": "6790d747-82f8-4bbd-a11d-d5a88efc23ab",
+        "worker": 4,
+        "tokens": 198,
+        "prompt_sha256": "40bf1047cbc2f097648a5b65f06a5f9b58c93dfb3c6f9a2e7484f4363a62076f",
+        "execution_start_ms": 1796188857817,
+        "execution_success_ms": 1796188880076,
+        "graph_s": 22.259,
+        "server_request_s": 23.84,
+        "hypit_s": 52.587,
+        "hypit_build_id": "bld_20261202T052254565Z_4223688C3A"
+      },
+      "shot_latent": {
+        "graph_id": "c9f754be-0ac3-426a-8e81-5ac7aa33d3df",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194178820,
+        "execution_success_ms": 1796194181617,
+        "graph_s": 2.797,
+        "server_request_s": 3.014,
+        "hypit_s": 19.954,
+        "hypit_build_id": "bld_20261202T065136485Z_B01E6E6917",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-004": {
+      "shot_prompt": {
+        "graph_id": "9b1b574f-838d-4ae6-8b67-cb87528e988c",
+        "worker": 2,
+        "tokens": 217,
+        "prompt_sha256": "f123974cffddc69bdd210d2d46b611d21eeb33fdee005962444074864c24702e",
+        "execution_start_ms": 1796188857814,
+        "execution_success_ms": 1796188879381,
+        "graph_s": 21.567,
+        "server_request_s": 22.141,
+        "hypit_s": 43.604,
+        "hypit_build_id": "bld_20261202T052315422Z_C57A3DAA6D"
+      },
+      "shot_latent": {
+        "graph_id": "ca8418a7-0da2-4324-9bfe-15efe79b1d5e",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194185826,
+        "execution_success_ms": 1796194189537,
+        "graph_s": 3.711,
+        "server_request_s": 4.014,
+        "hypit_s": 19.986,
+        "hypit_build_id": "bld_20261202T065155891Z_D70E5ABF8D",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-005": {
+      "shot_prompt": {
+        "graph_id": "01fce7a5-e2b8-4cf1-97c3-25495375b0f1",
+        "worker": 3,
+        "tokens": 202,
+        "prompt_sha256": "e2d44a450e1f4c02e51d11932e98a8b19c1cb7e110725b9df5f0eb720f3273b8",
+        "execution_start_ms": 1796188881352,
+        "execution_success_ms": 1796188903353,
+        "graph_s": 22.001,
+        "server_request_s": 22.318,
+        "hypit_s": 36.332,
+        "hypit_build_id": "bld_20261202T052335726Z_7BA9312EA8"
+      },
+      "shot_latent": {
+        "graph_id": "2a01e739-6737-41e3-8613-6bb34f681de7",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194098076,
+        "execution_success_ms": 1796194101858,
+        "graph_s": 3.782,
+        "server_request_s": 4.015,
+        "hypit_s": 21.688,
+        "hypit_build_id": "bld_20261202T065156537Z_630E666B15",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-006": {
+      "shot_prompt": {
+        "graph_id": "721cfd3a-f6fa-42b0-b203-195bb65f5b58",
+        "worker": 4,
+        "tokens": 221,
+        "prompt_sha256": "ec2e3cbc0024b8d60cc835bfcbaa32bcf5d644b84f50eb31b992c61660860dce",
+        "execution_start_ms": 1796188882932,
+        "execution_success_ms": 1796188905054,
+        "graph_s": 22.122,
+        "server_request_s": 23.838,
+        "hypit_s": 34.1,
+        "hypit_build_id": "bld_20261202T052347981Z_388300D8E7"
+      },
+      "shot_latent": {
+        "graph_id": "35b63dfb-a109-41f0-a4a6-b48c6efe5fcc",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194184489,
+        "execution_success_ms": 1796194187278,
+        "graph_s": 2.789,
+        "server_request_s": 3.04,
+        "hypit_s": 20.114,
+        "hypit_build_id": "bld_20261202T065207330Z_E75F8D2AAB",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-007": {
+      "shot_prompt": {
+        "graph_id": "59061703-74b9-495e-9bab-150a4d2b198c",
+        "worker": 2,
+        "tokens": 205,
+        "prompt_sha256": "a27782b83803b987f01ec2e0913ca63825242f02d7989746b0f702574a4469bb",
+        "execution_start_ms": 1796188881297,
+        "execution_success_ms": 1796188902697,
+        "graph_s": 21.4,
+        "server_request_s": 22.138,
+        "hypit_s": 34.977,
+        "hypit_build_id": "bld_20261202T052358477Z_200767B6C7"
+      },
+      "shot_latent": {
+        "graph_id": "3b608c84-a437-4e1c-b84b-4ff1c1a45d97",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194191540,
+        "execution_success_ms": 1796194195230,
+        "graph_s": 3.69,
+        "server_request_s": 4.017,
+        "hypit_s": 19.8,
+        "hypit_build_id": "bld_20261202T065216061Z_0199263A78",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-008": {
+      "shot_prompt": {
+        "graph_id": "ded9ad18-5992-4589-9cb5-b285cdb74da0",
+        "worker": 3,
+        "tokens": 224,
+        "prompt_sha256": "e3d2c7ae29735f49bbfcbb5e0b2856d15068623b27c0a38b4b1e411ce71bef4a",
+        "execution_start_ms": 1796188905637,
+        "execution_success_ms": 1796188927826,
+        "graph_s": 22.189,
+        "server_request_s": 23.842,
+        "hypit_s": 36.872,
+        "hypit_build_id": "bld_20261202T052409719Z_82DED0C67D"
+      },
+      "shot_latent": {
+        "graph_id": "34aade77-1e34-43e2-8319-6b194418151f",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194184218,
+        "execution_success_ms": 1796194188015,
+        "graph_s": 3.797,
+        "server_request_s": 4.063,
+        "hypit_s": 20.241,
+        "hypit_build_id": "bld_20261202T065218910Z_C1AC4835F2",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-009": {
+      "shot_prompt": {
+        "graph_id": "8b9f6bba-9469-4a87-9e38-e4f41c834238",
+        "worker": 4,
+        "tokens": 198,
+        "prompt_sha256": "ad32bffe49307e9fc20435fdf10f31d43d4a8e41bfb4f16bfe058f9cdacd97a8",
+        "execution_start_ms": 1796188908686,
+        "execution_success_ms": 1796188930862,
+        "graph_s": 22.176,
+        "server_request_s": 23.838,
+        "hypit_s": 39.845,
+        "hypit_build_id": "bld_20261202T052421559Z_033415C782"
+      },
+      "shot_latent": {
+        "graph_id": "62cd0fcc-1ed2-42ee-a794-02dc92c2e2ea",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194189960,
+        "execution_success_ms": 1796194192757,
+        "graph_s": 2.797,
+        "server_request_s": 3.013,
+        "hypit_s": 20.522,
+        "hypit_build_id": "bld_20261202T065227481Z_D25683F367",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-010": {
+      "shot_prompt": {
+        "graph_id": "d1f50f34-a371-4a50-a5cc-8059d4e81ff5",
+        "worker": 2,
+        "tokens": 272,
+        "prompt_sha256": "d03da9301d321daf881da6a6925547ab003b3e4a42771285df17ae8525586741",
+        "execution_start_ms": 1796189351276,
+        "execution_success_ms": 1796189372772,
+        "graph_s": 21.496,
+        "server_request_s": 22.145,
+        "hypit_s": 22.319,
+        "hypit_build_id": "bld_20261202T053424011Z_9961C6255E"
+      },
+      "shot_latent": {
+        "graph_id": "ea3156e5-8275-4549-8c87-8474ec8672f2",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194196835,
+        "execution_success_ms": 1796194200548,
+        "graph_s": 3.713,
+        "server_request_s": 4.014,
+        "hypit_s": 20.322,
+        "hypit_build_id": "bld_20261202T065235812Z_EEBEA65763",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-011": {
+      "shot_prompt": {
+        "graph_id": "93f837a5-2f54-4672-bb6d-2c94d3e3896c",
+        "worker": 3,
+        "tokens": 205,
+        "prompt_sha256": "9f89a5a141d421fa62ed7f5090e2de5bbb5471d0960ff216f4e336026f22dbd3",
+        "execution_start_ms": 1796188931446,
+        "execution_success_ms": 1796188953992,
+        "graph_s": 22.546,
+        "server_request_s": 23.841,
+        "hypit_s": 44.698,
+        "hypit_build_id": "bld_20261202T052447701Z_28A3F31407"
+      },
+      "shot_latent": {
+        "graph_id": "3ecf5a50-f2bc-4e1b-821c-e469e2b67980",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194190217,
+        "execution_success_ms": 1796194194074,
+        "graph_s": 3.857,
+        "server_request_s": 4.015,
+        "hypit_s": 20.558,
+        "hypit_build_id": "bld_20261202T065239330Z_1DCFF60A74",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-012": {
+      "shot_prompt": {
+        "graph_id": "b0ae67f0-a985-4e5c-9e6c-49a9022b40e6",
+        "worker": 4,
+        "tokens": 224,
+        "prompt_sha256": "d9249768ac75b0ecaa931e9828393ea7a5117165757f5e7645b5de02163c967d",
+        "execution_start_ms": 1796188934818,
+        "execution_success_ms": 1796188956952,
+        "graph_s": 22.134,
+        "server_request_s": 23.838,
+        "hypit_s": 45.069,
+        "hypit_build_id": "bld_20261202T052502419Z_61A60FFC44"
+      },
+      "shot_latent": {
+        "graph_id": "e3f81a4d-1bb7-4dd4-b0dd-2726853dfbc7",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194194730,
+        "execution_success_ms": 1796194197553,
+        "graph_s": 2.823,
+        "server_request_s": 3.073,
+        "hypit_s": 20.582,
+        "hypit_build_id": "bld_20261202T065248247Z_E432AC7BBF",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-013": {
+      "shot_prompt": {
+        "graph_id": "8296ce42-e53b-4080-af53-0f34ed789554",
+        "worker": 2,
+        "tokens": 199,
+        "prompt_sha256": "0259b95fd7546293359d61186f183f437d4c28e6777693a5273118c6d1d9d422",
+        "execution_start_ms": 1796188928060,
+        "execution_success_ms": 1796188949395,
+        "graph_s": 21.335,
+        "server_request_s": 22.148,
+        "hypit_s": 46.316,
+        "hypit_build_id": "bld_20261202T052517295Z_45242E18D1"
+      },
+      "shot_latent": {
+        "graph_id": "2211e234-57cc-44da-8199-9f4a77c7bf14",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194203305,
+        "execution_success_ms": 1796194206995,
+        "graph_s": 3.69,
+        "server_request_s": 4.015,
+        "hypit_s": 20.688,
+        "hypit_build_id": "bld_20261202T065256223Z_6419D2CD75",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-014": {
+      "shot_prompt": {
+        "graph_id": "9a80445b-ee05-43fc-a394-fd3dd836ce12",
+        "worker": 3,
+        "tokens": 218,
+        "prompt_sha256": "da37776e5fbad7ceab8680bd1adeb3b8dfc1968b0297ed056af9a98fbf66d1ae",
+        "execution_start_ms": 1796188788265,
+        "execution_success_ms": 1796188813787,
+        "graph_s": 25.522,
+        "server_request_s": 25.908,
+        "hypit_s": 45.338,
+        "hypit_build_id": "bld_20261202T052532514Z_F8EABAF97C"
+      },
+      "shot_latent": {
+        "graph_id": "0a18a2c6-f6eb-4f6a-8df9-3e8cf4c6071f",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194313845,
+        "execution_success_ms": 1796194317554,
+        "graph_s": 3.709,
+        "server_request_s": 4.015,
+        "hypit_s": 27.013,
+        "hypit_build_id": "bld_20261202T065507998Z_89E454734A",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-015": {
+      "shot_prompt": {
+        "graph_id": "ebf0a170-cdd3-468d-91c9-3b2c01b54a1b",
+        "worker": 4,
+        "tokens": 203,
+        "prompt_sha256": "e4966c198646485a29aae4ae3fc1a28b0526e87d0919cff896fd250c36bba8ae",
+        "execution_start_ms": 1796188959870,
+        "execution_success_ms": 1796188982028,
+        "graph_s": 22.158,
+        "server_request_s": 23.837,
+        "hypit_s": 43.875,
+        "hypit_build_id": "bld_20261202T052632259Z_0AEB6CAFB8"
+      },
+      "shot_latent": {
+        "graph_id": "857cfad8-bcd5-4746-a3b7-b9500f257da4",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194199499,
+        "execution_success_ms": 1796194202306,
+        "graph_s": 2.807,
+        "server_request_s": 3.012,
+        "hypit_s": 20.712,
+        "hypit_build_id": "bld_20261202T065308759Z_94D17AB325",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-016": {
+      "shot_prompt": {
+        "graph_id": "898c163d-49e6-487c-8474-947b2f81b7ea",
+        "worker": 2,
+        "tokens": 222,
+        "prompt_sha256": "a07931e2b931d1284b800d2a62dd94a1c522ca140e8f1d3b63c5f215874df933",
+        "execution_start_ms": 1796188951445,
+        "execution_success_ms": 1796188972830,
+        "graph_s": 21.385,
+        "server_request_s": 22.145,
+        "hypit_s": 43.751,
+        "hypit_build_id": "bld_20261202T052603264Z_8C1159C44A"
+      },
+      "shot_latent": {
+        "graph_id": "9bdf6ce7-263d-4530-80c4-8ac2bd342958",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194209705,
+        "execution_success_ms": 1796194213354,
+        "graph_s": 3.649,
+        "server_request_s": 4.015,
+        "hypit_s": 20.923,
+        "hypit_build_id": "bld_20261202T065316949Z_5E5407145A",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-017": {
+      "shot_prompt": {
+        "graph_id": "751cabd3-e3ac-4de6-a6d7-b1a816178b40",
+        "worker": 3,
+        "tokens": 206,
+        "prompt_sha256": "3f2cc5067e64471238d9648f0c1d33c75d22b594621cb021a1ac9b33420750d2",
+        "execution_start_ms": 1796188956568,
+        "execution_success_ms": 1796188978606,
+        "graph_s": 22.038,
+        "server_request_s": 22.357,
+        "hypit_s": 43.82,
+        "hypit_build_id": "bld_20261202T052618058Z_82D3BC8898"
+      },
+      "shot_latent": {
+        "graph_id": "857256b8-acd1-4079-8498-57c543f7e64a",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194202352,
+        "execution_success_ms": 1796194206174,
+        "graph_s": 3.822,
+        "server_request_s": 4.017,
+        "hypit_s": 21.181,
+        "hypit_build_id": "bld_20261202T065320208Z_3B80443B69",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-018": {
+      "shot_prompt": {
+        "graph_id": "485c2933-ccb3-451c-98d7-ff4673a7f17b",
+        "worker": 4,
+        "tokens": 225,
+        "prompt_sha256": "eceee81c67aac74ce8188645eafd643c934292707045735384a912f66f318e7e",
+        "execution_start_ms": 1796188984934,
+        "execution_success_ms": 1796189007029,
+        "graph_s": 22.095,
+        "server_request_s": 22.452,
+        "hypit_s": 45.843,
+        "hypit_build_id": "bld_20261202T052716379Z_6CB9D33F8B"
+      },
+      "shot_latent": {
+        "graph_id": "6d151883-7738-46d6-a4fc-a15d6e237180",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194204218,
+        "execution_success_ms": 1796194207048,
+        "graph_s": 2.83,
+        "server_request_s": 3.016,
+        "hypit_s": 22.281,
+        "hypit_build_id": "bld_20261202T065329604Z_C33B9319C9",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-019": {
+      "shot_prompt": {
+        "graph_id": "5dcd0e39-3a55-4491-a083-a04bfb3a2d69",
+        "worker": 2,
+        "tokens": 199,
+        "prompt_sha256": "8627f15767beee863e3f3cf6595121458c9b2142f92317e3c251b07d059186ce",
+        "execution_start_ms": 1796188974776,
+        "execution_success_ms": 1796188996093,
+        "graph_s": 21.317,
+        "server_request_s": 22.143,
+        "hypit_s": 44.362,
+        "hypit_build_id": "bld_20261202T052646887Z_5D96A29106"
+      },
+      "shot_latent": {
+        "graph_id": "2dd4e70e-1ddb-4771-a1f5-99a2b55eabaa",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194215466,
+        "execution_success_ms": 1796194219209,
+        "graph_s": 3.743,
+        "server_request_s": 4.015,
+        "hypit_s": 22.405,
+        "hypit_build_id": "bld_20261202T065337897Z_B1E29C42B7",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-020": {
+      "shot_prompt": {
+        "graph_id": "d982f63f-953a-4bdd-9f2a-5517ef82749e",
+        "worker": 3,
+        "tokens": 218,
+        "prompt_sha256": "a8af73746ec162e964985db7c9e9f3c90d2c9dd671ba4d3c296d88701a6892b7",
+        "execution_start_ms": 1796188980315,
+        "execution_success_ms": 1796189002179,
+        "graph_s": 21.864,
+        "server_request_s": 22.183,
+        "hypit_s": 44.613,
+        "hypit_build_id": "bld_20261202T052701648Z_68A541CD48"
+      },
+      "shot_latent": {
+        "graph_id": "40ec859e-cb65-47d8-8bc4-2ec48e6d0adf",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194208067,
+        "execution_success_ms": 1796194211804,
+        "graph_s": 3.737,
+        "server_request_s": 4.016,
+        "hypit_s": 22.153,
+        "hypit_build_id": "bld_20261202T065343167Z_D03866640D",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-021": {
+      "shot_prompt": {
+        "graph_id": "6d0a6433-2761-4705-a737-bff11f776afd",
+        "worker": 4,
+        "tokens": 203,
+        "prompt_sha256": "1752388c767b8e1e70d16b3d84913ca4ee07137e287080a657fc21b5fa23565e",
+        "execution_start_ms": 1796189008752,
+        "execution_success_ms": 1796189030787,
+        "graph_s": 22.035,
+        "server_request_s": 22.342,
+        "hypit_s": 41.47,
+        "hypit_build_id": "bld_20261202T052802178Z_1A172197BF"
+      },
+      "shot_latent": {
+        "graph_id": "bad086df-310f-4906-acfb-02162ecb517b",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194209236,
+        "execution_success_ms": 1796194212061,
+        "graph_s": 2.825,
+        "server_request_s": 3.015,
+        "hypit_s": 21.299,
+        "hypit_build_id": "bld_20261202T065351883Z_E5554F2B5C",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-022": {
+      "shot_prompt": {
+        "graph_id": "208bb731-8546-49bf-b246-ceba930f1541",
+        "worker": 2,
+        "tokens": 222,
+        "prompt_sha256": "07efdba4de0f7540b52f142fef1bc1bb9d2f57c562c759c76d91474f0ad458ed",
+        "execution_start_ms": 1796188998434,
+        "execution_success_ms": 1796189019838,
+        "graph_s": 21.404,
+        "server_request_s": 22.146,
+        "hypit_s": 46.445,
+        "hypit_build_id": "bld_20261202T052731216Z_5DF7F31EB1"
+      },
+      "shot_latent": {
+        "graph_id": "4fb78611-7e03-4009-9089-00a0a89a7f6d",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194313156,
+        "execution_success_ms": 1796194316913,
+        "graph_s": 3.757,
+        "server_request_s": 4.015,
+        "hypit_s": 31.776,
+        "hypit_build_id": "bld_20261202T065535892Z_DA847783DD",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-023": {
+      "shot_prompt": {
+        "graph_id": "6778858f-de67-48e6-942b-22be680063bf",
+        "worker": 3,
+        "tokens": 197,
+        "prompt_sha256": "ec73b152ba38b07412bd00eb9b06ef3a2fc04f980e2992dcf7761482aa382d67",
+        "execution_start_ms": 1796189003837,
+        "execution_success_ms": 1796189025629,
+        "graph_s": 21.792,
+        "server_request_s": 22.139,
+        "hypit_s": 44.156,
+        "hypit_build_id": "bld_20261202T052746462Z_AF6D51FCA3"
+      },
+      "shot_latent": {
+        "graph_id": "96418099-3d41-40cf-a18a-f1159399e223",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194214513,
+        "execution_success_ms": 1796194218306,
+        "graph_s": 3.793,
+        "server_request_s": 4.016,
+        "hypit_s": 22.121,
+        "hypit_build_id": "bld_20261202T065403668Z_7C9C8AE155",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-024": {
+      "shot_prompt": {
+        "graph_id": "86306424-181f-47a8-9374-696df46a0d0d",
+        "worker": 4,
+        "tokens": 280,
+        "prompt_sha256": "c0731830452bfc35df1dcbe4b30009fd4dc2285492edc8f2dff60d78a7b148ab",
+        "execution_start_ms": 1796189351294,
+        "execution_success_ms": 1796189373425,
+        "graph_s": 22.131,
+        "server_request_s": 23.839,
+        "hypit_s": 16.599,
+        "hypit_build_id": "bld_20261202T053446301Z_8C72C531A1"
+      },
+      "shot_latent": {
+        "graph_id": "2ed21f7f-233a-4ea1-8ec6-f7df9e30b75b",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194213960,
+        "execution_success_ms": 1796194216791,
+        "graph_s": 2.831,
+        "server_request_s": 3.015,
+        "hypit_s": 21.987,
+        "hypit_build_id": "bld_20261202T065413243Z_2A906A32D6",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-025": {
+      "shot_prompt": {
+        "graph_id": "6415c0c2-6e06-4d0a-b14f-9dd91ab591e0",
+        "worker": 2,
+        "tokens": 201,
+        "prompt_sha256": "f7b9ae348e63ea447a12ef96fd1e083a1214f001801010a2932f832e3ec12e2b",
+        "execution_start_ms": 1796189021915,
+        "execution_success_ms": 1796189043211,
+        "graph_s": 21.296,
+        "server_request_s": 22.149,
+        "hypit_s": 38.777,
+        "hypit_build_id": "bld_20261202T052817396Z_4A48FB492F"
+      },
+      "shot_latent": {
+        "graph_id": "8ab048db-3c4d-4b38-9048-94904de0fc1c",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194226623,
+        "execution_success_ms": 1796194230333,
+        "graph_s": 3.71,
+        "server_request_s": 4.015,
+        "hypit_s": 22.347,
+        "hypit_build_id": "bld_20261202T065422260Z_FFB2E84F50",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-026": {
+      "shot_prompt": {
+        "graph_id": "01a286a4-c569-40bc-a3f8-e4dc72190bd0",
+        "worker": 3,
+        "tokens": 220,
+        "prompt_sha256": "ed2dff26eaf149bb23f0817ad44762044d6bf5e76a5a5070fb9bbef85a9d2969",
+        "execution_start_ms": 1796189027439,
+        "execution_success_ms": 1796189049483,
+        "graph_s": 22.044,
+        "server_request_s": 22.364,
+        "hypit_s": 39.002,
+        "hypit_build_id": "bld_20261202T052829854Z_483D60BBBC"
+      },
+      "shot_latent": {
+        "graph_id": "706e5d28-e7e7-4232-878b-651e55a8148a",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194220305,
+        "execution_success_ms": 1796194224106,
+        "graph_s": 3.801,
+        "server_request_s": 4.054,
+        "hypit_s": 22.551,
+        "hypit_build_id": "bld_20261202T065426074Z_13A1094E54",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-027": {
+      "shot_prompt": {
+        "graph_id": "bfc35d32-0717-4c45-a5f0-a732e8983651",
+        "worker": 4,
+        "tokens": 204,
+        "prompt_sha256": "63f0dc0a8170b3c82842058429e48067ebca84fd41489d72f24c035d3e85280d",
+        "execution_start_ms": 1796189032215,
+        "execution_success_ms": 1796189054154,
+        "graph_s": 21.939,
+        "server_request_s": 22.246,
+        "hypit_s": 39.121,
+        "hypit_build_id": "bld_20261202T052842677Z_738D16894F"
+      },
+      "shot_latent": {
+        "graph_id": "feae1afe-7264-4e94-be5b-22c886a3ffc0",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194218376,
+        "execution_success_ms": 1796194221198,
+        "graph_s": 2.822,
+        "server_request_s": 3.016,
+        "hypit_s": 23.826,
+        "hypit_build_id": "bld_20261202T065435680Z_E319FD29ED",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-028": {
+      "shot_prompt": {
+        "graph_id": "b216a881-7620-4277-8b47-b789ff20fcbb",
+        "worker": 2,
+        "tokens": 223,
+        "prompt_sha256": "6577441e22c6bf61a032899db8dd2cf5e2688f7062537e767506ed2287db2751",
+        "execution_start_ms": 1796189045841,
+        "execution_success_ms": 1796189067033,
+        "graph_s": 21.192,
+        "server_request_s": 22.177,
+        "hypit_s": 39.396,
+        "hypit_build_id": "bld_20261202T052855869Z_2ABF34759A"
+      },
+      "shot_latent": {
+        "graph_id": "e555a858-30ac-47e3-88b6-e45a7fb8a399",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194232455,
+        "execution_success_ms": 1796194236208,
+        "graph_s": 3.753,
+        "server_request_s": 4.019,
+        "hypit_s": 24.955,
+        "hypit_build_id": "bld_20261202T065444812Z_C14A775419",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-029": {
+      "shot_prompt": {
+        "graph_id": "99358648-7a9a-484c-954e-fa1c72afa06a",
+        "worker": 3,
+        "tokens": 197,
+        "prompt_sha256": "3710af3d73657843899381a8e727522086163ec87b713fec30ab15650f2ca5b9",
+        "execution_start_ms": 1796189051051,
+        "execution_success_ms": 1796189073176,
+        "graph_s": 22.125,
+        "server_request_s": 23.842,
+        "hypit_s": 39.21,
+        "hypit_build_id": "bld_20261202T052909021Z_CF5D0302AF"
+      },
+      "shot_latent": {
+        "graph_id": "910769ca-290e-449b-bc34-da77e349b691",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194226512,
+        "execution_success_ms": 1796194230269,
+        "graph_s": 3.757,
+        "server_request_s": 4.016,
+        "hypit_s": 25.323,
+        "hypit_build_id": "bld_20261202T065449024Z_2554A59C50",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-030": {
+      "shot_prompt": {
+        "graph_id": "fcebb3fe-3506-4830-b8c8-ea1634315acb",
+        "worker": 4,
+        "tokens": 216,
+        "prompt_sha256": "049bfdb45d0756daad8c15f044407db2a990a26a9e67b2a774d5fcb756b95197",
+        "execution_start_ms": 1796189055655,
+        "execution_success_ms": 1796189077670,
+        "graph_s": 22.015,
+        "server_request_s": 22.325,
+        "hypit_s": 39.177,
+        "hypit_build_id": "bld_20261202T052921882Z_9066D844FC"
+      },
+      "shot_latent": {
+        "graph_id": "ac6e8f90-3f62-48ef-bef3-d87ff8aeee49",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194223174,
+        "execution_success_ms": 1796194225999,
+        "graph_s": 2.825,
+        "server_request_s": 3.018,
+        "hypit_s": 26.272,
+        "hypit_build_id": "bld_20261202T065459596Z_0BE952A318",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-031": {
+      "shot_prompt": {
+        "graph_id": "63d36fae-826b-4a03-bb9b-ef7fb1ee04ef",
+        "worker": 2,
+        "tokens": 208,
+        "prompt_sha256": "700de4adfa2a5b83e36292dd8008ca246741b0f2c26262cc2c29d57a20960f46",
+        "execution_start_ms": 1796189069368,
+        "execution_success_ms": 1796189090617,
+        "graph_s": 21.249,
+        "server_request_s": 22.168,
+        "hypit_s": 38.608,
+        "hypit_build_id": "bld_20261202T052935270Z_D2B650DEAE"
+      },
+      "shot_latent": {
+        "graph_id": "e019d025-cd01-406f-8d35-fb7824c9aec9",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194239060,
+        "execution_success_ms": 1796194242812,
+        "graph_s": 3.752,
+        "server_request_s": 4.02,
+        "hypit_s": 31.352,
+        "hypit_build_id": "bld_20261202T065510530Z_E67BA9C6C0",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-032": {
+      "shot_prompt": {
+        "graph_id": "00a066f4-7924-4e31-9940-b0e6f3ee1647",
+        "worker": 3,
+        "tokens": 227,
+        "prompt_sha256": "51184ec3551b4efe7396e1fc799ecb5a2690eccf369f25ebcd6520599f829791",
+        "execution_start_ms": 1796189076066,
+        "execution_success_ms": 1796189098014,
+        "graph_s": 21.948,
+        "server_request_s": 22.284,
+        "hypit_s": 38.583,
+        "hypit_build_id": "bld_20261202T052948033Z_960B628F7B"
+      },
+      "shot_latent": {
+        "graph_id": "aa42ee60-4e98-43ed-bc05-d466a6d36951",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194232769,
+        "execution_success_ms": 1796194236542,
+        "graph_s": 3.773,
+        "server_request_s": 4.026,
+        "hypit_s": 36.652,
+        "hypit_build_id": "bld_20261202T065515258Z_842026CB73",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-033": {
+      "shot_prompt": {
+        "graph_id": "a21b4274-809a-4f6f-a705-43c40b55142a",
+        "worker": 4,
+        "tokens": 202,
+        "prompt_sha256": "9d5d7e600291d3ed3337fca5074c59766488e771cfb93819ebd9203a624080ad",
+        "execution_start_ms": 1796189079253,
+        "execution_success_ms": 1796189101421,
+        "graph_s": 22.168,
+        "server_request_s": 23.841,
+        "hypit_s": 38.663,
+        "hypit_build_id": "bld_20261202T053001030Z_08E3508AF8"
+      },
+      "shot_latent": {
+        "graph_id": "f9329f74-c10f-4392-826a-6cd8b55a351d",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194227961,
+        "execution_success_ms": 1796194230782,
+        "graph_s": 2.821,
+        "server_request_s": 3.015,
+        "hypit_s": 31.465,
+        "hypit_build_id": "bld_20261202T065527189Z_800816E392",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-034": {
+      "shot_prompt": {
+        "graph_id": "0390323a-515a-42ab-906e-ddbd6bc9bf33",
+        "worker": 2,
+        "tokens": 221,
+        "prompt_sha256": "c1e750fd8fcc79ec18f4a4aa49fd38595cfa51b0f515a1aad88ef29e583e7a43",
+        "execution_start_ms": 1796189092888,
+        "execution_success_ms": 1796189114141,
+        "graph_s": 21.253,
+        "server_request_s": 22.157,
+        "hypit_s": 38.811,
+        "hypit_build_id": "bld_20261202T053013843Z_52AEB30A76"
+      },
+      "shot_latent": {
+        "graph_id": "84cb429e-49f0-4717-b8fb-b17793479549",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194244376,
+        "execution_success_ms": 1796194248142,
+        "graph_s": 3.766,
+        "server_request_s": 4.016,
+        "hypit_s": 31.871,
+        "hypit_build_id": "bld_20261202T065542452Z_49B047527F",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-035": {
+      "shot_prompt": {
+        "graph_id": "5765df85-0324-4acd-a7fe-b59c34e54f05",
+        "worker": 3,
+        "tokens": 206,
+        "prompt_sha256": "06837ce2867f71a66f51aee2ce50163a6187015e3373847bf736644af1d5f429",
+        "execution_start_ms": 1796189099640,
+        "execution_success_ms": 1796189121772,
+        "graph_s": 22.132,
+        "server_request_s": 23.843,
+        "hypit_s": 39.195,
+        "hypit_build_id": "bld_20261202T053026692Z_368A349EF4"
+      },
+      "shot_latent": {
+        "graph_id": "87ce7d9f-92cc-4d0b-999a-4091b660efb9",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194240403,
+        "execution_success_ms": 1796194244141,
+        "graph_s": 3.738,
+        "server_request_s": 4.015,
+        "hypit_s": 32.618,
+        "hypit_build_id": "bld_20261202T065551683Z_123BAC8B5E",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-036": {
+      "shot_prompt": {
+        "graph_id": "fa462bcd-df04-4416-8109-77cb550166d4",
+        "worker": 4,
+        "tokens": 225,
+        "prompt_sha256": "90ed100807d051a1cb4525e805d8ae6ec66e80fb19f6507282a9c27f4a1537f3",
+        "execution_start_ms": 1796189104332,
+        "execution_success_ms": 1796189126347,
+        "graph_s": 22.015,
+        "server_request_s": 22.368,
+        "hypit_s": 39.312,
+        "hypit_build_id": "bld_20261202T053039830Z_CD492CE15F"
+      },
+      "shot_latent": {
+        "graph_id": "fe7895e5-bbb9-4016-ba25-ab9ca33035ab",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194234126,
+        "execution_success_ms": 1796194236925,
+        "graph_s": 2.799,
+        "server_request_s": 3.014,
+        "hypit_s": 32.7,
+        "hypit_build_id": "bld_20261202T065558130Z_2E4B0794A6",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-037": {
+      "shot_prompt": {
+        "graph_id": "b9d3fe3b-add6-4b1f-928e-fbc37b0df5be",
+        "worker": 2,
+        "tokens": 209,
+        "prompt_sha256": "06285c6d4ee38797238d35cff0c37270b7d0a6c7f769336bcac5d02118ded534",
+        "execution_start_ms": 1796189116340,
+        "execution_success_ms": 1796189137550,
+        "graph_s": 21.21,
+        "server_request_s": 22.154,
+        "hypit_s": 39.473,
+        "hypit_build_id": "bld_20261202T053052727Z_C84E67074A"
+      },
+      "shot_latent": {
+        "graph_id": "ec1def05-57e5-417b-9e46-2dc438f88eaa",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194249691,
+        "execution_success_ms": 1796194253412,
+        "graph_s": 3.721,
+        "server_request_s": 4.015,
+        "hypit_s": 30.877,
+        "hypit_build_id": "bld_20261202T065615009Z_C58E7D03D5",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-038": {
+      "shot_prompt": {
+        "graph_id": "e69bf504-e80d-4c5e-8834-bda24637ad45",
+        "worker": 3,
+        "tokens": 228,
+        "prompt_sha256": "f7c09fa10fcbe4c0e1c7527c5ced9757edd7e60079299e4238fbd08a998c9891",
+        "execution_start_ms": 1796189124770,
+        "execution_success_ms": 1796189146705,
+        "graph_s": 21.935,
+        "server_request_s": 22.261,
+        "hypit_s": 39.262,
+        "hypit_build_id": "bld_20261202T053105766Z_3DD900D5DE"
+      },
+      "shot_latent": {
+        "graph_id": "1d226365-b5f0-4e08-99e0-aeffd3e3cc6b",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194246085,
+        "execution_success_ms": 1796194249849,
+        "graph_s": 3.764,
+        "server_request_s": 4.022,
+        "hypit_s": 27.984,
+        "hypit_build_id": "bld_20261202T065624407Z_20EC46C46F",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-039": {
+      "shot_prompt": {
+        "graph_id": "8bd59294-3d79-4e70-b3ce-d70bf7851538",
+        "worker": 4,
+        "tokens": 202,
+        "prompt_sha256": "261d0dac2b734afde714269cd1d656ef9475285e1ecef5eed4a233267c7ac126",
+        "execution_start_ms": 1796189128091,
+        "execution_success_ms": 1796189149969,
+        "graph_s": 21.878,
+        "server_request_s": 22.183,
+        "hypit_s": 39.123,
+        "hypit_build_id": "bld_20261202T053119070Z_4FF0884130"
+      },
+      "shot_latent": {
+        "graph_id": "50f1ac74-e416-4499-bf33-c015089fa5ca",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194238691,
+        "execution_success_ms": 1796194241511,
+        "graph_s": 2.82,
+        "server_request_s": 3.014,
+        "hypit_s": 27.784,
+        "hypit_build_id": "bld_20261202T065631598Z_096DEA3A89",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-040": {
+      "shot_prompt": {
+        "graph_id": "66dc7de4-4ed7-49d3-8754-083571b67216",
+        "worker": 2,
+        "tokens": 221,
+        "prompt_sha256": "a67a3ada8e2671415668e524625bee256fe5ab84750d5448941cdc09e5d00d7d",
+        "execution_start_ms": 1796189139751,
+        "execution_success_ms": 1796189160941,
+        "graph_s": 21.19,
+        "server_request_s": 22.148,
+        "hypit_s": 39.312,
+        "hypit_build_id": "bld_20261202T053132263Z_66D94EF1D5"
+      },
+      "shot_latent": {
+        "graph_id": "3d5ea6cb-fced-43b8-90fc-b5af6bc1eff2",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194255379,
+        "execution_success_ms": 1796194259018,
+        "graph_s": 3.639,
+        "server_request_s": 4.015,
+        "hypit_s": 26.176,
+        "hypit_build_id": "bld_20261202T065644831Z_16A1C5D74C",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-041": {
+      "shot_prompt": {
+        "graph_id": "bcf0b073-5470-4fce-bb67-b931902ac557",
+        "worker": 3,
+        "tokens": 204,
+        "prompt_sha256": "b8bb00ed5378744a1580276daddf2e3165315117830a6838f9cccbce6b5ab26a",
+        "execution_start_ms": 1796189148295,
+        "execution_success_ms": 1796189170111,
+        "graph_s": 21.816,
+        "server_request_s": 22.145,
+        "hypit_s": 40.474,
+        "hypit_build_id": "bld_20261202T053145151Z_1D0FA6FCCB"
+      },
+      "shot_latent": {
+        "graph_id": "d8e7bac9-2eeb-45e6-a4fd-5278e08282a5",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194251801,
+        "execution_success_ms": 1796194255564,
+        "graph_s": 3.763,
+        "server_request_s": 4.015,
+        "hypit_s": 25.553,
+        "hypit_build_id": "bld_20261202T065651876Z_E2AD1BD29D",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-042": {
+      "shot_prompt": {
+        "graph_id": "b3f6bb07-3f18-4a22-8e9d-b66bf1067162",
+        "worker": 4,
+        "tokens": 223,
+        "prompt_sha256": "18a253ef8b3073982637b066fbfa13bd61440cc0bab7497f2ce92ddb9215c4e4",
+        "execution_start_ms": 1796189151518,
+        "execution_success_ms": 1796189173630,
+        "graph_s": 22.112,
+        "server_request_s": 22.419,
+        "hypit_s": 40.683,
+        "hypit_build_id": "bld_20261202T053158471Z_0F64986B57"
+      },
+      "shot_latent": {
+        "graph_id": "fd837efc-203b-491e-8a62-540a3d0533b8",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194243405,
+        "execution_success_ms": 1796194246223,
+        "graph_s": 2.818,
+        "server_request_s": 3.013,
+        "hypit_s": 28.053,
+        "hypit_build_id": "bld_20261202T065659261Z_21969F649E",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-043": {
+      "shot_prompt": {
+        "graph_id": "33fa0e1e-eb81-48ca-bd04-0620bbc39a84",
+        "worker": 2,
+        "tokens": 198,
+        "prompt_sha256": "01885fb13bf293d2b959a29e8332cfae979234191b813b8b1628d0cb3b6d8a8c",
+        "execution_start_ms": 1796189163487,
+        "execution_success_ms": 1796189184678,
+        "graph_s": 21.191,
+        "server_request_s": 22.145,
+        "hypit_s": 41.008,
+        "hypit_build_id": "bld_20261202T053211514Z_7C82F4F5CE"
+      },
+      "shot_latent": {
+        "graph_id": "2eed3853-94b3-4c8b-949f-e6c65523504f",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194260713,
+        "execution_success_ms": 1796194264458,
+        "graph_s": 3.745,
+        "server_request_s": 4.016,
+        "hypit_s": 26.113,
+        "hypit_build_id": "bld_20261202T065711316Z_65CC727C74",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-044": {
+      "shot_prompt": {
+        "graph_id": "8211953b-7dea-4705-93fb-58a4023ec0f2",
+        "worker": 3,
+        "tokens": 217,
+        "prompt_sha256": "11a4e6f88b66c6e5a018b14b7442bd19d4b30ad5148508f274e69e46d139e494",
+        "execution_start_ms": 1796189171763,
+        "execution_success_ms": 1796189193640,
+        "graph_s": 21.877,
+        "server_request_s": 22.206,
+        "hypit_s": 40.142,
+        "hypit_build_id": "bld_20261202T053225831Z_E5ADC03DE4"
+      },
+      "shot_latent": {
+        "graph_id": "ba5dc89e-ac4b-4694-b1e5-70779a8cd140",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194257567,
+        "execution_success_ms": 1796194261363,
+        "graph_s": 3.796,
+        "server_request_s": 4.048,
+        "hypit_s": 25.727,
+        "hypit_build_id": "bld_20261202T065717596Z_A7DBB6FFE6",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-045": {
+      "shot_prompt": {
+        "graph_id": "5f410f38-27a6-4ebd-a76a-6333bdb81734",
+        "worker": 4,
+        "tokens": 202,
+        "prompt_sha256": "57036e3e92553fe66dfce649cceb3c23e3c9dff65d131abf895a13c260c85027",
+        "execution_start_ms": 1796189175216,
+        "execution_success_ms": 1796189197611,
+        "graph_s": 22.395,
+        "server_request_s": 23.838,
+        "hypit_s": 40.804,
+        "hypit_build_id": "bld_20261202T053239070Z_D68893EF30"
+      },
+      "shot_latent": {
+        "graph_id": "cc68ffd6-d6a7-487e-9899-cff8e85c2fee",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194248138,
+        "execution_success_ms": 1796194250940,
+        "graph_s": 2.802,
+        "server_request_s": 3.014,
+        "hypit_s": 27.533,
+        "hypit_build_id": "bld_20261202T065726287Z_11F896C8A8",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-046": {
+      "shot_prompt": {
+        "graph_id": "6b920811-b7c6-4e9f-8fb3-d6a3a042eb65",
+        "worker": 2,
+        "tokens": 221,
+        "prompt_sha256": "49de440c5f4588929f5b0d27d0fa18cf659df12b5396f7746d13840ceb4f09b7",
+        "execution_start_ms": 1796189186995,
+        "execution_success_ms": 1796189208666,
+        "graph_s": 21.671,
+        "server_request_s": 22.141,
+        "hypit_s": 40.864,
+        "hypit_build_id": "bld_20261202T053252669Z_C2CADF035E"
+      },
+      "shot_latent": {
+        "graph_id": "8baae86a-cda3-4aec-9b89-33c7e270ba43",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194266540,
+        "execution_success_ms": 1796194270285,
+        "graph_s": 3.745,
+        "server_request_s": 4.017,
+        "hypit_s": 27.136,
+        "hypit_build_id": "bld_20261202T065736753Z_46CCCA67FD",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-047": {
+      "shot_prompt": {
+        "graph_id": "1fa758ea-b007-4091-84b5-2772712f6482",
+        "worker": 3,
+        "tokens": 205,
+        "prompt_sha256": "af4edf0bf70a85f7e71bbf2a0316ac3b0b254b8a0152c792e1562b3a8783d136",
+        "execution_start_ms": 1796189195164,
+        "execution_success_ms": 1796189217676,
+        "graph_s": 22.512,
+        "server_request_s": 23.843,
+        "hypit_s": 40.811,
+        "hypit_build_id": "bld_20261202T053305781Z_85F0A56BC6"
+      },
+      "shot_latent": {
+        "graph_id": "0b2c7204-ce13-4238-a0a6-d839f6db4760",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194263554,
+        "execution_success_ms": 1796194267291,
+        "graph_s": 3.737,
+        "server_request_s": 4.018,
+        "hypit_s": 25.644,
+        "hypit_build_id": "bld_20261202T065743642Z_EC2E1F6646",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-048": {
+      "shot_prompt": {
+        "graph_id": "d3742b3c-e89f-4980-b1ab-b78879142f01",
+        "worker": 4,
+        "tokens": 224,
+        "prompt_sha256": "4dc56764c7606a7d8ff60cc635475b0ba54112f97bf033c483330b28dc1b5d31",
+        "execution_start_ms": 1796189200558,
+        "execution_success_ms": 1796189222666,
+        "graph_s": 22.108,
+        "server_request_s": 22.466,
+        "hypit_s": 40.23,
+        "hypit_build_id": "bld_20261202T053319712Z_CCD097E5C4"
+      },
+      "shot_latent": {
+        "graph_id": "3ded620c-f789-432d-992d-afb36dd1653a",
+        "worker": 4,
+        "tokens": 0,
+        "execution_start_ms": 1796194312830,
+        "execution_success_ms": 1796194315638,
+        "graph_s": 2.808,
+        "server_request_s": 3.093,
+        "hypit_s": 31.098,
+        "hypit_build_id": "bld_20261202T065607632Z_F9FDACE115",
+        "visual_status": "needs_revision"
+      }
+    },
+    "variant-049": {
+      "shot_prompt": {
+        "graph_id": "b61332fa-a6e4-4f51-84f4-4528479d6f3c",
+        "worker": 2,
+        "tokens": 198,
+        "prompt_sha256": "9027169898b429afb0de18c50fea0ad360273877da110d22c5bbda437183f195",
+        "execution_start_ms": 1796189210408,
+        "execution_success_ms": 1796189231633,
+        "graph_s": 21.225,
+        "server_request_s": 22.17,
+        "hypit_s": 38.858,
+        "hypit_build_id": "bld_20261202T053333379Z_08F368DC17"
+      },
+      "shot_latent": {
+        "graph_id": "be5d6966-cb21-49ab-bf1a-fe8e1853d922",
+        "worker": 2,
+        "tokens": 0,
+        "execution_start_ms": 1796194272371,
+        "execution_success_ms": 1796194276112,
+        "graph_s": 3.741,
+        "server_request_s": 4.017,
+        "hypit_s": 23.092,
+        "hypit_build_id": "bld_20261202T065803711Z_C0667B0C5F",
+        "visual_status": "pending_review"
+      }
+    },
+    "variant-050": {
+      "shot_prompt": {
+        "graph_id": "c8beb630-bb30-49fa-9f26-63bd16de73a3",
+        "worker": 3,
+        "tokens": 217,
+        "prompt_sha256": "7647cf38e3043b4922067f02e8fb46d6e180b315ebc1985d567eff180b639c04",
+        "execution_start_ms": 1796189220221,
+        "execution_success_ms": 1796189242190,
+        "graph_s": 21.969,
+        "server_request_s": 22.289,
+        "hypit_s": 35.069,
+        "hypit_build_id": "bld_20261202T053346913Z_8DF101F395"
+      },
+      "shot_latent": {
+        "graph_id": "ee8ef255-025e-494b-aa0b-2d69c27870f4",
+        "worker": 3,
+        "tokens": 0,
+        "execution_start_ms": 1796194269365,
+        "execution_success_ms": 1796194273136,
+        "graph_s": 3.771,
+        "server_request_s": 4.027,
+        "hypit_s": 22.083,
+        "hypit_build_id": "bld_20261202T065808927Z_ACABFFFBEC",
+        "visual_status": "needs_revision"
+      }
+    }
+  }
+}
