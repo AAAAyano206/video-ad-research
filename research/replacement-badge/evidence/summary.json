@@ -1,0 +1,60 @@
+{
+  "original_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "geometry_sha256": "69e2f9085b46fe3ea858baaa26711d44dea0f1dc6cf381b616504d4071fe0d8a",
+  "native_crop_scale": 7.5,
+  "emblem_style": "original unbranded teal inlay",
+  "emblem_supported_frames": 99,
+  "per_frame_supported_area_p10_p50_p90_px": [
+    17.8,
+    26.0,
+    30.0
+  ],
+  "inside_emblem_rgb_mae_median": 41.153846740722656,
+  "protected_pixels_rgb_mae_p95": 0.7663826912641525,
+  "protected_pixels_changed_before_encoding": 0,
+  "hypit_audio_pcm_exact": true,
+  "actual_h3_and_hypit_receipts": {
+    "native": "58be2b08305fbb03795cf0c895b5c464cecbf42c54ce0ac2ebc272d8d04505d9",
+    "delivery": "9cd8da4ae5cde47ca96cbbe7e7bfdd4f0b0eefeecf4359a13479048cf0172fb9"
+  },
+  "text_to_video_calls": 0,
+  "design_limit": "This is a project-owned emblem style; validation concerns same-shot placement and local visible contrast.",
+  "media_sha256": {
+    "geometry-audit.jpg": "c9028fa306876020f65a924af4e4cd34edf51bfe3cd201a2495b89dcffd896ea",
+    "badge-replacement.mp4": "bee79671d125f7cfb0ad840b432e5633bdd64a961f8935840f32e3af53945846",
+    "same-time-badge.jpg": "e9b4ee6e5f838321950116282bf641613efa30c2c2b8ec024f005df83df63d85"
+  },
+  "isolated_h3_weight": {
+    "projection": "post_quant_conv",
+    "rank": 3,
+    "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+    "production_weight_written": false,
+    "heldout_activation_rmse_before": 0.03144588527431898,
+    "heldout_activation_rmse_after": 0.030476253707923187,
+    "heldout_cells": 136,
+    "training_cells": 369,
+    "equivalent_forward_max_abs_error": 2.0009481072058577e-08,
+    "relative_weight_frobenius_change": 0.034
+  },
+  "native_h3_decode": {
+    "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+    "worker": 2,
+    "seconds": 11.025,
+    "input_sha256": "31f9fdf57bae63d15b43edc0ec3f47ee40ad1b8f6038fddfa57e3a42c921e3ae",
+    "output_sha256": "3399597f3df7afa36aa943bd1765e22140e65f154b5b4c78a6e05ee53fb53ffb"
+  },
+  "timeline": {
+    "width": 576,
+    "height": 384,
+    "fps": 24,
+    "frames": 144,
+    "duration_s": 6.0
+  },
+  "hypit_local_operations": 6,
+  "first_resolvable_footprint_frame": 38,
+  "first_full_blend_frame": 70,
+  "source_native_footprint_at_5_58": [
+    4.992,
+    2.92
+  ]
+}
