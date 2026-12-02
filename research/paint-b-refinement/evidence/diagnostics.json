@@ -1,0 +1,679 @@
+{
+  "method": {
+    "input_padding": "The original B VAE input is the padded reference. Analysis compares the first 144 frames. Its shorter independently encoded 144-frame presentation view is also measured.",
+    "regions": "Frozen hood and door quality boxes and frozen tracked shoulder, intersected with the high-confidence original B paint mask (> .53), reused for every same-shot stage. Panels can overlap. A frame needs at least 12 paint pixels.",
+    "summary": "Median across valid frame-level values, weighted equally across frames. RGB values are decoded 8-bit channel levels.",
+    "blue_minus_green": "A positive blue-minus-green can indicate excess cool color in red paint, but by itself can include natural reflections. The joint share is the percentage with B-G>12 and R-(G+B)/2>16 within the same fixed region.",
+    "luma_contrast": "Rec.709 weighted gamma-encoded RGB approximation. P90-P10 within each panel plus P90 absolute difference between adjacent admitted pixels; both are local contrast proxies, not realism scores.",
+    "plain_roundtrip": "When supplied, ModelArts plain decode of the stock VAE encoding of the old B reference before any latent mixing or guard projection. Round-trip differences also include decode video encoding.",
+    "mixed_decode": "Raw VAE decode of a mixed edited latent before delta compositing and temporal stabilization. The path uses prior red latent, scaled reference difference and guard projection, which this comparison cannot isolate individually.",
+    "h3_direct": "Independent H3 direct generation for qualitative appearance. Same frame index is only a presentation convenience. Different motion, geometry and illumination prevent paired pixel metrics."
+  },
+  "paint_mask_sha256": "baf70ac4ac52bfdafbef7df2afb68431bd07c47d290c423af64570427447ac85",
+  "tracked_part_mask_sha256": "6e270ab11a4ebed2eee65a8b282aa1a4ba45f8f3827841c6c61c89522b4a2cdf",
+  "protocol_sha256": "26532deb0f0161f681222ee65825164ae1f2c1d82aa1d95d75558140379abb5d",
+  "frame_times_zero_based": {
+    "64": 2.666667,
+    "104": 4.333333,
+    "134": 5.583333
+  },
+  "stages": {
+    "silver": {
+      "file_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "path": ".runtime/fresh100/sources/master.mp4",
+      "decoded_frames": 144,
+      "compared_frames": 144,
+      "decoded_rgb_color_metadata": {
+        "color_range": null,
+        "color_space": null,
+        "color_transfer": null,
+        "color_primaries": null
+      },
+      "per_panel": {
+        "hood": {
+          "measured_frames": 144,
+          "sample_count": 526.0,
+          "median_blue_minus_green_rgb": 0.5,
+          "p80_blue_minus_green_rgb": 5.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": -6.0,
+          "median_luma_rgb": 149.851006,
+          "luma_p90_minus_p10_rgb": 34.367306,
+          "neighbor_luma_gradient_p90_rgb": 6.0
+        },
+        "shoulder": {
+          "measured_frames": 144,
+          "sample_count": 1748.0,
+          "median_blue_minus_green_rgb": 0.0,
+          "p80_blue_minus_green_rgb": 18.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": -3.0,
+          "median_luma_rgb": 105.7472,
+          "luma_p90_minus_p10_rgb": 68.371464,
+          "neighbor_luma_gradient_p90_rgb": 12.472343
+        },
+        "door": {
+          "measured_frames": 144,
+          "sample_count": 945.0,
+          "median_blue_minus_green_rgb": 0.0,
+          "p80_blue_minus_green_rgb": 3.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": -2.5,
+          "median_luma_rgb": 65.402596,
+          "luma_p90_minus_p10_rgb": 38.274202,
+          "neighbor_luma_gradient_p90_rgb": 6.86401
+        }
+      }
+    },
+    "previous_red": {
+      "file_sha256": "c26ce156612cbbaf4490b3b4cf2c6b8810c3f6608b9107b1f820c0cf6f39a424",
+      "path": ".runtime/paint-realism-review/final/delivery/variants/variant-001.mp4",
+      "decoded_frames": 144,
+      "compared_frames": 144,
+      "decoded_rgb_color_metadata": {
+        "color_range": null,
+        "color_space": null,
+        "color_transfer": null,
+        "color_primaries": null
+      },
+      "per_panel": {
+        "hood": {
+          "measured_frames": 144,
+          "sample_count": 526.0,
+          "median_blue_minus_green_rgb": 2.0,
+          "p80_blue_minus_green_rgb": 5.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 96.5,
+          "median_luma_rgb": 25.090699,
+          "luma_p90_minus_p10_rgb": 40.793674,
+          "neighbor_luma_gradient_p90_rgb": 11.835679
+        },
+        "shoulder": {
+          "measured_frames": 144,
+          "sample_count": 1748.0,
+          "median_blue_minus_green_rgb": 2.0,
+          "p80_blue_minus_green_rgb": 7.0,
+          "blue_and_red_share_pct": 6.036836,
+          "red_advantage_rgb": 65.5,
+          "median_luma_rgb": 24.385999,
+          "luma_p90_minus_p10_rgb": 74.366336,
+          "neighbor_luma_gradient_p90_rgb": 18.893701
+        },
+        "door": {
+          "measured_frames": 144,
+          "sample_count": 945.0,
+          "median_blue_minus_green_rgb": 0.0,
+          "p80_blue_minus_green_rgb": 2.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 39.0,
+          "median_luma_rgb": 10.49355,
+          "luma_p90_minus_p10_rgb": 11.88078,
+          "neighbor_luma_gradient_p90_rgb": 4.138316
+        }
+      }
+    },
+    "old_reference_view": {
+      "file_sha256": "5daaa4df35b4583e1ac8b7795e53ea94cebf87bc51354dabc743f3da25029082",
+      "path": ".runtime/paint-physics-ab/physical/reference-144.mp4",
+      "decoded_frames": 144,
+      "compared_frames": 144,
+      "decoded_rgb_color_metadata": {
+        "color_range": null,
+        "color_space": null,
+        "color_transfer": null,
+        "color_primaries": null
+      },
+      "per_panel": {
+        "hood": {
+          "measured_frames": 144,
+          "sample_count": 526.0,
+          "median_blue_minus_green_rgb": 2.0,
+          "p80_blue_minus_green_rgb": 6.5,
+          "blue_and_red_share_pct": 5.263158,
+          "red_advantage_rgb": 52.0,
+          "median_luma_rgb": 78.765796,
+          "luma_p90_minus_p10_rgb": 21.071695,
+          "neighbor_luma_gradient_p90_rgb": 4.062801
+        },
+        "shoulder": {
+          "measured_frames": 144,
+          "sample_count": 1748.0,
+          "median_blue_minus_green_rgb": 1.0,
+          "p80_blue_minus_green_rgb": 31.100006,
+          "blue_and_red_share_pct": 12.373741,
+          "red_advantage_rgb": 32.75,
+          "median_luma_rgb": 55.459999,
+          "luma_p90_minus_p10_rgb": 42.888514,
+          "neighbor_luma_gradient_p90_rgb": 9.010259
+        },
+        "door": {
+          "measured_frames": 144,
+          "sample_count": 945.0,
+          "median_blue_minus_green_rgb": 0.0,
+          "p80_blue_minus_green_rgb": 2.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 23.0,
+          "median_luma_rgb": 30.369449,
+          "luma_p90_minus_p10_rgb": 25.115627,
+          "neighbor_luma_gradient_p90_rgb": 4.446032
+        }
+      }
+    },
+    "old_reference_vae_input": {
+      "file_sha256": "4dfc66b7c6ddde2def7c3cea0662eec0989561b6da0ce02e462e598e72282ab4",
+      "path": ".runtime/paint-physics-ab/physical/red-reference.mp4",
+      "decoded_frames": 158,
+      "compared_frames": 144,
+      "decoded_rgb_color_metadata": {
+        "color_range": null,
+        "color_space": null,
+        "color_transfer": null,
+        "color_primaries": null
+      },
+      "per_panel": {
+        "hood": {
+          "measured_frames": 144,
+          "sample_count": 526.0,
+          "median_blue_minus_green_rgb": 2.0,
+          "p80_blue_minus_green_rgb": 8.0,
+          "blue_and_red_share_pct": 6.315789,
+          "red_advantage_rgb": 51.5,
+          "median_luma_rgb": 78.8764,
+          "luma_p90_minus_p10_rgb": 21.22769,
+          "neighbor_luma_gradient_p90_rgb": 3.999999
+        },
+        "shoulder": {
+          "measured_frames": 144,
+          "sample_count": 1748.0,
+          "median_blue_minus_green_rgb": 1.0,
+          "p80_blue_minus_green_rgb": 32.0,
+          "blue_and_red_share_pct": 12.454379,
+          "red_advantage_rgb": 32.75,
+          "median_luma_rgb": 55.377299,
+          "luma_p90_minus_p10_rgb": 42.937876,
+          "neighbor_luma_gradient_p90_rgb": 8.999996
+        },
+        "door": {
+          "measured_frames": 144,
+          "sample_count": 945.0,
+          "median_blue_minus_green_rgb": 0.0,
+          "p80_blue_minus_green_rgb": 2.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 22.625,
+          "median_luma_rgb": 30.3465,
+          "luma_p90_minus_p10_rgb": 25.147548,
+          "neighbor_luma_gradient_p90_rgb": 4.715199
+        }
+      }
+    },
+    "old_mixed_decode": {
+      "file_sha256": "4d175b26a61670a820465cb9fe88eb4cf7e48fdae332229ca6442c09bd0c4727",
+      "path": ".runtime/paint-physics-ab/vae-physics/hero.mp4",
+      "decoded_frames": 144,
+      "compared_frames": 144,
+      "decoded_rgb_color_metadata": {
+        "color_range": null,
+        "color_space": null,
+        "color_transfer": null,
+        "color_primaries": null
+      },
+      "per_panel": {
+        "hood": {
+          "measured_frames": 144,
+          "sample_count": 526.0,
+          "median_blue_minus_green_rgb": 8.0,
+          "p80_blue_minus_green_rgb": 11.0,
+          "blue_and_red_share_pct": 10.347853,
+          "red_advantage_rgb": 54.0,
+          "median_luma_rgb": 69.198399,
+          "luma_p90_minus_p10_rgb": 18.321844,
+          "neighbor_luma_gradient_p90_rgb": 3.840218
+        },
+        "shoulder": {
+          "measured_frames": 144,
+          "sample_count": 1748.0,
+          "median_blue_minus_green_rgb": 7.0,
+          "p80_blue_minus_green_rgb": 32.0,
+          "blue_and_red_share_pct": 20.064627,
+          "red_advantage_rgb": 38.25,
+          "median_luma_rgb": 45.532499,
+          "luma_p90_minus_p10_rgb": 38.04454,
+          "neighbor_luma_gradient_p90_rgb": 8.742316
+        },
+        "door": {
+          "measured_frames": 144,
+          "sample_count": 945.0,
+          "median_blue_minus_green_rgb": 2.0,
+          "p80_blue_minus_green_rgb": 4.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 26.5,
+          "median_luma_rgb": 23.962,
+          "luma_p90_minus_p10_rgb": 23.908101,
+          "neighbor_luma_gradient_p90_rgb": 3.927801
+        }
+      }
+    },
+    "old_finished": {
+      "file_sha256": "33bede600f6120b1f0f06a609d735227e600b11bab9879f651c15a40c4405962",
+      "path": ".runtime/paint-physics-ab/publish/delivery/variants/variant-002.mp4",
+      "decoded_frames": 144,
+      "compared_frames": 144,
+      "decoded_rgb_color_metadata": {
+        "color_range": null,
+        "color_space": null,
+        "color_transfer": null,
+        "color_primaries": null
+      },
+      "per_panel": {
+        "hood": {
+          "measured_frames": 144,
+          "sample_count": 526.0,
+          "median_blue_minus_green_rgb": 8.5,
+          "p80_blue_minus_green_rgb": 13.0,
+          "blue_and_red_share_pct": 11.473929,
+          "red_advantage_rgb": 53.25,
+          "median_luma_rgb": 70.953693,
+          "luma_p90_minus_p10_rgb": 19.121662,
+          "neighbor_luma_gradient_p90_rgb": 4.63546
+        },
+        "shoulder": {
+          "measured_frames": 144,
+          "sample_count": 1748.0,
+          "median_blue_minus_green_rgb": 7.0,
+          "p80_blue_minus_green_rgb": 30.0,
+          "blue_and_red_share_pct": 20.903683,
+          "red_advantage_rgb": 40.0,
+          "median_luma_rgb": 46.9655,
+          "luma_p90_minus_p10_rgb": 36.909599,
+          "neighbor_luma_gradient_p90_rgb": 10.0
+        },
+        "door": {
+          "measured_frames": 144,
+          "sample_count": 945.0,
+          "median_blue_minus_green_rgb": 2.0,
+          "p80_blue_minus_green_rgb": 4.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 27.0,
+          "median_luma_rgb": 25.561099,
+          "luma_p90_minus_p10_rgb": 23.568368,
+          "neighbor_luma_gradient_p90_rgb": 4.610198
+        }
+      }
+    },
+    "h3_direct": {
+      "file_sha256": "fe4a2542966fcb9bc8852ddfb189b32742a461992db11b3ba53f1167e9c39e5a",
+      "path": "汽车广告演示-三色精修/media/red-direct.mp4",
+      "decoded_frames": 144,
+      "compared_frames": 144,
+      "decoded_rgb_color_metadata": {
+        "color_range": null,
+        "color_space": null,
+        "color_transfer": null,
+        "color_primaries": null
+      }
+    },
+    "old_plain_roundtrip": {
+      "file_sha256": "5ebea96a5925e36995e7734f4933bc2cd41e42a1f37f7fab25ba12c933e8992a",
+      "path": ".runtime/paint-b-refinement/old-roundtrip/hero.mp4",
+      "decoded_frames": 144,
+      "compared_frames": 144,
+      "decoded_rgb_color_metadata": {
+        "color_range": null,
+        "color_space": null,
+        "color_transfer": null,
+        "color_primaries": null
+      },
+      "per_panel": {
+        "hood": {
+          "measured_frames": 144,
+          "sample_count": 526.0,
+          "median_blue_minus_green_rgb": 3.0,
+          "p80_blue_minus_green_rgb": 8.0,
+          "blue_and_red_share_pct": 6.932868,
+          "red_advantage_rgb": 50.75,
+          "median_luma_rgb": 76.8811,
+          "luma_p90_minus_p10_rgb": 20.298946,
+          "neighbor_luma_gradient_p90_rgb": 3.952999
+        },
+        "shoulder": {
+          "measured_frames": 144,
+          "sample_count": 1748.0,
+          "median_blue_minus_green_rgb": 4.0,
+          "p80_blue_minus_green_rgb": 26.5,
+          "blue_and_red_share_pct": 12.819304,
+          "red_advantage_rgb": 32.75,
+          "median_luma_rgb": 52.68185,
+          "luma_p90_minus_p10_rgb": 43.313003,
+          "neighbor_luma_gradient_p90_rgb": 9.7152
+        },
+        "door": {
+          "measured_frames": 144,
+          "sample_count": 945.0,
+          "median_blue_minus_green_rgb": -1.0,
+          "p80_blue_minus_green_rgb": 2.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 25.25,
+          "median_luma_rgb": 27.8176,
+          "luma_p90_minus_p10_rgb": 26.0216,
+          "neighbor_luma_gradient_p90_rgb": 4.546127
+        }
+      },
+      "lineage": {
+        "reference_encode_sha256": "e7854394d7165bab8884d61cdb086959dd4c65585f63c57d62ef815badc45f9c",
+        "plain_decode_sha256": "3a79669acc7f75b42b656b3b504a0d373d10ea83e857eabae9503bb6d0feb311",
+        "reference_encode": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "operation": "encode",
+          "worker": 4,
+          "input_sha256": "4dfc66b7c6ddde2def7c3cea0662eec0989561b6da0ce02e462e598e72282ab4",
+          "output_sha256": "01e562a9fe721b39c16e57c0caeeff0d7384a824c2e2156cc36c1c86e7fbff77",
+          "prompt_id": "a934f1ad-924d-4f91-bc09-f2d08b24fb08",
+          "graph": {
+            "1": {
+              "class_type": "VAELoader",
+              "inputs": {
+                "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+              }
+            },
+            "2": {
+              "class_type": "LoadVideo",
+              "inputs": {
+                "file": "latent-ad-encode-4dfc66b7c6ddde2def7c3cea0662eec0989561b6da0ce02e462e598e72282ab4.mp4"
+              }
+            },
+            "3": {
+              "class_type": "GetVideoComponents",
+              "inputs": {
+                "video": [
+                  "2",
+                  0
+                ]
+              }
+            },
+            "4": {
+              "class_type": "VAEEncode",
+              "inputs": {
+                "vae": [
+                  "1",
+                  0
+                ],
+                "pixels": [
+                  "3",
+                  0
+                ]
+              }
+            },
+            "5": {
+              "class_type": "SaveLatent",
+              "inputs": {
+                "samples": [
+                  "4",
+                  0
+                ],
+                "filename_prefix": "lienyu-vae-latent-ad/latent-ad-encode-4dfc66b7c6ddde2def7c3cea0662eec0989561b6da0ce02e462e598e72282ab4"
+              }
+            }
+          },
+          "seconds": 3.033
+        },
+        "plain_decode": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "operation": "decode",
+          "worker": 4,
+          "input_sha256": "01e562a9fe721b39c16e57c0caeeff0d7384a824c2e2156cc36c1c86e7fbff77",
+          "output_sha256": "5ebea96a5925e36995e7734f4933bc2cd41e42a1f37f7fab25ba12c933e8992a",
+          "prompt_id": "4eabc5b2-ae55-472a-8f71-53496dac4e96",
+          "graph": {
+            "1": {
+              "class_type": "VAELoader",
+              "inputs": {
+                "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+              }
+            },
+            "2": {
+              "class_type": "LoadLatent",
+              "inputs": {
+                "latent": "latent-ad-decode-01e562a9fe721b39c16e57c0caeeff0d7384a824c2e2156cc36c1c86e7fbff77.latent"
+              }
+            },
+            "3": {
+              "class_type": "VAEDecode",
+              "inputs": {
+                "vae": [
+                  "1",
+                  0
+                ],
+                "samples": [
+                  "2",
+                  0
+                ]
+              }
+            },
+            "4": {
+              "class_type": "ImageFromBatch",
+              "inputs": {
+                "image": [
+                  "3",
+                  0
+                ],
+                "batch_index": 0,
+                "length": 144
+              }
+            },
+            "5": {
+              "class_type": "CreateVideo",
+              "inputs": {
+                "images": [
+                  "4",
+                  0
+                ],
+                "fps": 24.0
+              }
+            },
+            "6": {
+              "class_type": "SaveVideo",
+              "inputs": {
+                "video": [
+                  "5",
+                  0
+                ],
+                "filename_prefix": "lienyu-vae-latent-ad/latent-ad-decode-01e562a9fe721b39c16e57c0caeeff0d7384a824c2e2156cc36c1c86e7fbff77",
+                "format": "mp4",
+                "codec": "h264"
+              }
+            }
+          },
+          "seconds": 3.078
+        }
+      }
+    },
+    "layers_only": {
+      "file_sha256": "e352430ebca9206ffa033d397f8d30305f53a4025c4ef88fc07b2c9901d5ef3b",
+      "path": ".runtime/paint-b-refinement/layers-only/red-reference.mp4",
+      "decoded_frames": 158,
+      "compared_frames": 144,
+      "decoded_rgb_color_metadata": {
+        "color_range": null,
+        "color_space": null,
+        "color_transfer": null,
+        "color_primaries": null
+      },
+      "per_panel": {
+        "hood": {
+          "measured_frames": 144,
+          "sample_count": 526.0,
+          "median_blue_minus_green_rgb": -11.0,
+          "p80_blue_minus_green_rgb": -7.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 111.5,
+          "median_luma_rgb": 60.166201,
+          "luma_p90_minus_p10_rgb": 40.941988,
+          "neighbor_luma_gradient_p90_rgb": 9.412644
+        },
+        "shoulder": {
+          "measured_frames": 144,
+          "sample_count": 1748.0,
+          "median_blue_minus_green_rgb": -4.75,
+          "p80_blue_minus_green_rgb": -2.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 60.5,
+          "median_luma_rgb": 42.204696,
+          "luma_p90_minus_p10_rgb": 70.141617,
+          "neighbor_luma_gradient_p90_rgb": 18.58373
+        },
+        "door": {
+          "measured_frames": 144,
+          "sample_count": 945.0,
+          "median_blue_minus_green_rgb": -4.0,
+          "p80_blue_minus_green_rgb": -2.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 50.5,
+          "median_luma_rgb": 19.128599,
+          "luma_p90_minus_p10_rgb": 20.14085,
+          "neighbor_luma_gradient_p90_rgb": 5.0
+        }
+      }
+    },
+    "new_reference": {
+      "file_sha256": "8d3c26840ddca1f91244faa748a57a1170dfc7377da4f7470fd55d9a59a0f506",
+      "path": ".runtime/paint-b-refinement/reference/red-reference.mp4",
+      "decoded_frames": 158,
+      "compared_frames": 144,
+      "decoded_rgb_color_metadata": {
+        "color_range": null,
+        "color_space": null,
+        "color_transfer": null,
+        "color_primaries": null
+      },
+      "per_panel": {
+        "hood": {
+          "measured_frames": 144,
+          "sample_count": 526.0,
+          "median_blue_minus_green_rgb": -11.0,
+          "p80_blue_minus_green_rgb": -7.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 111.25,
+          "median_luma_rgb": 60.1961,
+          "luma_p90_minus_p10_rgb": 41.759372,
+          "neighbor_luma_gradient_p90_rgb": 9.249885
+        },
+        "shoulder": {
+          "measured_frames": 144,
+          "sample_count": 1748.0,
+          "median_blue_minus_green_rgb": -5.0,
+          "p80_blue_minus_green_rgb": -2.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 60.5,
+          "median_luma_rgb": 42.292647,
+          "luma_p90_minus_p10_rgb": 70.291442,
+          "neighbor_luma_gradient_p90_rgb": 18.58373
+        },
+        "door": {
+          "measured_frames": 144,
+          "sample_count": 945.0,
+          "median_blue_minus_green_rgb": -4.0,
+          "p80_blue_minus_green_rgb": -2.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 50.0,
+          "median_luma_rgb": 19.128599,
+          "luma_p90_minus_p10_rgb": 20.053319,
+          "neighbor_luma_gradient_p90_rgb": 5.0
+        }
+      }
+    },
+    "new_mixed_decode": {
+      "file_sha256": "15aff204951c51dd76171200187ad29bba428da2b5c800a501518008be733c71",
+      "path": ".runtime/paint-b-refinement/vae/hero.mp4",
+      "decoded_frames": 144,
+      "compared_frames": 144,
+      "decoded_rgb_color_metadata": {
+        "color_range": null,
+        "color_space": null,
+        "color_transfer": null,
+        "color_primaries": null
+      },
+      "per_panel": {
+        "hood": {
+          "measured_frames": 144,
+          "sample_count": 526.0,
+          "median_blue_minus_green_rgb": -6.0,
+          "p80_blue_minus_green_rgb": -3.5,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 130.75,
+          "median_luma_rgb": 46.137798,
+          "luma_p90_minus_p10_rgb": 38.933748,
+          "neighbor_luma_gradient_p90_rgb": 9.002163
+        },
+        "shoulder": {
+          "measured_frames": 144,
+          "sample_count": 1748.0,
+          "median_blue_minus_green_rgb": 0.0,
+          "p80_blue_minus_green_rgb": 2.5,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 70.0,
+          "median_luma_rgb": 30.452648,
+          "luma_p90_minus_p10_rgb": 65.513797,
+          "neighbor_luma_gradient_p90_rgb": 15.999994
+        },
+        "door": {
+          "measured_frames": 144,
+          "sample_count": 945.0,
+          "median_blue_minus_green_rgb": 0.0,
+          "p80_blue_minus_green_rgb": 1.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 56.0,
+          "median_luma_rgb": 12.756,
+          "luma_p90_minus_p10_rgb": 13.362601,
+          "neighbor_luma_gradient_p90_rgb": 3.7874
+        }
+      }
+    },
+    "new_finished": {
+      "file_sha256": "96b85b98c5f318cf75c0d71991658a071c5e5627139535a4f21791f643ce87db",
+      "path": ".runtime/paint-b-refinement/publish/delivery/variants/variant-001.mp4",
+      "decoded_frames": 144,
+      "compared_frames": 144,
+      "decoded_rgb_color_metadata": {
+        "color_range": null,
+        "color_space": null,
+        "color_transfer": null,
+        "color_primaries": null
+      },
+      "per_panel": {
+        "hood": {
+          "measured_frames": 144,
+          "sample_count": 526.0,
+          "median_blue_minus_green_rgb": -5.0,
+          "p80_blue_minus_green_rgb": -2.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 128.5,
+          "median_luma_rgb": 48.717297,
+          "luma_p90_minus_p10_rgb": 38.124949,
+          "neighbor_luma_gradient_p90_rgb": 8.125111
+        },
+        "shoulder": {
+          "measured_frames": 144,
+          "sample_count": 1748.0,
+          "median_blue_minus_green_rgb": 1.0,
+          "p80_blue_minus_green_rgb": 4.0,
+          "blue_and_red_share_pct": 1.667381,
+          "red_advantage_rgb": 74.0,
+          "median_luma_rgb": 33.1006,
+          "luma_p90_minus_p10_rgb": 63.43947,
+          "neighbor_luma_gradient_p90_rgb": 15.555754
+        },
+        "door": {
+          "measured_frames": 144,
+          "sample_count": 945.0,
+          "median_blue_minus_green_rgb": 0.0,
+          "p80_blue_minus_green_rgb": 2.0,
+          "blue_and_red_share_pct": 0.0,
+          "red_advantage_rgb": 56.5,
+          "median_luma_rgb": 14.69,
+          "luma_p90_minus_p10_rgb": 14.654999,
+          "neighbor_luma_gradient_p90_rgb": 4.45972
+        }
+      }
+    }
+  }
+}

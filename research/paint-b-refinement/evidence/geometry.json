@@ -1,0 +1,917 @@
+{
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "prior_silver_calibration_sha256": "6966e1738f4a4b1ee50d34b53ebf970debd4f65341d4c470087c822009f17d77",
+  "fields_sha256": "b44f78d6639b1dc7dc94472ba5a95fa21df32a5c2dead1cbdd544f1d19f7e8a0",
+  "held_out_frames": [
+    64,
+    104,
+    134
+  ],
+  "excluded_neighbor_radius": 5,
+  "trained_frames": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57,
+    72,
+    75,
+    78,
+    81,
+    84,
+    87,
+    90,
+    93,
+    96,
+    111,
+    114,
+    117,
+    120,
+    123,
+    126,
+    141
+  ],
+  "method": "Fit tracked hood and side radiance residual fields from source train frames; normalize local surfaces, apply spatial smoothing and fixed temporal interpolation",
+  "held_out_part_summary": {
+    "prior": {
+      "hood": {
+        "luma_mae_linear": 0.119044,
+        "highlight_overlap_iou": 0.238094,
+        "highlight_centroid_error_px": 23.890422,
+        "stripwise_y_error_px": 2.480359
+      },
+      "shoulder": {
+        "luma_mae_linear": 0.04569,
+        "highlight_overlap_iou": 0.230395,
+        "highlight_centroid_error_px": 18.612627,
+        "stripwise_y_error_px": 2.180415
+      },
+      "door": {
+        "luma_mae_linear": 0.047447,
+        "highlight_overlap_iou": 0.023921,
+        "highlight_centroid_error_px": 37.855771,
+        "stripwise_y_error_px": 11.165389
+      }
+    },
+    "calibrated": {
+      "hood": {
+        "luma_mae_linear": 0.053986,
+        "highlight_overlap_iou": 0.589107,
+        "highlight_centroid_error_px": 4.804505,
+        "stripwise_y_error_px": 2.053148
+      },
+      "shoulder": {
+        "luma_mae_linear": 0.020603,
+        "highlight_overlap_iou": 0.582101,
+        "highlight_centroid_error_px": 3.052046,
+        "stripwise_y_error_px": 0.4911
+      },
+      "door": {
+        "luma_mae_linear": 0.016055,
+        "highlight_overlap_iou": 0.605625,
+        "highlight_centroid_error_px": 3.235008,
+        "stripwise_y_error_px": 0.895081
+      }
+    }
+  },
+  "held_out_motion_error_px": {
+    "prior": {
+      "hood": 2.071072450044802,
+      "shoulder": 1.190353109150429,
+      "door": 0.8727393905503696
+    },
+    "calibrated": {
+      "hood": 1.540736136110026,
+      "shoulder": 2.041203122575945,
+      "door": 1.511620323042447
+    }
+  },
+  "held_out_per_frame": {
+    "63": {
+      "prior": {
+        "hood": {
+          "luma_mae_linear": 0.10094470530748367,
+          "highlight_overlap_iou": 0.240473061760841,
+          "highlight_centroid_error_px": 14.386799611181205,
+          "stripwise_y_error_px": 3.095238095238102,
+          "highlight_xy": [
+            282.510593220339,
+            149.59957627118644
+          ],
+          "source_highlight_xy": [
+            268.21610169491527,
+            147.97245762711864
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.05019146576523781,
+          "highlight_overlap_iou": 0.1977401129943503,
+          "highlight_centroid_error_px": 23.02057100102522,
+          "stripwise_y_error_px": 3.5438596491228225,
+          "highlight_xy": [
+            88.29245283018868,
+            131.99528301886792
+          ],
+          "source_highlight_xy": [
+            110.79245283018868,
+            136.86320754716982
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.04709650203585625,
+          "highlight_overlap_iou": 0.028901734104046242,
+          "highlight_centroid_error_px": 28.42674479196024,
+          "stripwise_y_error_px": 11.645833333333343,
+          "highlight_xy": [
+            125.30337078651685,
+            160.2191011235955
+          ],
+          "source_highlight_xy": [
+            96.90449438202248,
+            161.47752808988764
+          ]
+        }
+      },
+      "calibrated": {
+        "hood": {
+          "luma_mae_linear": 0.05683409795165062,
+          "highlight_overlap_iou": 0.5299837925445705,
+          "highlight_centroid_error_px": 0.153437229309331,
+          "stripwise_y_error_px": 2.753968253968253,
+          "highlight_xy": [
+            268.0699152542373,
+            148.01906779661016
+          ],
+          "source_highlight_xy": [
+            268.21610169491527,
+            147.97245762711864
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.02318369783461094,
+          "highlight_overlap_iou": 0.49823321554770317,
+          "highlight_centroid_error_px": 2.5836314170939287,
+          "stripwise_y_error_px": 0.5441621294615686,
+          "highlight_xy": [
+            113.23584905660377,
+            136.02358490566039
+          ],
+          "source_highlight_xy": [
+            110.79245283018868,
+            136.86320754716982
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.014865104109048843,
+          "highlight_overlap_iou": 0.5892857142857143,
+          "highlight_centroid_error_px": 2.2479352700109803,
+          "stripwise_y_error_px": 0.7176870748299109,
+          "highlight_xy": [
+            94.70786516853933,
+            161.95505617977528
+          ],
+          "source_highlight_xy": [
+            96.90449438202248,
+            161.47752808988764
+          ]
+        }
+      }
+    },
+    "64": {
+      "prior": {
+        "hood": {
+          "luma_mae_linear": 0.09833703935146332,
+          "highlight_overlap_iou": 0.25866666666666666,
+          "highlight_centroid_error_px": 11.853515165660118,
+          "stripwise_y_error_px": 1.6031746031746081,
+          "highlight_xy": [
+            285.29025423728814,
+            150.03177966101694
+          ],
+          "source_highlight_xy": [
+            273.45762711864404,
+            149.32838983050848
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.05060736835002899,
+          "highlight_overlap_iou": 0.24571428571428572,
+          "highlight_centroid_error_px": 21.127228311189373,
+          "stripwise_y_error_px": 3.1694915254237515,
+          "highlight_xy": [
+            89.3440366972477,
+            132.3394495412844
+          ],
+          "source_highlight_xy": [
+            110.02752293577981,
+            136.64678899082568
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.04688499867916107,
+          "highlight_overlap_iou": 0.031609195402298854,
+          "highlight_centroid_error_px": 28.299745278035683,
+          "stripwise_y_error_px": 11.426870748299308,
+          "highlight_xy": [
+            128.14525139664804,
+            160.79888268156424
+          ],
+          "source_highlight_xy": [
+            99.87777777777778,
+            162.15
+          ]
+        }
+      },
+      "calibrated": {
+        "hood": {
+          "luma_mae_linear": 0.056030359119176865,
+          "highlight_overlap_iou": 0.5299837925445705,
+          "highlight_centroid_error_px": 2.5432907947475014,
+          "stripwise_y_error_px": 2.2777777777777715,
+          "highlight_xy": [
+            271.0508474576271,
+            148.50635593220338
+          ],
+          "source_highlight_xy": [
+            273.45762711864404,
+            149.32838983050848
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.02322002314031124,
+          "highlight_overlap_iou": 0.5627240143369175,
+          "highlight_centroid_error_px": 5.715612897026366,
+          "stripwise_y_error_px": 0.593220338983059,
+          "highlight_xy": [
+            115.73853211009174,
+            136.41743119266056
+          ],
+          "source_highlight_xy": [
+            110.02752293577981,
+            136.64678899082568
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.015308224596083164,
+          "highlight_overlap_iou": 0.5608695652173913,
+          "highlight_centroid_error_px": 2.267722739530278,
+          "stripwise_y_error_px": 1.0208333333333144,
+          "highlight_xy": [
+            97.69832402234637,
+            162.77653631284917
+          ],
+          "source_highlight_xy": [
+            99.87777777777778,
+            162.15
+          ]
+        }
+      }
+    },
+    "65": {
+      "prior": {
+        "hood": {
+          "luma_mae_linear": 0.09717622399330139,
+          "highlight_overlap_iou": 0.2523117569352708,
+          "highlight_centroid_error_px": 11.76335155689751,
+          "stripwise_y_error_px": 1.8582677165354369,
+          "highlight_xy": [
+            287.4746835443038,
+            149.96413502109704
+          ],
+          "source_highlight_xy": [
+            275.73628691983123,
+            149.1983122362869
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.051212605088949203,
+          "highlight_overlap_iou": 0.21081081081081082,
+          "highlight_centroid_error_px": 20.478786096992593,
+          "stripwise_y_error_px": 3.6999999999999886,
+          "highlight_xy": [
+            90.62946428571429,
+            132.28125
+          ],
+          "source_highlight_xy": [
+            110.60267857142857,
+            136.80357142857142
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.04680553451180458,
+          "highlight_overlap_iou": 0.024390243902439025,
+          "highlight_centroid_error_px": 29.624435013276237,
+          "stripwise_y_error_px": 11.588235294117652,
+          "highlight_xy": [
+            129.994708994709,
+            161.03174603174602
+          ],
+          "source_highlight_xy": [
+            100.39682539682539,
+            162.28571428571428
+          ]
+        }
+      },
+      "calibrated": {
+        "hood": {
+          "luma_mae_linear": 0.05354189872741699,
+          "highlight_overlap_iou": 0.5515548281505729,
+          "highlight_centroid_error_px": 3.063193789063495,
+          "stripwise_y_error_px": 2.960629921259823,
+          "highlight_xy": [
+            272.8902953586498,
+            148.06540084388186
+          ],
+          "source_highlight_xy": [
+            275.73628691983123,
+            149.1983122362869
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.023563480004668236,
+          "highlight_overlap_iou": 0.5186440677966102,
+          "highlight_centroid_error_px": 4.893549546941092,
+          "stripwise_y_error_px": 0.3333333333333428,
+          "highlight_xy": [
+            115.46875,
+            136.28571428571428
+          ],
+          "source_highlight_xy": [
+            110.60267857142857,
+            136.80357142857142
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.014579789713025093,
+          "highlight_overlap_iou": 0.6016949152542372,
+          "highlight_centroid_error_px": 1.3601588855525437,
+          "stripwise_y_error_px": 0.941176470588232,
+          "highlight_xy": [
+            99.32804232804233,
+            163.12698412698413
+          ],
+          "source_highlight_xy": [
+            100.39682539682539,
+            162.28571428571428
+          ]
+        }
+      }
+    },
+    "103": {
+      "prior": {
+        "hood": {
+          "luma_mae_linear": 0.13028085231781006,
+          "highlight_overlap_iou": 0.2678983833718245,
+          "highlight_centroid_error_px": 28.928511073973795,
+          "stripwise_y_error_px": 3.3120058834344377,
+          "highlight_xy": [
+            333.7085610200364,
+            156.8415300546448
+          ],
+          "source_highlight_xy": [
+            307.25865209471766,
+            145.12568306010928
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.0416686125099659,
+          "highlight_overlap_iou": 0.17584369449378331,
+          "highlight_centroid_error_px": 16.718121786272583,
+          "stripwise_y_error_px": 2.3820224719100906,
+          "highlight_xy": [
+            119.1117824773414,
+            134.2296072507553
+          ],
+          "source_highlight_xy": [
+            135.21752265861028,
+            138.71299093655588
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.04657433182001114,
+          "highlight_overlap_iou": 0.019704433497536946,
+          "highlight_centroid_error_px": 45.20987087116332,
+          "stripwise_y_error_px": 11.530120481927696,
+          "highlight_xy": [
+            162.66990291262135,
+            166.2621359223301
+          ],
+          "source_highlight_xy": [
+            117.49038461538461,
+            164.60576923076923
+          ]
+        }
+      },
+      "calibrated": {
+        "hood": {
+          "luma_mae_linear": 0.05418117344379425,
+          "highlight_overlap_iou": 0.6388059701492538,
+          "highlight_centroid_error_px": 3.1357826142882272,
+          "stripwise_y_error_px": 1.7142857142857224,
+          "highlight_xy": [
+            304.58105646630236,
+            143.4936247723133
+          ],
+          "source_highlight_xy": [
+            307.25865209471766,
+            145.12568306010928
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.018137848004698753,
+          "highlight_overlap_iou": 0.5687203791469194,
+          "highlight_centroid_error_px": 2.0710559245557367,
+          "stripwise_y_error_px": 0.10112359550564065,
+          "highlight_xy": [
+            133.45317220543808,
+            137.62839879154077
+          ],
+          "source_highlight_xy": [
+            135.21752265861028,
+            138.71299093655588
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.015772929415106773,
+          "highlight_overlap_iou": 0.6299212598425197,
+          "highlight_centroid_error_px": 2.7834320034462774,
+          "stripwise_y_error_px": 0.8499713138267566,
+          "highlight_xy": [
+            114.75728155339806,
+            165.1326860841424
+          ],
+          "source_highlight_xy": [
+            117.49038461538461,
+            164.60576923076923
+          ]
+        }
+      }
+    },
+    "104": {
+      "prior": {
+        "hood": {
+          "luma_mae_linear": 0.12897458672523499,
+          "highlight_overlap_iou": 0.26102088167053367,
+          "highlight_centroid_error_px": 29.06687391915093,
+          "stripwise_y_error_px": 3.5582427964100134,
+          "highlight_xy": [
+            331.49539594843463,
+            156.60589318600367
+          ],
+          "source_highlight_xy": [
+            304.97610294117646,
+            144.7058823529412
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.04139082506299019,
+          "highlight_overlap_iou": 0.1443478260869565,
+          "highlight_centroid_error_px": 19.069056384904005,
+          "stripwise_y_error_px": 2.852272727272748,
+          "highlight_xy": [
+            115.53799392097264,
+            133.87234042553192
+          ],
+          "source_highlight_xy": [
+            133.9756838905775,
+            138.7386018237082
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.04644954577088356,
+          "highlight_overlap_iou": 0.01788617886178862,
+          "highlight_centroid_error_px": 45.40293731262815,
+          "stripwise_y_error_px": 11.785714285714278,
+          "highlight_xy": [
+            160.76038338658148,
+            165.71246006389777
+          ],
+          "source_highlight_xy": [
+            115.37699680511182,
+            164.38019169329073
+          ]
+        }
+      },
+      "calibrated": {
+        "hood": {
+          "luma_mae_linear": 0.051430199295282364,
+          "highlight_overlap_iou": 0.6671779141104295,
+          "highlight_centroid_error_px": 2.9109923616664655,
+          "stripwise_y_error_px": 1.6827586206896683,
+          "highlight_xy": [
+            302.4604051565378,
+            143.24125230202577
+          ],
+          "source_highlight_xy": [
+            304.97610294117646,
+            144.7058823529412
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.01735883764922619,
+          "highlight_overlap_iou": 0.46547884187082406,
+          "highlight_centroid_error_px": 1.8806043696021566,
+          "stripwise_y_error_px": 0.3977272727272805,
+          "highlight_xy": [
+            132.64437689969606,
+            137.41033434650456
+          ],
+          "source_highlight_xy": [
+            133.9756838905775,
+            138.7386018237082
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.014943713322281837,
+          "highlight_overlap_iou": 0.6827956989247311,
+          "highlight_centroid_error_px": 1.319802080877627,
+          "stripwise_y_error_px": 0.8571428571428612,
+          "highlight_xy": [
+            114.33865814696486,
+            165.19488817891374
+          ],
+          "source_highlight_xy": [
+            115.37699680511182,
+            164.38019169329073
+          ]
+        }
+      }
+    },
+    "105": {
+      "prior": {
+        "hood": {
+          "luma_mae_linear": 0.12927983701229095,
+          "highlight_overlap_iou": 0.28656361474435194,
+          "highlight_centroid_error_px": 26.619972146883853,
+          "stripwise_y_error_px": 3.3999999999999773,
+          "highlight_xy": [
+            330.59334565619224,
+            156.6506469500924
+          ],
+          "source_highlight_xy": [
+            306.3937153419593,
+            145.56007393715342
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.04114439710974693,
+          "highlight_overlap_iou": 0.16083916083916083,
+          "highlight_centroid_error_px": 17.458654993997904,
+          "stripwise_y_error_px": 3.0449438202247165,
+          "highlight_xy": [
+            115.04518072289157,
+            133.8765060240964
+          ],
+          "source_highlight_xy": [
+            131.85542168674698,
+            138.59036144578315
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.046158719807863235,
+          "highlight_overlap_iou": 0.01620745542949757,
+          "highlight_centroid_error_px": 45.903564160368624,
+          "stripwise_y_error_px": 11.349397590361463,
+          "highlight_xy": [
+            160.01282051282053,
+            165.35897435897436
+          ],
+          "source_highlight_xy": [
+            114.12380952380953,
+            164.2031746031746
+          ]
+        }
+      },
+      "calibrated": {
+        "hood": {
+          "luma_mae_linear": 0.051777586340904236,
+          "highlight_overlap_iou": 0.7039370078740157,
+          "highlight_centroid_error_px": 3.4489051970735995,
+          "stripwise_y_error_px": 1.4827586206896513,
+          "highlight_xy": [
+            303.3604436229205,
+            143.91866913123846
+          ],
+          "source_highlight_xy": [
+            306.3937153419593,
+            145.56007393715342
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.017349906265735626,
+          "highlight_overlap_iou": 0.45614035087719296,
+          "highlight_centroid_error_px": 1.2836909809121684,
+          "stripwise_y_error_px": 0.8426966292134637,
+          "highlight_xy": [
+            131.5632530120482,
+            137.34036144578315
+          ],
+          "source_highlight_xy": [
+            131.85542168674698,
+            138.59036144578315
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.01408830750733614,
+          "highlight_overlap_iou": 0.6854838709677419,
+          "highlight_centroid_error_px": 1.3852522536774616,
+          "stripwise_y_error_px": 0.9376026272578031,
+          "highlight_xy": [
+            112.98397435897436,
+            164.9903846153846
+          ],
+          "source_highlight_xy": [
+            114.12380952380953,
+            164.2031746031746
+          ]
+        }
+      }
+    },
+    "133": {
+      "prior": {
+        "hood": {
+          "luma_mae_linear": 0.1325145661830902,
+          "highlight_overlap_iou": 0.18193891102257637,
+          "highlight_centroid_error_px": 31.864968383390664,
+          "stripwise_y_error_px": 2.1008403361344676,
+          "highlight_xy": [
+            307.6921348314607,
+            149.2067415730337
+          ],
+          "source_highlight_xy": [
+            278.1303370786517,
+            137.3123595505618
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.046457767486572266,
+          "highlight_overlap_iou": 0.31363636363636366,
+          "highlight_centroid_error_px": 13.846983493900941,
+          "stripwise_y_error_px": 0.45454545454546746,
+          "highlight_xy": [
+            109.62975778546713,
+            132.25259515570934
+          ],
+          "source_highlight_xy": [
+            123.21799307958477,
+            134.91695501730104
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.04896727576851845,
+          "highlight_overlap_iou": 0.018404907975460124,
+          "highlight_centroid_error_px": 39.7009565241986,
+          "stripwise_y_error_px": 9.791044776119406,
+          "highlight_xy": [
+            152.70281124497993,
+            160.6867469879518
+          ],
+          "source_highlight_xy": [
+            113.01204819277109,
+            161.58634538152612
+          ]
+        }
+      },
+      "calibrated": {
+        "hood": {
+          "luma_mae_linear": 0.05755811557173729,
+          "highlight_overlap_iou": 0.5808170515097691,
+          "highlight_centroid_error_px": 8.874778972195754,
+          "stripwise_y_error_px": 1.9243697478991635,
+          "highlight_xy": [
+            270.3887640449438,
+            132.97303370786517
+          ],
+          "source_highlight_xy": [
+            278.1303370786517,
+            137.3123595505618
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.023786017671227455,
+          "highlight_overlap_iou": 0.7,
+          "highlight_centroid_error_px": 2.645248945911861,
+          "stripwise_y_error_px": 0.3846153846153868,
+          "highlight_xy": [
+            120.60553633217994,
+            134.50173010380624
+          ],
+          "source_highlight_xy": [
+            123.21799307958477,
+            134.91695501730104
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.01981697417795658,
+          "highlight_overlap_iou": 0.5229357798165137,
+          "highlight_centroid_error_px": 6.895133226551893,
+          "stripwise_y_error_px": 0.880597014925371,
+          "highlight_xy": [
+            106.1566265060241,
+            160.84738955823292
+          ],
+          "source_highlight_xy": [
+            113.01204819277109,
+            161.58634538152612
+          ]
+        }
+      }
+    },
+    "134": {
+      "prior": {
+        "hood": {
+          "luma_mae_linear": 0.1298212856054306,
+          "highlight_overlap_iou": 0.1945945945945946,
+          "highlight_centroid_error_px": 30.750876962107903,
+          "stripwise_y_error_px": 2.279661016949177,
+          "highlight_xy": [
+            307.31674208144796,
+            148.76470588235293
+          ],
+          "source_highlight_xy": [
+            278.8099547511312,
+            137.23303167420815
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.0450703427195549,
+          "highlight_overlap_iou": 0.30112359550561796,
+          "highlight_centroid_error_px": 15.641595870942558,
+          "stripwise_y_error_px": 0.5194805194805099,
+          "highlight_xy": [
+            106.43944636678201,
+            131.7750865051903
+          ],
+          "source_highlight_xy": [
+            121.8344827586207,
+            134.54137931034484
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.04900767654180527,
+          "highlight_overlap_iou": 0.022267206477732792,
+          "highlight_centroid_error_px": 39.864629453142385,
+          "stripwise_y_error_px": 10.283582089552226,
+          "highlight_xy": [
+            152.37698412698413,
+            160.13095238095238
+          ],
+          "source_highlight_xy": [
+            112.52569169960475,
+            161.16205533596838
+          ]
+        }
+      },
+      "calibrated": {
+        "hood": {
+          "luma_mae_linear": 0.05449669808149338,
+          "highlight_overlap_iou": 0.5701598579040853,
+          "highlight_centroid_error_px": 8.959232597362691,
+          "stripwise_y_error_px": 2.1989074100013966,
+          "highlight_xy": [
+            270.85067873303166,
+            133.11990950226243
+          ],
+          "source_highlight_xy": [
+            278.8099547511312,
+            137.23303167420815
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.021230297163128853,
+          "highlight_overlap_iou": 0.7181008902077152,
+          "highlight_centroid_error_px": 1.5599222198670806,
+          "stripwise_y_error_px": 0.4823509823509937,
+          "highlight_xy": [
+            120.37024221453287,
+            134.00346020761245
+          ],
+          "source_highlight_xy": [
+            121.8344827586207,
+            134.54137931034484
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.017913511022925377,
+          "highlight_overlap_iou": 0.573208722741433,
+          "highlight_centroid_error_px": 6.1174977583982555,
+          "stripwise_y_error_px": 0.8072680077871439,
+          "highlight_xy": [
+            106.42460317460318,
+            160.71428571428572
+          ],
+          "source_highlight_xy": [
+            112.52569169960475,
+            161.16205533596838
+          ]
+        }
+      }
+    },
+    "135": {
+      "prior": {
+        "hood": {
+          "luma_mae_linear": 0.13043850660324097,
+          "highlight_overlap_iou": 0.1934156378600823,
+          "highlight_centroid_error_px": 30.68460555125174,
+          "stripwise_y_error_px": 2.0172413793103487,
+          "highlight_xy": [
+            307.3977011494253,
+            148.7471264367816
+          ],
+          "source_highlight_xy": [
+            278.92873563218393,
+            137.29885057471265
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.046236008405685425,
+          "highlight_overlap_iou": 0.27876106194690264,
+          "highlight_centroid_error_px": 14.125831300296996,
+          "stripwise_y_error_px": 0.4155844155844193,
+          "highlight_xy": [
+            106.97231833910034,
+            131.72318339100346
+          ],
+          "source_highlight_xy": [
+            120.83044982698962,
+            134.46020761245674
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.049165140837430954,
+          "highlight_overlap_iou": 0.01639344262295082,
+          "highlight_centroid_error_px": 40.24609681761787,
+          "stripwise_y_error_px": 9.606060606060595,
+          "highlight_xy": [
+            152.80241935483872,
+            160.16935483870967
+          ],
+          "source_highlight_xy": [
+            112.56854838709677,
+            161.16129032258064
+          ]
+        }
+      },
+      "calibrated": {
+        "hood": {
+          "luma_mae_linear": 0.053605303168296814,
+          "highlight_overlap_iou": 0.5760869565217391,
+          "highlight_centroid_error_px": 7.556712081093815,
+          "stripwise_y_error_px": 2.0948275862068897,
+          "highlight_xy": [
+            272.3034482758621,
+            133.66436781609195
+          ],
+          "source_highlight_xy": [
+            278.92873563218393,
+            137.29885057471265
+          ]
+        },
+        "shoulder": {
+          "luma_mae_linear": 0.022386018186807632,
+          "highlight_overlap_iou": 0.7100591715976331,
+          "highlight_centroid_error_px": 0.6354075631270708,
+          "stripwise_y_error_px": 0.35064935064934843,
+          "highlight_xy": [
+            120.41522491349481,
+            133.97923875432525
+          ],
+          "source_highlight_xy": [
+            120.83044982698962,
+            134.46020761245674
+          ]
+        },
+        "door": {
+          "luma_mae_linear": 0.0175741296261549,
+          "highlight_overlap_iou": 0.594855305466238,
+          "highlight_centroid_error_px": 5.160983168783854,
+          "stripwise_y_error_px": 0.8787878787878753,
+          "highlight_xy": [
+            107.43145161290323,
+            160.66532258064515
+          ],
+          "source_highlight_xy": [
+            112.56854838709677,
+            161.16129032258064
+          ]
+        }
+      }
+    }
+  },
+  "wall_s": 1.606,
+  "boundary": "Metrics with previous tracked geometry known; held-out measured paint RGB does not enter the fit. This is same-shot interpolation, not cross-shot transfer or a physical material estimate."
+}

@@ -1,0 +1,123 @@
+{
+  "master": {
+    "file_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+    "frames": 144,
+    "fps": 24,
+    "seconds": 6,
+    "width": 384,
+    "height": 256
+  },
+  "comparison": {
+    "file": "red-b-comparison.mp4",
+    "file_sha256": "e1a0f2bd6f160c2dff9d48ff0892b3782c7c4436337313f7d348226999e49ad6",
+    "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+    "frames": 144,
+    "fps": 24,
+    "seconds": 6,
+    "width": 816,
+    "height": 632
+  },
+  "appearance_control": {
+    "file_sha256": "fe4a2542966fcb9bc8852ddfb189b32742a461992db11b3ba53f1167e9c39e5a",
+    "pcm48k_sha256": "5d6a7e714b364402a895a902ca46986003530516089075a45d08bef32eeee529",
+    "frames": 144,
+    "fps": 24,
+    "seconds": 6,
+    "width": 384,
+    "height": 256,
+    "used_as_input": false
+  },
+  "proof_sha256": "390785b5d63045a098c5a4ad215aa2a4924bb869179b7ec3e794d23a194e1301",
+  "hypit_operations": 6,
+  "hypit_builds": [
+    {
+      "name": "mother",
+      "build_id": "bld_20261202T135318578Z_DAE8C62266",
+      "targets": [
+        "master"
+      ],
+      "local_operations": 3,
+      "external_provider_requests": 0,
+      "build_wall_s": 2.488,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    },
+    {
+      "name": "group-001",
+      "build_id": "bld_20261202T135322357Z_92D39D3599",
+      "targets": [
+        "variant-001"
+      ],
+      "local_operations": 3,
+      "external_provider_requests": 0,
+      "build_wall_s": 2.138,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    }
+  ],
+  "hypit_seconds": 7.673,
+  "hypit_external_requests": 0,
+  "refined_file": {
+    "file": "variants/variant-001.mp4",
+    "file_sha256": "96b85b98c5f318cf75c0d71991658a071c5e5627139535a4f21791f643ce87db",
+    "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+    "frames": 144,
+    "fps": 24,
+    "seconds": 6,
+    "width": 384,
+    "height": 256
+  },
+  "media_checks": {
+    "old_b": {
+      "video_sha256": "33bede600f6120b1f0f06a609d735227e600b11bab9879f651c15a40c4405962",
+      "frames": 144,
+      "pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "background_zero_shift_frames": 144,
+      "background_gradient_p05": 0.860179,
+      "glass_wheel_rgb_mae": {
+        "glass": 1.433449,
+        "wheel": 1.491898
+      },
+      "hood_door_p95_jump": {
+        "hood": 2.166587,
+        "door": 2.131623
+      },
+      "hood_door_color_coverage": {
+        "hood": 100.0,
+        "door": 100.0
+      }
+    },
+    "refined_b": {
+      "video_sha256": "96b85b98c5f318cf75c0d71991658a071c5e5627139535a4f21791f643ce87db",
+      "frames": 144,
+      "pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "background_zero_shift_frames": 144,
+      "background_gradient_p05": 0.855449,
+      "glass_wheel_rgb_mae": {
+        "glass": 1.450231,
+        "wheel": 1.482639
+      },
+      "hood_door_p95_jump": {
+        "hood": 2.68415,
+        "door": 2.273639
+      },
+      "hood_door_color_coverage": {
+        "hood": 100.0,
+        "door": 100.0
+      }
+    },
+    "guard_pass_against_prior_red": {
+      "glass": true,
+      "wheel": true
+    },
+    "guard_allowance_rgb_mae": 2.0,
+    "same_clock_and_original_pcm": true
+  }
+}
