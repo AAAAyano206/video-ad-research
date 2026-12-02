@@ -4,6 +4,10 @@
 
 新版使用 Three.js 和 Chrome WebCodecs。需要 Node.js、Chrome 或带 H.264 视频编码的 Chromium、FFmpeg 及 FFprobe。在本目录下执行 `npm ci --prefix visual`，然后从工程根目录启动工作台。可以通过 `H3_CHROMIUM_EXECUTABLE` 指向现有 Chrome。本机组片继续使用母版的摄影机关键点与原声音轨。二次着色修改主车身材质，保留玻璃、橡胶件、座舱和旅行车双色饰件。
 
+## 镜头、光线和地面
+
+`visual/studio-look.mjs` 提供弧形摄影棚、五块虚拟柔光板与轻微地面倒影。`visual/coast-look.mjs` 将港湾照片接到有岸线、系缆柱和磨损标线的近景。两个环境都根据车身投影产生车影，并在四个轮胎位置保留接触阴影。停车绕拍经过原母版的同一组时间与角度点，相邻镜位的速度平滑过渡。当前批次导出 960×640、24 帧每秒。
+
 ## 早期代理模型
 
 以下 Swift 程序作为流程和时间线回归的轻量对照保留。

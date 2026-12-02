@@ -21,7 +21,7 @@ VISUAL = ASSETS / "visual"
 VEHICLES = {"coupe": "双门轿跑", "suv": "SUV", "pickup": "皮卡", "wagon": "旅行车", "sedan": "四门轿车"}
 PAINTS = {"blue": "深蓝", "red": "赛车红", "silver": "银灰", "green": "墨绿", "black": "曜石黑"}
 ENVIRONMENTS = {"studio": "室内展厅", "coast": "海岸停车台"}
-WIDTH, HEIGHT, FPS, SECONDS = 768, 512, 24, 15
+WIDTH, HEIGHT, FPS, SECONDS = 960, 640, 24, 15
 BEATS = [
     {"start": 0, "end": 3, "label": "从车尾斜侧开场", "description": "车辆停驻，机位从车尾斜侧开始。"},
     {"start": 3, "end": 12, "label": "沿驾驶员侧缓慢绕拍", "description": "单镜头沿车侧持续移行，逐步展示轮廓。"},
@@ -65,7 +65,7 @@ def prepare_renderer():
         VISUAL / "node_modules/playwright-core/package.json"
     ).is_file():
         raise RuntimeError("请在 engine/story_assets/visual 运行 npm ci 安装本机渲染组件。")
-    sources = [VISUAL / name for name in ("render.mjs", "scene.mjs", "render.html", "package-lock.json")]
+    sources = [VISUAL / name for name in ("render.mjs", "scene.mjs", "studio-look.mjs", "coast-look.mjs", "render.html", "package-lock.json")]
     sources += [VISUAL / "models" / f"{key}.glb" for key in VEHICLES]
     sources += [VISUAL / "environments" / f"{key}.{ext}" for key in ENVIRONMENTS for ext in ("json", "hdr", "jpg")]
     sources += [VISUAL / "environments" / f"{key}-{kind}.jpg" for key in ENVIRONMENTS for kind in ("ground", "normal")]
@@ -228,7 +228,8 @@ def run_story_batch(work, options, emit):
             **settings, "platform": master["provider"], "model": master["model"],
             "master": "master.mp4", "master_sha256": master["video_sha256"], "master_seconds": SECONDS,
             "h3_requests": master["graph_count"], "variant_h3_requests": 0,
-            "render_look": "detail_glb_pbr_panorama",
+            "camera_interpolation": "monotone_cubic_between_master_anchors",
+            "render_look": "studio_light_and_harbor_contact",
             "credits": ["车身：vinish.dev，CC BY 4.0。重新着色。", "环境：Poly Haven，CC0。摄影环境重采样并用于反射。"],
             "prompt_id": master["prompt_id"], "story": story,
             "local_render_seconds": round(time.monotonic() - start, 3),

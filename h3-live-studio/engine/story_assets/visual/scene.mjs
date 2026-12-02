@@ -1,12 +1,17 @@
 import * as THREE from "three";
 import { HDRLoader } from "three/addons/loaders/HDRLoader.js";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { makeStudio } from "./studio-look.mjs";
+import { makeCoast } from "./coast-look.mjs";
 
 const paintColors = {
   blue: 0x173c75, red: 0xb41d29, silver: 0xadb4c0, green: 0x215348, black: 0x24262e,
 };
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setPixelRatio(1);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFShadowMap;
+renderer.shadowMap.autoUpdate = false;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1;
 document.body.appendChild(renderer.domElement);
@@ -22,10 +27,21 @@ const tl = new THREE.TextureLoader();
 const lighting = new THREE.HemisphereLight(0xe8efff, 0x625752, .52);
 scene.add(lighting);
 
-// Add a broad local fill so charcoal rims and low-key paints stay readable.
-const fill = new THREE.DirectionalLight(0xfff2e4, 1.55);
-fill.position.set(4, 7, 1);
-scene.add(fill);
+const key = new THREE.DirectionalLight(0xfff5e9, 1.8);
+key.castShadow = true;
+key.shadow.mapSize.set(1536, 1536);
+key.shadow.camera.left = key.shadow.camera.bottom = -5.3;
+key.shadow.camera.right = key.shadow.camera.top = 5.3;
+key.shadow.camera.near = .3;
+key.shadow.camera.far = 20;
+key.shadow.normalBias = .018;
+key.shadow.bias = -.00012;
+key.shadow.radius = 2.8;
+scene.add(key);
+
+const bounce = new THREE.DirectionalLight(0xe3ecff, .42);
+bounce.position.set(-3, 3, -5);
+scene.add(bounce);
 
 async function loadCar(id) {
   if (cars.has(id)) return cars.get(id);
@@ -37,11 +53,21 @@ async function loadCar(id) {
     throw new Error(`Unexpected exterior geometry dimensions for ${id}: ${dimensions.toArray()}`);
   }
   const center = sourceBounds.getCenter(new THREE.Vector3());
-  car.position.set(-center.x, -sourceBounds.min.y + .018, -center.z);
+  car.position.set(-center.x, -sourceBounds.min.y + .003, -center.z);
+  car.updateMatrixWorld(true);
+  const footprints = [];
   const painted = new Set();
   car.traverse(node => {
+    if (/^Wheel_(?:FL|FR|RL|RR)$/.test(node.name)) {
+      const bounds = new THREE.Box3().setFromObject(node);
+      const center = bounds.getCenter(new THREE.Vector3());
+      const size = bounds.getSize(new THREE.Vector3());
+      footprints.push({ x: center.x, z: center.z, width: Math.max(.16, size.x) * 1.26, length: Math.max(.39, size.z * .76) });
+    }
     if (!node.isMesh) return;
     const surfaces = Array.isArray(node.material) ? node.material : [node.material];
+    node.castShadow = surfaces.some(surface => !surface.transparent && !/^Glass/i.test(surface.name));
+    node.receiveShadow = true;
     for (const surface of surfaces) {
       if (/^Paint_(?!Ivory)/i.test(surface.name)) painted.add(surface);
       if (/^Plate/i.test(surface.name)) {
@@ -55,7 +81,7 @@ async function loadCar(id) {
     }
   });
   if (!painted.size) throw new Error(`Missing named paint material for ${id}`);
-  const item = { car, dimensions, painted };
+  const item = { car, dimensions, painted, footprints };
   cars.set(id, item);
   return item;
 }
@@ -96,40 +122,37 @@ async function loadEnvironment(id) {
   const floor = new THREE.Mesh(floorGeometry, floorMaterial);
   floor.rotation.x = -Math.PI / 2;
   stage.add(floor);
-  const curb = new THREE.Group();
-  if (id === "coast") {
-    const barrier = new THREE.MeshStandardMaterial({ color: 0x929295, roughness: .94 });
-    const cap = new THREE.MeshStandardMaterial({ color: 0xcac5ba, roughness: .89 });
-    const base = new THREE.Mesh(new THREE.BoxGeometry(.34, .38, 130), barrier);
-    base.position.y = .16;
-    const top = new THREE.Mesh(new THREE.BoxGeometry(.42, .065, 130), cap);
-    top.position.y = .37;
-    curb.add(base, top);
-    stage.add(curb);
-  }
-  const item = { stage, curb, floor, panorama, specular, cfg };
+  floor.receiveShadow = true;
+  const studioLook = id === "studio" ? makeStudio({ stage, floor, renderer }) : null;
+  const coastLook = id === "coast" ? makeCoast({ stage, floor }) : null;
+  const item = { stage, panorama, specular, cfg, studioLook, coastLook };
   environments.set(id, item);
   return item;
 }
 
-function groundContact(dimensions) {
-  const map = document.createElement("canvas");
-  map.width = 128; map.height = 256;
-  const ctx = map.getContext("2d");
-  ctx.setTransform(1, 0, 0, 1.9, 0, 0);
-  const shadow = ctx.createRadialGradient(64, 66, 12, 64, 66, 63);
-  shadow.addColorStop(0, "rgba(14,18,26,0.83)");
-  shadow.addColorStop(.55, "rgba(14,18,26,0.56)");
-  shadow.addColorStop(1, "rgba(14,18,26,0)");
-  ctx.fillStyle = shadow;
-  ctx.fillRect(0, 0, 128, 135);
-  const texture = new THREE.CanvasTexture(map);
+function shadowFootprints(footprints) {
+  const group = new THREE.Group();
+  const sprite = document.createElement("canvas");
+  sprite.width = sprite.height = 64;
+  const context = sprite.getContext("2d");
+  const fade = context.createRadialGradient(32, 32, 5, 32, 32, 32);
+  fade.addColorStop(0, "rgba(14,16,19,0.78)");
+  fade.addColorStop(.36, "rgba(14,16,19,0.59)");
+  fade.addColorStop(1, "rgba(14,16,19,0)");
+  context.fillStyle = fade;
+  context.fillRect(0, 0, 64, 64);
+  const texture = new THREE.CanvasTexture(sprite);
   texture.colorSpace = THREE.SRGBColorSpace;
-  const material = new THREE.MeshBasicMaterial({ map: texture, transparent: true, depthWrite: false, toneMapped: false });
-  const plane = new THREE.Mesh(new THREE.PlaneGeometry(dimensions.x * 1.52, dimensions.z * 1.24), material);
-  plane.rotation.x = -Math.PI / 2;
-  plane.position.y = .009;
-  return plane;
+  const material = new THREE.MeshBasicMaterial({
+    map: texture, transparent: true, depthWrite: false, toneMapped: false,
+  });
+  for (const footprint of footprints) {
+    const plane = new THREE.Mesh(new THREE.PlaneGeometry(footprint.width, footprint.length), material);
+    plane.rotation.x = -Math.PI / 2;
+    plane.position.set(footprint.x, .006, footprint.z);
+    group.add(plane);
+  }
+  return { group, texture, material };
 }
 
 async function select(job) {
@@ -140,49 +163,70 @@ async function select(job) {
   if (currentCar) scene.remove(currentCar.car);
   if (currentEnvironment) scene.remove(currentEnvironment.stage);
   if (contact) {
-    scene.remove(contact);
-    contact.material.map.dispose();
+    scene.remove(contact.group);
+    for (const plane of contact.group.children) plane.geometry.dispose();
+    contact.texture.dispose();
     contact.material.dispose();
-    contact.geometry.dispose();
   }
   for (const material of car.painted) {
     material.color.set(paintColors[job.paint_id]);
-    material.metalness = .45;
-    material.roughness = .29;
+    material.metalness = .37;
+    material.roughness = .26;
     material.envMapIntensity = 1.23;
     if (material.isMeshPhysicalMaterial) {
       material.clearcoat = .96;
-      material.clearcoatRoughness = .13;
+      material.clearcoatRoughness = .18;
     }
   }
   currentCar = car;
   currentEnvironment = env;
-  contact = groundContact(car.dimensions);
-  scene.add(car.car, env.stage, contact);
-  scene.environment = env.specular.texture;
+  contact = shadowFootprints(car.footprints);
+  scene.add(car.car, env.stage, contact.group);
+  const studio = env.studioLook;
+  scene.environment = studio?.environment.texture || env.specular.texture;
   scene.environmentIntensity = env.cfg.reflectance || 1;
   const negative = job.camera[0].azimuth < 0;
   const yy = negative ? (env.cfg.rotation || 0) : (env.cfg.rightRotation ?? env.cfg.rotation ?? 0);
   const rotation = THREE.MathUtils.degToRad(yy);
-  env.curb.position.x = negative ? -5.65 : 5.65;
-  if (job.environment_id === "coast") env.floor.position.x = negative ? 6.37 : -6.37;
-  scene.environmentRotation.y = rotation;
+  env.coastLook?.setSide(negative);
+  scene.environmentRotation.y = studio ? 0 : rotation;
   scene.backgroundRotation.y = rotation;
-  scene.background = job.environment_id === "studio" ? new THREE.Color(0xc4c6cc) : env.panorama;
-  scene.fog = job.environment_id === "studio" ? new THREE.Fog(0xc4c6cc, 6, 25) : null;
-  renderer.toneMappingExposure = env.cfg.exposure || 1;
-  fill.intensity = env.cfg.fill || 1.55;
-  lighting.intensity = env.cfg.ambient || .52;
+  scene.background = studio?.background || env.panorama;
+  scene.fog = studio?.fog || null;
+  renderer.toneMappingExposure = studio ? 1.03 : env.cfg.exposure || 1;
+  const side = negative ? 1 : -1;
+  key.color.setHex(studio ? 0xf2f5ff : 0xffeedb);
+  key.position.set(studio ? 3.8 * side : 3.0 * side, studio ? 7.1 : 5.9, -3.9);
+  key.intensity = studio ? 1.8 : 2.30;
+  bounce.position.set(-4.3 * side, 3.9, 2.2);
+  bounce.intensity = studio ? .63 : .34;
+  lighting.intensity = studio ? .44 : .55;
+  renderer.shadowMap.needsUpdate = true;
+}
+
+// Keep every storyboard anchor while smoothing the speed between adjoining anchors.
+function interpolate(keys, index, fraction, field, fallback) {
+  const value = key => key[field] ?? fallback;
+  const before = keys[index - 1], after = keys[index];
+  const span = after.time - before.time;
+  const rate = (left, right) => (value(right) - value(left)) / (right.time - left.time);
+  const between = rate(before, after);
+  const slope = (left, right) => left * right > 0 ? (2 * left * right) / (left + right) : 0;
+  const start = index > 1 ? slope(rate(keys[index - 2], before), between) * span : 0;
+  const end = index < keys.length - 1 ? slope(between, rate(after, keys[index + 1])) * span : 0;
+  const f2 = fraction * fraction, f3 = f2 * fraction;
+  return (2 * f3 - 3 * f2 + 1) * value(before) + (f3 - 2 * f2 + fraction) * start
+    + (-2 * f3 + 3 * f2) * value(after) + (f3 - f2) * end;
 }
 
 function pose(time, keys) {
   const index = keys.findIndex(key => key.time >= time);
   if (index <= 0) return index === 0 ? keys[0] : keys.at(-1);
   const a = keys[index - 1], b = keys[index];
-  const f = (time - a.time) / (b.time - a.time);
+  const fraction = (time - a.time) / (b.time - a.time);
   return {
-    azimuth: THREE.MathUtils.lerp(a.azimuth, b.azimuth, f),
-    distanceScale: THREE.MathUtils.lerp(a.distanceScale || 1, b.distanceScale || 1, f),
+    azimuth: interpolate(keys, index, fraction, "azimuth", 0),
+    distanceScale: interpolate(keys, index, fraction, "distanceScale", 1),
   };
 }
 
@@ -190,8 +234,10 @@ function draw(seconds, job) {
   const point = pose(seconds, job.camera);
   const azimuth = THREE.MathUtils.degToRad(point.azimuth);
   const radius = 6.8 * (point.distanceScale || 1) * Math.max(1, currentCar.dimensions.z / 4.60);
-  camera.position.set(-radius * Math.sin(azimuth), 1.54, -radius * Math.cos(azimuth));
-  camera.lookAt(0, .71, 0);
+  const travel = Math.min(1, seconds / job.seconds);
+  const height = 1.35 - .14 * Math.sin(Math.PI * travel / 2);
+  camera.position.set(-radius * Math.sin(azimuth), height, -radius * Math.cos(azimuth));
+  camera.lookAt(0, .69 + .13 * (currentCar.dimensions.y - 1.25), 0);
   renderer.render(scene, camera);
 }
 
@@ -210,7 +256,7 @@ window.renderVariant = async function (job) {
   const chunks = [];
   const config = {
     codec: "avc1.420020", width: job.width, height: job.height, framerate: job.fps,
-    bitrate: 650000, latencyMode: "realtime",
+    bitrate: 825000, latencyMode: "realtime",
     hardwareAcceleration: "prefer-hardware", avc: { format: "annexb" },
   };
   if (!(await VideoEncoder.isConfigSupported(config)).supported) config.hardwareAcceleration = "no-preference";

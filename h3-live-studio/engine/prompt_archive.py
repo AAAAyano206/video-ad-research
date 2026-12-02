@@ -43,7 +43,7 @@ __CREDITS__
         f"历史包装对照。一条 H3 母版，{manifest['count']} 份按剪辑、画幅和投放文案制作的成片。"
     )
     credits = ""
-    if manifest.get("render_look") == "detail_glb_pbr_panorama":
+    if manifest.get("render_look") in {"detail_glb_pbr_panorama", "studio_light_and_harbor_contact"}:
         credits = (
             '<details><summary>车身与场景素材</summary><p>五种车身来自 vinish.dev 的 '
             '<a href="https://vinish.dev/free-3d-models/realistic-cars">Realistic Cars</a>、'

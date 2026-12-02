@@ -16,6 +16,12 @@
 
 同一个请求号和参数对应同一个任务，重试会复用持久化的原 H3 作业和已经完成的本地渲染。现场制作需要 OpenSSH、Node.js、可编码 H.264 的 Chrome 或 Chromium、FFmpeg 和 FFprobe。工作台主页允许离线播放已归档成片。
 
+## 在哪里找本地文件
+
+- [现行 50 条演示包与样片](evidence/story50/README.md)用于播放和移交。在线工作台中的当前样批读取这里的 ZIP。
+- [原 H3 两条参考编辑](evidence/story-h3-pilot/README.md)记录生成模型在换车型、场景与运镜时的偏差。 [早期包装实验](evidence/prompt50/README.md)保留原任务证据。
+- `.runtime/jobs/` 保存已登记任务及可回放成片，`.runtime/archive/render-intermediates/` 归档历次已通过任务的可复算中间画面。两处都只留在本机。根目录的《汽车广告演示》是早期静态样例。
+
 ## 从旧母版替换一个镜头
 
 1. 打开[单镜头替换](http://127.0.0.1:8765/edit)，确认 ModelArts 与 Hypit 已连接。

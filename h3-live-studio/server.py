@@ -28,7 +28,7 @@ SCENES = {"closing": "收尾 · 傍晚车间", "opening": "开场 · 展厅红�
 ID = r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
 SAMPLE = ROOT / "evidence" / "story50" / "batch.zip"
 RESEARCH_IMAGES = {
-    "visual-upgrade": ROOT / "evidence/story50/visual-upgrade.jpg",
+    "visual-upgrade": ROOT / "evidence/story50/visual-finish.jpg",
     "story-h3": ROOT / "evidence/story-h3-pilot/comparison.jpg",
     "vehicle": REPO / "lienyu-h3-ad-workbench/vehicle-identity-gate/results/comparison.jpg",
     "cabin": REPO / "lienyu-h3-ad-workbench/cabin-reference-pilot/results/comparison.jpg",
