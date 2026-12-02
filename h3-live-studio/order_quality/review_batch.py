@@ -1,6 +1,5 @@
 """Independently inspect the preregistered ten actual exports in a completed batch."""
 import argparse
-import io
 import tempfile
 from pathlib import Path
 
@@ -80,7 +79,9 @@ def evaluate(work,out):
             (out/"batch50-ocr.json").write_text(json.dumps(ocr,ensure_ascii=False,indent=2)+"\n")
         else:
             ocr_file=out/"batch50-ocr.json"
-            ocr=json.loads(ocr_file.read_text()) if ocr_file.exists() else {}
+            prior=out/"batch50-review.json"
+            same=prior.is_file() and json.loads(prior.read_text()).get("master_sha256")==manifest["master_sha256"]
+            ocr=json.loads(ocr_file.read_text()) if same and ocr_file.exists() else {}
         for item in items:
             words={key:0 for key in ("theme","city","cta")}
             for i in range(3):

@@ -479,7 +479,7 @@
     try {
       if (!id) {
         const data = await api("/api/jobs");
-        const jobs = data.jobs || [];
+        const jobs = (data.jobs || []).filter((job) => job.options?.mode !== "prompt50");
         const candidate =
           jobs.find((job) => !TERMINAL.has(job.status)) || jobs[0];
         id = candidate?.id;

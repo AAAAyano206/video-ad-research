@@ -7,6 +7,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 from uuid import UUID
 
+ARTIFACTS = ("shot", "video", "receipt", "master", "bundle")
 
 def now():
     return datetime.now(UTC).isoformat(timespec="milliseconds")
@@ -36,6 +37,10 @@ class Jobs:
                 );
                 CREATE INDEX IF NOT EXISTS job_events ON events(job_id, seq);
             """)
+            columns = {row[1] for row in db.execute("PRAGMA table_info(jobs)")}
+            for name in ("master", "bundle"):
+                if name not in columns:
+                    db.execute(f"ALTER TABLE jobs ADD COLUMN {name} TEXT")
 
     def connect(self):
         db = sqlite3.connect(self.database, timeout=15)
@@ -83,7 +88,7 @@ class Jobs:
                     db.execute("UPDATE jobs SET finished_at=? WHERE id=?", (t, job))
             if artifact:
                 kind, file = artifact
-                if kind not in ("shot", "video", "receipt"):
+                if kind not in ARTIFACTS:
                     raise ValueError("未知产物类型")
                 relative = (
                     Path(file).resolve().relative_to((self.files / job).resolve())
@@ -102,6 +107,21 @@ class Jobs:
                 ),
             )
 
+    def requeue_batch(self, job):
+        """Claim a failed batch once, including concurrent retry clicks."""
+        with closing(self.connect()) as db, db:
+            db.execute("BEGIN IMMEDIATE")
+            row = db.execute("SELECT status, options FROM jobs WHERE id=?", (job,)).fetchone()
+            if not row or json.loads(row["options"]).get("mode") != "prompt50":
+                raise ValueError("该母版批次不存在。")
+            if row["status"] not in ("failed", "interrupted"):
+                return False
+            t = now()
+            msg = "继续原批次，核对已有母版和订单后恢复。"
+            db.execute("UPDATE jobs SET status='queued',stage='queued',message=?,updated_at=?,finished_at=NULL WHERE id=?", (msg, t, job))
+            db.execute("INSERT INTO events(job_id,at,stage,message,data) VALUES(?,?,?,?,?)", (job,t,"queued",msg,"{}"))
+            return True
+
     def get(self, job):
         with closing(self.connect()) as db:
             row = db.execute("SELECT * FROM jobs WHERE id=?", (job,)).fetchone()
@@ -110,7 +130,7 @@ class Jobs:
             result = dict(row)
             result["options"] = json.loads(result["options"])
             result["media"] = {}
-            for kind in ("shot", "video", "receipt"):
+            for kind in ARTIFACTS:
                 if result.pop(kind):
                     result["media"][kind + "_url"] = f"/jobs/{job}/{kind}"
             records = db.execute(
@@ -141,7 +161,7 @@ class Jobs:
             return [r["id"] for r in rows]
 
     def output(self, job, kind):
-        if kind not in ("shot", "video", "receipt"):
+        if kind not in ARTIFACTS:
             return None
         with closing(self.connect()) as db:
             row = db.execute(f"SELECT {kind} FROM jobs WHERE id=?", (job,)).fetchone()

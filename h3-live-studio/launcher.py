@@ -17,9 +17,12 @@ ROOT = Path(__file__).resolve().parent
 def online(url):
     try:
         with urlopen(url + "api/config", timeout=1.5) as response:
-            return json.load(response).get("app") == "h3-live-studio"
+            config = json.load(response)
+            if config.get("app") == "h3-live-studio":
+                return int(config.get("version", 1))
     except (URLError, TimeoutError, OSError, ValueError):
-        return False
+        pass
+    return 0
 
 
 def main():
@@ -32,7 +35,16 @@ def main():
     runtime = ROOT / ".runtime"
     runtime.mkdir(exist_ok=True)
     url = f"http://127.0.0.1:{args.port}/"
-    if not online(url):
+    version = online(url)
+    if version == 1:
+        # Older workstations can still have a live generation in progress.
+        # Leave their queue and PID alone and give this version its own runtime.
+        args.port += 1
+        runtime = ROOT / ".runtime" / "v2"
+        runtime.mkdir(exist_ok=True)
+        url = f"http://127.0.0.1:{args.port}/"
+        version = online(url)
+    if version < 2:
         log = runtime / "server.log"
         with log.open("ab") as stream:
             proc = subprocess.Popen(
@@ -42,6 +54,8 @@ def main():
                     str(ROOT / "server.py"),
                     "--port",
                     str(args.port),
+                    "--runtime",
+                    str(runtime),
                 ],
                 cwd=ROOT,
                 stdin=subprocess.DEVNULL,
@@ -50,7 +64,7 @@ def main():
                 start_new_session=True,
             )
         for _ in range(80):
-            if online(url):
+            if online(url) >= 2:
                 if proc.poll() is None:
                     (runtime / "server.pid").write_text(str(proc.pid))
                 break

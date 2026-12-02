@@ -4,7 +4,13 @@
 
 本仓库是研究过程的归档，包含大量负结果和未达标结论。数字口径以 [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md) 为准，各工程的细节和证据在对应目录的 README 里。
 
-[打开实时广告工作台工程](h3-live-studio/README.md)，可连接 ModelArts 原 H3 生成开场或收尾镜头，并用 Hypit 现场导出 18 秒新成片。
+## 演示一条提示词怎样变成 50 条广告
+
+双击 [打开实时工作台.command](h3-live-studio/打开实时工作台.command)，在浏览器输入一条提示词。ModelArts 原 H3 只生成一条 15 秒带声母版，五种剪辑各配横竖两种画幅和五个投放地区。已验证的 50 单共 13,680 帧，50 条技术通过，50 条待业务签收。[实时制作说明](h3-live-studio/README.md) · [母版、样片与逐单回执](h3-live-studio/evidence/prompt50/README.md)
+
+没有 NPU 时，下载 [含全部 50 条成片的离线 ZIP](h3-live-studio/evidence/prompt50/batch.zip)，解压并打开其中的 `index.html`。观察第 49 和第 50 单的横竖构图，再从清单核对原声取自母版哪几秒。昨天的单镜头工作流仍可从工作台的“单镜头替换”进入，由 H3 新生成镜头、Hypit 合成 18 秒成片。
+
+[图文研究手册](汽车视频广告技术验证报告.docx)从流程图开始，第 3 页可按全部 16 个研究方向查证据。[研究学习路线](研究学习路线.md)按车型、座舱、声音与质量评估整理了论文、官方工程和练习。
 
 ## 结论速览
 
@@ -18,9 +24,10 @@
 | 粗粒度换车型 | ⚠️ 目标命中 9/9，严格通过 0/9，原车色或机位会漂移 |
 | 轮毂、后侧窗等细部件 | ❌ 目标命中 2–3/9，未通过 |
 | 固定三镜母版批量成片 | [800 个实际 MP4](batch-pipeline/master-800/README.md)，8 种基础剪辑各配 100 组文案，316,800 帧及全部完整音轨匹配订单 |
-| 主角车型跨镜保持 | [独立抽查 16 条](batch-pipeline/master-800/review/README.md)，同车外形贯穿项 0/16；单条 15 秒跟镜原声已修正 |
-| 原 H3 座舱乘员 | [两个种子、四条六秒片](lienyu-h3-ad-workbench/cabin-passenger-pilot/README.md)，空座 8/8 个观察点符合，有乘客从开场起均就坐 0/2 条 |
-| 指定车型、车标与业务交付 | 缺指定商品的多视图身份核验与业务签收 |
+| 主角车型跨镜保持 | [旧片独立抽查 16 条](batch-pipeline/master-800/review/README.md)，同车外形贯穿项 0/16。新增[年款与配置准入](lienyu-h3-ad-workbench/vehicle-identity-gate/README.md)，13 组预设案例分成 4 组放行、4 组拒绝、5 组待审 |
+| 原 H3 座舱乘员 | [文字对照](lienyu-h3-ad-workbench/cabin-passenger-pilot/README.md)要求四处都已坐好，0/2 条达到；加入[同底图已就座首帧](lienyu-h3-ad-workbench/cabin-reference-pilot/README.md)后 2/2 条达到，陌生演员与手势另验 |
+| 指定商品的参考片 | 已审实拍前侧、尾标、后侧组成六秒样片，144 帧均与所选素材匹配；新生成镜头和最终投放另审 |
+| 订单与声音核验 | [九种控制](h3-live-studio/order_quality/evidence/order-controls.json)中七项被拦、两项待审；[新批分层抽查](h3-live-studio/order_quality/evidence/batch50-review.json)10 单，90 个读字字段相符、16 个跟镜音窗最低相关 0.99992 |
 | 单条合格成片成本 | ⏳ 未测，缺合格样本作分母 |
 
 **车漆分支的整片准入线**为 9 条留出样本中至少 8 条严格通过。严格通过 = 目标命中 + 时间稳定 + 车身、场景、相对机位和受保护部件全部保住。只算目标属性叫「命中」，两条口径经常同时成立（9/9 命中、0/9 严格通过），不要混读。

@@ -12,7 +12,8 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
+from zipfile import ZipFile
 
 from engine import modelarts, render
 from jobs import Conflict, Jobs, now
@@ -25,6 +26,12 @@ BASELINE = (
 )
 SCENES = {"closing": "收尾 · 傍晚车间", "opening": "开场 · 展厅红车"}
 ID = r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
+SAMPLE = ROOT / "evidence" / "prompt50" / "batch.zip"
+RESEARCH_IMAGES = {
+    "vehicle": REPO / "lienyu-h3-ad-workbench/vehicle-identity-gate/results/comparison.jpg",
+    "cabin": REPO / "lienyu-h3-ad-workbench/cabin-reference-pilot/results/comparison.jpg",
+    "orders": ROOT / "order_quality/evidence/batch50-review.jpg",
+}
 
 
 def sha(file):
@@ -33,7 +40,15 @@ def sha(file):
 
 
 def settings(payload):
-    if not isinstance(payload, dict) or payload.get("scene") not in SCENES:
+    if not isinstance(payload, dict):
+        raise ValueError("需要提交制作表单。")
+    key = payload.get("request_id")
+    if not isinstance(key, str) or not re.fullmatch(ID, key):
+        raise ValueError("需要有效的 UUID 请求号。")
+    if payload.get("mode") == "prompt50":
+        from engine.prompt_batch import normalize
+        return key, normalize(payload)
+    if payload.get("mode") not in (None, "edit") or payload.get("scene") not in SCENES:
         raise ValueError("请选择开场或收尾镜头。")
     value = payload.get("strength")
     if (
@@ -42,9 +57,6 @@ def settings(payload):
         or not 0 <= value <= 4.5
     ):
         raise ValueError("蓝漆方向强度须在 0 至 4.5 之间。")
-    key = payload.get("request_id")
-    if not isinstance(key, str) or not re.fullmatch(ID, key):
-        raise ValueError("需要有效的 UUID 请求号。")
     return key, {"scene": payload["scene"], "strength": float(value)}
 
 
@@ -55,7 +67,9 @@ class Studio:
         self.health_lock = threading.Lock()
         self.last_health = None
         for job in self.jobs.ids("running"):
-            if self.jobs.output(job, "shot"):
+            if self.jobs.get(job)["options"].get("mode") == "prompt50":
+                self.jobs.update(job, "reconnecting", "服务重启，恢复同一母版任务及派生队列。", status="queued")
+            elif self.jobs.output(job, "shot"):
                 self.jobs.update(
                     job,
                     "render_recovery",
@@ -92,10 +106,18 @@ class Studio:
         options = self.jobs.get(job)["options"]
 
         def emit(stage, message, **data):
-            self.jobs.update(job, str(stage), str(message), data=data)
+            artifact = ("master", work / "master.mp4") if stage == "master_ready" else None
+            self.jobs.update(job, str(stage), str(message), data=data, artifact=artifact)
 
         try:
             self.jobs.update(job, "starting", "开始制作", status="running")
+            if options.get("mode") == "prompt50":
+                from engine.prompt_batch import run_batch
+                output = run_batch(work, options, emit)
+                for key, kind in (("master", "master"), ("manifest", "receipt"), ("bundle", "bundle")):
+                    self.jobs.update(job, "archived", "保存母版、订单回执与可下载成片包。", artifact=(kind, output[key]))
+                self.jobs.update(job, "complete", "本批派生成片已完成，订单回执可查。", status="succeeded", artifact=("video", output["video"]))
+                return
             shot = self.jobs.output(job, "shot")
             if shot is None:
                 # Avoid reserving an NPU when this machine cannot assemble the result.
@@ -191,10 +213,12 @@ class Handler(BaseHTTPRequestHandler):
         if self.command != "HEAD":
             self.wfile.write(body)
 
-    def send_file(self, file, kind=None):
+    def send_file(self, file, kind=None, download=False):
         if not file or not file.is_file():
             return self.json(404, {"error": "文件尚未生成或不存在"})
-        length = file.stat().st_size
+        self.send_stream(file, file.stat().st_size, lambda: file.open("rb"), kind, download)
+
+    def send_stream(self, file, length, open_stream, kind=None, download=False):
         start, end = 0, length - 1
         interval = self.headers.get("Range")
         if interval:
@@ -227,11 +251,11 @@ class Handler(BaseHTTPRequestHandler):
         if kind:
             self.send_header(
                 "Content-Disposition",
-                f'inline; filename="{kind}.{file.suffix.lstrip(".")}"',
+                f'{"attachment" if download else "inline"}; filename="{kind}.{file.suffix.lstrip(".")}"',
             )
         self.end_headers()
         if self.command != "HEAD":
-            with file.open("rb") as stream:
+            with open_stream() as stream:
                 stream.seek(start)
                 remaining = end - start + 1
                 while remaining:
@@ -261,11 +285,32 @@ class Handler(BaseHTTPRequestHandler):
             return
         path = urlsplit(self.path).path
         studio = self.server.studio
+        if path == "/sample-batch.zip":
+            return self.send_file(SAMPLE, "prompt50", True)
+        if path == "/sample":
+            self.send_response(302); self.send_header("Location", "/sample/"); self.end_headers()
+            return
+        if path.startswith("/sample/"):
+            member = path.removeprefix("/sample/") or "index.html"
+            allowed = member in ("index.html", "master.mp4", "master-receipt.json", "manifest.json")
+            allowed = allowed or re.fullmatch(r"variants/variant-0(?:0[1-9]|[1-4][0-9]|50)\.mp4", member)
+            if not allowed or not SAMPLE.is_file():
+                return self.json(404, {"error": "样批文件不可用"})
+            with ZipFile(SAMPLE) as pack:
+                try:
+                    entry = pack.getinfo(member)
+                except KeyError:
+                    return self.json(404, {"error": "样批中不存在此文件"})
+                return self.send_stream(Path(member), entry.file_size, lambda: pack.open(entry))
+        if path.startswith("/research/"):
+            return self.send_file(RESEARCH_IMAGES.get(path.removeprefix("/research/")))
         if path == "/api/config":
             return self.json(
                 200,
                 {
                     "app": "h3-live-studio",
+                    "version": 2,
+                    "batch_limit": 50,
                     "baseline_url": "/media/baseline.mp4",
                     "shots": [{"id": k, "label": v} for k, v in SCENES.items()],
                     "default_strength": 3.25,
@@ -288,13 +333,32 @@ class Handler(BaseHTTPRequestHandler):
                 if data
                 else self.json(404, {"error": "未找到该任务"})
             )
-        output = re.fullmatch("/jobs/(" + ID + ")/(video|shot|receipt)", path)
+        download = parse_qs(urlsplit(self.path).query).get("download") == ["1"]
+        output = re.fullmatch("/jobs/(" + ID + ")/(video|shot|receipt|master|bundle)", path)
         if output:
-            return self.send_file(studio.jobs.output(output[1], output[2]), output[2])
+            return self.send_file(studio.jobs.output(output[1], output[2]), output[2], download)
+        variant = re.fullmatch("/jobs/(" + ID + ")/variants/(variant-0(?:0[1-9]|[1-4][0-9]|50))", path)
+        if variant:
+            manifest = studio.jobs.output(variant[1], "receipt")
+            if manifest and manifest.name == "manifest.json":
+                matches = [v for v in json.loads(manifest.read_text())["variants"] if v["id"] == variant[2]]
+                base = (studio.jobs.files / variant[1]).resolve()
+                if matches:
+                    result = (base / matches[0]["file"]).resolve()
+                    if result.is_relative_to(base):
+                        return self.send_file(result, variant[2], download)
+            return self.json(404, {"error": "订单成片尚不可用"})
+        if path in ("/", "/edit"):
+            old = path == "/edit"
+            historic = parse_qs(urlsplit(self.path).query).get("job", [""])[0]
+            if not old and re.fullmatch(ID, historic):
+                record = studio.jobs.get(historic)
+                old = bool(record and record["options"].get("mode") != "prompt50")
+            return self.send_file(ROOT / "web" / ("index.html" if old else "batch.html"))
         if path == "/media/baseline.mp4":
             return self.send_file(BASELINE)
         asset = (
-            "index.html" if path == "/" else path.removeprefix("/static/").lstrip("/")
+            path.removeprefix("/static/").lstrip("/")
         )
         file = (ROOT / "web" / asset).resolve()
         if not file.is_relative_to(ROOT / "web"):
@@ -304,7 +368,18 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         if not self.local():
             return
-        if urlsplit(self.path).path != "/api/jobs":
+        path = urlsplit(self.path).path
+        retry = re.fullmatch("/api/jobs/(" + ID + ")/resume", path)
+        if retry:
+            studio = self.server.studio
+            try:
+                fresh = studio.jobs.requeue_batch(retry[1])
+            except ValueError as err:
+                return self.json(404, {"error": str(err)})
+            if fresh:
+                studio.executor.submit(studio.run, retry[1])
+            return self.json(202 if fresh else 200, {"job": studio.jobs.get(retry[1])})
+        if path != "/api/jobs":
             return self.json(404, {"error": "未知操作"})
         if self.headers.get_content_type() != "application/json":
             return self.json(415, {"error": "需要 application/json"})
