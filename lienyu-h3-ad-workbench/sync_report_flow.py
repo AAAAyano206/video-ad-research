@@ -1,6 +1,7 @@
 """Synchronize the report flow diagram and evidence index with PROJECT_PROGRESS."""
 
 import argparse
+import re
 from io import BytesIO
 from pathlib import Path
 
@@ -188,6 +189,9 @@ def add_evidence_table(document, intro, rows):
 
 def sync_flow(document, markdown):
     rows = read_rows(markdown)
+    section = markdown.split(HEADING + "\n", 1)[1].split("\n## ", 1)[0]
+    evidence_page = re.search(r"第\s*(\d+)\s*页证据索引", section)
+    evidence_page = evidence_page[1] if evidence_page else "2"
     inline = document.inline_shapes[0]
     shape = inline._inline
     if shape.docPr.get("name") != "图 1":
@@ -203,12 +207,15 @@ def sync_flow(document, markdown):
     steps = "，接着".join(row[0] for row in rows)
     shape.docPr.set(
         "descr",
-        f"沿箭头依次阅读 {len(rows)} 步研究流程。{steps}。第 2 页列出各步骤的实验、结论及证据页码。",
+        f"沿箭头依次阅读 {len(rows)} 步研究流程。{steps}。第 {evidence_page} 页列出各步骤的实验、结论及证据页码。",
     )
     caption = next(p for p in document.paragraphs if p.text.startswith("图 1　"))
     caption.runs[
         0
-    ].text = "图 1　沿箭头阅读。每个节点依次给出要回答的问题、做过的试验和取得的结果。第 2 页列出对应章节页码。"
+    ].text = (
+        "图 1　沿箭头阅读。每个节点依次给出要回答的问题、做过的试验和取得的结果。"
+        f"第 {evidence_page} 页列出对应章节页码。"
+    )
     add_evidence_table(document, evidence_intro(document), rows)
 
 
