@@ -72,14 +72,14 @@ def setup(out,backbone):
     return proof,start,matte,locked,mask,mask_path,anchors
 
 
-def native(out,latent,mask,anchors):
+def native(out, latent, mask, anchors, *, worker=2, prompt=prior.PROMPT, skip=2, seed=778307403):
     code = [prior.masked.REMOTE,prior.HERE/'guided_h3_remote.py',prior.HERE/'guided_highres_remote.py']
     bootstrap = ('import sys,json;p=json.load(sys.stdin);x={};'
                  '[exec(compile(s,f"guided_highres_{i}.py","exec"),x) for i,s in enumerate(p["code"])];'
                  'print(json.dumps(x["highres_process"](p["request"])))')
     payload = {'latent':base64.b64encode(latent.read_bytes()).decode(),
-               'mask':base64.b64encode(mask.read_bytes()).decode(),'worker':2,'seed':778307403,'skip':2,
-               'prompt':prior.PROMPT,'lora_strength':.88,
+               'mask':base64.b64encode(mask.read_bytes()).decode(),'worker':worker,'seed':seed,'skip':skip,
+               'prompt':prompt,'lora_strength':.88,
                'anchors':[base64.b64encode(p.read_bytes()).decode() for p in anchors]}
     result = subprocess.run([*prior.masked.ssh_argv(),shlex.join(['python3','-c',bootstrap])],
                input=json.dumps({'code':[p.read_text() for p in code],'request':payload}),

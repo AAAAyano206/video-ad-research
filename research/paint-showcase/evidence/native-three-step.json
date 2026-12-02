@@ -1,0 +1,405 @@
+{
+  "status": "ok",
+  "prompt_id": "8ded223e-a2c1-473d-94ca-6d6cc1bd3b4b",
+  "checkpoint": {
+    "filename": "minimax_h3_fl2va_int8_convrot.safetensors",
+    "bytes": 34038892334,
+    "header_sha256": "a3eceea5f2b61fda66340dec46cfff63e27ab967b2a73b409798b7d082f9176d",
+    "selected_shapes": {
+      "blocks.0.adaln_proj.linear.weight": [
+        96768,
+        2688
+      ],
+      "blocks.0.adaln_proj.linear.weight_scale": [
+        96768,
+        1
+      ]
+    }
+  },
+  "graph": {
+    "1": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "2": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+        "type": "minimax",
+        "device": "default"
+      }
+    },
+    "3": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+      }
+    },
+    "4": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      }
+    },
+    "5": {
+      "class_type": "MultiNPUParallelConfig",
+      "inputs": {
+        "model": [
+          "6",
+          0
+        ],
+        "clip": [
+          "2",
+          0
+        ],
+        "video_vae": [
+          "3",
+          0
+        ],
+        "audio_vae": [
+          "4",
+          0
+        ],
+        "npu_count": "2"
+      }
+    },
+    "6": {
+      "class_type": "LoraLoaderModelOnly",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "lora_name": "minimax_h3_fl2v_turbo_4step_v1.1_768p_comfyui_bf16.safetensors",
+        "strength_model": 0.88
+      }
+    },
+    "7": {
+      "class_type": "MiniMaxH3ImageToVideo",
+      "inputs": {
+        "clip": [
+          "5",
+          1
+        ],
+        "vae": [
+          "5",
+          2
+        ],
+        "prompt": "A real luxury sports car photographed in one moving seaside tracking shot. The existing dark ruby red glossy paint has a natural continuous amber environment reflection across the upper side panel, with soft and uneven smooth transitions that follow the real curved metal, preserved small clearcoat glints, and rich deep red lower door shadows. Keep the existing original exact body and panel shapes, camera path, seascape, driver, glass, wheels, mirror, intake and door boundaries. The reflection moves continuously in the clear coat with the original motion; a single premium automotive live-action shot.",
+        "width": 576,
+        "height": 384,
+        "length": 144,
+        "first_frame": [
+          "40",
+          0
+        ],
+        "last_frame": [
+          "41",
+          0
+        ]
+      }
+    },
+    "8": {
+      "class_type": "RandomNoise",
+      "inputs": {
+        "noise_seed": 778307403
+      }
+    },
+    "9": {
+      "class_type": "MiniMaxH3TurboSampler",
+      "inputs": {}
+    },
+    "10": {
+      "class_type": "BasicScheduler",
+      "inputs": {
+        "model": [
+          "5",
+          0
+        ],
+        "scheduler": "beta",
+        "steps": 4,
+        "denoise": 1.0
+      }
+    },
+    "11": {
+      "class_type": "BasicGuider",
+      "inputs": {
+        "model": [
+          "5",
+          0
+        ],
+        "conditioning": [
+          "7",
+          0
+        ]
+      }
+    },
+    "12": {
+      "class_type": "SamplerCustomAdvanced",
+      "inputs": {
+        "noise": [
+          "8",
+          0
+        ],
+        "guider": [
+          "11",
+          0
+        ],
+        "sampler": [
+          "9",
+          0
+        ],
+        "sigmas": [
+          "29",
+          1
+        ],
+        "latent_image": [
+          "28",
+          0
+        ]
+      }
+    },
+    "13": {
+      "class_type": "MiniMaxH3VAEDecodeParallel",
+      "inputs": {
+        "samples": [
+          "30",
+          0
+        ],
+        "vae": [
+          "5",
+          2
+        ],
+        "model": [
+          "5",
+          0
+        ]
+      }
+    },
+    "15": {
+      "class_type": "CreateVideo",
+      "inputs": {
+        "images": [
+          "31",
+          0
+        ],
+        "fps": 24,
+        "bit_depth": 8
+      }
+    },
+    "16": {
+      "class_type": "SaveVideo",
+      "inputs": {
+        "video": [
+          "15",
+          0
+        ],
+        "filename_prefix": "h3-paint-mask-ab/2e39b0d29fbb091e1b17a8cb/raw",
+        "format": "mp4",
+        "codec": "h264"
+      }
+    },
+    "20": {
+      "class_type": "LoadLatent",
+      "inputs": {
+        "latent": "paint-mask-ab-2e39b0d29fbb091e1b17a8cb.latent"
+      }
+    },
+    "21": {
+      "class_type": "LoadVideo",
+      "inputs": {
+        "file": "paint-mask-ab-2e39b0d29fbb091e1b17a8cb.mkv"
+      }
+    },
+    "22": {
+      "class_type": "GetVideoComponents",
+      "inputs": {
+        "video": [
+          "21",
+          0
+        ]
+      }
+    },
+    "23": {
+      "class_type": "ImageToMask",
+      "inputs": {
+        "image": [
+          "22",
+          0
+        ],
+        "channel": "red"
+      }
+    },
+    "24": {
+      "class_type": "SetLatentNoiseMask",
+      "inputs": {
+        "samples": [
+          "20",
+          0
+        ],
+        "mask": [
+          "23",
+          0
+        ]
+      }
+    },
+    "25": {
+      "class_type": "LTXVSeparateAVLatent",
+      "inputs": {
+        "av_latent": [
+          "7",
+          1
+        ]
+      }
+    },
+    "26": {
+      "class_type": "SolidMask",
+      "inputs": {
+        "value": 0.0,
+        "width": 263,
+        "height": 2
+      }
+    },
+    "27": {
+      "class_type": "SetLatentNoiseMask",
+      "inputs": {
+        "samples": [
+          "25",
+          1
+        ],
+        "mask": [
+          "26",
+          0
+        ]
+      }
+    },
+    "28": {
+      "class_type": "LTXVConcatAVLatent",
+      "inputs": {
+        "video_latent": [
+          "24",
+          0
+        ],
+        "audio_latent": [
+          "27",
+          0
+        ]
+      }
+    },
+    "29": {
+      "class_type": "SplitSigmas",
+      "inputs": {
+        "sigmas": [
+          "10",
+          0
+        ],
+        "step": 1
+      }
+    },
+    "30": {
+      "class_type": "LTXVSeparateAVLatent",
+      "inputs": {
+        "av_latent": [
+          "12",
+          0
+        ]
+      }
+    },
+    "31": {
+      "class_type": "ImageFromBatch",
+      "inputs": {
+        "image": [
+          "13",
+          0
+        ],
+        "batch_index": 0,
+        "length": 144
+      }
+    },
+    "32": {
+      "class_type": "SaveLatent",
+      "inputs": {
+        "samples": [
+          "30",
+          0
+        ],
+        "filename_prefix": "h3-paint-mask-ab/2e39b0d29fbb091e1b17a8cb/video"
+      }
+    },
+    "33": {
+      "class_type": "SaveLatent",
+      "inputs": {
+        "samples": [
+          "30",
+          1
+        ],
+        "filename_prefix": "h3-paint-mask-ab/2e39b0d29fbb091e1b17a8cb/empty-audio"
+      }
+    },
+    "40": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "h3-showcase-2e39b0d29fbb091e1b17a8cb-first.png"
+      }
+    },
+    "41": {
+      "class_type": "LoadImage",
+      "inputs": {
+        "image": "h3-showcase-2e39b0d29fbb091e1b17a8cb-last.png"
+      }
+    }
+  },
+  "base_workflow_sha256": "a7ca5c1ea599cb0e6f8706801a6efeedb35fc962415f449c4f0b442d8c6e7979",
+  "processes_unchanged": true,
+  "seconds": 25.792,
+  "stock_scheduler": "4-step beta tail",
+  "actual_main_model_steps": 3,
+  "output_sha256": {
+    "video": "db811f5a20989dbfa0545b2dc1acbc4ea301a9e0bdd1de5bb8b3cb6611301673",
+    "latent": "8a3967b2aa9d29f67974080b50ab19d5ae3d1d11615c911488ffa2d6407cb20b",
+    "audio_latent": "2ae4b7c8f349777c37b0b2c7db315e25b03fc4fcaf0eeb216380a9e7865ebc8b"
+  },
+  "clock": {
+    "fps": 24,
+    "delivered_video_frames": 144,
+    "aligned_internal_frames": 158,
+    "shape_padded_audio": [
+      1,
+      32,
+      2,
+      263
+    ]
+  },
+  "h3_full_video_regenerations": 0,
+  "h3_masked_dit_runs": 1,
+  "worker": 3,
+  "seed": 778307403,
+  "skipped_sigmas": 1,
+  "latent_sha256": "80a136df697be325d4d56900affd97b01881bf028424fc0954bc05c9ad5b1598",
+  "mask_sha256": "94141d79442232c1699fa6a35ad1668ff14cb60763ca6ac863d09d53072c3ac9",
+  "prompt": "A real luxury sports car photographed in one moving seaside tracking shot. The existing dark ruby red glossy paint has a natural continuous amber environment reflection across the upper side panel, with soft and uneven smooth transitions that follow the real curved metal, preserved small clearcoat glints, and rich deep red lower door shadows. Keep the existing original exact body and panel shapes, camera path, seascape, driver, glass, wheels, mirror, intake and door boundaries. The reflection moves continuously in the clear coat with the original motion; a single premium automotive live-action shot.",
+  "guidance": {
+    "anchors_sha256": [
+      "c53b2cd404462e80656ffaaf9e72b0479c63a47c45b6d160b269b3ac6ffcdf4f",
+      "2a650294d5b21d49cceb78cd12603a557d29b3b0ea9f6806b6c216979709c70b"
+    ],
+    "lora_strength": 0.88,
+    "physical_anchors": true,
+    "keyframe_pixel_indices": [
+      0,
+      157
+    ]
+  },
+  "native_resolution": [
+    576,
+    384
+  ],
+  "idle_preflight_free_vram": [
+    61681676288,
+    64585820672
+  ],
+  "processes_unchanged_across_preflight": true
+}

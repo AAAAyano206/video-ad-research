@@ -15,9 +15,10 @@ def guided_process(payload):
     previous_work = globals()['WORK']
     root = Path.home()/'work/h3-showcase-guided-paint'
     strengths = {.88, 1.}
+    worker = int(payload['worker'])
     lora_strength = float(payload['lora_strength'])
-    if int(payload['worker'])!=2 or lora_strength not in strengths:
-        raise ValueError('The showcase uses only idle research worker 2 and two weight levels')
+    if worker not in (2, 3) or lora_strength not in strengths:
+        raise ValueError('The showcase uses only idle research workers 2 and 3 and two weight levels')
     with_guide = bool(payload['anchors'])
     images = [base64.b64decode(x,validate=True) for x in payload['anchors']]
     if with_guide and (len(images)!=2 or any(not d.startswith(b'\211PNG\r\n\032\n') or len(d)>700000 for d in images)):
@@ -30,7 +31,7 @@ def guided_process(payload):
     # The suffix is only the transport cache key. It is removed before the
     # real H3 prompt is rendered, allowing the same text and seed in all arms.
     inject = actual_prompt+'\n[transport-id '+trial_key+']'
-    state = {'worker':2,'seed':int(payload['seed']),'skipped_sigmas':int(payload['skip']),
+    state = {'worker':worker,'seed':int(payload['seed']),'skipped_sigmas':int(payload['skip']),
              'latent_sha256':sha(base64.b64decode(payload['latent'],validate=True)),
              'mask_sha256':sha(base64.b64decode(payload['mask'],validate=True)),'prompt':inject}
     task = sha(json.dumps(state,sort_keys=True).encode())[:24]
@@ -58,7 +59,7 @@ def guided_process(payload):
         try:
             if not (folder/'receipt.json').exists():
                 for name,data in zip(names,images,strict=True):
-                    remote = DEPLOY/'instances/worker-2/input'/name
+                    remote = DEPLOY/f'instances/worker-{worker}/input'/name
                     if remote.exists():
                         if sha(remote.read_bytes())!=sha(data):
                             raise ValueError('A staged image does not match this task')

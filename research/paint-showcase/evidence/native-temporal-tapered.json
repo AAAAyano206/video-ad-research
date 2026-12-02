@@ -1,0 +1,155 @@
+{
+  "route": "wide_reflection_motion_aligned_existing_h3_latent",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "original_wide_reflection_lineage_sha256": "2c7a63f2a7fa7b3e4b1b4085c7dc8d2625d36ab0fa845fb33d03a0f74e9900f5",
+  "original_wide_picture_sha256": "488afcc07b810477cd11671c34acf9d67a45eb0e7c92f49efbc8e514825844a7",
+  "prior_rank_three": {
+    "projection": "post_quant_conv",
+    "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+    "rank": 3,
+    "relative_weight_delta": 0.031999999999999994,
+    "equivalent_forward_max_abs_error": 1.1317139031463697e-08,
+    "training_cells": 674,
+    "heldout_latent_time_cells": [
+      19,
+      30,
+      39
+    ],
+    "heldout_editable_cells": 73,
+    "heldout_activation_rmse_before": 0.00743639401066127,
+    "heldout_activation_rmse_after": 0.005323002027790565,
+    "production_weight_written": false
+  },
+  "latent_motion_blend": 0.67,
+  "per_latent_time_scale": [
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.7516348958015442,
+    0.7525322437286377,
+    0.7579153776168823,
+    0.7659114599227905,
+    0.7761779427528381,
+    0.7883720397949219,
+    0.7916815876960754,
+    0.8058032989501953,
+    0.8210815787315369,
+    0.8371738195419312,
+    0.8537371754646301,
+    0.8579114675521851,
+    0.8745819926261902,
+    0.8909526467323303,
+    0.906680703163147,
+    0.9214235544204712,
+    0.9249151945114136,
+    0.9379445314407349,
+    0.949217677116394,
+    0.9583917856216431,
+    0.965124249458313,
+    0.9663856625556946,
+    0.9695841073989868,
+    0.9700000286102295,
+    0.9700000286102295,
+    0.9700000286102295,
+    0.9700000286102295,
+    0.9700000286102295,
+    0.9700000286102295,
+    0.9700000286102295,
+    0.9700000286102295,
+    0.9700000286102295,
+    0.9700000286102295,
+    0.9700000286102295,
+    0.9700000286102295,
+    0.9700000286102295,
+    0.9700000286102295,
+    0.9700000286102295
+  ],
+  "decode": {
+    "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+    "operation": "decode",
+    "worker": 4,
+    "input_sha256": "e338075edaee0a081325b61656767fa01372a6680e207a0790d743c1f3ae2b46",
+    "output_sha256": "d61bf3abf2cbf025d5dc325ea3ababa97d209eae86367ceb459ec7351a22fef6",
+    "prompt_id": "c912367d-93a9-4efc-95f3-6ea4198d2d3f",
+    "graph": {
+      "1": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoadLatent",
+        "inputs": {
+          "latent": "latent-ad-decode-e338075edaee0a081325b61656767fa01372a6680e207a0790d743c1f3ae2b46.latent"
+        }
+      },
+      "3": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "vae": [
+            "1",
+            0
+          ],
+          "samples": [
+            "2",
+            0
+          ]
+        }
+      },
+      "4": {
+        "class_type": "ImageFromBatch",
+        "inputs": {
+          "image": [
+            "3",
+            0
+          ],
+          "batch_index": 0,
+          "length": 144
+        }
+      },
+      "5": {
+        "class_type": "CreateVideo",
+        "inputs": {
+          "images": [
+            "4",
+            0
+          ],
+          "fps": 24.0
+        }
+      },
+      "6": {
+        "class_type": "SaveVideo",
+        "inputs": {
+          "video": [
+            "5",
+            0
+          ],
+          "filename_prefix": "lienyu-vae-latent-ad/latent-ad-decode-e338075edaee0a081325b61656767fa01372a6680e207a0790d743c1f3ae2b46",
+          "format": "mp4",
+          "codec": "h264"
+        }
+      }
+    },
+    "seconds": 8.047
+  },
+  "checks": {
+    "outside_paint_pre_encoding_changed_pixels": 0,
+    "rear_panel_pre_encoding_changed_pixels": 0,
+    "control_luma_high_frequency_median": 1.7684025764465332,
+    "candidate_luma_high_frequency_median": 1.7883720397949219,
+    "candidate_mean_abs_luma_change_in_paint": 22.00147247314453,
+    "candidate_mean_abs_luma_difference_outside_after_encoding": 0.6595398187637329
+  },
+  "h3_direct_used_as_input": false,
+  "new_text_to_video_calls": 0,
+  "new_main_model_steps": 0,
+  "selected_picture_sha256": "66eefdf89fecd80c667ffbbd2a1174dd80c58627f7325d66ea0aaba4f5a8d38e",
+  "resized_control_sha256": "3310c141d733f230bda76482bcbb8ab33f001fa3e9386faf2e77a62890dfdfd8"
+}

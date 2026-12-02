@@ -7,12 +7,12 @@ from urllib import request
 
 def highres_process(payload):
     worker = int(payload['worker'])
-    if worker != 2 or int(payload['skip'])!=2:
-        raise ValueError('The resolution test is bounded to worker 2 and the two-step tail')
+    if worker not in (2, 3) or int(payload['skip']) not in (1, 2):
+        raise ValueError('The resolution test is bounded to idle worker 2 or 3 and two or three denoising steps')
     get = client(worker)
     queue = get('/queue')
     if queue['queue_running'] or queue['queue_pending']:
-        raise RuntimeError('Research worker 2 is active')
+        raise RuntimeError(f'Research worker {worker} is active')
     devices = get('/system_stats')['devices']
     minimum = 44 * (1024**3)
     if len(devices)!=2 or min(d['vram_free'] for d in devices)<minimum:

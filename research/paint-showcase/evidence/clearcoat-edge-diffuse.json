@@ -1,0 +1,35 @@
+{
+  "route": "soften_tracked_h3_decoded_clearcoat_residual",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "reflection_lineage_sha256": "2c7a63f2a7fa7b3e4b1b4085c7dc8d2625d36ab0fa845fb33d03a0f74e9900f5",
+  "shadow_lineage_sha256": "e17d2ab1f43c8ad3e6fabcef8c058cb58eaefbc2b6f366454547906d0cd59801",
+  "reference_recipe_sha256": "bf736f57613e28fb9665d196b611049110a5522d505cbdc92ddf0f7c472f4721",
+  "rank_three_reflection_intervention": {
+    "projection": "post_quant_conv",
+    "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+    "rank": 3,
+    "relative_weight_delta": 0.031999999999999994,
+    "equivalent_forward_max_abs_error": 1.1317139031463697e-08,
+    "training_cells": 674,
+    "heldout_latent_time_cells": [
+      19,
+      30,
+      39
+    ],
+    "heldout_editable_cells": 73,
+    "heldout_activation_rmse_before": 0.00743639401066127,
+    "heldout_activation_rmse_after": 0.005323002027790565,
+    "production_weight_written": false
+  },
+  "sigma_vertical_pixels": 3.4,
+  "reflection_gain": 0.85,
+  "shadow_gain": 0.84,
+  "uncovered_base_pixels_changed_before_codec": 0,
+  "rear_panel_changed_before_codec": 0,
+  "h3_direct_used_as_input": false,
+  "new_text_to_video_calls": 0,
+  "new_main_model_steps": 0,
+  "new_vae_decodes": 0,
+  "selected_picture_sha256": "35a171cc81ebd357ab5b9b10110477d2ccd0d5e59d2005848ceb5145b9c1a4b4",
+  "resized_control_sha256": "488afcc07b810477cd11671c34acf9d67a45eb0e7c92f49efbc8e514825844a7"
+}
