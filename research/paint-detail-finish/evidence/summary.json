@@ -1,0 +1,659 @@
+{
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "frames_each": 144,
+  "clock": {
+    "fps": 24,
+    "seconds": 6
+  },
+  "source_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+  "original_pcm_verified": true,
+  "frozen_quality_protocol_sha256": "26532deb0f0161f681222ee65825164ae1f2c1d82aa1d95d75558140379abb5d",
+  "previous_delivery_receipt_sha256": "36960e552e023761770245b272dc0a538353f14e7a817c9c78ed285b3e06d876",
+  "source_parts_sha256": "6e270ab11a4ebed2eee65a8b282aa1a4ba45f8f3827841c6c61c89522b4a2cdf",
+  "source_detail_masks_sha256": {
+    "lamp-window.npz": "06d65284e4b6499eb1cb867b50507efd41a244d91a5fe5ef0bf77b3bd26909ec",
+    "mirror-masks.npz": "0e5fb8fdbdaa602261d68c564d987ec93d5c260b3da21a8177b48d75e271068f"
+  },
+  "independent_h3_direct_evaluated_in_metrics": false,
+  "picture_scope": "same master and newest prior delivered variants",
+  "measurement_notes": {
+    "paint": "source-only paint alpha >= 0.48; excludes the brightest 20% of master intensities; counts pixels below the frozen directional 10-RGB gate",
+    "core": "source-only alpha >= 0.9, remove intersecting paint masks; compare original RGB MAE",
+    "reflection": "median candidate luminance at the brightest 10% of fixed source geometry minus median candidate luminance at its darkest-source 35%; a separation proxy",
+    "motion": "source optical flow matched in both neighbors and inside the same frozen mask. P95 of per-triplet spatial median absolute second difference of edit residual in luma and chroma. A lower value is steadier relative to the source, not a guarantee of natural reflection"
+  },
+  "cases": {
+    "red": {
+      "frozen_checks_passed_before_after": [
+        5,
+        5
+      ],
+      "protected_region_median_rgb_mae_before_after": {
+        "glass": [
+          1.331018,
+          1.439815
+        ],
+        "wheel": [
+          1.468171,
+          1.502893
+        ]
+      },
+      "background_zero_translation_frames": 144,
+      "background_p05_gradient_cosine_before_after": [
+        0.860026,
+        0.854104
+      ],
+      "original_pcm_matches_sample_for_sample": true,
+      "raw_to_delivery_verified": true,
+      "panel_bright_minus_shadow_rgb_before_after": {
+        "hood": [
+          45.633953,
+          52.1077
+        ],
+        "shoulder": [
+          44.439953,
+          56.395996
+        ],
+        "door": [
+          11.20775,
+          15.30415
+        ]
+      },
+      "panel_flash_p95_rgb_before_after": {
+        "door": [
+          2.220977,
+          1.553172
+        ],
+        "hood": [
+          1.949028,
+          2.091039
+        ]
+      },
+      "paint_side": {
+        "lamp_paint": {
+          "measured_frames": 144,
+          "visible_pixels_per_frame_median": 351.0,
+          "eligible_diffuse_pixels_per_frame_median": 280.5,
+          "weak_target_chroma_pct_median_before_after": [
+            16.072637,
+            0.0
+          ],
+          "target_chroma_gain_rgb_median_before_after": [
+            50.812644958496094,
+            75.80239868164062
+          ]
+        },
+        "window_paint": {
+          "measured_frames": 144,
+          "visible_pixels_per_frame_median": 705.5,
+          "eligible_diffuse_pixels_per_frame_median": 565.5,
+          "weak_target_chroma_pct_median_before_after": [
+            30.884956,
+            0.0
+          ],
+          "target_chroma_gain_rgb_median_before_after": [
+            48.576560974121094,
+            96.88116455078125
+          ]
+        },
+        "mirror_paint": {
+          "measured_frames": 118,
+          "visible_pixels_per_frame_median": 128.0,
+          "eligible_diffuse_pixels_per_frame_median": 102.0,
+          "weak_target_chroma_pct_median_before_after": [
+            100.0,
+            0.0
+          ],
+          "target_chroma_gain_rgb_median_before_after": [
+            -0.6388810276985168,
+            82.72217559814453
+          ]
+        }
+      },
+      "protected_core": {
+        "window_core": {
+          "measured_frames": 144,
+          "rgb_mae_median_before_after": [
+            2.3855860233306885,
+            3.113945960998535
+          ],
+          "rgb_mae_p95_before_after": [
+            3.1007208824157715,
+            3.5403060913085938
+          ]
+        },
+        "lamp_core": {
+          "measured_frames": 144,
+          "rgb_mae_median_before_after": [
+            3.899653911590576,
+            3.884671926498413
+          ],
+          "rgb_mae_p95_before_after": [
+            7.8579020500183105,
+            4.456488132476807
+          ]
+        },
+        "mirror_core": {
+          "measured_frames": 99,
+          "rgb_mae_median_before_after": [
+            2.7051279544830322,
+            3.696969985961914
+          ],
+          "rgb_mae_p95_before_after": [
+            3.935606002807617,
+            5.574068069458008
+          ]
+        }
+      },
+      "registered_motion": {
+        "hood": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 498.5,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            2.106760025024414,
+            2.199639081954956
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            2.5315499305725098,
+            2.633618116378784
+          ]
+        },
+        "shoulder": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 1563.0,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            2.986366033554077,
+            2.9447240829467773
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            6.746984004974365,
+            5.827363967895508
+          ]
+        },
+        "door": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 863.5,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            2.274132013320923,
+            2.2036280632019043
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            2.947535991668701,
+            2.803338050842285
+          ]
+        },
+        "lamp_paint": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 195.5,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            8.082579612731934,
+            4.997861862182617
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            16.835769653320312,
+            11.9113130569458
+          ]
+        },
+        "window_paint": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 577.0,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            3.8811941146850586,
+            3.1654789447784424
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            7.886445045471191,
+            6.062769889831543
+          ]
+        },
+        "mirror_paint": {
+          "measured_triplets": 116,
+          "matched_pixels_per_triplet_median": 112.5,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            3.0341110229492188,
+            5.455115795135498
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            2.936570882797241,
+            8.294036865234375
+          ]
+        }
+      }
+    },
+    "blue": {
+      "frozen_checks_passed_before_after": [
+        5,
+        5
+      ],
+      "protected_region_median_rgb_mae_before_after": {
+        "glass": [
+          1.314236,
+          1.420718
+        ],
+        "wheel": [
+          1.373264,
+          1.40625
+        ]
+      },
+      "background_zero_translation_frames": 144,
+      "background_p05_gradient_cosine_before_after": [
+        0.854549,
+        0.85768
+      ],
+      "original_pcm_matches_sample_for_sample": true,
+      "raw_to_delivery_verified": true,
+      "panel_bright_minus_shadow_rgb_before_after": {
+        "hood": [
+          40.462852,
+          48.811852
+        ],
+        "shoulder": [
+          46.936852,
+          57.635849
+        ],
+        "door": [
+          14.762001,
+          17.413952
+        ]
+      },
+      "panel_flash_p95_rgb_before_after": {
+        "door": [
+          2.118257,
+          2.15022
+        ],
+        "hood": [
+          1.957885,
+          2.215209
+        ]
+      },
+      "paint_side": {
+        "lamp_paint": {
+          "measured_frames": 144,
+          "visible_pixels_per_frame_median": 351.0,
+          "eligible_diffuse_pixels_per_frame_median": 280.5,
+          "weak_target_chroma_pct_median_before_after": [
+            53.711309,
+            24.637605
+          ],
+          "target_chroma_gain_rgb_median_before_after": [
+            9.110189437866211,
+            18.326927185058594
+          ]
+        },
+        "window_paint": {
+          "measured_frames": 144,
+          "visible_pixels_per_frame_median": 705.5,
+          "eligible_diffuse_pixels_per_frame_median": 565.5,
+          "weak_target_chroma_pct_median_before_after": [
+            81.385536,
+            52.306628
+          ],
+          "target_chroma_gain_rgb_median_before_after": [
+            3.3404018878936768,
+            9.397876739501953
+          ]
+        },
+        "mirror_paint": {
+          "measured_frames": 118,
+          "visible_pixels_per_frame_median": 128.0,
+          "eligible_diffuse_pixels_per_frame_median": 102.0,
+          "weak_target_chroma_pct_median_before_after": [
+            100.0,
+            39.142857
+          ],
+          "target_chroma_gain_rgb_median_before_after": [
+            0.5753809809684753,
+            13.761178970336914
+          ]
+        }
+      },
+      "protected_core": {
+        "window_core": {
+          "measured_frames": 144,
+          "rgb_mae_median_before_after": [
+            2.1639490127563477,
+            2.3430159091949463
+          ],
+          "rgb_mae_p95_before_after": [
+            2.4623279571533203,
+            2.656503915786743
+          ]
+        },
+        "lamp_core": {
+          "measured_frames": 144,
+          "rgb_mae_median_before_after": [
+            3.5660789012908936,
+            3.190574884414673
+          ],
+          "rgb_mae_p95_before_after": [
+            6.884520053863525,
+            3.6125779151916504
+          ]
+        },
+        "mirror_core": {
+          "measured_frames": 99,
+          "rgb_mae_median_before_after": [
+            2.512346029281616,
+            2.526315927505493
+          ],
+          "rgb_mae_p95_before_after": [
+            3.5733110904693604,
+            3.5858500003814697
+          ]
+        }
+      },
+      "registered_motion": {
+        "hood": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 498.5,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            2.111098051071167,
+            2.1846470832824707
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            2.7249839305877686,
+            2.753182888031006
+          ]
+        },
+        "shoulder": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 1563.0,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            2.770498037338257,
+            2.6388421058654785
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            4.0409979820251465,
+            3.7515249252319336
+          ]
+        },
+        "door": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 863.5,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            2.087902069091797,
+            2.253343105316162
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            3.0744049549102783,
+            3.090540885925293
+          ]
+        },
+        "lamp_paint": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 195.5,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            8.18782901763916,
+            4.975089073181152
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            4.868181228637695,
+            5.035867214202881
+          ]
+        },
+        "window_paint": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 577.0,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            3.7094719409942627,
+            2.901216983795166
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            2.963613986968994,
+            3.041865110397339
+          ]
+        },
+        "mirror_paint": {
+          "measured_triplets": 116,
+          "matched_pixels_per_triplet_median": 112.5,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            3.3830690383911133,
+            5.07735013961792
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            2.996190071105957,
+            4.833337783813477
+          ]
+        }
+      },
+      "focal_4_71_and_4_75_seconds": {
+        "hood_p95_cap_rgb": 2.469611,
+        "moving_box_abs_max_rgb_before_after": [
+          2.237595,
+          4.091583
+        ],
+        "fixed_box_abs_max_rgb_before_after": [
+          1.08683,
+          1.811386
+        ],
+        "motion_registered": {
+          "113": {
+            "time_seconds": 4.708333,
+            "consistent_pixel_count": 561,
+            "previous": {
+              "bright_luma_median_abs_second_difference_rgb": 2.125587,
+              "target_chroma_median_abs_second_difference_rgb": 1.390587,
+              "target_chroma_pixel_abs_second_difference_p95_rgb": 7.50795
+            },
+            "after": {
+              "bright_luma_median_abs_second_difference_rgb": 0.701836,
+              "target_chroma_median_abs_second_difference_rgb": 1.424042,
+              "target_chroma_pixel_abs_second_difference_p95_rgb": 6.886337
+            }
+          },
+          "114": {
+            "time_seconds": 4.75,
+            "consistent_pixel_count": 594,
+            "previous": {
+              "bright_luma_median_abs_second_difference_rgb": 2.70562,
+              "target_chroma_median_abs_second_difference_rgb": 0.227173,
+              "target_chroma_pixel_abs_second_difference_p95_rgb": 6.912076
+            },
+            "after": {
+              "bright_luma_median_abs_second_difference_rgb": 1.03923,
+              "target_chroma_median_abs_second_difference_rgb": 1.606247,
+              "target_chroma_pixel_abs_second_difference_p95_rgb": 8.010821
+            }
+          }
+        }
+      }
+    },
+    "green": {
+      "frozen_checks_passed_before_after": [
+        5,
+        5
+      ],
+      "protected_region_median_rgb_mae_before_after": {
+        "glass": [
+          1.326389,
+          1.452546
+        ],
+        "wheel": [
+          1.413773,
+          1.485532
+        ]
+      },
+      "background_zero_translation_frames": 144,
+      "background_p05_gradient_cosine_before_after": [
+        0.863485,
+        0.861051
+      ],
+      "original_pcm_matches_sample_for_sample": true,
+      "raw_to_delivery_verified": true,
+      "panel_bright_minus_shadow_rgb_before_after": {
+        "hood": [
+          41.363655,
+          45.475101
+        ],
+        "shoulder": [
+          50.19865,
+          59.538551
+        ],
+        "door": [
+          23.0851,
+          25.602398
+        ]
+      },
+      "panel_flash_p95_rgb_before_after": {
+        "door": [
+          2.027639,
+          2.011081
+        ],
+        "hood": [
+          1.808317,
+          1.818656
+        ]
+      },
+      "paint_side": {
+        "lamp_paint": {
+          "measured_frames": 144,
+          "visible_pixels_per_frame_median": 351.0,
+          "eligible_diffuse_pixels_per_frame_median": 280.5,
+          "weak_target_chroma_pct_median_before_after": [
+            45.394689,
+            13.115894
+          ],
+          "target_chroma_gain_rgb_median_before_after": [
+            10.800257682800293,
+            17.710763931274414
+          ]
+        },
+        "window_paint": {
+          "measured_frames": 144,
+          "visible_pixels_per_frame_median": 705.5,
+          "eligible_diffuse_pixels_per_frame_median": 565.5,
+          "weak_target_chroma_pct_median_before_after": [
+            56.627301,
+            15.061256
+          ],
+          "target_chroma_gain_rgb_median_before_after": [
+            5.855311870574951,
+            16.44866943359375
+          ]
+        },
+        "mirror_paint": {
+          "measured_frames": 118,
+          "visible_pixels_per_frame_median": 128.0,
+          "eligible_diffuse_pixels_per_frame_median": 102.0,
+          "weak_target_chroma_pct_median_before_after": [
+            100.0,
+            36.124049
+          ],
+          "target_chroma_gain_rgb_median_before_after": [
+            -0.20690099895000458,
+            14.027918815612793
+          ]
+        }
+      },
+      "protected_core": {
+        "window_core": {
+          "measured_frames": 144,
+          "rgb_mae_median_before_after": [
+            2.1649999618530273,
+            2.450814962387085
+          ],
+          "rgb_mae_p95_before_after": [
+            2.5293209552764893,
+            2.7730090618133545
+          ]
+        },
+        "lamp_core": {
+          "measured_frames": 144,
+          "rgb_mae_median_before_after": [
+            3.4923160076141357,
+            3.2806200981140137
+          ],
+          "rgb_mae_p95_before_after": [
+            7.01145076751709,
+            3.799685001373291
+          ]
+        },
+        "mirror_core": {
+          "measured_frames": 99,
+          "rgb_mae_median_before_after": [
+            2.4545459747314453,
+            2.3934431076049805
+          ],
+          "rgb_mae_p95_before_after": [
+            3.5257890224456787,
+            2.985029935836792
+          ]
+        }
+      },
+      "registered_motion": {
+        "hood": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 498.5,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            1.977774977684021,
+            2.164841890335083
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            2.3642849922180176,
+            2.378074884414673
+          ]
+        },
+        "shoulder": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 1563.0,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            2.73813796043396,
+            2.687062978744507
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            2.99155592918396,
+            2.672790050506592
+          ]
+        },
+        "door": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 863.5,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            2.2397658824920654,
+            2.0896780490875244
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            2.4441730976104736,
+            2.4419100284576416
+          ]
+        },
+        "lamp_paint": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 195.5,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            6.866755962371826,
+            5.021736145019531
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            4.737170219421387,
+            4.626527786254883
+          ]
+        },
+        "window_paint": {
+          "measured_triplets": 142,
+          "matched_pixels_per_triplet_median": 577.0,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            3.3196299076080322,
+            2.9060800075531006
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            2.7543718814849854,
+            2.7779319286346436
+          ]
+        },
+        "mirror_paint": {
+          "measured_triplets": 116,
+          "matched_pixels_per_triplet_median": 112.5,
+          "edit_luma_jitter_rgb_p95_before_after": [
+            3.2542059421539307,
+            4.962965965270996
+          ],
+          "edit_chroma_jitter_rgb_p95_before_after": [
+            3.2159130573272705,
+            4.0967302322387695
+          ]
+        }
+      }
+    }
+  }
+}

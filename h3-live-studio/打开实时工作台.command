@@ -1,6 +1,10 @@
 #!/bin/sh
 cd "$(dirname "$0")" || exit 1
 if [ "$#" -eq 0 ]; then
+  detail="$PWD/../汽车广告演示-三色车漆细节精修/index.html"
+  if [ -f "$detail" ]; then
+    exec open "$detail"
+  fi
   material="$PWD/../汽车广告演示-三色车漆/index.html"
   if [ -f "$material" ]; then
     exec open "$material"
