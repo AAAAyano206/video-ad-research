@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>汽车广告样片｜原 H3 母版与三维变体</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #111719;
+      color: #f2f5f3;
+      --muted: #bac8c7;
+      --teal: #a7ead4;
+      --panel: #1a2425;
+      --line: #3a4e50;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 0 clamp(16px, 4vw, 54px); }
+    main, .topbar, footer { max-width: 1440px; margin: auto; }
+    .topbar, .footer-links, .player-bar, .transport, .filter-row {
+      display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px;
+    }
+    .topbar {
+      min-height: 64px; padding: 14px 0;
+      justify-content: space-between; border-bottom: 1px solid var(--line);
+    }
+    .topbar nav { display: flex; flex-wrap: wrap; gap: 9px 24px; }
+    .topbar span { font-weight: 640; }
+    a { color: var(--teal); text-underline-offset: 3px; }
+    [hidden] { display: none !important; }
+    h1 { margin: .66em 0 .16em; font-weight: 660; font-size: clamp(1.9rem, 5vw, 3.35rem); line-height: 1.13; }
+    h2 { margin: 0; font-size: clamp(1.1rem, 2vw, 1.38rem); line-height: 1.4; }
+    .intro p { margin: 0 0 .72rem; }
+    .secondary { color: var(--muted); }
+    .pair {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;
+      margin-top: clamp(16px, 3vw, 30px);
+    }
+    .player-panel { min-width: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+    video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0b1011; border-radius: 11px 11px 0 0; }
+    .player-bar {
+      padding: 10px 14px; min-height: 65px; justify-content: space-between;
+    }
+    .player-bar h2 { overflow-wrap: anywhere; }
+    .player-bar a { flex: 0 0 auto; }
+    .transport {
+      margin: 13px 0 24px; border: 1px solid var(--line); border-radius: 10px;
+      padding: 10px 12px; justify-content: space-between; background: #172021;
+    }
+    .playback-buttons, .audio-field { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .button, select {
+      color: inherit; background: #243335; border: 1px solid #486263;
+      border-radius: 7px; min-height: 40px; padding: 7px 12px; font: inherit;
+    }
+    .button { cursor: pointer; }
+    #pair-control {
+      color: #0d2421; background: var(--teal);
+      border-color: var(--teal); font-weight: 650; min-width: 105px;
+    }
+    .button:hover { background: #375252; }
+    #pair-control:hover { background: #c4f5e8; }
+    .audio-field { margin: 0; padding: 0; border: 0; min-inline-size: 0; }
+    .audio-field legend { float: left; margin-right: 5px; color: var(--muted); }
+    .audio-field label { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; }
+    input[type="radio"] { accent-color: #91d5c1; }
+    .notice { flex-basis: 100%; margin: 0; color: #ffe0a5; }
+    .catalog-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 12px; flex-wrap: wrap; }
+    .filter-row { margin: 12px 0; }
+    .filter-row label { display: flex; gap: 8px; align-items: center; color: var(--muted); }
+    .filter-row select { min-width: 128px; }
+    .choices {
+      list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px; padding: 0; margin: 0 0 24px;
+    }
+    .choice {
+      display: flex; align-items: baseline; gap: 9px; text-align: left; color: inherit;
+      width: 100%; height: 100%; min-height: 53px; padding: 8px 10px; background: #1b2728;
+      border: 1px solid var(--line); border-radius: 8px; cursor: pointer; font: inherit;
+    }
+    .choice span:first-child { color: var(--teal); font-variant-numeric: tabular-nums; }
+    .choice span:last-child { overflow-wrap: anywhere; }
+    .choice:hover, .choice[aria-pressed="true"] { background: #2e4845; border-color: #91d5c1; }
+    :focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+    footer { padding: 16px 0 24px; border-top: 1px solid var(--line); }
+    @media (max-width: 1050px) {
+      .choices { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 710px) {
+      .pair { grid-template-columns: minmax(0, 1fr); }
+      .choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 375px) {
+      .choices { grid-template-columns: minmax(0, 1fr); }
+      .filter-row select { min-width: 0; }
+    }
+
+    .timeline {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      list-style: none; gap: 5px; margin: 16px 0 0; padding: 0;
+    }
+    .timeline li { padding: 9px 11px; background: #253234; border-radius: 6px; }
+    .timeline li.generation { background: #345348; color: #eefaf3; }
+    .timeline strong, .timeline span { display: block; }
+    .timeline span { color: #c4d9d1; font-size: .9rem; }
+    .progress-line { display: flex; flex-wrap: wrap; gap: 7px 14px; align-items: baseline; margin: 12px 0; }
+    .progress-line progress { width: min(220px, 100%); accent-color: #a7ead4; }
+    .verified { font-size: .94rem; color: var(--muted); margin: .4rem 0 0; line-height: 1.6; }
+    .receipt {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px;
+      border: 1px solid var(--line); padding: 13px; margin: 0 0 25px; border-radius: 8px; background: #172021;
+    }
+    .receipt h2, .receipt .audit-status { grid-column: 1 / -1; }
+    .receipt p { margin: 0; }
+    .receipt code { font-size: .88rem; overflow-wrap: anywhere; color: #d9e7e4; }
+    .receipt-item { display: flex; flex-direction: column; gap: 3px; }
+    .choice small { color: #bccdca; font-size: .82rem; display: block; margin-top: 3px; line-height: 1.4; }
+    .catalog-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .button:disabled { opacity: .55; cursor: default; }
+    .player-panel { position: relative; }
+    @media (max-width: 525px) {
+      .receipt { grid-template-columns: minmax(0, 1fr); }
+      .timeline li { font-size: .84rem; padding: 8px 6px; }
+      .timeline span { font-size: .76rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <span>原 H3 与 Hypit 广告工作台</span>
+    <nav aria-label="下载与研究记录">
+      <a id="baseline" href="/realcar/" hidden>实拍研究对照</a>
+      <a id="download-batch" href="batch.zip" download hidden>下载整批 ZIP</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro" aria-label="交付进度">
+      <h1>母版与广告变体</h1>
+      <p class="secondary">只改中间一段，前后镜头沿用。用同一个时间点看车型、车漆和环境。</p>
+      <ol class="timeline" aria-label="三段镜头时间线">
+        <li><strong>开场</strong><span>0–6 秒，沿用母版</span></li>
+        <li class="generation"><strong>中段</strong><span>6–12 秒，原 H3 参考编辑</span></li>
+        <li><strong>收尾</strong><span>12–18 秒，沿用母版</span></li>
+      </ol>
+      <div class="progress-line">
+        <progress id="progress-meter" value="0" max="50" aria-label="变体导出进度"></progress>
+        <strong id="batch-count" aria-live="polite"></strong>
+        <span id="specification" class="secondary"></span>
+      </div>
+      <p id="run-status" class="secondary" role="status"></p>
+      <p id="batch-checks" class="verified"></p>
+    </section>
+
+    <section class="pair" aria-label="母版和变体播放">
+      <article class="player-panel">
+        <video id="master" controls playsinline preload="metadata" aria-label="Hypit 合成的广告母版"></video>
+        <div class="player-bar">
+          <h2>广告母版</h2>
+          <a id="download-master" download hidden>下载母版</a>
+        </div>
+      </article>
+      <article class="player-panel">
+        <video id="variant" controls playsinline preload="metadata" muted aria-label="选中变体"></video>
+        <div class="player-bar">
+          <h2 id="selected-title">选择变体后播放</h2>
+          <a id="download-variant" download hidden>下载此条</a>
+        </div>
+      </article>
+    </section>
+
+    <div class="transport">
+      <div class="playback-buttons" role="group" aria-label="同步播放与定位">
+        <button type="button" class="button" id="pair-control" aria-pressed="false">同刻播放</button>
+        <button type="button" class="button" data-jump="8">停在 8 秒</button>
+        <button type="button" class="button" data-jump="10">停在 10 秒</button>
+      </div>
+      <fieldset class="audio-field">
+        <legend>听哪边</legend>
+        <label><input type="radio" name="sound" value="master" checked>母版</label>
+        <label><input type="radio" name="sound" value="variant">选中变体</label>
+        <label><input type="radio" name="sound" value="silent">静音</label>
+      </fieldset>
+      <p class="notice" id="notice" role="status" hidden></p>
+    </div>
+
+    <section class="receipt" aria-labelledby="receipt-title" id="receipt" hidden>
+      <h2 id="receipt-title">这条变体的生成与核验</h2>
+      <p class="receipt-item"><span class="secondary">原 H3 图</span><code id="graph-id"></code></p>
+      <p class="receipt-item"><span class="secondary">Hypit 构建</span><code id="build-id"></code></p>
+      <p class="audit-status" id="common-frames"></p>
+      <p class="audit-status" id="full-pcm"></p>
+      <p class="audit-status" id="visual-status"></p>
+    </section>
+
+    <section aria-labelledby="catalog">
+      <div class="catalog-head">
+        <h2 id="catalog">筛选已生成的广告</h2>
+        <div class="catalog-actions">
+          <span id="match-count" class="secondary" aria-live="polite"></span>
+          <button type="button" class="button" id="refresh" hidden>刷新进度</button>
+          <button type="button" class="button" id="resume" hidden>继续未完成的任务</button>
+        </div>
+      </div>
+      <div class="filter-row">
+        <label>车型 <select id="filter-vehicle" aria-label="按车型筛选"></select></label>
+        <label>车漆 <select id="filter-paint" aria-label="按车漆筛选"></select></label>
+        <label>环境 <select id="filter-environment" aria-label="按环境筛选"></select></label>
+      </div>
+      <p class="secondary" id="empty" hidden></p>
+      <ul class="choices" id="choices"></ul>
+    </section>
+  </main>
+  <footer class="footer-links"><a href="manifest.json">查看生成和组片清单</a></footer>
+  <noscript><p>开启 JavaScript 后可筛选和同步播放。</p></noscript>
+
+  <script type="application/json" id="delivery-data">__DELIVERY_DATA__</script>
+  <script>
+    const byId = id => document.getElementById(id);
+    let manifest = { variants: [] };
+    try { manifest = JSON.parse(byId("delivery-data").textContent); } catch {}
+    const online = location.protocol === "http:" || location.protocol === "https:";
+    const master = byId("master");
+    const variant = byId("variant");
+    const players = [["master", master], ["variant", variant]];
+    const pairControl = byId("pair-control");
+    const jumps = [...document.querySelectorAll("[data-jump]")];
+    const notice = byId("notice");
+    const list = byId("choices");
+    const refresh = byId("refresh");
+    const resume = byId("resume");
+    const sounds = [...document.querySelectorAll("[name=sound]")];
+    const filters = Object.fromEntries(["vehicle", "paint", "environment"].map(name => [
+      name, byId("filter-" + name),
+    ]));
+    const terminalStates = ["complete", "completed", "succeeded", "done", "failed", "cancelled"];
+    const visualLabels = {
+      pending_review: "画面待审",
+      needs_revision: "画面需修改",
+      passed_sample_review: "抽样画面通过",
+    };
+    const businessLabels = {
+      pending_review: "待商业审片",
+      needs_revision: "待修改后审片",
+      approved: "已商业验收",
+    };
+    const stateLabels = {
+      queued: "已排队", running: "正在生成", packaging: "正在打包", complete: "出片完成",
+      completed: "出片完成", succeeded: "出片完成", done: "出片完成", failed: "任务未完成",
+      cancelled: "任务已取消", pending: "尚未开始",
+    };
+    const pendingSeeks = new Map();
+    let progress = {};
+    let selected = null;
+    let following = false;
+    let operation = 0;
+    let sound = "master";
+    let refreshing = false;
+    let poll = null;
+    let lastManifest = "";
+
+    function showNotice(message = "") {
+      notice.hidden = !message;
+      notice.textContent = message;
+    }
+
+    function chooseSound(name) {
+      sound = name;
+      for (const [id, player] of players) {
+        player.muted = id !== sound;
+        if (id === sound && player.volume === 0) player.volume = 1;
+      }
+      for (const radio of sounds) radio.checked = radio.value === sound;
+    }
+
+    function seek(player, target) {
+      if (player.readyState === 0) {
+        pendingSeeks.set(player, target);
+        return;
+      }
+      const end = Number.isFinite(player.duration) ? player.duration : (manifest.seconds || 18);
+      player.currentTime = Math.max(0, Math.min(target, end));
+      pendingSeeks.delete(player);
+    }
+
+    function playbackLabel() {
+      pairControl.setAttribute("aria-pressed", String(following));
+      pairControl.textContent = following ? "暂停两边" : "同刻播放";
+      pairControl.disabled = !selected || !master.getAttribute("src");
+      for (const button of jumps) button.disabled = !selected || !master.getAttribute("src");
+    }
+
+    function pausePair() {
+      operation++;
+      following = false;
+      master.pause();
+      variant.pause();
+      playbackLabel();
+    }
+
+    function alignVariant() {
+      if (!following || !selected || master.readyState === 0) return;
+      if (variant.readyState === 0 || Math.abs(master.currentTime - variant.currentTime) > .16) {
+        seek(variant, master.currentTime);
+      }
+    }
+
+    async function playPair() {
+      if (following) { pausePair(); return; }
+      if (pairControl.disabled) return;
+      const currentOperation = ++operation;
+      showNotice();
+      following = true;
+      if (master.ended) seek(master, 0);
+      seek(variant, master.currentTime);
+      playbackLabel();
+      try {
+        await Promise.all([master.play(), variant.play()]);
+      } catch {
+        if (operation !== currentOperation) return;
+        pausePair();
+        showNotice("还不能同时播放。等两边载入后再点同刻播放。");
+      }
+    }
+
+    function title(row) {
+      return row.title || [row.vehicle, row.paint, row.environment].join(" / ");
+    }
+
+    function visualStatus(row) {
+      const code = row.checks?.visual_status;
+      return visualLabels[code] || "画面待审";
+    }
+
+    function updateReceipt(row) {
+      byId("receipt").hidden = !row;
+      if (!row) return;
+      const checks = row.checks || {};
+      const expected = Math.round(12 * (manifest.fps || 24));
+      byId("graph-id").textContent = row.h3_graph_id || "暂未记入清单";
+      byId("build-id").textContent = row.hypit_build_id || "暂未记入清单";
+      byId("common-frames").textContent = Number.isInteger(checks.common_frames)
+        ? "开场与收尾：" + checks.common_frames + " / " + expected + " 帧与母版一致"
+        : "开场与收尾：待逐帧核验";
+      byId("full-pcm").textContent = checks.full_pcm === true
+        ? "声音：全片解码后与母版一致"
+        : checks.full_pcm === false ? "声音：与母版存在差异" : "声音：待核验";
+      byId("visual-status").textContent = "画面审片：" + visualStatus(row);
+    }
+
+    function view(row) {
+      if (selected?.id !== row?.id || selected?.file !== row?.file) {
+        const currentTime = master.currentTime;
+        pausePair();
+        selected = row || null;
+        if (selected) {
+          variant.src = selected.file;
+          seek(variant, currentTime);
+        } else if (variant.getAttribute("src")) {
+          variant.removeAttribute("src");
+          variant.load();
+        }
+        chooseSound(sound);
+        showNotice();
+      } else {
+        selected = row || null;
+      }
+      if (selected) {
+        byId("selected-title").textContent = title(selected);
+        variant.setAttribute("aria-label", title(selected));
+        byId("download-variant").href = selected.file;
+      } else {
+        byId("selected-title").textContent = "选择变体后播放";
+        variant.setAttribute("aria-label", "选中变体");
+      }
+      byId("download-variant").hidden = !selected;
+      for (const button of list.querySelectorAll("button")) {
+        button.setAttribute("aria-pressed", String(button.dataset.id === selected?.id));
+      }
+      updateReceipt(selected);
+      playbackLabel();
+    }
+
+    function rows() {
+      return (manifest.variants || []).filter(row => row.file);
+    }
+
+    function showChoices() {
+      const available = rows();
+      const filtered = available.filter(row => Object.entries(filters).every(
+        ([name, select]) => !select.value || row[name + "_id"] === select.value,
+      ));
+      list.replaceChildren();
+      for (const row of filtered) {
+        const item = document.createElement("li");
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "choice";
+        button.dataset.id = row.id;
+        const number = document.createElement("span");
+        const fallback = Number(row.id?.match(/(\d+)$/)?.[1]) || available.indexOf(row) + 1;
+        number.textContent = String(Number.isInteger(row.index) ? row.index : fallback).padStart(2, "0");
+        const label = document.createElement("span");
+        label.textContent = title(row);
+        const quality = document.createElement("small");
+        quality.textContent = visualStatus(row);
+        label.append(quality);
+        button.append(number, label);
+        button.addEventListener("click", () => view(row));
+        item.append(button);
+        list.append(item);
+      }
+      byId("match-count").textContent = filtered.length + " / " + available.length + " 条";
+      byId("empty").hidden = filtered.length > 0;
+      byId("empty").textContent = available.length ? "没有符合这些条件的广告。" : "变体生成后会出现在这里。";
+      view(filtered.find(row => row.id === selected?.id) || filtered[0]);
+    }
+
+    function updateFilters() {
+      const available = rows();
+      for (const [name, select] of Object.entries(filters)) {
+        const current = select.value;
+        const values = new Map(available.map(row => [row[name + "_id"], row[name]]));
+        select.replaceChildren(new Option("全部", ""));
+        for (const [id, label] of values) select.add(new Option(label, id));
+        select.value = values.has(current) ? current : "";
+        select.disabled = !values.size;
+      }
+      showChoices();
+    }
+
+    function updateManifest() {
+      const hasMaster = manifest.master && (
+        manifest.master_ready === true || progress.master_ready === true ||
+        (manifest.master_ready === undefined && progress.master_ready === undefined)
+      );
+      if (hasMaster && master.getAttribute("src") !== manifest.master) {
+        master.src = manifest.master;
+        byId("download-master").href = manifest.master;
+      }
+      byId("download-master").hidden = !hasMaster;
+      updateFilters();
+    }
+
+    function updateSummary() {
+      const completed = rows().length;
+      const total = progress.total || manifest.target_count || manifest.count || 50;
+      const done = Number.isInteger(progress.done) ? Math.max(completed, progress.done) : completed;
+      byId("progress-meter").max = total;
+      byId("progress-meter").value = Math.min(done, total);
+      byId("batch-count").textContent = done + " / " + total + " 条变体已出片";
+      const spec = [
+        master.getAttribute("src") ? "母版已出片" : "母版待出片",
+        manifest.seconds ? "每条 " + manifest.seconds + " 秒" : "",
+        manifest.width && manifest.height ? manifest.width + " × " + manifest.height : "",
+        manifest.fps ? manifest.fps + " 帧/秒" : "",
+      ].filter(Boolean);
+      byId("specification").textContent = spec.join(" · ");
+      const state = progress.state || manifest.state;
+      byId("run-status").textContent = progress.message || stateLabels[state] || "";
+      const graphs = Number.isInteger(manifest.h3_graphs) ? manifest.h3_graphs : "待记录";
+      const builds = Number.isInteger(manifest.hypit_builds) ? manifest.hypit_builds : "待记录";
+      const business = businessLabels[manifest.business_acceptance] || "待商业审片";
+      byId("batch-checks").textContent = "原 H3 图 " + graphs + " · Hypit 构建 " + builds +
+        "（两项均含母版） · " + business;
+      const readyZip = manifest.zip_ready === true || (
+        manifest.zip_ready !== false && completed >= total &&
+        (!state || ["completed", "complete", "done", "succeeded"].includes(state))
+      );
+      byId("download-batch").hidden = !online || !readyZip;
+      const entry = manifest.live?.submit;
+      resume.hidden = !online || typeof entry !== "string" || readyZip;
+      if (poll !== null && (readyZip || terminalStates.includes(state))) {
+        clearTimeout(poll);
+        poll = null;
+      }
+    }
+
+    async function readJson(endpoint) {
+      const response = await fetch(endpoint, { cache: "no-store" });
+      if (!response.ok) throw new Error(response.status);
+      return response.json();
+    }
+
+    function queueRefresh() {
+      if (poll !== null || !online) return;
+      const state = progress.state || manifest.state;
+      if (terminalStates.includes(state) || !byId("download-batch").hidden) return;
+      poll = setTimeout(() => {
+        poll = null;
+        refreshStatus(false);
+      }, 5000);
+    }
+
+    async function refreshStatus(requested) {
+      if (refreshing || !online) return;
+      refreshing = true;
+      refresh.disabled = true;
+      try {
+        const [media, running] = await Promise.allSettled([
+          readJson("manifest.json"), readJson("progress.json"),
+        ]);
+        if (running.status === "fulfilled") progress = running.value;
+        if (media.status === "fulfilled") {
+          const snapshot = JSON.stringify(media.value);
+          if (snapshot !== lastManifest ||
+              (progress.master_ready && !master.getAttribute("src"))) {
+            manifest = media.value;
+            lastManifest = snapshot;
+            updateManifest();
+          }
+        }
+        updateSummary();
+        if (requested && media.status === "rejected" && running.status === "rejected") {
+          showNotice("进度暂时读不到，当前可播放的视频可以继续查看。");
+        } else if (requested) {
+          showNotice();
+        }
+      } finally {
+        refresh.disabled = false;
+        refreshing = false;
+        queueRefresh();
+      }
+    }
+
+    async function resumeBatch() {
+      const entry = manifest.live?.submit;
+      if (!entry || resume.disabled) return;
+      resume.disabled = true;
+      try {
+        const target = new URL(entry, location.href);
+        if (target.origin !== location.origin) throw new Error("Invalid endpoint");
+        const response = await fetch(target, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ action: "resume" }),
+        });
+        if (!response.ok) throw new Error(response.status);
+        await refreshStatus(true);
+      } catch {
+        showNotice("当前无法继续这批任务。请先刷新进度。");
+      } finally {
+        resume.disabled = false;
+      }
+    }
+
+    for (const [id, player] of players) {
+      player.addEventListener("loadedmetadata", () => {
+        if (pendingSeeks.has(player)) seek(player, pendingSeeks.get(player));
+      });
+      player.addEventListener("pause", () => {
+        if (following && player.paused) pausePair();
+      });
+      player.addEventListener("ended", () => {
+        if (following) pausePair();
+      });
+      player.addEventListener("play", () => {
+        if (!following && sound !== "silent") chooseSound(id);
+      });
+      player.addEventListener("volumechange", () => {
+        if (!player.muted && player.volume > 0 && sound !== id) chooseSound(id);
+        else if (sound === id && (player.muted || player.volume === 0)) chooseSound("silent");
+      });
+      player.addEventListener("error", () => {
+        if (following) pausePair();
+        showNotice(player === master ? "母版暂时打不开。" : "这条变体暂时打不开，请换一条试试。");
+      });
+    }
+
+    for (const filter of Object.values(filters)) {
+      filter.addEventListener("change", showChoices);
+    }
+    for (const radio of sounds) radio.addEventListener("change", () => chooseSound(radio.value));
+    for (const button of jumps) {
+      button.addEventListener("click", () => {
+        pausePair();
+        const seconds = Number(button.dataset.jump);
+        seek(master, seconds);
+        seek(variant, seconds);
+      });
+    }
+    pairControl.addEventListener("click", playPair);
+    master.addEventListener("timeupdate", alignVariant);
+    master.addEventListener("seeking", alignVariant);
+    refresh.addEventListener("click", () => refreshStatus(true));
+    resume.addEventListener("click", resumeBatch);
+    chooseSound("master");
+    updateManifest();
+    updateSummary();
+    if (online) {
+      byId("baseline").hidden = false;
+      refresh.hidden = false;
+      lastManifest = JSON.stringify(manifest);
+      refreshStatus(false);
+    }
+  </script>
+</body>
+</html>

@@ -151,6 +151,8 @@ def native_call(bound, action):
 
 def get_master(work, options, emit):
     bound = {k: options[k] for k in ("prompt", "seed")}
+    if "seconds" in options:
+        bound["seconds"] = options["seconds"]
     bound["id"] = str(uuid.UUID(work.name))
     target, receipt = work / "master.mp4", work / "master-receipt.json"
     if receipt.exists() and target.is_file():
@@ -158,6 +160,7 @@ def get_master(work, options, emit):
         if (
             meta["prompt"] == bound["prompt"]
             and meta["seed"] == bound["seed"]
+            and ("seconds" not in bound or meta.get("seconds") == bound["seconds"])
             and sha(target) == meta["video_sha256"]
         ):
             return meta

@@ -7,6 +7,8 @@ import json
 import mimetypes
 import os
 import re
+import subprocess
+import sys
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -30,6 +32,7 @@ SAMPLE = ROOT / "evidence" / "story50" / "batch.zip"
 REALCAR_PILOT = ROOT / "evidence" / "realcar-pilot"
 REALCAR_REFINEMENT = ROOT / "evidence" / "realcar-refine"
 DELIVERY = ROOT / ".runtime" / "archive" / "delivery50" / "31" / "final"
+NATIVE_AD = ROOT / ".runtime" / "archive" / "native-delivery" / "32"
 RESEARCH_IMAGES = {
     "reflection": ROOT / "evidence/story50/reflection-control.jpg",
     "visual-upgrade": ROOT / "evidence/story50/visual-finish.jpg",
@@ -303,6 +306,22 @@ class Handler(BaseHTTPRequestHandler):
         studio = self.server.studio
         if path == "/sample-batch.zip":
             return self.send_file(SAMPLE, "prompt50", True)
+        if path == "/native-ad":
+            self.send_response(302)
+            self.send_header("Location", "/native-ad/")
+            self.end_headers()
+            return
+        if path.startswith("/native-ad/"):
+            member = path.removeprefix("/native-ad/") or "index.html"
+            work = NATIVE_AD / "final"
+            if member == "batch.zip" and (work / "package-receipt.json").is_file():
+                return self.send_file(work / member, "h3-hypit-ad-1-plus-50", True)
+            if member in {"index.html", "master.mp4", "manifest.json", "progress.json",
+                          "master-receipt.json", "visual-review.json", "package-receipt.json"}:
+                return self.send_file(work / member)
+            if re.fullmatch(r"variants/variant-0(?:0[1-9]|[1-4][0-9]|50)(?:-r2)?\.mp4", member):
+                return self.send_file(work / member)
+            return self.json(404, {"error": "未找到此批次的材料"})
         if path == "/delivery":
             self.send_response(302)
             self.send_header("Location", "/delivery/")
@@ -420,6 +439,21 @@ class Handler(BaseHTTPRequestHandler):
         if not self.local():
             return
         path = urlsplit(self.path).path
+        if path == "/native-ad/resume":
+            try:
+                size = int(self.headers.get("Content-Length", "0"))
+                if not 0 < size <= 128 or json.loads(self.rfile.read(size)) != {"action": "resume"}:
+                    return self.json(400, {"error": "只支持继续同一批次"})
+                progress = json.loads((NATIVE_AD / "final" / "progress.json").read_text())
+            except (OSError, ValueError):
+                return self.json(400, {"error": "批次或请求不可用"})
+            if progress["state"] != "incomplete":
+                return self.json(409, {"error": "批次正在运行或已经完成"})
+            with (NATIVE_AD / "resume.log").open("ab") as log:
+                subprocess.Popen([sys.executable, "-u", "-m", "engine.native_ad_delivery", "--local-workers", "2"],
+                                 cwd=ROOT, stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT,
+                                 start_new_session=True)
+            return self.json(202, {"message": "正在按同一请求号续跑，已核验的镜头和成片将复用。"})
         retry = re.fullmatch("/api/jobs/(" + ID + ")/resume", path)
         if retry:
             studio = self.server.studio

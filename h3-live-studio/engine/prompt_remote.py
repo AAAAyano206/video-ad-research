@@ -74,6 +74,9 @@ def execute(spec):
     job = ROOT / ident
     job.mkdir(mode=0o700, parents=True, exist_ok=True)
     bound = {"id": ident, "prompt": spec["prompt"], "seed": spec["seed"]}
+    seconds = spec.get("seconds", 15)
+    if type(seconds) is not int or seconds not in (6, 15):
+        raise ValueError("原 H3 母版支持 6 秒镜头或 15 秒连续片")
     if (
         not isinstance(bound["prompt"], str)
         or not 1 <= len(bound["prompt"].strip()) <= 1200
@@ -106,7 +109,7 @@ def execute(spec):
                 {
                     "model": "MiniMax-H3",
                     "content": [{"type": "text", "text": bound["prompt"]}],
-                    "duration": 15,
+                    "duration": seconds,
                     "ratio": "16:9",
                     "resolution": "native",
                     "local_options": {
@@ -166,7 +169,7 @@ def execute(spec):
                     "prompt_id": pid,
                     "prompt": bound["prompt"],
                     "seed": bound["seed"],
-                    "seconds": 15,
+                    "seconds": seconds,
                     "steps": 4,
                     "width": 384,
                     "height": 256,
@@ -180,4 +183,7 @@ def execute(spec):
                     ),
                 },
             )
-        return json.loads(meta.read_text())
+        result = json.loads(meta.read_text())
+        if result["seconds"] != seconds:
+            raise ValueError("同一母版任务已绑定不同的时长")
+        return result
