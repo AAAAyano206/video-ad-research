@@ -1,0 +1,28 @@
+{
+  "case": "licensed-shot",
+  "seed": 29001,
+  "steps": 4,
+  "seconds": 15,
+  "width": 384,
+  "height": 256,
+  "provider": "ModelArts",
+  "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+  "prompt_id": "ab98d875-f5e8-49d2-ad1e-3da091601cfa",
+  "research_task": "7174052563ea56dcb54ca30c3a777788",
+  "prompt": "Use <Video 1> as the full fifteen-second reference for this uninterrupted shot. Recreate this same single continuous daylight street tracking shot of the dark graphite gray Ferrari 458 Italia coupe. Match the original timing and camera framing: the car approaches nearly head-on, turns to screen left as the camera follows, passes through left-facing full side profile then continues away into a rear three-quarter view. Keep the same wheelbase, wheels, side window shape, graphite metallic paint, stone building and blue shade changing to bright sunlight, and preserve where glare moves across paint and windshield and where tire shadows touch the road. Keep timing of foreground motorcycles occluding car only at the end. Keep one take without cuts, no added graphics or invented signage.",
+  "source_sha256": "3675999923593888d396c2e7c8cac9c6859b0b9e112ee7e20ec7658bd41f705e",
+  "conditioned_reference_sha256": "e26fda8145456ff2734c3f86cb18a172f84f107f3b5ef5960378d6728fc8fd0e",
+  "conditioned_reference_seconds": 15.0,
+  "video_sha256": "8025165180fa586c833e88e62c22e6d35e3857392d0d359364903dee874fbf15",
+  "queued_when_idle": true,
+  "graph_count": 1,
+  "service_pids_unchanged": true,
+  "submit_to_fetch_seconds": 142.139,
+  "output_probe": {
+    "seconds": 15.0,
+    "decoded_frames": 360,
+    "width": 384,
+    "height": 256,
+    "fps": "24"
+  }
+}

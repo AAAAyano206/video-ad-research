@@ -9,5 +9,6 @@ The photographs from Poly Haven are dedicated to the public domain under Creativ
 | `coast.hdr`, `coast.jpg` | [Simon's Town Harbour](https://polyhaven.com/a/simons_town_harbour), Greg Zaal | 1K Radiance HDR for reflected light. A 4K equirectangular source was tone mapped and encoded as sRGB JPEG for projection. |
 | `studio-ground.jpg`, `studio-normal.jpg` | [Concrete Floor](https://polyhaven.com/a/concrete_floor), eye-candy.xyz | 1K albedo converted to neutral grayscale and lighter contrast; 1K GL normal map. |
 | `coast-ground.jpg`, `coast-normal.jpg` | [Clean Asphalt](https://polyhaven.com/a/clean_asphalt), Dimitrios Savva | 1K albedo and GL normal references for contact planes. |
+| `street.hdr`, `street.jpg` | [Wide Street 01](https://polyhaven.com/a/wide_street_01), Sergej Majboroda | 1K Radiance HDR and a resized sRGB projection. An approximate urban lighting source for the Ferrari study. |
 
 The coastal photograph is displayed as an undistorted spherical backdrop behind a separately rendered paved quay. The studio uses a physical floor and Photo Studio 01 for reflected light. Outdoors the brightest pixel in the harbor HDR supplies the approximate direction for the sun. These are rendered product scenes with photographic environment assets.

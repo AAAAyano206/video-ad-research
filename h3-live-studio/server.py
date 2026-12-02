@@ -27,6 +27,7 @@ BASELINE = (
 SCENES = {"closing": "收尾 · 傍晚车间", "opening": "开场 · 展厅红车"}
 ID = r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
 SAMPLE = ROOT / "evidence" / "story50" / "batch.zip"
+REALCAR_PILOT = ROOT / "evidence" / "realcar-pilot"
 RESEARCH_IMAGES = {
     "reflection": ROOT / "evidence/story50/reflection-control.jpg",
     "visual-upgrade": ROOT / "evidence/story50/visual-finish.jpg",
@@ -300,6 +301,16 @@ class Handler(BaseHTTPRequestHandler):
         studio = self.server.studio
         if path == "/sample-batch.zip":
             return self.send_file(SAMPLE, "prompt50", True)
+        if path == "/realcar":
+            self.send_response(302)
+            self.send_header("Location", "/realcar/")
+            self.end_headers()
+            return
+        if path.startswith("/realcar/"):
+            member = path.removeprefix("/realcar/") or "index.html"
+            if member in {"index.html", "comparison.mp4", "comparison.jpg", "detail.jpg", "review.json"}:
+                return self.send_file(REALCAR_PILOT / member)
+            return self.json(404, {"error": "未找到该对照材料"})
         if path == "/sample":
             self.send_response(302); self.send_header("Location", "/sample/"); self.end_headers()
             return

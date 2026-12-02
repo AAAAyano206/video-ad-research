@@ -8,8 +8,8 @@ import { chromium } from "playwright-core";
 const root = path.dirname(fileURLToPath(import.meta.url));
 const specPath = process.argv[2];
 const spec = JSON.parse(readFileSync(specPath, "utf8"));
-const allowed = ["/render.html", "/scene.mjs", "/studio-look.mjs", "/coast-look.mjs", "/node_modules/three/", "/models/", "/environments/"];
-const types = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".json": "application/json", ".jpg": "image/jpeg" };
+const allowed = ["/render.html", "/scene.mjs", "/studio-look.mjs", "/coast-look.mjs", "/realcar-track.mjs", "/node_modules/three/", "/models/", "/environments/"];
+const types = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".json": "application/json", ".jpg": "image/jpeg", ".wasm": "application/wasm" };
 
 const server = createServer((request, response) => {
   const url = new URL(request.url, "http://127.0.0.1");

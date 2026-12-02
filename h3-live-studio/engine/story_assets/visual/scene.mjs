@@ -1,11 +1,13 @@
 import * as THREE from "three";
 import { HDRLoader } from "three/addons/loaders/HDRLoader.js";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { DRACOLoader } from "three/addons/loaders/DRACOLoader.js";
+import { projectRealCar, closeFerrariCabin, streetShade } from "./realcar-track.mjs";
 import { makeStudio } from "./studio-look.mjs";
 import { makeCoast } from "./coast-look.mjs";
 
 const paintColors = {
-  blue: 0x173c75, red: 0xb41d29, silver: 0xadb4c0, green: 0x215348, black: 0x24262e,
+  blue: 0x173c75, red: 0xb41d29, silver: 0xadb4c0, green: 0x215348, black: 0x24262e, graphite: 0x3a4146,
 };
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setPixelRatio(1);
@@ -23,6 +25,8 @@ const environments = new Map();
 let currentCar, currentEnvironment, contact;
 const hf = new HDRLoader();
 const lf = new GLTFLoader();
+const draco = new DRACOLoader().setDecoderPath("/node_modules/three/examples/jsm/libs/draco/gltf/");
+lf.setDRACOLoader(draco);
 const tl = new THREE.TextureLoader();
 const lighting = new THREE.HemisphereLight(0xe8efff, 0x625752, .52);
 scene.add(lighting);
@@ -37,7 +41,7 @@ key.shadow.camera.far = 20;
 key.shadow.normalBias = .018;
 key.shadow.bias = -.00012;
 key.shadow.radius = 2.8;
-scene.add(key);
+scene.add(key, key.target);
 
 const bounce = new THREE.DirectionalLight(0xe3ecff, .42);
 bounce.position.set(-3, 3, -5);
@@ -47,6 +51,8 @@ async function loadCar(id) {
   if (cars.has(id)) return cars.get(id);
   const loaded = await lf.loadAsync(`/models/${id}.glb`);
   const car = loaded.scene;
+  const matching = id === "ferrari-458";
+  if (matching) car.rotation.y = Math.PI;
   const sourceBounds = new THREE.Box3().setFromObject(car);
   const dimensions = sourceBounds.getSize(new THREE.Vector3());
   if (dimensions.z < 2 || dimensions.z > 8 || dimensions.y > 4) {
@@ -57,14 +63,35 @@ async function loadCar(id) {
   car.updateMatrixWorld(true);
   const footprints = [];
   const painted = new Set();
+  const wheels = [];
+  const rig = new THREE.Group();
+  rig.add(car);
   car.traverse(node => {
-    if (/^Wheel_(?:FL|FR|RL|RR)$/.test(node.name)) {
+    if (/^wheel_(?:fl|fr|rl|rr)$/i.test(node.name)) {
+      wheels.push({ node, rest: node.quaternion.clone() });
       const bounds = new THREE.Box3().setFromObject(node);
       const center = bounds.getCenter(new THREE.Vector3());
       const size = bounds.getSize(new THREE.Vector3());
       footprints.push({ x: center.x, z: center.z, width: Math.max(.16, size.x) * 1.26, length: Math.max(.39, size.z * .76) });
     }
     if (!node.isMesh) return;
+    if (matching && node.material?.name === "Body_Color") {
+      node.material = new THREE.MeshPhysicalMaterial({
+        name: "Paint_458", color: 0x3a4146, roughness: .27, metalness: .58,
+        clearcoat: 1, clearcoatRoughness: .07,
+      });
+    }
+    if (matching && /^metal_(?:chrome|gray)$/.test(node.material?.name || "")) {
+      node.material.metalness = .54;
+      node.material.roughness = .27;
+      node.material.color.setHex(node.material.name === "metal_chrome" ? 0xbcc4ce : 0x747b81);
+    }
+    if (matching && node.material?.name === "Glass_Gray") {
+      node.material = new THREE.MeshPhysicalMaterial({
+        name: "Glass_458", color: 0x4e6979, metalness: .08, roughness: .105,
+        transparent: true, opacity: .50, side: THREE.DoubleSide, depthWrite: false,
+      });
+    }
     const surfaces = Array.isArray(node.material) ? node.material : [node.material];
     node.castShadow = surfaces.some(surface => !surface.transparent && !/^Glass/i.test(surface.name));
     node.receiveShadow = true;
@@ -81,7 +108,8 @@ async function loadCar(id) {
     }
   });
   if (!painted.size) throw new Error(`Missing named paint material for ${id}`);
-  const item = { car, dimensions, painted, footprints };
+  if (matching) closeFerrariCabin(rig, painted.values().next().value);
+  const item = { rig, dimensions, painted, footprints, wheels };
   cars.set(id, item);
   return item;
 }
@@ -95,8 +123,8 @@ async function loadEnvironment(id) {
   const [hdr, panorama, concrete, normal] = await Promise.all([
     hf.loadAsync(`/environments/${id === "studio" ? "studio-light" : id}.hdr`),
     tl.loadAsync(`/environments/${id}.jpg`),
-    tl.loadAsync(`/environments/${id}-ground.jpg`),
-    tl.loadAsync(`/environments/${id}-normal.jpg`),
+    tl.loadAsync(`/environments/${id === "street" ? "coast" : id}-ground.jpg`),
+    tl.loadAsync(`/environments/${id === "street" ? "coast" : id}-normal.jpg`),
   ]);
   hdr.mapping = THREE.EquirectangularReflectionMapping;
   const prefilter = new THREE.PMREMGenerator(renderer);
@@ -118,10 +146,12 @@ async function loadEnvironment(id) {
     roughness: id === "studio" ? .48 : .9, metalness: 0,
     clearcoat: id === "studio" ? .32 : 0, normalScale: new THREE.Vector2(.25, .25),
   });
-  const floorGeometry = id === "studio" ? new THREE.CircleGeometry(95, 96) : new THREE.PlaneGeometry(24, 130);
+  const floorWidth = id === "street" ? 180 : 24;
+  const floorGeometry = id === "studio" ? new THREE.CircleGeometry(95, 96) : new THREE.PlaneGeometry(floorWidth, 130);
   const floor = new THREE.Mesh(floorGeometry, floorMaterial);
   floor.rotation.x = -Math.PI / 2;
   stage.add(floor);
+  if (id === "street") stage.add(streetShade());
   floor.receiveShadow = true;
   const studioLook = id === "studio" ? makeStudio({ stage, floor, renderer }) : null;
   const coastLook = id === "coast" ? makeCoast({ stage, floor }) : null;
@@ -160,7 +190,9 @@ async function select(job) {
   camera.aspect = job.width / job.height;
   camera.updateProjectionMatrix();
   const [car, env] = await Promise.all([loadCar(job.vehicle_id), loadEnvironment(job.environment_id)]);
-  if (currentCar) scene.remove(currentCar.car);
+  if (currentCar) scene.remove(currentCar.rig);
+  key.target.position.set(0, 0, 0);
+  camera.clearViewOffset();
   if (currentEnvironment) scene.remove(currentEnvironment.stage);
   if (contact) {
     scene.remove(contact.group);
@@ -173,18 +205,21 @@ async function select(job) {
   const polished = photo && job.reflectionTrial !== "photo";
   for (const material of car.painted) {
     material.color.set(paintColors[job.paint_id]);
-    material.metalness = .37;
+    material.metalness = job.vehicle_id === "ferrari-458" ? .54 : .37;
     material.roughness = .26;
     material.envMapIntensity = 1.23;
     if (material.isMeshPhysicalMaterial) {
       material.clearcoat = .96;
-      material.clearcoatRoughness = polished ? (job.photoRoughness ?? env.cfg.photoRoughness) : .18;
+      material.clearcoatRoughness = job.vehicle_id === "ferrari-458" ? .075 :
+        (polished ? (job.photoRoughness ?? env.cfg.photoRoughness) : .18);
     }
   }
   currentCar = car;
   currentEnvironment = env;
   contact = shadowFootprints(car.footprints);
-  scene.add(car.car, env.stage, contact.group);
+  car.rig.position.set(0, 0, 0);
+  car.rig.rotation.y = 0;
+  scene.add(car.rig, env.stage, contact.group);
   scene.environment = photo || !studio ? env.specular.texture : studio.environment.texture;
   scene.environmentIntensity = photo ? (job.photoGain ?? env.cfg.photoGain) : env.cfg.reflectance || 1;
   const negative = job.camera[0].azimuth < 0;
@@ -242,6 +277,12 @@ function pose(time, keys) {
 }
 
 function draw(seconds, job) {
+  if (job.vehicle_id === "ferrari-458") {
+    projectRealCar({ seconds, keys: job.camera, car: currentCar, contact, camera, scene, key, bounce });
+    renderer.shadowMap.needsUpdate = true;
+    renderer.render(scene, camera);
+    return;
+  }
   const point = pose(seconds, job.camera);
   const azimuth = THREE.MathUtils.degToRad(point.azimuth);
   const radius = 6.8 * (point.distanceScale || 1) * Math.max(1, currentCar.dimensions.z / 4.60);
