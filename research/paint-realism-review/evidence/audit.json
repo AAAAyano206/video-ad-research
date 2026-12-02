@@ -1,0 +1,49 @@
+{
+  "scope": "one red candidate for research, visual approval pending",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "previous_sha256": "35a7746d46d80b6093ad986adb02fd3444e20544727c39deb432c001b2fb5361",
+  "pilot_sha256": "c26ce156612cbbaf4490b3b4cf2c6b8810c3f6608b9107b1f820c0cf6f39a424",
+  "frames": 144,
+  "pcm_original_identical": true,
+  "background_zero_shift_frames": 144,
+  "background_p05_gradient_cosine_before_after": [
+    0.854104,
+    0.860038
+  ],
+  "glass_wheel_rgb_mae_before_after": {
+    "glass": [
+      1.439815,
+      1.399306
+    ],
+    "wheel": [
+      1.502893,
+      1.438079
+    ]
+  },
+  "glass_wheel_within_prior_based_guard": true,
+  "hood_door_measurements": {
+    "hood": {
+      "flash_p95_rgb_before_after": [
+        2.091039,
+        2.353489
+      ],
+      "coverage_pct_before_after": [
+        100.0,
+        100.0
+      ]
+    },
+    "door": {
+      "flash_p95_rgb_before_after": [
+        1.553172,
+        1.474603
+      ],
+      "coverage_pct_before_after": [
+        100.0,
+        100.0
+      ]
+    }
+  },
+  "comparison_scope": "Prior technical checks were about geometry and color stability; user rejected paint appearance.",
+  "unique_h3_donor_calls": 1,
+  "new_h3_text_to_video_calls": 0
+}

@@ -1,0 +1,27 @@
+{
+  "worker": 2,
+  "seed": 32021,
+  "prompt": "Use <Video 1> for the actual continuous car motion and camera, <Image 1> for exact vehicle and same camera angle, and edit only the existing silver exterior paint surface to deep dark burgundy metallic automotive paint with optically clear gloss. Preserve silhouette, doors, wheelbase, wheels, lights, mirror shape, existing windows, coastal sea horizon, barrier, ground, driver, contact shadow and composition. Maintain direction of illumination in the source. Show coherent bright warm guardrail and sky reflections that curve smoothly over the hood, shoulder and side panels and a cooler and darker reflected road below, with natural soft transitions through the shape rather than flat color. Photoreal live-action automotive commercial, one uninterrupted exact source shot. This is a material reference. No new camera, trim, trim color or text.",
+  "reference_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "anchor_sha256": "7bcbb46cd74dd23ccca389472dadf556d5edfb899bf0538bdbd9216951e38ae0",
+  "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+  "provider": "ModelArts",
+  "graph_count": 1,
+  "prompt_id": "bdb17784-d3c9-45f4-af2f-ac67d6f15acb",
+  "task": "bfaec28acd245564b640348aee33e14b",
+  "steps": 4,
+  "requested_seconds": 6,
+  "video_sha256": "f6b99d9ac9d88d3bdb25c474e5155072f0b5f20895461e1fc82533d33959c28a",
+  "queued_when_idle": true,
+  "service_pids_unchanged": true,
+  "elapsed_seconds": 27.57,
+  "conditioned_reference_sha256": "f8e5992d4cb63a5d6ee7f36afad22c4c8571eadf0553232d49159fa24a784f71",
+  "conditioned_reference_seconds": 6.0,
+  "output_probe": {
+    "seconds": 6.0,
+    "decoded_frames": 144,
+    "width": 384,
+    "height": 256,
+    "fps": "24"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "categories": {
+    "master": "银灰母版",
+    "before": "上一轮潜空间版",
+    "after": "红色材质试片",
+    "donor": "H3 材质参考（仅对照）"
+  },
+  "same_geometry_columns": [
+    "master",
+    "before",
+    "after"
+  ],
+  "reference_only_column": "donor",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "previous_delivered_sha256": "35a7746d46d80b6093ad986adb02fd3444e20544727c39deb432c001b2fb5361",
+  "h3_reference_sha256": "f6b99d9ac9d88d3bdb25c474e5155072f0b5f20895461e1fc82533d33959c28a",
+  "input_pilot_sha256": "39aef4ee17f3beb62a2a4ecff4fdaa6c37845c584e65e901ab3b3cdf3cc9c1e6",
+  "delivered_pilot_sha256": "c26ce156612cbbaf4490b3b4cf2c6b8810c3f6608b9107b1f820c0cf6f39a424",
+  "comparison": {
+    "file_sha256": "6cc03a0c78043e44e02671fd48da08b96feace21e038c4b2a68fe82031562ad1",
+    "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+    "frames": 144,
+    "fps": 24,
+    "seconds": 6,
+    "width": 816,
+    "height": 632
+  },
+  "contact_sha256": "3554561c9644ebfe9c206d58f634e748e580c878694e53bb0b0290cfb08f2f6a",
+  "contact_frames": [
+    64,
+    104,
+    134
+  ],
+  "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+  "crf": 8,
+  "hypit_builds": [
+    {
+      "name": "mother",
+      "build_id": "bld_20261202T131554079Z_A6BB3365C8",
+      "targets": [
+        "master"
+      ],
+      "local_operations": 3,
+      "external_provider_requests": 0,
+      "build_wall_s": 2.386,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    },
+    {
+      "name": "group-001",
+      "build_id": "bld_20261202T131557714Z_1A18561955",
+      "targets": [
+        "variant-001"
+      ],
+      "local_operations": 3,
+      "external_provider_requests": 0,
+      "build_wall_s": 2.134,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    }
+  ],
+  "hypit_local_operations": 6,
+  "hypit_external_provider_requests": 0
+}
