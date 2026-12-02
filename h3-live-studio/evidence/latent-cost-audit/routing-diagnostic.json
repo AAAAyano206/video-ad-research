@@ -1,0 +1,145 @@
+{
+  "scope": "Retrospective grouping of the three-timestamp flags from the existing 50 outputs; not independent or full-ad review. Retrospective routing sensitivity, no executed hybrid production.",
+  "same_50_outputs_flags": 20,
+  "matrix": [
+    {
+      "environment_id": "rail",
+      "environment": "暖色护栏",
+      "vehicle_id": "coupe",
+      "vehicle": "双门轿跑",
+      "sample_count": 5,
+      "needs_revision": 0
+    },
+    {
+      "environment_id": "rail",
+      "environment": "暖色护栏",
+      "vehicle_id": "suv",
+      "vehicle": "SUV",
+      "sample_count": 5,
+      "needs_revision": 4
+    },
+    {
+      "environment_id": "rail",
+      "environment": "暖色护栏",
+      "vehicle_id": "pickup",
+      "vehicle": "皮卡",
+      "sample_count": 5,
+      "needs_revision": 0
+    },
+    {
+      "environment_id": "rail",
+      "environment": "暖色护栏",
+      "vehicle_id": "wagon",
+      "vehicle": "旅行车",
+      "sample_count": 5,
+      "needs_revision": 0
+    },
+    {
+      "environment_id": "rail",
+      "environment": "暖色护栏",
+      "vehicle_id": "sedan",
+      "vehicle": "四门轿车",
+      "sample_count": 5,
+      "needs_revision": 0
+    },
+    {
+      "environment_id": "stone",
+      "environment": "暮色石墙",
+      "vehicle_id": "coupe",
+      "vehicle": "双门轿跑",
+      "sample_count": 5,
+      "needs_revision": 0
+    },
+    {
+      "environment_id": "stone",
+      "environment": "暮色石墙",
+      "vehicle_id": "suv",
+      "vehicle": "SUV",
+      "sample_count": 5,
+      "needs_revision": 4
+    },
+    {
+      "environment_id": "stone",
+      "environment": "暮色石墙",
+      "vehicle_id": "pickup",
+      "vehicle": "皮卡",
+      "sample_count": 5,
+      "needs_revision": 4
+    },
+    {
+      "environment_id": "stone",
+      "environment": "暮色石墙",
+      "vehicle_id": "wagon",
+      "vehicle": "旅行车",
+      "sample_count": 5,
+      "needs_revision": 4
+    },
+    {
+      "environment_id": "stone",
+      "environment": "暮色石墙",
+      "vehicle_id": "sedan",
+      "vehicle": "四门轿车",
+      "sample_count": 5,
+      "needs_revision": 4
+    }
+  ],
+  "stone_non_coupe_non_silver": {
+    "total": 16,
+    "flagged": 16,
+    "ids": [
+      "variant-012",
+      "variant-014",
+      "variant-018",
+      "variant-020",
+      "variant-022",
+      "variant-024",
+      "variant-028",
+      "variant-030",
+      "variant-032",
+      "variant-034",
+      "variant-038",
+      "variant-040",
+      "variant-042",
+      "variant-044",
+      "variant-048",
+      "variant-050"
+    ]
+  },
+  "outside_group": {
+    "total": 34,
+    "flagged": 4,
+    "ids_with_flags": [
+      "variant-011",
+      "variant-013",
+      "variant-017",
+      "variant-019"
+    ]
+  },
+  "matched_prompt_versions_for_group": {
+    "passed_sample_review": 15,
+    "needs_revision": 1
+  },
+  "route_16_prompt_34_latent": {
+    "server_seconds_all_prompt": 1143.566,
+    "generation_without_setup_s": 489.729,
+    "warm_setup": {
+      "sum_server_seconds": 534.246,
+      "saving_pct_vs_all_prompt": 53.282
+    },
+    "cold_setup": {
+      "sum_server_seconds": 953.007,
+      "saving_pct_vs_all_prompt": 16.664
+    },
+    "assumption": "Uses the observed seconds for each identical order and both routes. Same initial Hypit work, one build per order. Excludes remaining rework, transmission and human review."
+  },
+  "next_small_development_set": [
+    "variant-012",
+    "variant-024",
+    "variant-044"
+  ],
+  "geometry_anchor_controls": [
+    "variant-016",
+    "variant-026",
+    "variant-046"
+  ]
+}
