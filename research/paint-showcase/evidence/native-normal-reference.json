@@ -1,0 +1,91 @@
+{
+  "method": "tracked projected side-panel cross-section with reflected view rays and a measured-scene environment",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "native_source_sha256": "234a5f8f93253c254f73ead88a94f3a448e1bb8d20fca1fbfd78906829a7a542",
+  "native_lineage_sha256": "be4215748e1d01355ba94db6df921c13e2ef9c774dfbd9d02e74abb8646f743c",
+  "h3_direct_used_as_input": false,
+  "fixed_silver_tracking_sha256": "5d5a176fc376df07debc7de184ac4fd089104d60bf2c9da94c8edc03e2298025",
+  "tracked_fields_sha256": "0161e9b3ab9e8a2822a0f7d1b61a79d3f146eb9d8e40ed049708cab499076f90",
+  "survey": "Approximate normal field, not a surveyed 3D geometry. Fit silver luma on sparse non-held-out samples only.",
+  "parametric_shape": [
+    0.36,
+    0.39,
+    0.088
+  ],
+  "horizon": -0.2,
+  "fit_coefficients": [
+    0.27483494643906325,
+    0.1630787129964204,
+    -0.05713680324482889,
+    0.0008256348907634705,
+    0.0011679538312799297
+  ],
+  "training_mse": 0.004642929348868162,
+  "training_pixel_count": 1978,
+  "heldout_frames": [
+    64,
+    104,
+    134
+  ],
+  "heldout": {
+    "64": {
+      "heldout_silver_luma_pearson": 0.768304742416091,
+      "supported_silver_pixels": 1502,
+      "native_pixels_changed": 2304,
+      "native_local_mean_abs_luma_delta": 4.757908821105957,
+      "native_local_p10_p90_luma_delta": [
+        -8.7355,
+        5.9226
+      ]
+    },
+    "104": {
+      "heldout_silver_luma_pearson": 0.7943508264882223,
+      "supported_silver_pixels": 2801,
+      "native_pixels_changed": 3983,
+      "native_local_mean_abs_luma_delta": 4.269887447357178,
+      "native_local_p10_p90_luma_delta": [
+        -7.416,
+        5.7782
+      ]
+    },
+    "134": {
+      "heldout_silver_luma_pearson": 0.7291160041831126,
+      "supported_silver_pixels": 2320,
+      "native_pixels_changed": 3213,
+      "native_local_mean_abs_luma_delta": 3.8071630001068115,
+      "native_local_p10_p90_luma_delta": [
+        -5.8504,
+        5.706
+      ]
+    }
+  },
+  "motion_stability": {
+    "evaluated_adjacent_frame_pairs": 142,
+    "p95_frame_p90_normal_angle_degrees": 3.57131071090698
+  },
+  "geometry_checks_passed": true,
+  "native_effect_checks_passed": true,
+  "guide_usage": "Measured sky/road color from frozen silver only. The horizon color is a fixed modeling assumption.",
+  "reference_sha256s": {
+    "neutral": "b14de6b5e1c5d9f4a7d792d32031545b628780109abfa67b25ea6a5dae2e2fb2",
+    "normal": "d90117070bee9b1c6dc0147decb41fec95ff82709f749b6bc3cb702d6ddef99e"
+  },
+  "variants": {
+    "neutral": {
+      "sha256": "b14de6b5e1c5d9f4a7d792d32031545b628780109abfa67b25ea6a5dae2e2fb2",
+      "rgb_before_encoding_sha256": "5bd88599a8fdd5ad2f82db684b12c706caad51b891d29647a9c5ae3c68d6c211"
+    },
+    "normal": {
+      "sha256": "d90117070bee9b1c6dc0147decb41fec95ff82709f749b6bc3cb702d6ddef99e",
+      "rgb_before_encoding_sha256": "999952758b5f414daa7de64ebbfd5d36e2eca12d7d7e19aee764301f751907af"
+    }
+  },
+  "pre_encode_mask_sha256": "ce8775d189034462c999c5d587bbf70a2a8b52b3feada455145c0d2914ef1a93",
+  "figure_sha256": "76e0d42a84e7b3e0fa45ff8f5518bb0f4a2290e44d92db1bcf164dd333068d57",
+  "outside_matte_rgb_changed_before_encode": 0,
+  "native_resolution": [
+    576,
+    384
+  ],
+  "codec": "H.264 qp 0 yuv420p 576x384 24fps 158 frames"
+}

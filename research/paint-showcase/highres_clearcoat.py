@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 from pathlib import Path
+import subprocess
 
 import cv2
 import numpy as np
@@ -12,22 +13,25 @@ from guided_highres_warm import save_latent
 from highres_merge import checked, load
 from highres_shadow import state, vae
 from material_latent import intervention
+from native_vae_budget import bounded_vae, stock_budget
 
 WORK, REF = high.WORK.parent, high.ref
 
 
-def run(out, source, target, worker):
+def run(out, source, target, worker, target_kind, use_stock_budget):
     out.mkdir(parents=True, exist_ok=True)
     prior = load(source / 'lineage.json')
     recipe = load(target / 'receipt.json')
+    inherited_rank = (prior.get('rank_three_reflection_intervention') or prior.get('prior_rank_three')
+                      or prior.get('prior_reflection_rank_three'))
     if (prior['master_sha256'] != recipe['master_sha256']
             or prior['selected_picture_sha256'] != recipe['native_source_sha256']
-            or recipe['h3_direct_used_as_input'] is not False):
+            or recipe['h3_direct_used_as_input'] is not False or not inherited_rank or inherited_rank['rank'] != 3):
         raise ValueError('The material target was not created from the frozen, same-shot candidate')
     picture = checked(source / 'red.mp4', prior['selected_picture_sha256'])
     original = high.read(picture)
     with np.load(checked(target / 'masks.npz', recipe['pre_encode_mask_sha256']), allow_pickle=False) as masks:
-        support = masks['clearcoat'].astype(np.float32)
+        support = masks[target_kind].astype(np.float32)
     if support.shape != (high.N, high.H, high.W) or not np.isfinite(support).all() or support.min() < 0 or support.max() > 1:
         raise ValueError('Unexpected shape or range for the tracked material field')
     replay = out / 'replay'
@@ -41,16 +45,28 @@ def run(out, source, target, worker):
     gate = REF.smoothstep(np.stack(pool), .025, .44)[None, None]
 
     pids = state(worker)['pids']
+    budget = stock_budget() if use_stock_budget else None
+
+    def run_vae(operation, path, folder):
+        if budget is not None:
+            return bounded_vae(operation, path, folder, worker, pids, budget)
+        return vae(operation, path, folder, worker, pids)
+
     latent_paths, codes, encodes = {}, {}, {}
-    for name in ('neutral', 'clearcoat'):
+    for name in ('neutral', target_kind):
         refpath = checked(target / f'{name}.mp4', recipe['reference_sha256s'][name])
-        latent_paths[name], encodes[name] = vae('encode', refpath, out / 'encodes' / name, worker, pids)
+        if budget is not None:
+            header = subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
+                                             'stream=width,height,nb_frames', '-of', 'csv=p=0', str(refpath)], text=True, timeout=15)
+            if header.strip() != f'{high.W},{high.H},158':
+                raise ValueError('Reference shape differs from the verified tiled H3 VAE memory bound')
+        latent_paths[name], encodes[name] = run_vae('encode', refpath, out / 'encodes' / name)
         codes[name] = high.prior.masked.read_tensor(latent_paths[name])
         print(f'{name} encode: {encodes[name]["seconds"]:.3f}s', flush=True)
-    raw_control, control_receipt = vae('decode', latent_paths['neutral'], out / 'neutral-decode', worker, pids)
+    raw_control, control_receipt = run_vae('decode', latent_paths['neutral'], out / 'neutral-decode')
     neutral_rgb = high.read(raw_control).astype(np.float32)
     flows = high.ResizedFlow(REF.flow_maps(REF.read_rgb(high.prior.base.MASTER)))
-    diff = gate * (codes['clearcoat'] - codes['neutral'])
+    diff = gate * (codes[target_kind] - codes['neutral'])
     anchor = codes['neutral']
     gain = .86
     weighted_target = anchor + np.float32(1.19) * diff
@@ -68,7 +84,7 @@ def run(out, source, target, worker):
         if not np.array_equal(edited[fixed], anchor[fixed]):
             raise ValueError('A contrast change escaped the latent edit scope')
         save_latent(latent, edited)
-        decoded, receipt = vae('decode', latent, lane / 'decoded', worker, pids)
+        decoded, receipt = run_vae('decode', latent, lane / 'decoded')
         movement = REF.stabilize_difference(high.read(decoded).astype(np.float32) - neutral_rgb, alpha, flows)
         composed = high.prior.base.compose(original, movement, alpha)
         control, output = lane / 'control.mp4', lane / 'red.mp4'
@@ -79,9 +95,11 @@ def run(out, source, target, worker):
         if state(worker)['pids'] != pids:
             raise RuntimeError('A resident H3 process changed during the paired clearcoat test')
         REF.dump(lane / 'lineage.json', {
-            'route': 'original_h3_matched_native_clearcoat_contrast', 'master_sha256': prior['master_sha256'],
+            'route': 'original_h3_matched_native_clearcoat_contrast', 'reference_kind': target_kind,
+            'master_sha256': prior['master_sha256'],
             'prior_clearcoat_lineage_sha256': REF.digest(source / 'lineage.json'), 'target_sha256': REF.digest(target / 'receipt.json'),
-            'prior_reflection_rank_three': prior['rank_three_reflection_intervention'], 'new_contrast_rank_three': weight_proof,
+            'prior_reflection_rank_three': inherited_rank,
+            'new_contrast_rank_three': weight_proof,
             'latent_gain': gain, 'encodes': encodes, 'neutral_matched_decode': control_receipt,
             'edited_decode': receipt, 'checks': measurements, 'h3_direct_used_as_input': False,
             'new_text_to_video_calls': 0, 'new_main_model_steps': 0, 'resident_processes_unchanged': True,
@@ -97,6 +115,8 @@ if __name__ == '__main__':
     cli.add_argument('--target', type=Path, default=WORK / 'highres-clearcoat-source')
     cli.add_argument('--out', type=Path, default=WORK / 'highres-clearcoat')
     cli.add_argument('--worker', type=int, choices=(2, 3, 4), default=4)
+    cli.add_argument('--target-kind', choices=('clearcoat', 'normal'), default='clearcoat')
+    cli.add_argument('--stock-budget', action='store_true', help='Check the installed H3 VAE tiled memory estimator before dispatch')
     args = cli.parse_args()
     cv2.setNumThreads(2)
-    run(args.out.resolve(), args.source.resolve(), args.target.resolve(), args.worker)
+    run(args.out.resolve(), args.source.resolve(), args.target.resolve(), args.worker, args.target_kind, args.stock_budget)
