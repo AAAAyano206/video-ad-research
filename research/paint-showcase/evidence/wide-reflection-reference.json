@@ -1,0 +1,77 @@
+{
+  "method": "native warm environment layer and red falloff, on the tracked silver shoulder",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "native_source_sha256": "3310c141d733f230bda76482bcbb8ab33f001fa3e9386faf2e77a62890dfdfd8",
+  "native_lineage_sha256": "821ce58e9d312117667daf69b46c88f603aa38fdb0afd9880a79a9ee31ce3bf8",
+  "guide_sha256": "f6b99d9ac9d88d3bdb25c474e5155072f0b5f20895461e1fc82533d33959c28a",
+  "guide_usage": "source-conditioned archived Ref2VA green-minus-blue P90 per-frame scalar only; no donor geometry or pixels",
+  "h3_direct_used_as_input": false,
+  "tracked_fields_sha256": "0161e9b3ab9e8a2822a0f7d1b61a79d3f146eb9d8e40ed049708cab499076f90",
+  "reference_sha256s": {
+    "neutral": "70f03fec57e4070284e24ee9da68d4ca3f72d19e2b7ff5f0cd62bfa14cad0e52",
+    "reflection": "340556f984e98b4824925680421ef71d3396aad29af5b84697745008cad067cc"
+  },
+  "variants": {
+    "neutral": {
+      "sha256": "70f03fec57e4070284e24ee9da68d4ca3f72d19e2b7ff5f0cd62bfa14cad0e52",
+      "rgb_before_encoding_sha256": "df97232173382de88505cc409fe196972a1f96d408f13d34091b84aa12fa2d1a"
+    },
+    "reflection": {
+      "sha256": "340556f984e98b4824925680421ef71d3396aad29af5b84697745008cad067cc",
+      "rgb_before_encoding_sha256": "952b285fdb8b1373bfd700b0b914aa419b6af3995e92be60cda6c393196e5d9d"
+    }
+  },
+  "pre_encode_mask_sha256": "c288e9097ee79bb32235775ad5e1a6f1717735408db4c6a09c481c0714d14cf6",
+  "figure_sha256": "e816626dfd6508690dc914819125c6715021ec9c567f8b03eb7bcfde398d330a",
+  "source_resolution": [
+    576,
+    384
+  ],
+  "source_frames": 144,
+  "padded_frames": 158,
+  "fps": 24,
+  "codec": "H.264 qp 0 yuv420p",
+  "outside_mask_pixels_changed_before_encoding": 0,
+  "protected_floor_or_glint_changes_before_encoding": 0,
+  "frame_metrics": {
+    "64": {
+      "warm_core_pixels": 1337,
+      "mean_warm_core_srgb_delta": [
+        50.20790100097656,
+        36.585601806640625,
+        7.655200004577637
+      ],
+      "mean_warm_core_luma_delta": 37.39295959472656,
+      "shadow_transition_pixels": 266,
+      "mean_shadow_luma_delta": -0.9616157412528992,
+      "guide_green_minus_blue_p90": 16.0,
+      "changed_pixels": 2221
+    },
+    "104": {
+      "warm_core_pixels": 1789,
+      "mean_warm_core_srgb_delta": [
+        46.39179992675781,
+        32.40019989013672,
+        5.938000202178955
+      ],
+      "mean_warm_core_luma_delta": 33.464263916015625,
+      "shadow_transition_pixels": 436,
+      "mean_shadow_luma_delta": -0.7311385273933411,
+      "guide_green_minus_blue_p90": 7.0,
+      "changed_pixels": 3834
+    },
+    "134": {
+      "warm_core_pixels": 1658,
+      "mean_warm_core_srgb_delta": [
+        47.34199905395508,
+        33.18090057373047,
+        5.747300148010254
+      ],
+      "mean_warm_core_luma_delta": 34.21086502075195,
+      "shadow_transition_pixels": 511,
+      "mean_shadow_luma_delta": -0.9877564907073975,
+      "guide_green_minus_blue_p90": 5.0,
+      "changed_pixels": 3167
+    }
+  }
+}

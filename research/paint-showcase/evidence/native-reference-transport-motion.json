@@ -1,0 +1,35 @@
+{
+  "metric": "95th percentile across pair medians of flow-registered absolute Y difference with the visible original motion retained",
+  "lanes": {
+    "control.mp4": {
+      "warm": {
+        "paired_frames": 135,
+        "frame_abs_luma_p95": 3.257233810424804
+      },
+      "dark": {
+        "paired_frames": 109,
+        "frame_abs_luma_p95": 1.6099784851074204
+      }
+    },
+    "red.mp4": {
+      "warm": {
+        "paired_frames": 135,
+        "frame_abs_luma_p95": 3.789717102050781
+      },
+      "dark": {
+        "paired_frames": 109,
+        "frame_abs_luma_p95": 1.7722620010375971
+      }
+    },
+    "late/red.mp4": {
+      "warm": {
+        "paired_frames": 135,
+        "frame_abs_luma_p95": 3.6424877166748044
+      },
+      "dark": {
+        "paired_frames": 109,
+        "frame_abs_luma_p95": 1.8353607177734375
+      }
+    }
+  }
+}
