@@ -1,0 +1,157 @@
+{
+  "scope": "six-second same-master demonstration, fixed masked labels and actual decoded frames",
+  "derived_is_current_hdr_only_Hypit_source": true,
+  "answer_key": {
+    "samples": [
+      6,
+      18,
+      30,
+      42,
+      54,
+      66,
+      78,
+      90,
+      102,
+      114,
+      126,
+      138
+    ],
+    "order": {
+      "A": {
+        "role": "derived",
+        "sha256": "54198dc746a60458dc855dd2795a29228bef3ac24e0881888b15b0b288402540"
+      },
+      "B": {
+        "role": "independent_direct",
+        "sha256": "fe4a2542966fcb9bc8852ddfb189b32742a461992db11b3ba53f1167e9c39e5a"
+      }
+    }
+  },
+  "full_frame_review": {
+    "method": "two separate model visual reviews without the route names, fixed 12 pairs from .25s to 5.75s",
+    "reviewers": [
+      {
+        "same_general_tier": true,
+        "preference": "neither clearly lower",
+        "limits": "sampled frames, not continuous playback"
+      },
+      {
+        "same_general_tier": true,
+        "preference": "B slightly better polish",
+        "limits": "sampled frames, not continuous playback"
+      }
+    ],
+    "same_pixel_or_identical_appearance_established": false
+  },
+  "paint_only_review": {
+    "answer_key": {
+      "1A": "derived",
+      "1B": "direct",
+      "2A": "direct",
+      "2B": "derived",
+      "3A": "direct",
+      "3B": "derived"
+    },
+    "reviewer_choices": [
+      "1A",
+      "2B",
+      "3B"
+    ],
+    "method": "three unlabeled cropped pairs with independently swapped order",
+    "limits": "cropped paints only, not formal human assessment"
+  },
+  "temporal_review": {
+    "case_assignment": {
+      "A": "derived",
+      "B": "independent_direct",
+      "interval_frames": 3
+    },
+    "windows_seconds": [
+      [
+        2.2083333333333335,
+        3.0833333333333335
+      ],
+      [
+        3.875,
+        4.75
+      ],
+      [
+        5.041666666666667,
+        5.916666666666667
+      ]
+    ],
+    "method": "visual read of matched temporal strips at 8 fps",
+    "obvious_dropouts_or_pasted_edges_observed": false
+  },
+  "original_rate_flags": {
+    "protocol": {
+      "candidate_path_sha256": "54198dc746a60458dc855dd2795a29228bef3ac24e0881888b15b0b288402540",
+      "flagged": [
+        1,
+        2,
+        43,
+        47,
+        48,
+        49,
+        114,
+        119,
+        128,
+        129
+      ],
+      "groups": [
+        [
+          1,
+          2
+        ],
+        [
+          43,
+          47,
+          48,
+          49
+        ],
+        [
+          114,
+          119
+        ],
+        [
+          128,
+          129
+        ]
+      ],
+      "fps": 24,
+      "first_and_last_context_frames": 2
+    },
+    "independent_reviewed_flags": [
+      1,
+      2,
+      43,
+      47,
+      48,
+      49,
+      114,
+      119,
+      129
+    ],
+    "coordinator_reviewed_additional_flags": [
+      128
+    ],
+    "obvious_visual_flash_observed_in_flagged_context": false
+  },
+  "limits": "Target candidate and independent comparison have different body geometry and lighting. These are anonymous model reviews and technical checks for this single video; human or batch quality equivalence not established.",
+  "full_sheet_sha256": {
+    "panel-1.jpg": "31a60e94894c21a1739f1b94e8709a35053591e37b6b807b26112e29ae142734",
+    "panel-2.jpg": "932eacdb793031108dc6bba21a0f64da76ee3f5257393d5f871952cf6cec598b",
+    "panel-3.jpg": "b884cd52d617ce0c66a4ead33375e9baa98f07d858cb828201a9227c6b44083b"
+  },
+  "temporal_sheet_sha256": {
+    "window-1.jpg": "8c070a5837f46d03042393ad8021f4478d3c0ba62d75777fe0aec87f7113af23",
+    "window-2.jpg": "d358c6d948f78b9cfdf035c74857e92f9d7dd0354e368407d3a4c1d8612bd6d7",
+    "window-3.jpg": "03ba03d164abbfbfa34f65a54a3348fd52fc0897ac2c50d5b1ed2e403720fbdb"
+  },
+  "check-24fps_sheet_sha256": {
+    "review-1.jpg": "d7b3e076f0d773e415e6b9a7de3b4d8659e8012b1ee86e887ec7fe4b18a2b2f9",
+    "review-2.jpg": "443b4acc5795ece06dbca0b2cf5dd2d4e900f96ea8b5140e90d26be06319af9f",
+    "review-3.jpg": "11101bcd61a0ce664ee6b74f71e9b81a60fa6f9c899974f84b10342eda722ec5",
+    "review-4.jpg": "691335d6d9a43edbb3e606638fd7f1ca2a938526058f220d1d1ac1fdc3e0d1a4"
+  }
+}

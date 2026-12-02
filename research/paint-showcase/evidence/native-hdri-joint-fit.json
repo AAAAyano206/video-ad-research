@@ -1,0 +1,295 @@
+{
+  "method": "bounded train-only joint fit of tracked side geometry, HDRI yaw and nonnegative response",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "native_source_sha256": "21eb481129096ac5ac542a5e617f24afdcfaa440f1a0e3aee2ae7f7eb9ec0fd4",
+  "native_lineage_sha256": "91fdce39b4fe0c58b091d9772da932176d4e8a22617be5f5dbccd25cde4a7ac7",
+  "geometry_receipt_sha256": "2e25456a573ef243e8304345d638e9d6daeeb62e4fff1ba78b1412a96818cfb3",
+  "existing_hdri_receipt_sha256": "8f6c4197678bd48893d30c2fa40c3d02499c77270b9a4cbea6fae2ac1788d5b5",
+  "h3_direct_used_as_input": false,
+  "asset": {
+    "provider": "Poly Haven",
+    "asset_slug": "sundowner_overlook",
+    "title": "Sundowner Overlook",
+    "asset_page": "https://polyhaven.com/a/sundowner_overlook",
+    "license": "CC0-1.0",
+    "license_page": "https://polyhaven.com/license",
+    "asset_api": "https://api.polyhaven.com/files/sundowner_overlook",
+    "official_file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/sundowner_overlook_1k.hdr",
+    "official_md5": "d313a75d829a2123b163f7b41d4aa0db",
+    "file_sha256": "e7d80054b4f0fb98104386ffd3765ae94e10221c7ae0cb6ed3566eb7431933f7",
+    "download_manifest_sha256": "7c5fabce75131d75720095d79e3564b1ed1a2c607e8bcad593af82b0dce9029b",
+    "bytes": 1677419,
+    "radiance_shape": [
+      512,
+      1024,
+      3
+    ],
+    "original_rgb_luminance_clip_p9975": 2.6033406257629395,
+    "roughness_sigma_degrees": [
+      4.5,
+      15.0
+    ],
+    "exposure_scale_radiance": 0.19294127821922302
+  },
+  "analytic_diffuse_baseline_frozen": true,
+  "train_frames": [
+    2,
+    7,
+    12,
+    17,
+    22,
+    27,
+    32,
+    37,
+    42,
+    47,
+    52,
+    57,
+    72,
+    77,
+    82,
+    87,
+    92,
+    97,
+    112,
+    117,
+    122,
+    127,
+    142
+  ],
+  "train_samples": 4437,
+  "trials": 135,
+  "geometry_steps": [
+    0.068,
+    0.048,
+    0.035
+  ],
+  "yaw_offsets": [
+    -30,
+    -15,
+    0,
+    15,
+    30
+  ],
+  "fit_reference": {
+    "shape": [
+      0.36,
+      0.39,
+      0.088
+    ],
+    "yaw": 180,
+    "gain": 0.32768064737319946,
+    "training_mse": 0.0010380911407992244,
+    "original_run_training_mse_delta": 0.0
+  },
+  "joint_fit": {
+    "shape": [
+      0.428,
+      0.342,
+      0.123
+    ],
+    "yaw": 180,
+    "gain": 0.3334874212741852,
+    "training_mse": 0.0010138042271137238
+  },
+  "best_10_training_trials": [
+    {
+      "mse": 0.0010138042271137238,
+      "shape": [
+        0.428,
+        0.342,
+        0.123
+      ],
+      "yaw": 180,
+      "gain": 0.3334874212741852
+    },
+    {
+      "mse": 0.00102164875715971,
+      "shape": [
+        0.36,
+        0.39,
+        0.123
+      ],
+      "yaw": 180,
+      "gain": 0.32880836725234985
+    },
+    {
+      "mse": 0.0010274763917550445,
+      "shape": [
+        0.428,
+        0.39,
+        0.123
+      ],
+      "yaw": 150,
+      "gain": 0.3363126218318939
+    },
+    {
+      "mse": 0.001031203311868012,
+      "shape": [
+        0.428,
+        0.342,
+        0.088
+      ],
+      "yaw": 180,
+      "gain": 0.3307713568210602
+    },
+    {
+      "mse": 0.0010373775148764253,
+      "shape": [
+        0.428,
+        0.39,
+        0.123
+      ],
+      "yaw": 165,
+      "gain": 0.35234999656677246
+    },
+    {
+      "mse": 0.0010380911407992244,
+      "shape": [
+        0.36,
+        0.39,
+        0.088
+      ],
+      "yaw": 180,
+      "gain": 0.32768064737319946
+    },
+    {
+      "mse": 0.0010426767403259873,
+      "shape": [
+        0.36,
+        0.438,
+        0.123
+      ],
+      "yaw": 150,
+      "gain": 0.3213604688644409
+    },
+    {
+      "mse": 0.001052935840561986,
+      "shape": [
+        0.428,
+        0.39,
+        0.088
+      ],
+      "yaw": 150,
+      "gain": 0.3304460942745209
+    },
+    {
+      "mse": 0.0010534200118854642,
+      "shape": [
+        0.428,
+        0.342,
+        0.05299999999999999
+      ],
+      "yaw": 180,
+      "gain": 0.32754579186439514
+    },
+    {
+      "mse": 0.0010571464663371444,
+      "shape": [
+        0.428,
+        0.39,
+        0.088
+      ],
+      "yaw": 165,
+      "gain": 0.347392201423645
+    }
+  ],
+  "heldout_frames": [
+    64,
+    104,
+    134
+  ],
+  "heldout": {
+    "64": {
+      "tracked_silver_pixels": 1031,
+      "fixed_geometry_midband_mse": 0.0013002706691622734,
+      "refit_geometry_midband_mse": 0.0013754009269177914,
+      "relative_midband_mse_reduction": -0.05778047566351874,
+      "source_width": {
+        "p15_to_p85_panel_height_fraction": 0.21268344028799596,
+        "median_center_panel_height_fraction": 0.02637365304649077,
+        "positive_weight_count": 325
+      },
+      "fixed_geometry_width": {
+        "p15_to_p85_panel_height_fraction": 0.18494579814024759,
+        "median_center_panel_height_fraction": -0.0420066809878031,
+        "positive_weight_count": 298
+      },
+      "refit_geometry_width": {
+        "p15_to_p85_panel_height_fraction": 0.3883348045586114,
+        "median_center_panel_height_fraction": -0.039963925372417365,
+        "positive_weight_count": 301
+      },
+      "width_error_delta_fraction_of_projected_panel": 0.14791372212286708,
+      "native_mean_absolute_luma_delta": 1.1384785175323486,
+      "native_changed_pixels": 1754
+    },
+    "104": {
+      "tracked_silver_pixels": 1898,
+      "fixed_geometry_midband_mse": 0.000853317731525749,
+      "refit_geometry_midband_mse": 0.0008217933936975896,
+      "relative_midband_mse_reduction": 0.03694325883958041,
+      "source_width": {
+        "p15_to_p85_panel_height_fraction": 0.12019743659149293,
+        "median_center_panel_height_fraction": -0.022238791470944704,
+        "positive_weight_count": 582
+      },
+      "fixed_geometry_width": {
+        "p15_to_p85_panel_height_fraction": 0.11652389770623021,
+        "median_center_panel_height_fraction": -0.027414187295062106,
+        "positive_weight_count": 582
+      },
+      "refit_geometry_width": {
+        "p15_to_p85_panel_height_fraction": 0.11788673702318725,
+        "median_center_panel_height_fraction": -0.0262754358375443,
+        "positive_weight_count": 573
+      },
+      "width_error_delta_fraction_of_projected_panel": -0.0013628393169570346,
+      "native_mean_absolute_luma_delta": 1.057802677154541,
+      "native_changed_pixels": 3282
+    },
+    "134": {
+      "tracked_silver_pixels": 1443,
+      "fixed_geometry_midband_mse": 0.0007916397880762815,
+      "refit_geometry_midband_mse": 0.000690758170094341,
+      "relative_midband_mse_reduction": 0.1274337388057353,
+      "source_width": {
+        "p15_to_p85_panel_height_fraction": 0.38428963024480356,
+        "median_center_panel_height_fraction": -0.009921647375643845,
+        "positive_weight_count": 472
+      },
+      "fixed_geometry_width": {
+        "p15_to_p85_panel_height_fraction": 0.17006419983306958,
+        "median_center_panel_height_fraction": 0.0025834015567031163,
+        "positive_weight_count": 533
+      },
+      "refit_geometry_width": {
+        "p15_to_p85_panel_height_fraction": 0.1658078050122353,
+        "median_center_panel_height_fraction": 0.003731947917214673,
+        "positive_weight_count": 529
+      },
+      "width_error_delta_fraction_of_projected_panel": 0.004256394820834286,
+      "native_mean_absolute_luma_delta": 1.0240609645843506,
+      "native_changed_pixels": 2438
+    }
+  },
+  "motion": {
+    "tracked_adjacent_pairs": 143,
+    "candidate_p95_frame_normal_angle_p90": 4.024802398681641,
+    "original_p95_frame_normal_angle_p90": 3.382752585411072,
+    "p95_frame_shape_departure_angle_p90": 6.04100353717804
+  },
+  "fit_gate_passed": false,
+  "width_gate_passed": false,
+  "native_effect_gate_passed": false,
+  "motion_gate_passed": true,
+  "pre_encode_mask_sha256": null,
+  "reference_sha256s": {},
+  "focus_sha256": "7021d0660bb4ba32b28d4d58dff14740f6f08d2f8a6509bcd4d8d56e91fde958",
+  "outside_matte_rgb_changed_before_encode": 0,
+  "native_resolution": [
+    576,
+    384
+  ],
+  "codec": "H.264 qp 0 yuv420p 576x384 24fps 158 frames"
+}

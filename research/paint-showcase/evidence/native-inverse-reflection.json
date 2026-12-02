@@ -1,0 +1,42 @@
+{
+  "method": "separate silver-surface variation from reflected-direction luminance using alternating regularized maps",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "native_source_sha256": "21eb481129096ac5ac542a5e617f24afdcfaa440f1a0e3aee2ae7f7eb9ec0fd4",
+  "geometry_receipt_sha256": "2e25456a573ef243e8304345d638e9d6daeeb62e4fff1ba78b1412a96818cfb3",
+  "public_hdr_proxy_asset_sha256": "e7d80054b4f0fb98104386ffd3765ae94e10221c7ae0cb6ed3566eb7431933f7",
+  "direction_map_sha256": "97b31d1e8ef8ce4148163cbb9150111c755206a605432e0a332922e9a1c0c91f",
+  "training_samples": 5543,
+  "heldout_frames": [
+    64,
+    104,
+    134
+  ],
+  "heldout": {
+    "64": {
+      "fixed_hdri_mse": 0.0013002706691622734,
+      "inverse_reflectance_mse": 0.0012012022780254483,
+      "relative_reduction": 0.07619059130254162,
+      "angular_supported_fraction": 1.0,
+      "native_luma_change_mean_abs": 0.5092520713806152
+    },
+    "104": {
+      "fixed_hdri_mse": 0.000853317731525749,
+      "inverse_reflectance_mse": 0.0008044860442169011,
+      "relative_reduction": 0.05722567984323481,
+      "angular_supported_fraction": 1.0,
+      "native_luma_change_mean_abs": 0.2008996158838272
+    },
+    "134": {
+      "fixed_hdri_mse": 0.0007916397880762815,
+      "inverse_reflectance_mse": 0.0007774287951178849,
+      "relative_reduction": 0.017951337429527123,
+      "angular_supported_fraction": 1.0,
+      "native_luma_change_mean_abs": 0.11361821740865707
+    }
+  },
+  "emitted": false,
+  "reference_sha256s": {},
+  "pre_encode_mask_sha256": null,
+  "h3_direct_used_as_input": false,
+  "focus_sha256": "f185f257a015935c14cad86a4932e28b9659ee82a843acb68ee706048d7eb125"
+}

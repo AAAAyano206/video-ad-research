@@ -1,0 +1,169 @@
+{
+  "method": "same real sphere and yaw, two angular roughness lobes with bounded positive fitted gains",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "native_source_sha256": "21eb481129096ac5ac542a5e617f24afdcfaa440f1a0e3aee2ae7f7eb9ec0fd4",
+  "native_lineage_sha256": "91fdce39b4fe0c58b091d9772da932176d4e8a22617be5f5dbccd25cde4a7ac7",
+  "prior_hdr_receipt_sha256": "8f6c4197678bd48893d30c2fa40c3d02499c77270b9a4cbea6fae2ac1788d5b5",
+  "prior_geometry_receipt_sha256": "2e25456a573ef243e8304345d638e9d6daeeb62e4fff1ba78b1412a96818cfb3",
+  "asset": {
+    "provider": "Poly Haven",
+    "asset_slug": "sundowner_overlook",
+    "title": "Sundowner Overlook",
+    "asset_page": "https://polyhaven.com/a/sundowner_overlook",
+    "license": "CC0-1.0",
+    "license_page": "https://polyhaven.com/license",
+    "asset_api": "https://api.polyhaven.com/files/sundowner_overlook",
+    "official_file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/sundowner_overlook_1k.hdr",
+    "official_md5": "d313a75d829a2123b163f7b41d4aa0db",
+    "file_sha256": "e7d80054b4f0fb98104386ffd3765ae94e10221c7ae0cb6ed3566eb7431933f7",
+    "download_manifest_sha256": "7c5fabce75131d75720095d79e3564b1ed1a2c607e8bcad593af82b0dce9029b",
+    "bytes": 1677419,
+    "radiance_shape": [
+      512,
+      1024,
+      3
+    ],
+    "original_rgb_luminance_clip_p9975": 2.6033406257629395,
+    "roughness_sigma_degrees": [
+      4.5,
+      15.0
+    ],
+    "exposure_scale_radiance": 0.19294127821922302
+  },
+  "h3_direct_used_as_input": false,
+  "frozen_yaw_degrees": 180,
+  "single_gain": 0.32768064737319946,
+  "dual_gains": [
+    0.3078826665878296,
+    0.0903983786702156
+  ],
+  "angular_roughness_pair_degrees": [
+    [
+      4.5,
+      15.0
+    ],
+    [
+      13.5,
+      33.0
+    ]
+  ],
+  "train_frames": [
+    2,
+    7,
+    12,
+    17,
+    22,
+    27,
+    32,
+    37,
+    42,
+    47,
+    52,
+    57,
+    72,
+    77,
+    82,
+    87,
+    92,
+    97,
+    112,
+    117,
+    122,
+    127,
+    142
+  ],
+  "train_pixels": 4437,
+  "training_single_mse": 0.0010380911407992244,
+  "training_dual_mse": 0.0010134950280189514,
+  "heldout_frames": [
+    64,
+    104,
+    134
+  ],
+  "heldout": {
+    "64": {
+      "heldout_pixels": 1031,
+      "single_lobe_mse": 0.0013002706691622734,
+      "dual_lobe_mse": 0.0012712174793705344,
+      "relative_midband_mse_reduction": 0.022343955363122288,
+      "observed_silver_width": {
+        "p15_to_p85_panel_height_fraction": 0.21268344028799596,
+        "median_center_panel_height_fraction": 0.02637365304649077,
+        "positive_weight_count": 325
+      },
+      "single_lobe_width": {
+        "p15_to_p85_panel_height_fraction": 0.18494579816731546,
+        "median_center_panel_height_fraction": -0.04200668369905413,
+        "positive_weight_count": 298
+      },
+      "dual_lobe_width": {
+        "p15_to_p85_panel_height_fraction": 0.1849291490127378,
+        "median_center_panel_height_fraction": -0.04273098955195244,
+        "positive_weight_count": 296
+      },
+      "width_error_change_fraction_of_estimated_panel_height": 1.6649154577663694e-05,
+      "native_luma_mean_abs_delta": 0.2582630217075348,
+      "native_pixels_changed": 963
+    },
+    "104": {
+      "heldout_pixels": 1898,
+      "single_lobe_mse": 0.000853317731525749,
+      "dual_lobe_mse": 0.0008320671622641385,
+      "relative_midband_mse_reduction": 0.024903466172692873,
+      "observed_silver_width": {
+        "p15_to_p85_panel_height_fraction": 0.12019743659149293,
+        "median_center_panel_height_fraction": -0.022238791470944704,
+        "positive_weight_count": 582
+      },
+      "single_lobe_width": {
+        "p15_to_p85_panel_height_fraction": 0.11652389770623021,
+        "median_center_panel_height_fraction": -0.02741418881421926,
+        "positive_weight_count": 582
+      },
+      "dual_lobe_width": {
+        "p15_to_p85_panel_height_fraction": 0.11512107554548082,
+        "median_center_panel_height_fraction": -0.027475291103232963,
+        "positive_weight_count": 576
+      },
+      "width_error_change_fraction_of_estimated_panel_height": 0.001402822160749398,
+      "native_luma_mean_abs_delta": 0.3129887580871582,
+      "native_pixels_changed": 2179
+    },
+    "134": {
+      "heldout_pixels": 1443,
+      "single_lobe_mse": 0.0007916397880762815,
+      "dual_lobe_mse": 0.0007842180202715099,
+      "relative_midband_mse_reduction": 0.009375182900807542,
+      "observed_silver_width": {
+        "p15_to_p85_panel_height_fraction": 0.38428963024480356,
+        "median_center_panel_height_fraction": -0.009921647375643845,
+        "positive_weight_count": 472
+      },
+      "single_lobe_width": {
+        "p15_to_p85_panel_height_fraction": 0.17006418629402048,
+        "median_center_panel_height_fraction": 0.0025833869046229907,
+        "positive_weight_count": 533
+      },
+      "dual_lobe_width": {
+        "p15_to_p85_panel_height_fraction": 0.16934653159072693,
+        "median_center_panel_height_fraction": 0.0021142129548768606,
+        "positive_weight_count": 530
+      },
+      "width_error_change_fraction_of_estimated_panel_height": 0.0007176547032935465,
+      "native_luma_mean_abs_delta": 0.30457085371017456,
+      "native_pixels_changed": 1545
+    }
+  },
+  "fit_gate_passed": false,
+  "width_gate_passed": false,
+  "effect_gate_passed": false,
+  "pre_encode_mask_sha256": null,
+  "reference_sha256s": {},
+  "focus_sha256": "974cd94a7f924f5c728f13ce69f1d58160059ec09afb6a244dba6edfca705de1",
+  "outside_matte_rgb_changed_before_encode": 0,
+  "native_resolution": [
+    576,
+    384
+  ],
+  "codec": "H.264 qp 0 yuv420p 576x384 24fps 158 frames"
+}

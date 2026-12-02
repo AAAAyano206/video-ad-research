@@ -1,0 +1,70 @@
+{
+  "method": "both same 768 original RGB base; only the validated 576 VAE residual is enlarged",
+  "matched_picture_codec": "libx264 fast, CRF 10, yuv420p, 24fps",
+  "archived_576_reconstruction_sha256": "21eb481129096ac5ac542a5e617f24afdcfaa440f1a0e3aee2ae7f7eb9ec0fd4",
+  "archived_576_reconstruction_byte_exact": true,
+  "resampled_576_residual_candidate_sha256": "88de2c83aa2f42666d7b6431c56e4ab7d44f6d8d78bbba8cd24b7b8cae0232c8",
+  "native_768_candidate_sha256": "6a52dab0392f5aff5cce52729a7ce14e900e28a856ddb49bf60feb112ff0f2a8",
+  "source_decode_lineage_sha256": "41c74c798ad2755aa81462d7299d79fb8360a15adcb9d797811ccdf7ceb78474",
+  "target_luma_comparison": {
+    "36": {
+      "samples": 1356,
+      "matched_cue_mean_abs_luma": 2.4154345989227295,
+      "target_mse_upscaled_576": 10.45208740234375,
+      "target_mse_native_768": 6.90833854675293,
+      "mean_abs_luma_change_native_vs_upscaled": 2.3863344192504883
+    },
+    "64": {
+      "samples": 4275,
+      "matched_cue_mean_abs_luma": 4.2585554122924805,
+      "target_mse_upscaled_576": 7.917759418487549,
+      "target_mse_native_768": 7.184741497039795,
+      "mean_abs_luma_change_native_vs_upscaled": 2.298231363296509
+    },
+    "104": {
+      "samples": 7731,
+      "matched_cue_mean_abs_luma": 5.280841827392578,
+      "target_mse_upscaled_576": 7.699365139007568,
+      "target_mse_native_768": 6.7837629318237305,
+      "mean_abs_luma_change_native_vs_upscaled": 2.1768717765808105
+    },
+    "113": {
+      "samples": 7701,
+      "matched_cue_mean_abs_luma": 5.277675151824951,
+      "target_mse_upscaled_576": 7.637284278869629,
+      "target_mse_native_768": 7.163856029510498,
+      "mean_abs_luma_change_native_vs_upscaled": 2.076371192932129
+    },
+    "134": {
+      "samples": 6007,
+      "matched_cue_mean_abs_luma": 5.188933372497559,
+      "target_mse_upscaled_576": 8.647740364074707,
+      "target_mse_native_768": 8.689949035644531,
+      "mean_abs_luma_change_native_vs_upscaled": 2.251716375350952
+    },
+    "143": {
+      "samples": 5779,
+      "matched_cue_mean_abs_luma": 5.122932434082031,
+      "target_mse_upscaled_576": 10.184309005737305,
+      "target_mse_native_768": 9.235102653503418,
+      "mean_abs_luma_change_native_vs_upscaled": 2.6118528842926025
+    },
+    "all_144": {
+      "samples": 636725,
+      "matched_cue_mean_abs_luma": 4.847493648529053,
+      "target_mse_upscaled_576": 8.47708511352539,
+      "target_mse_native_768": 7.519063949584961,
+      "mean_abs_luma_change_native_vs_upscaled": 2.181353807449341
+    }
+  },
+  "registered_temporal_luma": {
+    "upscaled_576_residual": {
+      "frame_pairs": 143,
+      "registered_abs_luma_frame_median_p95": 4.202305126190186
+    },
+    "native_768": {
+      "frame_pairs": 143,
+      "registered_abs_luma_frame_median_p95": 4.385400581359865
+    }
+  }
+}

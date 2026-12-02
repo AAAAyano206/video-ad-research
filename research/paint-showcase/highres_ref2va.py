@@ -57,7 +57,11 @@ def check_inputs(out):
             or REF.digest(guide_original) != reference_sha
             or any(REF.digest(path) != expected_sha for path, expected_sha in expected.items())):
         raise ValueError('Native rank-three paint, original geometry and continuous source do not share recorded lineage')
-    guide = out / 'guide-reference.mp4'
+    guide = prepare_guide(guide_original, out / 'guide-reference.mp4')
+    return lineage, guide_original, guide, matte, packed
+
+
+def prepare_guide(guide_original, guide):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(guide_original), '-an', '-frames:v', '158',
                     '-vf', 'scale=384:256:flags=lanczos', '-c:v', 'libx264', '-preset', 'fast',
                     '-threads', '2', '-qp', '0', '-pix_fmt', 'yuv420p', str(guide)], check=True, timeout=35)
@@ -66,7 +70,7 @@ def check_inputs(out):
     clock = json.loads(raw)['streams'][0]
     if (clock['width'], clock['height'], int(clock['nb_frames']), clock['avg_frame_rate']) != (384, 256, 158, '24/1'):
         raise ValueError('Reference must include 144 registered pictures plus a 14-frame VAE tail')
-    return lineage, guide_original, guide, matte, packed
+    return guide
 
 
 def make_stills(out, master_sha):
@@ -84,14 +88,14 @@ def make_stills(out, master_sha):
     return files, archive['video_sha256']
 
 
-def sample(out, guide, matte, stills):
+def sample(out, guide, matte, stills, *, source_latent=None, prompt=None, verify_physical_memory=False):
     here = Path(__file__).resolve().parent
     sources = [high.prior.masked.REMOTE, here / 'highres_ref2va_remote.py']
     boot = ('import sys,json;p=json.load(sys.stdin);x={};'
             '[exec(compile(s,f"masked_ref2va_{i}.py","exec"),x) for i,s in enumerate(p["code"])];'
             'print(json.dumps(x["ref2va_process"](p["request"])))')
-    inputs = {'latent': BASE / 'edited.latent', 'mask': matte, 'guide': guide}
-    prompt = PROMPT + (PICTURE_PROMPT if stills else '')
+    inputs = {'latent': source_latent or BASE / 'edited.latent', 'mask': matte, 'guide': guide}
+    prompt = (prompt or PROMPT) + (PICTURE_PROMPT if stills else '')
     still_hashes = [REF.digest(path) for path in stills]
     assets = {'latent': 'edited.latent', 'video': 'native-preview.mp4', 'audio_latent': 'frozen-audio.latent'}
     cache = out / 'sample.json'
@@ -99,7 +103,8 @@ def sample(out, guide, matte, stills):
         saved = json.loads(cache.read_bytes())
         if (saved['status'] != 'ok' or saved['prompt'] != prompt or saved.get('still_sha256s', []) != still_hashes
                 or any(saved[f'{name}_sha256'] != REF.digest(path) for name, path in inputs.items())
-                or any(saved['output_sha256'][key] != REF.digest(out / name) for key, name in assets.items())):
+                or any(saved['output_sha256'][key] != REF.digest(out / name) for key, name in assets.items())
+                or (verify_physical_memory and 'physical_free_bytes_before_dispatch' not in saved)):
             raise ValueError('Saved Ref2VA graph no longer matches inputs and sampled outputs')
         return saved
     scripts = [path.read_text() for path in sources]
@@ -110,6 +115,7 @@ def sample(out, guide, matte, stills):
         scripts[0] = scripts[0].replace(worker_guard, 'if worker not in (2, 3, 4):')
     payload = {'code': scripts,
                'request': {'worker': 4 if stills else 2, 'skip': 2, 'seed': 778307403, 'prompt': prompt,
+                           'verify_physical_memory': verify_physical_memory,
                            'stills': [base64.b64encode(path.read_bytes()).decode() for path in stills],
                            **{name: base64.b64encode(path.read_bytes()).decode() for name, path in inputs.items()}}}
     result = subprocess.run([*high.prior.masked.ssh_argv(), shlex.join(['python3', '-c', boot])],
@@ -124,6 +130,7 @@ def sample(out, guide, matte, stills):
         raise RuntimeError(receipt['errors'])
     if (any(receipt[f'{name}_sha256'] != REF.digest(path) for name, path in inputs.items())
             or receipt.get('still_sha256s', []) != still_hashes
+            or (verify_physical_memory and 'physical_free_bytes_before_dispatch' not in receipt)
             or not receipt['processes_unchanged_across_preflight'] or not receipt['processes_unchanged']
             or receipt['actual_main_model_steps'] != 2):
         raise ValueError('Ref2VA sample receipt does not match registered inputs or system process status')

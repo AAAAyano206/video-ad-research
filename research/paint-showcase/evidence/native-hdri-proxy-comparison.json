@@ -1,0 +1,513 @@
+{
+  "method": "fixed reflection rays, two external licensed HDRI alternatives plus at most one training-selected convex blend",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "native_source_sha256": "21eb481129096ac5ac542a5e617f24afdcfaa440f1a0e3aee2ae7f7eb9ec0fd4",
+  "native_lineage_sha256": "91fdce39b4fe0c58b091d9772da932176d4e8a22617be5f5dbccd25cde4a7ac7",
+  "h3_direct_used_as_input": false,
+  "same_prior_geometry_receipt_sha256": "2e25456a573ef243e8304345d638e9d6daeeb62e4fff1ba78b1412a96818cfb3",
+  "same_sundowner_receipt_sha256": "8f6c4197678bd48893d30c2fa40c3d02499c77270b9a4cbea6fae2ac1788d5b5",
+  "atlas_is_proxy_for_unmeasured_lighting": true,
+  "assets": {
+    "sundowner_overlook": {
+      "provider": "Poly Haven",
+      "asset_slug": "sundowner_overlook",
+      "title": "Sundowner Overlook",
+      "asset_page": "https://polyhaven.com/a/sundowner_overlook",
+      "license": "CC0-1.0",
+      "license_page": "https://polyhaven.com/license",
+      "asset_api": "https://api.polyhaven.com/files/sundowner_overlook",
+      "official_file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/sundowner_overlook_1k.hdr",
+      "official_md5": "d313a75d829a2123b163f7b41d4aa0db",
+      "file_sha256": "e7d80054b4f0fb98104386ffd3765ae94e10221c7ae0cb6ed3566eb7431933f7",
+      "download_manifest_sha256": "7c5fabce75131d75720095d79e3564b1ed1a2c607e8bcad593af82b0dce9029b",
+      "bytes": 1677419,
+      "radiance_shape": [
+        512,
+        1024,
+        3
+      ],
+      "original_rgb_luminance_clip_p9975": 2.6033406257629395,
+      "roughness_sigma_degrees": [
+        4.5,
+        15.0
+      ],
+      "exposure_scale_radiance": 0.19294127821922302
+    },
+    "lake_pier": {
+      "provider": "Poly Haven",
+      "title": "Lake Pier",
+      "asset_slug": "lake_pier",
+      "asset_page": "https://polyhaven.com/a/lake_pier",
+      "official_file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/lake_pier_1k.hdr",
+      "official_md5": "0309ecbd192c55689b6b1d8f11f3a95c",
+      "file_sha256": "339a6bba10c8754f170c1482ceb8e6a1d038b4aadd00ae0808cf6bf8ff5b6fda",
+      "download_manifest_url": "https://api.polyhaven.com/files/lake_pier",
+      "download_manifest_sha256": "60dacefe8e0cf504fd95cf896561c40ee7cb41d5305b526019e6c3f209a951b7",
+      "bytes": 1630562,
+      "license": "CC0-1.0",
+      "license_page": "https://polyhaven.com/license",
+      "roughness_sigma_degrees": [
+        4.5,
+        15.0
+      ],
+      "original_rgb_luminance_clip_p9975": 6.253904819488525,
+      "exposure_scale_radiance": 0.6290187835693359
+    },
+    "small_harbour_sunset": {
+      "provider": "Poly Haven",
+      "title": "Small Harbour Sunset",
+      "asset_slug": "small_harbour_sunset",
+      "asset_page": "https://polyhaven.com/a/small_harbour_sunset",
+      "official_file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/small_harbour_sunset_1k.hdr",
+      "official_md5": "0e1b9c84b8eee9f64f0ebd04e5fe6a76",
+      "file_sha256": "54830a0200d6845076a1fa0c7cd3f89068d687d20970427661ef9f96b71f1369",
+      "download_manifest_url": "https://api.polyhaven.com/files/small_harbour_sunset",
+      "download_manifest_sha256": "540400c4914f54eadc01cda1bbad8fe1887328ad65bf22c83d2f912433ee5227",
+      "bytes": 1499733,
+      "license": "CC0-1.0",
+      "license_page": "https://polyhaven.com/license",
+      "roughness_sigma_degrees": [
+        4.5,
+        15.0
+      ],
+      "original_rgb_luminance_clip_p9975": 5.221075057983398,
+      "exposure_scale_radiance": 0.4869687557220459
+    }
+  },
+  "train_frames": [
+    2,
+    7,
+    12,
+    17,
+    22,
+    27,
+    32,
+    37,
+    42,
+    47,
+    52,
+    57,
+    72,
+    77,
+    82,
+    87,
+    92,
+    97,
+    112,
+    117,
+    122,
+    127,
+    142
+  ],
+  "train_residual_pixels": 4437,
+  "heldout_frames": [
+    64,
+    104,
+    134
+  ],
+  "train_only_best_alternate": "lake_pier",
+  "candidate_findings": {
+    "sundowner_overlook": {
+      "kind": "single",
+      "yaw_degrees": 180,
+      "gain": 0.32768064737319946,
+      "heldout": {
+        "64": {
+          "silver_panel_pixels": 1031,
+          "fixed_midband_mse": 0.0013002706691622734,
+          "candidate_midband_mse": 0.0013002706691622734,
+          "mse_reduction": 0.0,
+          "silver_width": {
+            "p15_to_p85_panel_height_fraction": 0.21268344028799596,
+            "median_center_panel_height_fraction": 0.02637365304649077,
+            "positive_weight_count": 325
+          },
+          "fixed_width": {
+            "p15_to_p85_panel_height_fraction": 0.18494579814024759,
+            "median_center_panel_height_fraction": -0.0420066809878031,
+            "positive_weight_count": 298
+          },
+          "candidate_width": {
+            "p15_to_p85_panel_height_fraction": 0.18494579814024759,
+            "median_center_panel_height_fraction": -0.0420066809878031,
+            "positive_weight_count": 298
+          },
+          "width_error_delta": 0.0,
+          "native_mean_abs_luma_delta": 0.0,
+          "native_pixels_changed": 0
+        },
+        "104": {
+          "silver_panel_pixels": 1898,
+          "fixed_midband_mse": 0.000853317731525749,
+          "candidate_midband_mse": 0.000853317731525749,
+          "mse_reduction": 0.0,
+          "silver_width": {
+            "p15_to_p85_panel_height_fraction": 0.12019743659149293,
+            "median_center_panel_height_fraction": -0.022238791470944704,
+            "positive_weight_count": 582
+          },
+          "fixed_width": {
+            "p15_to_p85_panel_height_fraction": 0.11652389770623021,
+            "median_center_panel_height_fraction": -0.027414187295062106,
+            "positive_weight_count": 582
+          },
+          "candidate_width": {
+            "p15_to_p85_panel_height_fraction": 0.11652389770623021,
+            "median_center_panel_height_fraction": -0.027414187295062106,
+            "positive_weight_count": 582
+          },
+          "width_error_delta": 0.0,
+          "native_mean_abs_luma_delta": 0.0,
+          "native_pixels_changed": 0
+        },
+        "134": {
+          "silver_panel_pixels": 1443,
+          "fixed_midband_mse": 0.0007916397880762815,
+          "candidate_midband_mse": 0.0007916397880762815,
+          "mse_reduction": 0.0,
+          "silver_width": {
+            "p15_to_p85_panel_height_fraction": 0.38428963024480356,
+            "median_center_panel_height_fraction": -0.009921647375643845,
+            "positive_weight_count": 472
+          },
+          "fixed_width": {
+            "p15_to_p85_panel_height_fraction": 0.17006419983306958,
+            "median_center_panel_height_fraction": 0.0025834015567031163,
+            "positive_weight_count": 533
+          },
+          "candidate_width": {
+            "p15_to_p85_panel_height_fraction": 0.17006419983306958,
+            "median_center_panel_height_fraction": 0.0025834015567031163,
+            "positive_weight_count": 533
+          },
+          "width_error_delta": 0.0,
+          "native_mean_abs_luma_delta": 0.0,
+          "native_pixels_changed": 0
+        }
+      },
+      "training_mse": 0.0010380911407992244,
+      "mse_gate_passed": false,
+      "width_gate_passed": false,
+      "appearance_effect_gate_passed": false
+    },
+    "lake_pier": {
+      "kind": "single",
+      "yaw_degrees": 39,
+      "gain": 0.3071359395980835,
+      "training_mse": 0.001039892085827887,
+      "heldout": {
+        "64": {
+          "silver_panel_pixels": 1031,
+          "fixed_midband_mse": 0.0013002706691622734,
+          "candidate_midband_mse": 0.0012285617412999272,
+          "mse_reduction": 0.05514923128162704,
+          "silver_width": {
+            "p15_to_p85_panel_height_fraction": 0.21268344028799596,
+            "median_center_panel_height_fraction": 0.02637365304649077,
+            "positive_weight_count": 325
+          },
+          "fixed_width": {
+            "p15_to_p85_panel_height_fraction": 0.18494579814024759,
+            "median_center_panel_height_fraction": -0.0420066809878031,
+            "positive_weight_count": 298
+          },
+          "candidate_width": {
+            "p15_to_p85_panel_height_fraction": 0.1768043707924314,
+            "median_center_panel_height_fraction": -0.03676130808701769,
+            "positive_weight_count": 303
+          },
+          "width_error_delta": 0.0081414273478162,
+          "native_mean_abs_luma_delta": 1.5922009944915771,
+          "native_pixels_changed": 1802
+        },
+        "104": {
+          "silver_panel_pixels": 1898,
+          "fixed_midband_mse": 0.000853317731525749,
+          "candidate_midband_mse": 0.0008543471922166646,
+          "mse_reduction": -0.0012064213046116931,
+          "silver_width": {
+            "p15_to_p85_panel_height_fraction": 0.12019743659149293,
+            "median_center_panel_height_fraction": -0.022238791470944704,
+            "positive_weight_count": 582
+          },
+          "fixed_width": {
+            "p15_to_p85_panel_height_fraction": 0.11652389770623021,
+            "median_center_panel_height_fraction": -0.027414187295062106,
+            "positive_weight_count": 582
+          },
+          "candidate_width": {
+            "p15_to_p85_panel_height_fraction": 0.096530800894306,
+            "median_center_panel_height_fraction": -0.03157557454840257,
+            "positive_weight_count": 526
+          },
+          "width_error_delta": 0.01999309681192421,
+          "native_mean_abs_luma_delta": 1.6550415754318237,
+          "native_pixels_changed": 3571
+        },
+        "134": {
+          "silver_panel_pixels": 1443,
+          "fixed_midband_mse": 0.0007916397880762815,
+          "candidate_midband_mse": 0.0008993828669190407,
+          "mse_reduction": -0.13610114153632855,
+          "silver_width": {
+            "p15_to_p85_panel_height_fraction": 0.38428963024480356,
+            "median_center_panel_height_fraction": -0.009921647375643845,
+            "positive_weight_count": 472
+          },
+          "fixed_width": {
+            "p15_to_p85_panel_height_fraction": 0.17006419983306958,
+            "median_center_panel_height_fraction": 0.0025834015567031163,
+            "positive_weight_count": 533
+          },
+          "candidate_width": {
+            "p15_to_p85_panel_height_fraction": 0.13810066739979507,
+            "median_center_panel_height_fraction": -0.023416869525589173,
+            "positive_weight_count": 472
+          },
+          "width_error_delta": 0.031963532433274516,
+          "native_mean_abs_luma_delta": 2.082745313644409,
+          "native_pixels_changed": 2879
+        }
+      },
+      "best_train_orientations": [
+        {
+          "mse": 0.001039892085827887,
+          "yaw_degrees": 39,
+          "gain": 0.3071359395980835
+        },
+        {
+          "mse": 0.0010423047933727503,
+          "yaw_degrees": 36,
+          "gain": 0.29883891344070435
+        },
+        {
+          "mse": 0.001052339794114232,
+          "yaw_degrees": 42,
+          "gain": 0.3194684088230133
+        },
+        {
+          "mse": 0.001064338837750256,
+          "yaw_degrees": 33,
+          "gain": 0.294981986284256
+        },
+        {
+          "mse": 0.001095603103749454,
+          "yaw_degrees": 45,
+          "gain": 0.3311454653739929
+        },
+        {
+          "mse": 0.001122295274399221,
+          "yaw_degrees": 30,
+          "gain": 0.2915257215499878
+        }
+      ],
+      "mse_gate_passed": false,
+      "width_gate_passed": false,
+      "appearance_effect_gate_passed": true
+    },
+    "small_harbour_sunset": {
+      "kind": "single",
+      "yaw_degrees": 198,
+      "gain": 0.3153832256793976,
+      "training_mse": 0.0014506160514429212,
+      "heldout": {
+        "64": {
+          "silver_panel_pixels": 1031,
+          "fixed_midband_mse": 0.0013002706691622734,
+          "candidate_midband_mse": 0.001469630398787558,
+          "mse_reduction": -0.1302495962124549,
+          "silver_width": {
+            "p15_to_p85_panel_height_fraction": 0.21268344028799596,
+            "median_center_panel_height_fraction": 0.02637365304649077,
+            "positive_weight_count": 325
+          },
+          "fixed_width": {
+            "p15_to_p85_panel_height_fraction": 0.18494579814024759,
+            "median_center_panel_height_fraction": -0.0420066809878031,
+            "positive_weight_count": 298
+          },
+          "candidate_width": {
+            "p15_to_p85_panel_height_fraction": 0.181092562166269,
+            "median_center_panel_height_fraction": 0.02548939245398409,
+            "positive_weight_count": 335
+          },
+          "width_error_delta": 0.003853235973978575,
+          "native_mean_abs_luma_delta": 2.944007635116577,
+          "native_pixels_changed": 2139
+        },
+        "104": {
+          "silver_panel_pixels": 1898,
+          "fixed_midband_mse": 0.000853317731525749,
+          "candidate_midband_mse": 0.0013730799546465278,
+          "mse_reduction": -0.6091074917562461,
+          "silver_width": {
+            "p15_to_p85_panel_height_fraction": 0.12019743659149293,
+            "median_center_panel_height_fraction": -0.022238791470944704,
+            "positive_weight_count": 582
+          },
+          "fixed_width": {
+            "p15_to_p85_panel_height_fraction": 0.11652389770623021,
+            "median_center_panel_height_fraction": -0.027414187295062106,
+            "positive_weight_count": 582
+          },
+          "candidate_width": {
+            "p15_to_p85_panel_height_fraction": 0.17048148112711656,
+            "median_center_panel_height_fraction": 0.0338461278006237,
+            "positive_weight_count": 666
+          },
+          "width_error_delta": 0.046610505650360914,
+          "native_mean_abs_luma_delta": 4.185961723327637,
+          "native_pixels_changed": 3997
+        },
+        "134": {
+          "silver_panel_pixels": 1443,
+          "fixed_midband_mse": 0.0007916397880762815,
+          "candidate_midband_mse": 0.0013077585026621819,
+          "mse_reduction": -0.6519615642868214,
+          "silver_width": {
+            "p15_to_p85_panel_height_fraction": 0.38428963024480356,
+            "median_center_panel_height_fraction": -0.009921647375643845,
+            "positive_weight_count": 472
+          },
+          "fixed_width": {
+            "p15_to_p85_panel_height_fraction": 0.17006419983306958,
+            "median_center_panel_height_fraction": 0.0025834015567031163,
+            "positive_weight_count": 533
+          },
+          "candidate_width": {
+            "p15_to_p85_panel_height_fraction": 0.1764615599010511,
+            "median_center_panel_height_fraction": 0.0355782429294754,
+            "positive_weight_count": 542
+          },
+          "width_error_delta": -0.006397360067981528,
+          "native_mean_abs_luma_delta": 4.294760704040527,
+          "native_pixels_changed": 3131
+        }
+      },
+      "best_train_orientations": [
+        {
+          "mse": 0.0014506160514429212,
+          "yaw_degrees": 198,
+          "gain": 0.3153832256793976
+        },
+        {
+          "mse": 0.0014644302427768707,
+          "yaw_degrees": 195,
+          "gain": 0.3132486343383789
+        },
+        {
+          "mse": 0.001467792666517198,
+          "yaw_degrees": 201,
+          "gain": 0.30753645300865173
+        },
+        {
+          "mse": 0.0015000100247561932,
+          "yaw_degrees": 204,
+          "gain": 0.2946765720844269
+        },
+        {
+          "mse": 0.0015068346401676536,
+          "yaw_degrees": 192,
+          "gain": 0.30104053020477295
+        },
+        {
+          "mse": 0.0015281641390174627,
+          "yaw_degrees": 207,
+          "gain": 0.2832670509815216
+        }
+      ],
+      "mse_gate_passed": false,
+      "width_gate_passed": false,
+      "appearance_effect_gate_passed": true
+    },
+    "convex_blend": {
+      "kind": "convex_blend",
+      "alternate": "lake_pier",
+      "alternate_weight": 0.07852867990732193,
+      "sundowner_weight": 0.9214713200926781,
+      "training_mse": 0.001034033251926303,
+      "heldout": {
+        "64": {
+          "silver_panel_pixels": 1031,
+          "fixed_midband_mse": 0.0013002706691622734,
+          "candidate_midband_mse": 0.0012916234554722905,
+          "mse_reduction": 0.006650318195329315,
+          "silver_width": {
+            "p15_to_p85_panel_height_fraction": 0.21268344028799596,
+            "median_center_panel_height_fraction": 0.02637365304649077,
+            "positive_weight_count": 325
+          },
+          "fixed_width": {
+            "p15_to_p85_panel_height_fraction": 0.18494579814024759,
+            "median_center_panel_height_fraction": -0.0420066809878031,
+            "positive_weight_count": 298
+          },
+          "candidate_width": {
+            "p15_to_p85_panel_height_fraction": 0.18492844780309647,
+            "median_center_panel_height_fraction": -0.041255031497358916,
+            "positive_weight_count": 296
+          },
+          "width_error_delta": 1.7350337151111894e-05,
+          "native_mean_abs_luma_delta": 0.016923880204558372,
+          "native_pixels_changed": 169
+        },
+        "104": {
+          "silver_panel_pixels": 1898,
+          "fixed_midband_mse": 0.000853317731525749,
+          "candidate_midband_mse": 0.0008503934368491173,
+          "mse_reduction": 0.0034269704807410864,
+          "silver_width": {
+            "p15_to_p85_panel_height_fraction": 0.12019743659149293,
+            "median_center_panel_height_fraction": -0.022238791470944704,
+            "positive_weight_count": 582
+          },
+          "fixed_width": {
+            "p15_to_p85_panel_height_fraction": 0.11652389770623021,
+            "median_center_panel_height_fraction": -0.027414187295062106,
+            "positive_weight_count": 582
+          },
+          "candidate_width": {
+            "p15_to_p85_panel_height_fraction": 0.11510665229170158,
+            "median_center_panel_height_fraction": -0.027466701292463914,
+            "positive_weight_count": 578
+          },
+          "width_error_delta": 0.0014172454145286312,
+          "native_mean_abs_luma_delta": 0.03362331539392471,
+          "native_pixels_changed": 518
+        },
+        "134": {
+          "silver_panel_pixels": 1443,
+          "fixed_midband_mse": 0.0007916397880762815,
+          "candidate_midband_mse": 0.0007944877143017948,
+          "mse_reduction": -0.003597502637448027,
+          "silver_width": {
+            "p15_to_p85_panel_height_fraction": 0.38428963024480356,
+            "median_center_panel_height_fraction": -0.009921647375643845,
+            "positive_weight_count": 472
+          },
+          "fixed_width": {
+            "p15_to_p85_panel_height_fraction": 0.17006419983306958,
+            "median_center_panel_height_fraction": 0.0025834015567031163,
+            "positive_weight_count": 533
+          },
+          "candidate_width": {
+            "p15_to_p85_panel_height_fraction": 0.1674459394512593,
+            "median_center_panel_height_fraction": 0.001206096679676814,
+            "positive_weight_count": 527
+          },
+          "width_error_delta": 0.002618260381810289,
+          "native_mean_abs_luma_delta": 0.0571327731013298,
+          "native_pixels_changed": 470
+        }
+      },
+      "mse_gate_passed": false,
+      "width_gate_passed": false,
+      "appearance_effect_gate_passed": false
+    }
+  },
+  "quantitatively_eligible": [],
+  "pre_encode_mask_sha256": null,
+  "reference_sha256s": {},
+  "outside_matte_rgb_changed_before_encode": 0,
+  "focus_sha256": "b0060f64310d30c660eaf867cbe393b0756a88cc3d0664ad0f19b40762e64135"
+}

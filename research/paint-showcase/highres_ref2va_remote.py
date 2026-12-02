@@ -2,12 +2,37 @@
 from __future__ import annotations
 
 from copy import deepcopy
+import re
+import subprocess
 
 REF_CHECKPOINT = 'minimax_h3_ref2va_pruned_int8_convrot.safetensors'
 REF_TURBO = 'minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors'
 BUDGET_PROOF = ('33ac7f29-209f-48fc-8cab-57343f187b56', '3e24b964-b091-4953-a1f0-3abc3c20f7ab')
 WORKER_FOUR_IMAGE_PROOF = '99121f38-1570-4ebd-9cf6-c44c17104835'
 WORKER_FOUR_VIDEO_PROOF = 'b91e5933-ca0d-4c20-ae27-ee3a35f7c0ee'
+
+
+def worker_two_physical_memory(pids):
+    own_pid = pids[1]
+    proc_env = (Path('/proc') / own_pid / 'environ').read_bytes().split(b'\0')
+    if b'ASCEND_RT_VISIBLE_DEVICES=2,3' not in proc_env:
+        raise RuntimeError('The worker 2 physical device mapping changed')
+    usage = subprocess.check_output(['npu-smi', 'info'], text=True, timeout=10)
+    free, mapped = {}, set()
+    package, health = -1, None
+    for line in usage.splitlines():
+        status = re.match(r'^\|\s*(\d+)\s+Ascend\w*\s*\|\s*(\S+)', line)
+        if status:
+            package, health = int(status[1]), status[2]
+        chip = re.match(r'^\|\s*(\d+)\s+(\d+)\s*\|\s*([\dA-Fa-f:.]+)\s*\|.*\s(\d+)\s*/\s*(\d+)\s*\|$', line)
+        if chip and package == 1 and int(chip[2]) in (2, 3) and health == 'OK':
+            free[int(chip[2])] = (int(chip[5]) - int(chip[4])) * 1024 ** 2
+        process = re.match(r'^\|\s*(\d+)\s+(\d+)\s*\|\s*(\d+)\s*\|\s*\S+\s*\|\s*\d+', line)
+        if process and process[3] == own_pid and int(process[1]) == 1:
+            mapped.add(int(process[2]))
+    if set(free) != {2, 3} or mapped != {0, 1}:
+        raise RuntimeError('Worker 2 physical mapping needs both healthy cards and its own resident PID')
+    return [free[2], free[3]]
 
 
 def verified_reference_graph(get, identifier, *, video=True):
@@ -35,6 +60,9 @@ def ref2va_process(payload):
            or struct.unpack('>2I', bits[16:24]) != (160, 64) for bits in stills):
         raise ValueError('Material stills must contain the declared bounded native crop size')
     get = client(worker)
+    guard_physical = payload.get('verify_physical_memory') is True
+    if guard_physical and worker != 2:
+        raise ValueError('The verified physical guard is only for worker 2')
     queue = get('/queue')
     if queue['queue_running'] or queue['queue_pending']:
         raise RuntimeError(f'Worker {worker} is active, so the new research graph was not submitted')
@@ -110,6 +138,14 @@ def ref2va_process(payload):
                         os.link(source, remote)
                     if sha(remote.read_bytes()) != sha(bits):
                         raise ValueError('Isolated reference asset hash mismatch')
+            physical = None
+            if guard_physical:
+                physical = worker_two_physical_memory(pids)
+                memory = [device['vram_free'] for device in get('/system_stats')['devices']]
+                queue = get('/queue')
+                if (len(memory) != 2 or min(*physical, *memory) < 55 * 1024 ** 3
+                        or queue['queue_running'] or queue['queue_pending'] or process_ids() != pids):
+                    raise RuntimeError('Ref2VA did not meet the simultaneous physical/API budget or idle/PID checks')
             result = process(payload | {'prompt': research_prompt})
             result['receipt'].update(prompt=original_prompt, guide_sha256=wire_hash,
                                      still_sha256s=still_hashes,
@@ -118,6 +154,9 @@ def ref2va_process(payload):
                                      processes_unchanged_across_preflight=pids == process_ids(),
                                      target_canvas=[576, 384], reference_canvas=[384, 256],
                                      continuous_reference_frames=158)
+            if physical is not None:
+                result['receipt'].update(physical_free_bytes_before_dispatch=physical,
+                                         physical_card_ids=[2, 3], minimum_free_per_card_gib=55)
             if stills:
                 result['receipt'].update(worker_4_bucket_proofs=[WORKER_FOUR_IMAGE_PROOF, WORKER_FOUR_VIDEO_PROOF],
                                          still_canvas=[160, 64])
