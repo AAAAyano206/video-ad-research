@@ -1,0 +1,163 @@
+{
+  "scope": "Scheduling replay under the exact pinned Gitee control bridge and official small, randomly initialized H3-Image modules. No original video-model sampling and no trained control checkpoint was loaded.",
+  "gitee_commit": "f5ca67ffa757473022b3e24ed40a5a4d24fce3cb",
+  "original_h3_source": {
+    "file": "master.mp4",
+    "sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+    "receipt_sha256_verified": true
+  },
+  "fixed_geometry_order_binding": {
+    "file": "orders.json",
+    "sha256": "a80251578f96ab512cbd6158f801309504e1ac4a4653c675757361f879fca2d5",
+    "distinct_paints": 10,
+    "distinct_lighting": 10,
+    "vehicle": "same_silver_coupe_geometry",
+    "environment": "same_coastal_turnout",
+    "identity": "same_original_driver",
+    "structural_mask_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71"
+  },
+  "structure_binding": {
+    "file": "master-structure.json",
+    "sha256": "5d5a176fc376df07debc7de184ac4fd089104d60bf2c9da94c8edc03e2298025",
+    "matched_order_mask_digest": true,
+    "learned_car_track_anchor_samples": 49,
+    "car_frames_tracked": 144,
+    "reliable_body_frames": 0,
+    "reliable_face_frames": 0
+  },
+  "decoded_control_asset_fixtures": {
+    "white_a": {
+      "file": "white-f000.png",
+      "sha256": "4f2a667aec5bda35febfaa26735906517362e5300dc8768cce0823f26a050fba",
+      "original_hwc_shape": [
+        256,
+        384,
+        3
+      ]
+    },
+    "white_b": {
+      "file": "white-f096.png",
+      "sha256": "06544ca329f588e7aa1c62663c38bcef1c1eb735aa12a2ce5b4b8d6313271e7a",
+      "original_hwc_shape": [
+        256,
+        384,
+        3
+      ]
+    }
+  },
+  "order_policy": "Fresh 100 is the same geometry paint/lighting design, with 0 ControlNet requests. The designed 800 mixed stress holds unsupported person work, routes validated car proxies, and bypasses pure surface/time/environment changes. No demand or quality distribution was inferred.",
+  "timing_scope": "CPU only, after control preparation, first iteration discarded. Batches alternated A/B and B/A.",
+  "max_cpu_batch_size": 10,
+  "ad_model_text_token_count": 0,
+  "ad_model_invocation_count": 0,
+  "new_delivered_video_count": 0,
+  "batches": {
+    "100_paint_light": {
+      "order_count": 100,
+      "executed_order_count": 100,
+      "category_counts": {
+        "paint_light_same_geometry": 100
+      },
+      "deferred_order_count": 0,
+      "deferred_categories": {},
+      "active_control_count": 0,
+      "passthrough_count": 100,
+      "cached_control_condition_count": 2,
+      "actual_control_image_rows_avoided": 16000,
+      "control_block_row_reduction_fraction": 1.0,
+      "all_measured_block_row_reduction_fraction": 0.16666666666666666,
+      "output_equivalence": {
+        "max_abs_error": 0.0,
+        "max_abs_error_bypass": 0.0,
+        "max_abs_error_active": null,
+        "bitwise_equal_orders": 100,
+        "tolerance_equal_orders": 100
+      },
+      "eager_scale_zero": {
+        "control_block_calls": 100,
+        "control_block_image_row_executions": 16000,
+        "main_block_calls": 500,
+        "main_block_image_row_executions": 80000,
+        "cpu_phase_median_seconds": 0.106663,
+        "cpu_phase_repeats_seconds": [
+          0.105219,
+          0.104771,
+          0.106779,
+          0.106663,
+          0.107129
+        ]
+      },
+      "selective_bypass": {
+        "main_block_calls": 500,
+        "main_block_image_row_executions": 80000,
+        "control_block_calls": 0,
+        "control_block_image_row_executions": 0,
+        "cpu_phase_median_seconds": 0.08798,
+        "cpu_phase_repeats_seconds": [
+          0.087227,
+          0.086645,
+          0.08876,
+          0.088165,
+          0.08798
+        ]
+      }
+    },
+    "800_mixed_pressure": {
+      "order_count": 800,
+      "executed_order_count": 640,
+      "category_counts": {
+        "surface": 160,
+        "time": 160,
+        "environment_surface": 160,
+        "car_geometry": 160,
+        "person_structure": 160
+      },
+      "deferred_order_count": 160,
+      "deferred_categories": {
+        "person_structure": 160
+      },
+      "active_control_count": 160,
+      "passthrough_count": 480,
+      "cached_control_condition_count": 2,
+      "actual_control_image_rows_avoided": 76800,
+      "control_block_row_reduction_fraction": 0.75,
+      "all_measured_block_row_reduction_fraction": 0.125,
+      "output_equivalence": {
+        "max_abs_error": 0.0,
+        "max_abs_error_bypass": 0.0,
+        "max_abs_error_active": 0.0,
+        "bitwise_equal_orders": 640,
+        "tolerance_equal_orders": 640
+      },
+      "eager_scale_zero": {
+        "control_block_calls": 640,
+        "control_block_image_row_executions": 102400,
+        "main_block_calls": 3200,
+        "main_block_image_row_executions": 512000,
+        "cpu_phase_median_seconds": 0.684391,
+        "cpu_phase_repeats_seconds": [
+          0.681551,
+          0.685071,
+          0.684676,
+          0.680408,
+          0.684391
+        ]
+      },
+      "selective_bypass": {
+        "main_block_calls": 3200,
+        "main_block_image_row_executions": 512000,
+        "control_block_calls": 160,
+        "control_block_image_row_executions": 25600,
+        "cpu_phase_median_seconds": 0.599076,
+        "cpu_phase_repeats_seconds": [
+          0.594191,
+          0.599076,
+          0.601429,
+          0.594641,
+          0.601252
+        ]
+      }
+    }
+  }
+}

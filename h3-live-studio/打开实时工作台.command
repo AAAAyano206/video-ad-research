@@ -1,7 +1,11 @@
 #!/bin/sh
 cd "$(dirname "$0")" || exit 1
 if [ "$#" -eq 0 ]; then
-  exec open "$PWD/../汽车广告演示/index.html"
+  fresh="$PWD/../汽车广告演示-新100/index.html"
+  if [ -f "$fresh" ]; then
+    exec open "$fresh"
+  fi
+  exec open "$PWD/../汽车视频广告技术验证报告.docx"
 fi
 if [ "$1" = "--live" ]; then
   shift

@@ -1,0 +1,115 @@
+{
+  "input_plan": "source-plan.json",
+  "model_calls": {
+    "master": 1,
+    "evaluation_only": 3
+  },
+  "outputs": {
+    "master": {
+      "role": "only_new_master",
+      "task": "e38845e2-ea9a-5e02-a023-c39d6b771ae7",
+      "prompt_id": "4f870624-5f4d-4b08-816e-6959a413b121",
+      "provider": "ModelArts",
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "steps": 4,
+      "seconds": 6,
+      "width": 384,
+      "height": 256,
+      "seed": 822061431,
+      "video_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "graph_count": 1,
+      "remote_elapsed_seconds": 21.035,
+      "submit_poll_fetch_seconds": 22.431,
+      "service_pids_unchanged": true,
+      "output_probe": {
+        "seconds": 6.0,
+        "decoded_frames": 144,
+        "width": 384,
+        "height": 256,
+        "fps": "24"
+      }
+    },
+    "direct-red": {
+      "role": "evaluation_only",
+      "task": "4c0fca79-d057-556f-84bb-44ed2bb7bd89",
+      "prompt_id": "1661f58b-fdc0-49d0-92f8-bb18d2a53129",
+      "provider": "ModelArts",
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "steps": 4,
+      "seconds": 6,
+      "width": 384,
+      "height": 256,
+      "seed": 822061431,
+      "video_sha256": "fe4a2542966fcb9bc8852ddfb189b32742a461992db11b3ba53f1167e9c39e5a",
+      "graph_count": 1,
+      "remote_elapsed_seconds": 18.274,
+      "submit_poll_fetch_seconds": 19.699,
+      "service_pids_unchanged": true,
+      "output_probe": {
+        "seconds": 6.0,
+        "decoded_frames": 144,
+        "width": 384,
+        "height": 256,
+        "fps": "24"
+      }
+    },
+    "direct-blue": {
+      "role": "evaluation_only",
+      "task": "0e5dfde9-55ee-5e82-87bd-62ac6a24ec87",
+      "prompt_id": "8044f145-dd8a-4f86-9e9b-b652cb663292",
+      "provider": "ModelArts",
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "steps": 4,
+      "seconds": 6,
+      "width": 384,
+      "height": 256,
+      "seed": 822061431,
+      "video_sha256": "7461afff40b138035a5aef647a0049bebdfe9582ca5ff4fd318fc00da848b96b",
+      "graph_count": 1,
+      "remote_elapsed_seconds": 18.211,
+      "submit_poll_fetch_seconds": 19.651,
+      "service_pids_unchanged": true,
+      "output_probe": {
+        "seconds": 6.0,
+        "decoded_frames": 144,
+        "width": 384,
+        "height": 256,
+        "fps": "24"
+      }
+    },
+    "direct-green": {
+      "role": "evaluation_only",
+      "task": "2f2ab9cb-2103-52eb-b7a5-f75bd1f31b1d",
+      "prompt_id": "b74c6552-8ae8-4a01-9234-8684c107e3c4",
+      "provider": "ModelArts",
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "steps": 4,
+      "seconds": 6,
+      "width": 384,
+      "height": 256,
+      "seed": 822061431,
+      "video_sha256": "284cc75ac2e10021f3227c06ed9ef4ddc3f80be0d3a7e61caff5483fafa32010",
+      "graph_count": 1,
+      "remote_elapsed_seconds": 18.448,
+      "submit_poll_fetch_seconds": 19.845,
+      "service_pids_unchanged": true,
+      "output_probe": {
+        "seconds": 6.0,
+        "decoded_frames": 144,
+        "width": 384,
+        "height": 256,
+        "fps": "24"
+      }
+    }
+  },
+  "evaluation_remote_latency": {
+    "sample_size": 3,
+    "seconds": [
+      18.274,
+      18.211,
+      18.448
+    ],
+    "median_seconds": 18.274
+  },
+  "scope": "one fresh native text-to-video master, three separate direct generation comparison jobs; only master is a derivative input"
+}

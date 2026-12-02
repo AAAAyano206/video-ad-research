@@ -1,0 +1,107 @@
+{
+  "evidence_scope": "Local synthetic rig, stock original H3 video VAE via ModelArts research worker",
+  "frames_measured": 144,
+  "learned_controlnet": false,
+  "h3_denoise_or_text_model_calls": 0,
+  "h3_vae_encodes": 2,
+  "h3_vae_decodes": 3,
+  "source_clip_sha256": "81e7e625b5bf72e82c7129734794da315bcae4f0ad300690cf398feb6c67f8a6",
+  "shared_candidate_clip_sha256": "541e093a3be87fbd6523838d7764340b4cd3fb6eb55975dab50149d501491e45",
+  "input_structure_masks_sha256": "f1e0addb2d96c9ff3334bdae27a2effccab50e30609a82b3d781d6e65e9de51d",
+  "tensor_control_stats": {
+    "bone_only": {
+      "kind": "background",
+      "candidate_supported": true,
+      "latent_cell_count": 18048,
+      "active_latent_cells": 17064,
+      "changed_latent_cells": 17064,
+      "changed_unsupported_latent_cells": 0,
+      "gate_max": 1.0,
+      "mean_absolute_tensor_delta": 0.09026764333248138
+    },
+    "face_only": {
+      "kind": "background",
+      "candidate_supported": true,
+      "latent_cell_count": 18048,
+      "active_latent_cells": 17726,
+      "changed_latent_cells": 17726,
+      "changed_unsupported_latent_cells": 0,
+      "gate_max": 1.0,
+      "mean_absolute_tensor_delta": 0.10499825328588486
+    },
+    "combined": {
+      "kind": "background",
+      "candidate_supported": true,
+      "latent_cell_count": 18048,
+      "active_latent_cells": 16759,
+      "changed_latent_cells": 16759,
+      "changed_unsupported_latent_cells": 0,
+      "gate_max": 1.0,
+      "mean_absolute_tensor_delta": 0.08744723349809647
+    }
+  },
+  "tensor_ablations": {
+    "bone_and_face_differ_tensor_values": 36363,
+    "adds_face_tensor_values": 8363,
+    "adds_bone_tensor_values": 28000,
+    "reversing_face_bearing_tensor_values": 3593,
+    "preserve_candidate_value_count": 383263,
+    "preserve_base_value_count": 31933
+  },
+  "rgb_ablation_against_vae_baseline": {
+    "visible_body_bone_band": {
+      "rgb_samples": 463443,
+      "unguided_mae": 35.7046,
+      "guided_mae": 3.9858
+    },
+    "visible_face_core": {
+      "rgb_samples": 174603,
+      "unguided_mae": 8.3407,
+      "guided_mae": 4.5017
+    },
+    "unprotected_pixels": {
+      "rgb_samples": 13517730,
+      "unguided_mae": 4.4729,
+      "guided_mae": 4.4562
+    }
+  },
+  "encode": {
+    "source": {
+      "prompt_id": "c3a8abda-f5ac-47fe-9a2f-e4c36f342686",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "input_sha256": "81e7e625b5bf72e82c7129734794da315bcae4f0ad300690cf398feb6c67f8a6",
+      "output_sha256": "318ec0598a4f579d8e62552d5c78a082aec2b4679ff199387b7bf1f927c9227b",
+      "seconds": 2.234
+    },
+    "candidate": {
+      "prompt_id": "e97c952e-1159-49b6-bdbf-b2131f1afee7",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "input_sha256": "541e093a3be87fbd6523838d7764340b4cd3fb6eb55975dab50149d501491e45",
+      "output_sha256": "7b30009fb3ed87c6fb956f554d370d6695eaceeb830d765be39daaf8aed01131",
+      "seconds": 2.032
+    }
+  },
+  "decode": {
+    "source": {
+      "prompt_id": "a02317e6-772c-4f88-8924-f95cd8d07ca6",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "input_sha256": "318ec0598a4f579d8e62552d5c78a082aec2b4679ff199387b7bf1f927c9227b",
+      "output_sha256": "f2e0c72a8bb7b23fb246e78b0d3279cc14425466a87d784d0d8ea3003ca43448",
+      "seconds": 3.018
+    },
+    "candidate": {
+      "prompt_id": "529c3ef0-6c4a-4e63-b3ef-4aa26dff27ee",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "input_sha256": "7b30009fb3ed87c6fb956f554d370d6695eaceeb830d765be39daaf8aed01131",
+      "output_sha256": "645f728edd2f65bc6f36dd2ccf7d0c267bb9604594ffc349a2f9ecdc0453d499",
+      "seconds": 3.016
+    },
+    "guided": {
+      "prompt_id": "5d3959a1-deb0-4a2d-b76f-e1475236cf36",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "input_sha256": "84a1e85a94256151bf0f1d02d70dc3fdb78a1177462ccdfd39f3f3ace2a3ba66",
+      "output_sha256": "2d2e141440e5fb69a365c78121b6b9279be01022092e380ac3f5a7a592512561",
+      "seconds": 3.016
+    }
+  }
+}

@@ -1,0 +1,2377 @@
+{
+  "phase": "pilot",
+  "frozen_new_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "source_roles": {
+    "derivative_inputs": [
+      "fresh master only"
+    ],
+    "evaluation_only": {
+      "direct-red": "fe4a2542966fcb9bc8852ddfb189b32742a461992db11b3ba53f1167e9c39e5a",
+      "direct-blue": "7461afff40b138035a5aef647a0049bebdfe9582ca5ff4fd318fc00da848b96b",
+      "direct-green": "284cc75ac2e10021f3227c06ed9ef4ddc3f80be0d3a7e61caff5483fafa32010"
+    }
+  },
+  "derived_basis_reference_sha256s": {
+    "cobalt": "f409831e8d04f26949387ee806748640762b5ce70fc2bf386d7b0a93cdfc2f5b",
+    "plum": "9ddbb2fa0fb3ccaef0cbef53ebca1a065f988c26267d79fc83a183b139235948",
+    "teal": "1c2fd76a9400ac986eabf68b1dcfe3f00dd33f2d000ec8b7499f7a387d536afb",
+    "warm": "9c8be9920f97e69bed879f3d39228be5e885bb7add7bd11f10c65541045ebc4a",
+    "bright": "4d3f5293f5deeeae3002b05ebbc8e76a311a4837a2c1d054a68d11202f2c88ae",
+    "marine": "72d95507abcdabc47947805742d276df1faf3869572cbdc076e06ae4fbee4bdd",
+    "jade": "2a9cdd30d3bc44766c5ccfdccb0f0d373f12e42e5e6cde73ab402a6b22a8212e",
+    "slate": "53328c1fbbd72849f05285d0ce3330135242afe179bd17f9987aa8c99653f3fb",
+    "orange": "9f6bc373e6547251b790c34ecd6ec83f7c4a9e39cd52635b848e692e8f3261bd",
+    "cool": "113e6e01e4f48e02f96bc2f7311d2efd6e8b84a0d1bf4dce2f93f3a37a4823a8",
+    "soft": "09ceb720e8eaf7b6c2bd4113d5fb1eca55175051b91c3ad74140a4801c4e3fd2",
+    "violet": "de6a125fa6b9bc2ad3dfbbd81b15644ff68147bdb76e16c975feb1f8b5023d27",
+    "base": "8db34d9f8c1d8dfa2f8c35e00e62c2177ad9f59080aeffee901223b18a6710d6",
+    "ruby": "92fb0b98f72c69ff59440fb98fbe50f026f3b7c8cf921fc086a34576c1f30dac",
+    "bronze": "6f940a1005e56ed471f0918cb418d1a6403c964b6a70e55a6ee6c0ae45c072ce",
+    "ivory": "f7d74bd1d126f085678a48fce2433f7c25805df1c802c82c381f8b65a1311e68",
+    "rose": "93781eb7d3e0e5c12cf0fc6b23e815f5dd2def04ed3ddbd40acd1a363e2777c0",
+    "late": "b16f042577e21aecd5ccbbda9fa3d94e53795d357153782d9eba305eb8dbb50c",
+    "amber": "83ce1f1cfde0a53e8b6440df5dcda0450dd1a74dc97ba5247dae171e2a93d4c7",
+    "clear": "b8dc369be83acb23e790ec5401d3a281ba864cd35737ceb7dc51c32ae4b0747d"
+  },
+  "exact_cpu_recreated_reference_count": 20,
+  "clock": {
+    "frames": 144,
+    "fps": 24,
+    "seconds": 6,
+    "width": 384,
+    "height": 256,
+    "preserved_picture_range": null,
+    "shared_audio": false
+  },
+  "registered_order_count": 100,
+  "actual_independent_outputs_checked": 4,
+  "independent_protected_pcm_checks_passed": 0,
+  "actual_ablations_checked": 8,
+  "unique_decoded_pictures": 4,
+  "unique_edited_latents": 4,
+  "direct_h3_calls_for_this_review": 0,
+  "hypit_local_operations": null,
+  "audio_sha256_48khz_stereo_pcm16": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+  "sampling_frames_zero_based": [
+    12,
+    36,
+    66,
+    102,
+    132
+  ],
+  "near_duplicate_heuristic": {
+    "method": "RGB absolute difference in five independently decoded area-reduced 48×32 samples",
+    "whole_image_mae_alert_threshold_0_255": 1.0,
+    "closest_neighbor_per_order": {
+      "variant-001": {
+        "id": "variant-097",
+        "coarse_rgb_mae": 13.895964
+      },
+      "variant-015": {
+        "id": "variant-028",
+        "coarse_rgb_mae": 18.723742
+      },
+      "variant-028": {
+        "id": "variant-015",
+        "coarse_rgb_mae": 18.723742
+      },
+      "variant-097": {
+        "id": "variant-001",
+        "coarse_rgb_mae": 13.895964
+      }
+    },
+    "weak_pairs": []
+  },
+  "attribute_probe_separation": {
+    "paint": {
+      "matched_pairs": 0,
+      "weak_pair_alert_threshold_rgb_l2": 6.0,
+      "weak_pairs": 0,
+      "closest_pairs": []
+    },
+    "light": {
+      "matched_pairs": 0,
+      "weak_pair_alert_threshold_rgb_l2": 4.0,
+      "weak_pairs": 0,
+      "closest_pairs": []
+    }
+  },
+  "manual_observations": {
+    "variant-001": {
+      "coverage": "five_same_time_frames",
+      "status": "needs_revision",
+      "notes": "车前盖和门板的暖红在五处可见，母版轮廓和镜头位置大体保留。2.75–5.50 秒车窗下缘、门板上缘及前翼仍有大片银灰，红色区边缘像分块上色。原 H3 红车对照漆面更统一，同时前灯、进气口和挡墙细节有变化。"
+    },
+    "variant-015": {
+      "coverage": "five_same_time_frames",
+      "status": "needs_revision",
+      "notes": "钴蓝色和更亮的背景都可辨，车位、窗口和双轮位置与母版接近。2.75–5.50 秒前盖蓝色比原 H3 蓝车浅，侧门局部留银灰和偏暖反光。该试片同时改光照，直出蓝片仅作参考。"
+    },
+    "variant-028": {
+      "coverage": "five_same_time_frames",
+      "status": "needs_revision",
+      "notes": "前盖和车侧的绿色及海雾冷调清楚。2.75–5.50 秒绿色在车顶、前翼和侧门覆盖不均。对照原 H3 绿色更深且更连续，轮圈细节、挡墙纹理和光照同时有差别。"
+    },
+    "variant-097": {
+      "coverage": "five_same_time_frames",
+      "status": "needs_revision",
+      "notes": "烟粉色和显著琥珀暖调按计划出现。2.75–5.50 秒门板粉色与银灰之间分层，车窗和车轮可以辨认。没有另一次烟粉直出作为对照。"
+    },
+    "direct-red": {
+      "coverage": "five_same_time_frames",
+      "status": "indeterminate",
+      "notes": "红漆比潜空间试片连贯；同一文字骨架和种子仍生成了不同前脸、整体反射和挡墙细节。作为独立参考记录。"
+    },
+    "direct-blue": {
+      "coverage": "five_same_time_frames",
+      "status": "indeterminate",
+      "notes": "原 H3 蓝漆深且连续，样帧右侧挡墙凸起、车头轮廓和车灯细节与银灰源不同。作为独立参考记录。"
+    },
+    "direct-green": {
+      "coverage": "five_same_time_frames",
+      "status": "indeterminate",
+      "notes": "原 H3 暗绿覆盖更完整；中末段出现新挡墙标记，车轮和车头细节也与母版不同。作为独立参考记录。"
+    }
+  },
+  "product_or_full_motion_accepted": null,
+  "scope": [
+    "Paint × lighting recipes preserve the same intended car, driver and location.",
+    "The entire 6-second picture is eligible for editing. Protected regions are quality targets, not exact RGB invariants.",
+    "Technical decode, exact/canonical audio match, SHA lineage and distinct pixels do not establish semantic or business acceptability.",
+    "The distance and edge probes triage weak differences and altered detail. They do not identify a car, person or a real time/location."
+  ],
+  "outputs": {
+    "variant-001": {
+      "order": {
+        "id": "variant-001",
+        "paint_id": "ruby",
+        "paint_zh": "宝石红",
+        "light_id": "neutral",
+        "light_zh": "自然日光",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "branch": "full",
+      "video": {
+        "codec_name": "h264",
+        "width": 384,
+        "height": 256,
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "6.000000"
+      },
+      "audio": {
+        "codec_name": null,
+        "sample_rate": null,
+        "channels": null,
+        "start_time": null,
+        "duration": null
+      },
+      "decoded_frames": 144,
+      "decoded_pcm_samples_per_channel": 0,
+      "decoded_pcm_sha256": null,
+      "file_sha256": "e6a05bc9c2c72098dceebfedc2fdf967827b1bdc2027093f614e618c6afac010",
+      "decoded_picture_sha256": "55fb7605b2ab737eec903ca99e1996a64e5c302f82c0574e1d582eacbca6450b",
+      "changed_frames_vs_master": 144,
+      "unchanged_consecutive_frames": 0,
+      "lineage": {
+        "latent_sha256": "1717382febf8bc2e616508dfd6a2f75f416cf9f4032a7454f6c6283eff75ae56",
+        "vae_output_sha256": "e6a05bc9c2c72098dceebfedc2fdf967827b1bdc2027093f614e618c6afac010",
+        "vae_graph_id": "f393e260-0a11-4f83-805c-43911a46457e",
+        "weight_intervention": {
+          "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+          "projection": "post_quant_conv",
+          "rank": 1,
+          "relative_change": 0.013999999999999999,
+          "test_cells": 1207,
+          "guard_activation_rmse_before": 0.022478946154216705,
+          "guard_activation_rmse_after": 0.021849464158528953,
+          "equivalence_abs_max": 1.530042989528191e-08
+        }
+      },
+      "pixel_proxies": {
+        "per_frame": [
+          {
+            "frame_in_middle_shot": 12,
+            "paint_median_rgb": [
+              160.0,
+              93.0,
+              95.0
+            ],
+            "paint_signed_delta_rgb": [
+              71.0,
+              -24.0,
+              -42.5
+            ],
+            "paint_rgb_mae": 44.027336,
+            "glass_rgb_mae": 5.648148,
+            "wheel_rgb_mae": 10.461538,
+            "far_sky_rgb_mae": 2.32338,
+            "whole_rgb_mae": 3.762051,
+            "far_sky_median_rgb": [
+              180.0,
+              192.0,
+              182.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 36,
+            "paint_median_rgb": [
+              200.0,
+              91.0,
+              90.0
+            ],
+            "paint_signed_delta_rgb": [
+              93.0,
+              -34.0,
+              -51.0
+            ],
+            "paint_rgb_mae": 46.910633,
+            "glass_rgb_mae": 5.556362,
+            "wheel_rgb_mae": 11.087448,
+            "far_sky_rgb_mae": 2.364641,
+            "whole_rgb_mae": 4.366133,
+            "far_sky_median_rgb": [
+              193.0,
+              202.0,
+              189.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 66,
+            "paint_median_rgb": [
+              141.0,
+              108.0,
+              107.5
+            ],
+            "paint_signed_delta_rgb": [
+              23.0,
+              -30.0,
+              -44.5
+            ],
+            "paint_rgb_mae": 30.78463,
+            "glass_rgb_mae": 2.875983,
+            "wheel_rgb_mae": 13.242857,
+            "far_sky_rgb_mae": 2.325,
+            "whole_rgb_mae": 4.900472,
+            "far_sky_median_rgb": [
+              202.0,
+              208.0,
+              196.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 102,
+            "paint_median_rgb": [
+              136.0,
+              105.0,
+              95.0
+            ],
+            "paint_signed_delta_rgb": [
+              24.0,
+              -1.0,
+              -1.0
+            ],
+            "paint_rgb_mae": 28.092409,
+            "glass_rgb_mae": 2.87971,
+            "wheel_rgb_mae": 10.170145,
+            "far_sky_rgb_mae": 2.152874,
+            "whole_rgb_mae": 5.399536,
+            "far_sky_median_rgb": [
+              207.0,
+              211.0,
+              201.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 132,
+            "paint_median_rgb": [
+              124.0,
+              64.0,
+              62.0
+            ],
+            "paint_signed_delta_rgb": [
+              40.0,
+              -18.0,
+              -15.0
+            ],
+            "paint_rgb_mae": 25.858578,
+            "glass_rgb_mae": 5.906173,
+            "wheel_rgb_mae": 14.254359,
+            "far_sky_rgb_mae": 2.317998,
+            "whole_rgb_mae": 5.171862,
+            "far_sky_median_rgb": [
+              207.0,
+              212.0,
+              201.0
+            ]
+          }
+        ],
+        "medians_across_frames": {
+          "paint_rgb_mae": 30.78463,
+          "glass_rgb_mae": 5.556362,
+          "wheel_rgb_mae": 11.087448,
+          "far_sky_rgb_mae": 2.32338,
+          "whole_rgb_mae": 4.900472
+        }
+      },
+      "aligned_glass_and_wheel_gradient_cosines": {
+        "glass": [
+          0.89611,
+          0.883857,
+          0.976543,
+          0.960222,
+          0.89141
+        ],
+        "wheel": [
+          0.748172,
+          0.635834,
+          0.669488,
+          0.739002,
+          0.771982
+        ]
+      }
+    },
+    "variant-001-no_weight": {
+      "order": {
+        "id": "variant-001",
+        "paint_id": "ruby",
+        "paint_zh": "宝石红",
+        "light_id": "neutral",
+        "light_zh": "自然日光",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "branch": "no_weight",
+      "video": {
+        "codec_name": "h264",
+        "width": 384,
+        "height": 256,
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "6.000000"
+      },
+      "audio": {
+        "codec_name": null,
+        "sample_rate": null,
+        "channels": null,
+        "start_time": null,
+        "duration": null
+      },
+      "decoded_frames": 144,
+      "decoded_pcm_samples_per_channel": 0,
+      "decoded_pcm_sha256": null,
+      "file_sha256": "1d3dafe576454c4bf7b3af051239a279cf357b0e1976c9737b80017f6ab71fc3",
+      "decoded_picture_sha256": "d70813205a8ea8747989881b88e2da08bb64abeb8dca7f25e00f7dfe4a11e005",
+      "changed_frames_vs_master": 144,
+      "unchanged_consecutive_frames": 0,
+      "lineage": {
+        "latent_sha256": "287fc08bd623aa8e703431c2ec2f3b843719a7bcb0ecaaa431a7982606d542ee",
+        "vae_output_sha256": "1d3dafe576454c4bf7b3af051239a279cf357b0e1976c9737b80017f6ab71fc3",
+        "vae_graph_id": "4d7f1057-6432-4b71-b43e-c31a9e06742e",
+        "weight_intervention": null
+      },
+      "pixel_proxies": {
+        "per_frame": [
+          {
+            "frame_in_middle_shot": 12,
+            "paint_median_rgb": [
+              161.0,
+              92.0,
+              94.0
+            ],
+            "paint_signed_delta_rgb": [
+              72.0,
+              -25.0,
+              -43.5
+            ],
+            "paint_rgb_mae": 44.977955,
+            "glass_rgb_mae": 5.85037,
+            "wheel_rgb_mae": 10.727564,
+            "far_sky_rgb_mae": 2.402083,
+            "whole_rgb_mae": 3.809723,
+            "far_sky_median_rgb": [
+              181.0,
+              193.0,
+              182.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 36,
+            "paint_median_rgb": [
+              202.0,
+              91.0,
+              89.0
+            ],
+            "paint_signed_delta_rgb": [
+              95.0,
+              -34.0,
+              -52.0
+            ],
+            "paint_rgb_mae": 47.601437,
+            "glass_rgb_mae": 5.5791,
+            "wheel_rgb_mae": 10.893004,
+            "far_sky_rgb_mae": 2.43152,
+            "whole_rgb_mae": 4.409763,
+            "far_sky_median_rgb": [
+              192.0,
+              201.0,
+              188.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 66,
+            "paint_median_rgb": [
+              143.0,
+              109.0,
+              108.0
+            ],
+            "paint_signed_delta_rgb": [
+              25.0,
+              -29.0,
+              -44.0
+            ],
+            "paint_rgb_mae": 30.72386,
+            "glass_rgb_mae": 2.629764,
+            "wheel_rgb_mae": 13.657143,
+            "far_sky_rgb_mae": 2.369039,
+            "whole_rgb_mae": 4.908796,
+            "far_sky_median_rgb": [
+              202.0,
+              208.0,
+              196.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 102,
+            "paint_median_rgb": [
+              139.0,
+              103.0,
+              94.0
+            ],
+            "paint_signed_delta_rgb": [
+              27.0,
+              -3.0,
+              -2.0
+            ],
+            "paint_rgb_mae": 28.602859,
+            "glass_rgb_mae": 2.730797,
+            "wheel_rgb_mae": 10.067678,
+            "far_sky_rgb_mae": 2.152218,
+            "whole_rgb_mae": 5.45363,
+            "far_sky_median_rgb": [
+              207.0,
+              211.0,
+              201.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 132,
+            "paint_median_rgb": [
+              126.0,
+              62.0,
+              61.0
+            ],
+            "paint_signed_delta_rgb": [
+              42.0,
+              -20.0,
+              -16.0
+            ],
+            "paint_rgb_mae": 26.306189,
+            "glass_rgb_mae": 5.660741,
+            "wheel_rgb_mae": 14.277948,
+            "far_sky_rgb_mae": 2.256867,
+            "whole_rgb_mae": 5.188558,
+            "far_sky_median_rgb": [
+              208.0,
+              211.0,
+              201.0
+            ]
+          }
+        ],
+        "medians_across_frames": {
+          "paint_rgb_mae": 30.72386,
+          "glass_rgb_mae": 5.5791,
+          "wheel_rgb_mae": 10.893004,
+          "far_sky_rgb_mae": 2.369039,
+          "whole_rgb_mae": 4.908796
+        }
+      },
+      "aligned_glass_and_wheel_gradient_cosines": {
+        "glass": [
+          0.900893,
+          0.88839,
+          0.987762,
+          0.966578,
+          0.90282
+        ],
+        "wheel": [
+          0.770427,
+          0.630246,
+          0.644675,
+          0.738072,
+          0.747545
+        ]
+      }
+    },
+    "variant-001-uncontrolled": {
+      "order": {
+        "id": "variant-001",
+        "paint_id": "ruby",
+        "paint_zh": "宝石红",
+        "light_id": "neutral",
+        "light_zh": "自然日光",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "branch": "uncontrolled",
+      "video": {
+        "codec_name": "h264",
+        "width": 384,
+        "height": 256,
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "6.000000"
+      },
+      "audio": {
+        "codec_name": null,
+        "sample_rate": null,
+        "channels": null,
+        "start_time": null,
+        "duration": null
+      },
+      "decoded_frames": 144,
+      "decoded_pcm_samples_per_channel": 0,
+      "decoded_pcm_sha256": null,
+      "file_sha256": "9e47a24f913eddb4505309829f20ee775ffbd40d5a7e2b90adaded9d36204d83",
+      "decoded_picture_sha256": "ce5a453b6eb854b22afce60a0e8f215db9196912c2543ae2614c618b1605c3bb",
+      "changed_frames_vs_master": 144,
+      "unchanged_consecutive_frames": 0,
+      "lineage": {
+        "latent_sha256": "e9abe81d97f2dcba45c20a884ffbe408546e25229f6e9e68cfc99e86998f79ca",
+        "vae_output_sha256": "9e47a24f913eddb4505309829f20ee775ffbd40d5a7e2b90adaded9d36204d83",
+        "vae_graph_id": "6e73bd01-a90c-47aa-9406-07fe4e98030f",
+        "weight_intervention": null
+      },
+      "pixel_proxies": {
+        "per_frame": [
+          {
+            "frame_in_middle_shot": 12,
+            "paint_median_rgb": [
+              193.0,
+              84.0,
+              83.0
+            ],
+            "paint_signed_delta_rgb": [
+              104.0,
+              -33.0,
+              -54.5
+            ],
+            "paint_rgb_mae": 58.094357,
+            "glass_rgb_mae": 5.728889,
+            "wheel_rgb_mae": 11.288462,
+            "far_sky_rgb_mae": 2.35027,
+            "whole_rgb_mae": 3.978719,
+            "far_sky_median_rgb": [
+              181.0,
+              193.0,
+              182.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 36,
+            "paint_median_rgb": [
+              212.0,
+              89.0,
+              87.0
+            ],
+            "paint_signed_delta_rgb": [
+              105.0,
+              -36.0,
+              -54.0
+            ],
+            "paint_rgb_mae": 51.711349,
+            "glass_rgb_mae": 5.28447,
+            "wheel_rgb_mae": 10.225308,
+            "far_sky_rgb_mae": 2.317419,
+            "whole_rgb_mae": 4.453152,
+            "far_sky_median_rgb": [
+              193.0,
+              201.0,
+              189.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 66,
+            "paint_median_rgb": [
+              151.0,
+              112.0,
+              107.0
+            ],
+            "paint_signed_delta_rgb": [
+              33.0,
+              -26.0,
+              -45.0
+            ],
+            "paint_rgb_mae": 32.800045,
+            "glass_rgb_mae": 2.969147,
+            "wheel_rgb_mae": 13.864285,
+            "far_sky_rgb_mae": 2.32336,
+            "whole_rgb_mae": 5.234033,
+            "far_sky_median_rgb": [
+              202.0,
+              208.0,
+              197.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 102,
+            "paint_median_rgb": [
+              155.0,
+              99.0,
+              91.0
+            ],
+            "paint_signed_delta_rgb": [
+              43.0,
+              -7.0,
+              -5.0
+            ],
+            "paint_rgb_mae": 32.52013,
+            "glass_rgb_mae": 2.826812,
+            "wheel_rgb_mae": 9.9747,
+            "far_sky_rgb_mae": 2.13694,
+            "whole_rgb_mae": 5.883036,
+            "far_sky_median_rgb": [
+              207.0,
+              211.0,
+              201.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 132,
+            "paint_median_rgb": [
+              140.0,
+              57.0,
+              56.0
+            ],
+            "paint_signed_delta_rgb": [
+              56.0,
+              -25.0,
+              -21.0
+            ],
+            "paint_rgb_mae": 30.300217,
+            "glass_rgb_mae": 6.065185,
+            "wheel_rgb_mae": 13.734359,
+            "far_sky_rgb_mae": 2.323457,
+            "whole_rgb_mae": 5.608978,
+            "far_sky_median_rgb": [
+              207.0,
+              211.0,
+              202.0
+            ]
+          }
+        ],
+        "medians_across_frames": {
+          "paint_rgb_mae": 32.800045,
+          "glass_rgb_mae": 5.28447,
+          "wheel_rgb_mae": 11.288462,
+          "far_sky_rgb_mae": 2.32336,
+          "whole_rgb_mae": 5.234033
+        }
+      },
+      "aligned_glass_and_wheel_gradient_cosines": {
+        "glass": [
+          0.894834,
+          0.89402,
+          0.977512,
+          0.96826,
+          0.902068
+        ],
+        "wheel": [
+          0.761152,
+          0.647843,
+          0.606071,
+          0.729548,
+          0.771259
+        ]
+      }
+    },
+    "variant-015": {
+      "order": {
+        "id": "variant-015",
+        "paint_id": "cobalt",
+        "paint_zh": "钴蓝",
+        "light_id": "bright",
+        "light_zh": "明亮薄云",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "branch": "full",
+      "video": {
+        "codec_name": "h264",
+        "width": 384,
+        "height": 256,
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "6.000000"
+      },
+      "audio": {
+        "codec_name": null,
+        "sample_rate": null,
+        "channels": null,
+        "start_time": null,
+        "duration": null
+      },
+      "decoded_frames": 144,
+      "decoded_pcm_samples_per_channel": 0,
+      "decoded_pcm_sha256": null,
+      "file_sha256": "7a2edf4399374f42b8121eb0600f42f08ad0315cc0267b88a0b0acd07901e4e6",
+      "decoded_picture_sha256": "aa703a655f3aaac218c80ef4f1427df1bcc157e5326fb6a9470b53a402146c0a",
+      "changed_frames_vs_master": 144,
+      "unchanged_consecutive_frames": 0,
+      "lineage": {
+        "latent_sha256": "0b418a3d882f1b8611c0ad35bddd6d12e77f98febfd6a12066f6af09007caf12",
+        "vae_output_sha256": "7a2edf4399374f42b8121eb0600f42f08ad0315cc0267b88a0b0acd07901e4e6",
+        "vae_graph_id": "114ab8cd-3eb5-4f48-aa16-76cbb738a008",
+        "weight_intervention": {
+          "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+          "projection": "post_quant_conv",
+          "rank": 1,
+          "relative_change": 0.014000000000000002,
+          "test_cells": 1207,
+          "guard_activation_rmse_before": 0.027843838922748675,
+          "guard_activation_rmse_after": 0.026628771404679268,
+          "equivalence_abs_max": 1.7794237167079174e-08
+        }
+      },
+      "pixel_proxies": {
+        "per_frame": [
+          {
+            "frame_in_middle_shot": 12,
+            "paint_median_rgb": [
+              77.0,
+              121.0,
+              178.0
+            ],
+            "paint_signed_delta_rgb": [
+              -12.0,
+              4.0,
+              40.5
+            ],
+            "paint_rgb_mae": 20.217813,
+            "glass_rgb_mae": 9.308888,
+            "wheel_rgb_mae": 12.724359,
+            "far_sky_rgb_mae": 8.564371,
+            "whole_rgb_mae": 18.36887,
+            "far_sky_median_rgb": [
+              189.0,
+              201.0,
+              196.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 36,
+            "paint_median_rgb": [
+              82.0,
+              131.0,
+              206.0
+            ],
+            "paint_signed_delta_rgb": [
+              -25.0,
+              6.0,
+              65.0
+            ],
+            "paint_rgb_mae": 27.480227,
+            "glass_rgb_mae": 9.133043,
+            "wheel_rgb_mae": 13.210905,
+            "far_sky_rgb_mae": 8.035166,
+            "whole_rgb_mae": 17.79174,
+            "far_sky_median_rgb": [
+              200.0,
+              209.0,
+              201.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 66,
+            "paint_median_rgb": [
+              104.5,
+              137.0,
+              167.0
+            ],
+            "paint_signed_delta_rgb": [
+              -13.5,
+              -1.0,
+              15.0
+            ],
+            "paint_rgb_mae": 20.519884,
+            "glass_rgb_mae": 6.557774,
+            "wheel_rgb_mae": 14.485714,
+            "far_sky_rgb_mae": 6.474016,
+            "whole_rgb_mae": 16.844791,
+            "far_sky_median_rgb": [
+              207.0,
+              214.0,
+              208.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 102,
+            "paint_median_rgb": [
+              104.0,
+              112.0,
+              144.0
+            ],
+            "paint_signed_delta_rgb": [
+              -8.0,
+              6.0,
+              48.0
+            ],
+            "paint_rgb_mae": 24.447306,
+            "glass_rgb_mae": 7.580797,
+            "wheel_rgb_mae": 12.462998,
+            "far_sky_rgb_mae": 5.7913,
+            "whole_rgb_mae": 15.879649,
+            "far_sky_median_rgb": [
+              211.0,
+              217.0,
+              211.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 132,
+            "paint_median_rgb": [
+              63.0,
+              92.5,
+              130.0
+            ],
+            "paint_signed_delta_rgb": [
+              -21.0,
+              10.5,
+              53.0
+            ],
+            "paint_rgb_mae": 25.699511,
+            "glass_rgb_mae": 7.955062,
+            "wheel_rgb_mae": 15.638974,
+            "far_sky_rgb_mae": 5.382928,
+            "whole_rgb_mae": 15.951796,
+            "far_sky_median_rgb": [
+              211.0,
+              218.0,
+              212.0
+            ]
+          }
+        ],
+        "medians_across_frames": {
+          "paint_rgb_mae": 24.447306,
+          "glass_rgb_mae": 7.955062,
+          "wheel_rgb_mae": 13.210905,
+          "far_sky_rgb_mae": 6.474016,
+          "whole_rgb_mae": 16.844791
+        }
+      },
+      "aligned_glass_and_wheel_gradient_cosines": {
+        "glass": [
+          0.879579,
+          0.868914,
+          0.977762,
+          0.960445,
+          0.90087
+        ],
+        "wheel": [
+          0.735467,
+          0.467846,
+          0.649782,
+          0.693287,
+          0.769
+        ]
+      }
+    },
+    "variant-015-no_weight": {
+      "order": {
+        "id": "variant-015",
+        "paint_id": "cobalt",
+        "paint_zh": "钴蓝",
+        "light_id": "bright",
+        "light_zh": "明亮薄云",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "branch": "no_weight",
+      "video": {
+        "codec_name": "h264",
+        "width": 384,
+        "height": 256,
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "6.000000"
+      },
+      "audio": {
+        "codec_name": null,
+        "sample_rate": null,
+        "channels": null,
+        "start_time": null,
+        "duration": null
+      },
+      "decoded_frames": 144,
+      "decoded_pcm_samples_per_channel": 0,
+      "decoded_pcm_sha256": null,
+      "file_sha256": "a99fb178394673fe04d465166a471431a428503914454780f7abde699b266b28",
+      "decoded_picture_sha256": "2ab74b5cbcfeb39ed355d11f90b26783b1bf8f02d42cbfd8b8d66523a01f2821",
+      "changed_frames_vs_master": 144,
+      "unchanged_consecutive_frames": 0,
+      "lineage": {
+        "latent_sha256": "f81e475817b3cb4f14eff1636745f3231ca64b1045d6c4d581d3613468e482f2",
+        "vae_output_sha256": "a99fb178394673fe04d465166a471431a428503914454780f7abde699b266b28",
+        "vae_graph_id": "8f0bb989-607c-44f4-9e93-fa7f757383f7",
+        "weight_intervention": null
+      },
+      "pixel_proxies": {
+        "per_frame": [
+          {
+            "frame_in_middle_shot": 12,
+            "paint_median_rgb": [
+              78.0,
+              123.0,
+              180.0
+            ],
+            "paint_signed_delta_rgb": [
+              -11.0,
+              6.0,
+              42.5
+            ],
+            "paint_rgb_mae": 20.689594,
+            "glass_rgb_mae": 10.580741,
+            "wheel_rgb_mae": 13.663462,
+            "far_sky_rgb_mae": 8.518364,
+            "whole_rgb_mae": 18.378244,
+            "far_sky_median_rgb": [
+              189.0,
+              201.0,
+              196.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 36,
+            "paint_median_rgb": [
+              81.0,
+              131.0,
+              206.0
+            ],
+            "paint_signed_delta_rgb": [
+              -26.0,
+              6.0,
+              65.0
+            ],
+            "paint_rgb_mae": 27.980997,
+            "glass_rgb_mae": 9.784228,
+            "wheel_rgb_mae": 12.467078,
+            "far_sky_rgb_mae": 7.923052,
+            "whole_rgb_mae": 17.552694,
+            "far_sky_median_rgb": [
+              199.0,
+              209.0,
+              202.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 66,
+            "paint_median_rgb": [
+              104.0,
+              139.0,
+              170.0
+            ],
+            "paint_signed_delta_rgb": [
+              -14.0,
+              1.0,
+              18.0
+            ],
+            "paint_rgb_mae": 21.015415,
+            "glass_rgb_mae": 7.272837,
+            "wheel_rgb_mae": 14.015873,
+            "far_sky_rgb_mae": 6.14238,
+            "whole_rgb_mae": 16.561546,
+            "far_sky_median_rgb": [
+              207.0,
+              214.0,
+              207.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 102,
+            "paint_median_rgb": [
+              105.0,
+              114.0,
+              144.0
+            ],
+            "paint_signed_delta_rgb": [
+              -7.0,
+              8.0,
+              48.0
+            ],
+            "paint_rgb_mae": 24.975578,
+            "glass_rgb_mae": 7.638043,
+            "wheel_rgb_mae": 12.41303,
+            "far_sky_rgb_mae": 5.892978,
+            "whole_rgb_mae": 15.916286,
+            "far_sky_median_rgb": [
+              211.0,
+              217.0,
+              211.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 132,
+            "paint_median_rgb": [
+              63.0,
+              94.0,
+              132.0
+            ],
+            "paint_signed_delta_rgb": [
+              -21.0,
+              12.0,
+              55.0
+            ],
+            "paint_rgb_mae": 25.922367,
+            "glass_rgb_mae": 8.967407,
+            "wheel_rgb_mae": 16.462564,
+            "far_sky_rgb_mae": 5.468789,
+            "whole_rgb_mae": 16.282553,
+            "far_sky_median_rgb": [
+              212.0,
+              218.0,
+              212.0
+            ]
+          }
+        ],
+        "medians_across_frames": {
+          "paint_rgb_mae": 24.975578,
+          "glass_rgb_mae": 8.967407,
+          "wheel_rgb_mae": 13.663462,
+          "far_sky_rgb_mae": 6.14238,
+          "whole_rgb_mae": 16.561546
+        }
+      },
+      "aligned_glass_and_wheel_gradient_cosines": {
+        "glass": [
+          0.889348,
+          0.899127,
+          0.970773,
+          0.964649,
+          0.895183
+        ],
+        "wheel": [
+          0.739953,
+          0.648583,
+          0.695318,
+          0.703541,
+          0.758851
+        ]
+      }
+    },
+    "variant-015-uncontrolled": {
+      "order": {
+        "id": "variant-015",
+        "paint_id": "cobalt",
+        "paint_zh": "钴蓝",
+        "light_id": "bright",
+        "light_zh": "明亮薄云",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "branch": "uncontrolled",
+      "video": {
+        "codec_name": "h264",
+        "width": 384,
+        "height": 256,
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "6.000000"
+      },
+      "audio": {
+        "codec_name": null,
+        "sample_rate": null,
+        "channels": null,
+        "start_time": null,
+        "duration": null
+      },
+      "decoded_frames": 144,
+      "decoded_pcm_samples_per_channel": 0,
+      "decoded_pcm_sha256": null,
+      "file_sha256": "10144abc146f7359e67960b98afa28fc1b2de9f14d47341c9aa4a6ee024578b5",
+      "decoded_picture_sha256": "916148a64f2910fa71e9709f2b25becbe1cae91cdc1ff1a66bf574ac11fe217b",
+      "changed_frames_vs_master": 144,
+      "unchanged_consecutive_frames": 0,
+      "lineage": {
+        "latent_sha256": "c6a62b0499f82db66657e5aa670027673b5924c799e75b5cc69ac589cc0a6464",
+        "vae_output_sha256": "10144abc146f7359e67960b98afa28fc1b2de9f14d47341c9aa4a6ee024578b5",
+        "vae_graph_id": "ceb77bf2-7764-4c8c-a1d2-ac505ffaa059",
+        "weight_intervention": null
+      },
+      "pixel_proxies": {
+        "per_frame": [
+          {
+            "frame_in_middle_shot": 12,
+            "paint_median_rgb": [
+              72.0,
+              122.0,
+              195.0
+            ],
+            "paint_signed_delta_rgb": [
+              -17.0,
+              5.0,
+              57.5
+            ],
+            "paint_rgb_mae": 26.872133,
+            "glass_rgb_mae": 11.14074,
+            "wheel_rgb_mae": 14.092949,
+            "far_sky_rgb_mae": 8.423495,
+            "whole_rgb_mae": 18.500261,
+            "far_sky_median_rgb": [
+              189.0,
+              201.0,
+              196.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 36,
+            "paint_median_rgb": [
+              78.0,
+              130.0,
+              210.0
+            ],
+            "paint_signed_delta_rgb": [
+              -29.0,
+              5.0,
+              69.0
+            ],
+            "paint_rgb_mae": 29.90601,
+            "glass_rgb_mae": 12.294147,
+            "wheel_rgb_mae": 13.275721,
+            "far_sky_rgb_mae": 7.886439,
+            "whole_rgb_mae": 17.850912,
+            "far_sky_median_rgb": [
+              200.0,
+              209.0,
+              202.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 66,
+            "paint_median_rgb": [
+              104.0,
+              138.0,
+              168.0
+            ],
+            "paint_signed_delta_rgb": [
+              -14.0,
+              0.0,
+              16.0
+            ],
+            "paint_rgb_mae": 23.466265,
+            "glass_rgb_mae": 6.45856,
+            "wheel_rgb_mae": 16.253969,
+            "far_sky_rgb_mae": 6.229302,
+            "whole_rgb_mae": 17.156027,
+            "far_sky_median_rgb": [
+              207.0,
+              214.0,
+              208.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 102,
+            "paint_median_rgb": [
+              103.0,
+              115.0,
+              160.0
+            ],
+            "paint_signed_delta_rgb": [
+              -9.0,
+              9.0,
+              64.0
+            ],
+            "paint_rgb_mae": 28.514631,
+            "glass_rgb_mae": 7.50471,
+            "wheel_rgb_mae": 14.805186,
+            "far_sky_rgb_mae": 5.786574,
+            "whole_rgb_mae": 16.58218,
+            "far_sky_median_rgb": [
+              211.0,
+              217.0,
+              212.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 132,
+            "paint_median_rgb": [
+              61.0,
+              94.0,
+              142.0
+            ],
+            "paint_signed_delta_rgb": [
+              -23.0,
+              12.0,
+              65.0
+            ],
+            "paint_rgb_mae": 29.125406,
+            "glass_rgb_mae": 10.370864,
+            "wheel_rgb_mae": 15.974359,
+            "far_sky_rgb_mae": 5.388272,
+            "whole_rgb_mae": 16.482849,
+            "far_sky_median_rgb": [
+              211.0,
+              217.0,
+              213.0
+            ]
+          }
+        ],
+        "medians_across_frames": {
+          "paint_rgb_mae": 28.514631,
+          "glass_rgb_mae": 10.370864,
+          "wheel_rgb_mae": 14.805186,
+          "far_sky_rgb_mae": 6.229302,
+          "whole_rgb_mae": 17.156027
+        }
+      },
+      "aligned_glass_and_wheel_gradient_cosines": {
+        "glass": [
+          0.891524,
+          0.864132,
+          0.973427,
+          0.923589,
+          0.900598
+        ],
+        "wheel": [
+          0.701539,
+          0.676065,
+          0.613646,
+          0.667277,
+          0.787156
+        ]
+      }
+    },
+    "variant-028": {
+      "order": {
+        "id": "variant-028",
+        "paint_id": "jade",
+        "paint_zh": "翡翠绿",
+        "light_id": "marine",
+        "light_zh": "海雾冷光",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "branch": "full",
+      "video": {
+        "codec_name": "h264",
+        "width": 384,
+        "height": 256,
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "6.000000"
+      },
+      "audio": {
+        "codec_name": null,
+        "sample_rate": null,
+        "channels": null,
+        "start_time": null,
+        "duration": null
+      },
+      "decoded_frames": 144,
+      "decoded_pcm_samples_per_channel": 0,
+      "decoded_pcm_sha256": null,
+      "file_sha256": "fe7a9eb9d8499cb96321a865769a8188926161c1098d58ee5c401a384c1c8f6c",
+      "decoded_picture_sha256": "66c97876df7fdee0028e570711f0e167dc6209b981eb12ce8ced5b8fdfa793dc",
+      "changed_frames_vs_master": 144,
+      "unchanged_consecutive_frames": 0,
+      "lineage": {
+        "latent_sha256": "f2bb2c6b159f4157cb6d6b4217b9d43984c05607bc1239253102447934ce901b",
+        "vae_output_sha256": "fe7a9eb9d8499cb96321a865769a8188926161c1098d58ee5c401a384c1c8f6c",
+        "vae_graph_id": "c4d00653-d700-4960-8bf5-1307f4b86b5b",
+        "weight_intervention": {
+          "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+          "projection": "post_quant_conv",
+          "rank": 1,
+          "relative_change": 0.013999999999999999,
+          "test_cells": 1207,
+          "guard_activation_rmse_before": 0.03242891425164279,
+          "guard_activation_rmse_after": 0.03130238916166727,
+          "equivalence_abs_max": 1.8636195031618286e-08
+        }
+      },
+      "pixel_proxies": {
+        "per_frame": [
+          {
+            "frame_in_middle_shot": 12,
+            "paint_median_rgb": [
+              51.0,
+              121.0,
+              115.0
+            ],
+            "paint_signed_delta_rgb": [
+              -38.0,
+              4.0,
+              -22.5
+            ],
+            "paint_rgb_mae": 21.883598,
+            "glass_rgb_mae": 9.578519,
+            "wheel_rgb_mae": 13.150641,
+            "far_sky_rgb_mae": 22.074556,
+            "whole_rgb_mae": 19.010124,
+            "far_sky_median_rgb": [
+              148.0,
+              175.0,
+              171.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 36,
+            "paint_median_rgb": [
+              49.0,
+              137.0,
+              118.0
+            ],
+            "paint_signed_delta_rgb": [
+              -58.0,
+              12.0,
+              -23.0
+            ],
+            "paint_rgb_mae": 27.048279,
+            "glass_rgb_mae": 8.877116,
+            "wheel_rgb_mae": 11.049383,
+            "far_sky_rgb_mae": 23.837692,
+            "whole_rgb_mae": 19.742147,
+            "far_sky_median_rgb": [
+              156.0,
+              181.0,
+              176.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 66,
+            "paint_median_rgb": [
+              75.0,
+              135.0,
+              125.0
+            ],
+            "paint_signed_delta_rgb": [
+              -43.0,
+              -3.0,
+              -27.0
+            ],
+            "paint_rgb_mae": 20.685209,
+            "glass_rgb_mae": 27.038113,
+            "wheel_rgb_mae": 14.373015,
+            "far_sky_rgb_mae": 27.480516,
+            "whole_rgb_mae": 21.275871,
+            "far_sky_median_rgb": [
+              161.0,
+              186.0,
+              181.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 102,
+            "paint_median_rgb": [
+              72.0,
+              107.0,
+              101.0
+            ],
+            "paint_signed_delta_rgb": [
+              -40.0,
+              1.0,
+              5.0
+            ],
+            "paint_rgb_mae": 20.595379,
+            "glass_rgb_mae": 25.340218,
+            "wheel_rgb_mae": 11.922201,
+            "far_sky_rgb_mae": 29.119579,
+            "whole_rgb_mae": 21.671047,
+            "far_sky_median_rgb": [
+              164.0,
+              188.0,
+              184.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 132,
+            "paint_median_rgb": [
+              54.0,
+              96.0,
+              79.0
+            ],
+            "paint_signed_delta_rgb": [
+              -30.0,
+              14.0,
+              2.0
+            ],
+            "paint_rgb_mae": 19.574104,
+            "glass_rgb_mae": 8.159013,
+            "wheel_rgb_mae": 15.785641,
+            "far_sky_rgb_mae": 29.590143,
+            "whole_rgb_mae": 22.25868,
+            "far_sky_median_rgb": [
+              164.0,
+              188.0,
+              185.0
+            ]
+          }
+        ],
+        "medians_across_frames": {
+          "paint_rgb_mae": 20.685209,
+          "glass_rgb_mae": 9.578519,
+          "wheel_rgb_mae": 13.150641,
+          "far_sky_rgb_mae": 27.480516,
+          "whole_rgb_mae": 21.275871
+        }
+      },
+      "aligned_glass_and_wheel_gradient_cosines": {
+        "glass": [
+          0.878042,
+          0.900342,
+          0.978415,
+          0.913656,
+          0.900812
+        ],
+        "wheel": [
+          0.654557,
+          0.623441,
+          0.668404,
+          0.731855,
+          0.761727
+        ]
+      }
+    },
+    "variant-028-no_weight": {
+      "order": {
+        "id": "variant-028",
+        "paint_id": "jade",
+        "paint_zh": "翡翠绿",
+        "light_id": "marine",
+        "light_zh": "海雾冷光",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "branch": "no_weight",
+      "video": {
+        "codec_name": "h264",
+        "width": 384,
+        "height": 256,
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "6.000000"
+      },
+      "audio": {
+        "codec_name": null,
+        "sample_rate": null,
+        "channels": null,
+        "start_time": null,
+        "duration": null
+      },
+      "decoded_frames": 144,
+      "decoded_pcm_samples_per_channel": 0,
+      "decoded_pcm_sha256": null,
+      "file_sha256": "0383fa85798d47439e07ced96a93fe612cc561130c3f6871a92821d3388e9147",
+      "decoded_picture_sha256": "773427df719c251855bf67f3bf0ba147fabf03b683e405ae29c61f52089106f5",
+      "changed_frames_vs_master": 144,
+      "unchanged_consecutive_frames": 0,
+      "lineage": {
+        "latent_sha256": "901e5c70eddcdb909e6e2e2f6fe0e641938fc14d6ceca67a239f70decc6607df",
+        "vae_output_sha256": "0383fa85798d47439e07ced96a93fe612cc561130c3f6871a92821d3388e9147",
+        "vae_graph_id": "632df19c-efdc-4cf5-8485-7401179c6fb1",
+        "weight_intervention": null
+      },
+      "pixel_proxies": {
+        "per_frame": [
+          {
+            "frame_in_middle_shot": 12,
+            "paint_median_rgb": [
+              50.0,
+              123.0,
+              115.0
+            ],
+            "paint_signed_delta_rgb": [
+              -39.0,
+              6.0,
+              -22.5
+            ],
+            "paint_rgb_mae": 22.443563,
+            "glass_rgb_mae": 10.030371,
+            "wheel_rgb_mae": 13.323718,
+            "far_sky_rgb_mae": 22.060532,
+            "whole_rgb_mae": 19.040192,
+            "far_sky_median_rgb": [
+              149.0,
+              175.0,
+              171.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 36,
+            "paint_median_rgb": [
+              49.0,
+              137.0,
+              118.0
+            ],
+            "paint_signed_delta_rgb": [
+              -58.0,
+              12.0,
+              -23.0
+            ],
+            "paint_rgb_mae": 27.035954,
+            "glass_rgb_mae": 9.2448,
+            "wheel_rgb_mae": 11.419753,
+            "far_sky_rgb_mae": 23.902063,
+            "whole_rgb_mae": 19.74316,
+            "far_sky_median_rgb": [
+              156.0,
+              181.0,
+              176.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 66,
+            "paint_median_rgb": [
+              76.0,
+              135.0,
+              126.0
+            ],
+            "paint_signed_delta_rgb": [
+              -42.0,
+              -3.0,
+              -26.0
+            ],
+            "paint_rgb_mae": 20.739052,
+            "glass_rgb_mae": 27.372051,
+            "wheel_rgb_mae": 14.365873,
+            "far_sky_rgb_mae": 27.427624,
+            "whole_rgb_mae": 21.283804,
+            "far_sky_median_rgb": [
+              161.0,
+              185.0,
+              181.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 102,
+            "paint_median_rgb": [
+              73.0,
+              109.0,
+              102.0
+            ],
+            "paint_signed_delta_rgb": [
+              -39.0,
+              3.0,
+              6.0
+            ],
+            "paint_rgb_mae": 20.78768,
+            "glass_rgb_mae": 25.181885,
+            "wheel_rgb_mae": 11.651486,
+            "far_sky_rgb_mae": 29.203529,
+            "whole_rgb_mae": 21.693499,
+            "far_sky_median_rgb": [
+              163.0,
+              188.0,
+              184.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 132,
+            "paint_median_rgb": [
+              53.0,
+              98.0,
+              79.0
+            ],
+            "paint_signed_delta_rgb": [
+              -31.0,
+              16.0,
+              2.0
+            ],
+            "paint_rgb_mae": 19.779587,
+            "glass_rgb_mae": 8.499259,
+            "wheel_rgb_mae": 15.682052,
+            "far_sky_rgb_mae": 29.65868,
+            "whole_rgb_mae": 22.31074,
+            "far_sky_median_rgb": [
+              164.0,
+              188.0,
+              185.0
+            ]
+          }
+        ],
+        "medians_across_frames": {
+          "paint_rgb_mae": 20.78768,
+          "glass_rgb_mae": 10.030371,
+          "wheel_rgb_mae": 13.323718,
+          "far_sky_rgb_mae": 27.427624,
+          "whole_rgb_mae": 21.283804
+        }
+      },
+      "aligned_glass_and_wheel_gradient_cosines": {
+        "glass": [
+          0.88163,
+          0.882812,
+          0.970198,
+          0.943861,
+          0.897889
+        ],
+        "wheel": [
+          0.656488,
+          0.627087,
+          0.664078,
+          0.740508,
+          0.772562
+        ]
+      }
+    },
+    "variant-028-uncontrolled": {
+      "order": {
+        "id": "variant-028",
+        "paint_id": "jade",
+        "paint_zh": "翡翠绿",
+        "light_id": "marine",
+        "light_zh": "海雾冷光",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "branch": "uncontrolled",
+      "video": {
+        "codec_name": "h264",
+        "width": 384,
+        "height": 256,
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "6.000000"
+      },
+      "audio": {
+        "codec_name": null,
+        "sample_rate": null,
+        "channels": null,
+        "start_time": null,
+        "duration": null
+      },
+      "decoded_frames": 144,
+      "decoded_pcm_samples_per_channel": 0,
+      "decoded_pcm_sha256": null,
+      "file_sha256": "3cead3b664e3c97760c9222f723193d1ea70c758931e2220b8428bad906ce824",
+      "decoded_picture_sha256": "ae671b45cf18a5ebb1b5e06a063b71e94bb97b770b56e57f94065274a2846a70",
+      "changed_frames_vs_master": 144,
+      "unchanged_consecutive_frames": 0,
+      "lineage": {
+        "latent_sha256": "63f0f2675796fa9ae163557965cdd251ca47a8e7000fad4cd3132881f67a836d",
+        "vae_output_sha256": "3cead3b664e3c97760c9222f723193d1ea70c758931e2220b8428bad906ce824",
+        "vae_graph_id": "f7a4fb18-5a63-465c-b19b-a30d70b10d13",
+        "weight_intervention": null
+      },
+      "pixel_proxies": {
+        "per_frame": [
+          {
+            "frame_in_middle_shot": 12,
+            "paint_median_rgb": [
+              42.5,
+              126.0,
+              110.0
+            ],
+            "paint_signed_delta_rgb": [
+              -46.5,
+              9.0,
+              -27.5
+            ],
+            "paint_rgb_mae": 26.914461,
+            "glass_rgb_mae": 10.685185,
+            "wheel_rgb_mae": 13.881411,
+            "far_sky_rgb_mae": 22.180363,
+            "whole_rgb_mae": 19.196184,
+            "far_sky_median_rgb": [
+              148.0,
+              175.0,
+              171.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 36,
+            "paint_median_rgb": [
+              47.0,
+              137.0,
+              115.0
+            ],
+            "paint_signed_delta_rgb": [
+              -60.0,
+              12.0,
+              -26.0
+            ],
+            "paint_rgb_mae": 28.749872,
+            "glass_rgb_mae": 11.356071,
+            "wheel_rgb_mae": 12.076132,
+            "far_sky_rgb_mae": 23.972281,
+            "whole_rgb_mae": 19.996389,
+            "far_sky_median_rgb": [
+              156.0,
+              181.0,
+              176.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 66,
+            "paint_median_rgb": [
+              73.5,
+              137.0,
+              126.0
+            ],
+            "paint_signed_delta_rgb": [
+              -44.5,
+              -1.0,
+              -26.0
+            ],
+            "paint_rgb_mae": 22.27681,
+            "glass_rgb_mae": 27.652752,
+            "wheel_rgb_mae": 15.929365,
+            "far_sky_rgb_mae": 27.516571,
+            "whole_rgb_mae": 21.680023,
+            "far_sky_median_rgb": [
+              161.0,
+              185.0,
+              182.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 102,
+            "paint_median_rgb": [
+              70.0,
+              112.0,
+              101.0
+            ],
+            "paint_signed_delta_rgb": [
+              -42.0,
+              6.0,
+              5.0
+            ],
+            "paint_rgb_mae": 22.988998,
+            "glass_rgb_mae": 25.194202,
+            "wheel_rgb_mae": 13.583176,
+            "far_sky_rgb_mae": 29.197588,
+            "whole_rgb_mae": 22.206434,
+            "far_sky_median_rgb": [
+              164.0,
+              187.0,
+              184.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 132,
+            "paint_median_rgb": [
+              49.0,
+              98.5,
+              78.0
+            ],
+            "paint_signed_delta_rgb": [
+              -35.0,
+              16.5,
+              1.0
+            ],
+            "paint_rgb_mae": 21.989956,
+            "glass_rgb_mae": 10.269135,
+            "wheel_rgb_mae": 14.834872,
+            "far_sky_rgb_mae": 29.833662,
+            "whole_rgb_mae": 22.68001,
+            "far_sky_median_rgb": [
+              164.0,
+              187.0,
+              184.0
+            ]
+          }
+        ],
+        "medians_across_frames": {
+          "paint_rgb_mae": 22.988998,
+          "glass_rgb_mae": 11.356071,
+          "wheel_rgb_mae": 13.881411,
+          "far_sky_rgb_mae": 27.516571,
+          "whole_rgb_mae": 21.680023
+        }
+      },
+      "aligned_glass_and_wheel_gradient_cosines": {
+        "glass": [
+          0.879599,
+          0.882645,
+          0.975283,
+          0.952158,
+          0.872672
+        ],
+        "wheel": [
+          0.696834,
+          0.676335,
+          0.603227,
+          0.693377,
+          0.801702
+        ]
+      }
+    },
+    "variant-097": {
+      "order": {
+        "id": "variant-097",
+        "paint_id": "rose",
+        "paint_zh": "烟粉",
+        "light_id": "amber",
+        "light_zh": "琥珀逆光",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "branch": "full",
+      "video": {
+        "codec_name": "h264",
+        "width": 384,
+        "height": 256,
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "6.000000"
+      },
+      "audio": {
+        "codec_name": null,
+        "sample_rate": null,
+        "channels": null,
+        "start_time": null,
+        "duration": null
+      },
+      "decoded_frames": 144,
+      "decoded_pcm_samples_per_channel": 0,
+      "decoded_pcm_sha256": null,
+      "file_sha256": "dc90a1d764c6f2b826ccddb8db014ef43d218f80760f4155916e5364ff5e471c",
+      "decoded_picture_sha256": "62e01045b7bbe94ec8b5d90dccd5e12dbe376a6bcd7327ad26a586a5ad94db2e",
+      "changed_frames_vs_master": 144,
+      "unchanged_consecutive_frames": 0,
+      "lineage": {
+        "latent_sha256": "227f7320ba1f47bf082b60b49c3e667a217d7915ee949b709de16cde5b723424",
+        "vae_output_sha256": "dc90a1d764c6f2b826ccddb8db014ef43d218f80760f4155916e5364ff5e471c",
+        "vae_graph_id": "5e1f3ed5-35f1-4e21-b17d-88b34bffba2d",
+        "weight_intervention": {
+          "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+          "projection": "post_quant_conv",
+          "rank": 1,
+          "relative_change": 0.013999999999999999,
+          "test_cells": 1207,
+          "guard_activation_rmse_before": 0.02403611547520955,
+          "guard_activation_rmse_after": 0.023032010864806926,
+          "equivalence_abs_max": 1.596864387942709e-08
+        }
+      },
+      "pixel_proxies": {
+        "per_frame": [
+          {
+            "frame_in_middle_shot": 12,
+            "paint_median_rgb": [
+              125.0,
+              107.0,
+              116.0
+            ],
+            "paint_signed_delta_rgb": [
+              36.0,
+              -10.0,
+              -21.5
+            ],
+            "paint_rgb_mae": 22.614639,
+            "glass_rgb_mae": 6.874074,
+            "wheel_rgb_mae": 12.134615,
+            "far_sky_rgb_mae": 19.36437,
+            "whole_rgb_mae": 15.732402,
+            "far_sky_median_rgb": [
+              186.0,
+              181.0,
+              144.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 36,
+            "paint_median_rgb": [
+              163.0,
+              114.0,
+              120.0
+            ],
+            "paint_signed_delta_rgb": [
+              56.0,
+              -11.0,
+              -21.0
+            ],
+            "paint_rgb_mae": 24.449923,
+            "glass_rgb_mae": 6.526851,
+            "wheel_rgb_mae": 12.416667,
+            "far_sky_rgb_mae": 19.711536,
+            "whole_rgb_mae": 15.946394,
+            "far_sky_median_rgb": [
+              199.0,
+              190.0,
+              150.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 66,
+            "paint_median_rgb": [
+              130.0,
+              129.0,
+              137.0
+            ],
+            "paint_signed_delta_rgb": [
+              12.0,
+              -9.0,
+              -15.0
+            ],
+            "paint_rgb_mae": 16.671358,
+            "glass_rgb_mae": 20.45372,
+            "wheel_rgb_mae": 13.687302,
+            "far_sky_rgb_mae": 20.402082,
+            "whole_rgb_mae": 15.394752,
+            "far_sky_median_rgb": [
+              210.0,
+              196.0,
+              156.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 102,
+            "paint_median_rgb": [
+              114.0,
+              102.0,
+              94.0
+            ],
+            "paint_signed_delta_rgb": [
+              2.0,
+              -4.0,
+              -2.0
+            ],
+            "paint_rgb_mae": 13.736854,
+            "glass_rgb_mae": 19.824638,
+            "wheel_rgb_mae": 11.466793,
+            "far_sky_rgb_mae": 20.98912,
+            "whole_rgb_mae": 15.404026,
+            "far_sky_median_rgb": [
+              215.0,
+              199.0,
+              158.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 132,
+            "paint_median_rgb": [
+              102.0,
+              71.0,
+              71.0
+            ],
+            "paint_signed_delta_rgb": [
+              18.0,
+              -11.0,
+              -6.0
+            ],
+            "paint_rgb_mae": 13.158252,
+            "glass_rgb_mae": 7.228148,
+            "wheel_rgb_mae": 14.026667,
+            "far_sky_rgb_mae": 21.148823,
+            "whole_rgb_mae": 15.71085,
+            "far_sky_median_rgb": [
+              215.0,
+              200.0,
+              160.0
+            ]
+          }
+        ],
+        "medians_across_frames": {
+          "paint_rgb_mae": 16.671358,
+          "glass_rgb_mae": 7.228148,
+          "wheel_rgb_mae": 12.416667,
+          "far_sky_rgb_mae": 20.402082,
+          "whole_rgb_mae": 15.71085
+        }
+      },
+      "aligned_glass_and_wheel_gradient_cosines": {
+        "glass": [
+          0.893925,
+          0.882587,
+          0.980114,
+          0.95855,
+          0.899026
+        ],
+        "wheel": [
+          0.759187,
+          0.59639,
+          0.663345,
+          0.703368,
+          0.780178
+        ]
+      }
+    },
+    "variant-097-no_weight": {
+      "order": {
+        "id": "variant-097",
+        "paint_id": "rose",
+        "paint_zh": "烟粉",
+        "light_id": "amber",
+        "light_zh": "琥珀逆光",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "branch": "no_weight",
+      "video": {
+        "codec_name": "h264",
+        "width": 384,
+        "height": 256,
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "6.000000"
+      },
+      "audio": {
+        "codec_name": null,
+        "sample_rate": null,
+        "channels": null,
+        "start_time": null,
+        "duration": null
+      },
+      "decoded_frames": 144,
+      "decoded_pcm_samples_per_channel": 0,
+      "decoded_pcm_sha256": null,
+      "file_sha256": "ae8d9fd1b231fd405e4404d9c2ce59b251422a5aa69881b0b9da24a47fecc77b",
+      "decoded_picture_sha256": "beef11f0e661ef5aa96d39d52b00d54aa8f462e0026ed53e56d37ccf3d85cd43",
+      "changed_frames_vs_master": 144,
+      "unchanged_consecutive_frames": 0,
+      "lineage": {
+        "latent_sha256": "5ad59683590149fc5bb3d81db449bb4ee270d74c8d659d9e2f3df03b76b5be29",
+        "vae_output_sha256": "ae8d9fd1b231fd405e4404d9c2ce59b251422a5aa69881b0b9da24a47fecc77b",
+        "vae_graph_id": "3198fe0f-d6ff-4d61-b8e9-995788f8a4d5",
+        "weight_intervention": null
+      },
+      "pixel_proxies": {
+        "per_frame": [
+          {
+            "frame_in_middle_shot": 12,
+            "paint_median_rgb": [
+              125.0,
+              105.5,
+              116.0
+            ],
+            "paint_signed_delta_rgb": [
+              36.0,
+              -11.5,
+              -21.5
+            ],
+            "paint_rgb_mae": 23.326279,
+            "glass_rgb_mae": 7.18963,
+            "wheel_rgb_mae": 12.038462,
+            "far_sky_rgb_mae": 19.363581,
+            "whole_rgb_mae": 15.746168,
+            "far_sky_median_rgb": [
+              186.0,
+              181.0,
+              144.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 36,
+            "paint_median_rgb": [
+              163.0,
+              113.0,
+              119.0
+            ],
+            "paint_signed_delta_rgb": [
+              56.0,
+              -12.0,
+              -22.0
+            ],
+            "paint_rgb_mae": 24.687212,
+            "glass_rgb_mae": 6.806483,
+            "wheel_rgb_mae": 12.244856,
+            "far_sky_rgb_mae": 19.711998,
+            "whole_rgb_mae": 15.936232,
+            "far_sky_median_rgb": [
+              199.0,
+              190.0,
+              150.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 66,
+            "paint_median_rgb": [
+              131.0,
+              128.0,
+              137.0
+            ],
+            "paint_signed_delta_rgb": [
+              13.0,
+              -10.0,
+              -15.0
+            ],
+            "paint_rgb_mae": 17.009159,
+            "glass_rgb_mae": 20.098608,
+            "wheel_rgb_mae": 13.793651,
+            "far_sky_rgb_mae": 20.505575,
+            "whole_rgb_mae": 15.453827,
+            "far_sky_median_rgb": [
+              210.0,
+              196.0,
+              156.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 102,
+            "paint_median_rgb": [
+              114.0,
+              102.0,
+              91.0
+            ],
+            "paint_signed_delta_rgb": [
+              2.0,
+              -4.0,
+              -5.0
+            ],
+            "paint_rgb_mae": 13.955336,
+            "glass_rgb_mae": 19.629709,
+            "wheel_rgb_mae": 11.278937,
+            "far_sky_rgb_mae": 20.878799,
+            "whole_rgb_mae": 15.463409,
+            "far_sky_median_rgb": [
+              215.0,
+              199.0,
+              159.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 132,
+            "paint_median_rgb": [
+              102.0,
+              72.0,
+              71.0
+            ],
+            "paint_signed_delta_rgb": [
+              18.0,
+              -10.0,
+              -6.0
+            ],
+            "paint_rgb_mae": 13.466069,
+            "glass_rgb_mae": 7.492839,
+            "wheel_rgb_mae": 14.08,
+            "far_sky_rgb_mae": 21.142399,
+            "whole_rgb_mae": 15.708221,
+            "far_sky_median_rgb": [
+              215.0,
+              200.0,
+              160.0
+            ]
+          }
+        ],
+        "medians_across_frames": {
+          "paint_rgb_mae": 17.009159,
+          "glass_rgb_mae": 7.492839,
+          "wheel_rgb_mae": 12.244856,
+          "far_sky_rgb_mae": 20.505575,
+          "whole_rgb_mae": 15.708221
+        }
+      },
+      "aligned_glass_and_wheel_gradient_cosines": {
+        "glass": [
+          0.893488,
+          0.891317,
+          0.982426,
+          0.960463,
+          0.886989
+        ],
+        "wheel": [
+          0.777518,
+          0.621778,
+          0.621208,
+          0.685131,
+          0.775578
+        ]
+      }
+    },
+    "variant-097-uncontrolled": {
+      "order": {
+        "id": "variant-097",
+        "paint_id": "rose",
+        "paint_zh": "烟粉",
+        "light_id": "amber",
+        "light_zh": "琥珀逆光",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "branch": "uncontrolled",
+      "video": {
+        "codec_name": "h264",
+        "width": 384,
+        "height": 256,
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "6.000000"
+      },
+      "audio": {
+        "codec_name": null,
+        "sample_rate": null,
+        "channels": null,
+        "start_time": null,
+        "duration": null
+      },
+      "decoded_frames": 144,
+      "decoded_pcm_samples_per_channel": 0,
+      "decoded_pcm_sha256": null,
+      "file_sha256": "d298e5136fcb66ff300e58a6a737578f8a3af5d889497c98cc750c5a8fd58f6d",
+      "decoded_picture_sha256": "208d9bae17a83efa9ef02bba422a86a1fbd28b5d0f76a0fed9139e6cd7d0331e",
+      "changed_frames_vs_master": 144,
+      "unchanged_consecutive_frames": 0,
+      "lineage": {
+        "latent_sha256": "41bed099a7baffea631535abdf5b05b99d0fd1c486e161e7045adb519e4a63db",
+        "vae_output_sha256": "d298e5136fcb66ff300e58a6a737578f8a3af5d889497c98cc750c5a8fd58f6d",
+        "vae_graph_id": "7d7cf15c-389a-44da-9997-36dcc47f49be",
+        "weight_intervention": null
+      },
+      "pixel_proxies": {
+        "per_frame": [
+          {
+            "frame_in_middle_shot": 12,
+            "paint_median_rgb": [
+              140.0,
+              105.0,
+              114.0
+            ],
+            "paint_signed_delta_rgb": [
+              51.0,
+              -12.0,
+              -23.5
+            ],
+            "paint_rgb_mae": 27.564373,
+            "glass_rgb_mae": 8.398519,
+            "wheel_rgb_mae": 13.682693,
+            "far_sky_rgb_mae": 19.488194,
+            "whole_rgb_mae": 15.878967,
+            "far_sky_median_rgb": [
+              186.0,
+              180.0,
+              144.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 36,
+            "paint_median_rgb": [
+              165.0,
+              112.0,
+              119.0
+            ],
+            "paint_signed_delta_rgb": [
+              58.0,
+              -13.0,
+              -22.0
+            ],
+            "paint_rgb_mae": 26.235233,
+            "glass_rgb_mae": 8.407353,
+            "wheel_rgb_mae": 12.674897,
+            "far_sky_rgb_mae": 19.79159,
+            "whole_rgb_mae": 16.033831,
+            "far_sky_median_rgb": [
+              198.5,
+              189.0,
+              150.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 66,
+            "paint_median_rgb": [
+              133.0,
+              128.0,
+              135.0
+            ],
+            "paint_signed_delta_rgb": [
+              15.0,
+              -10.0,
+              -17.0
+            ],
+            "paint_rgb_mae": 17.520554,
+            "glass_rgb_mae": 20.004234,
+            "wheel_rgb_mae": 14.616667,
+            "far_sky_rgb_mae": 20.511227,
+            "whole_rgb_mae": 15.66643,
+            "far_sky_median_rgb": [
+              209.0,
+              196.0,
+              156.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 102,
+            "paint_median_rgb": [
+              120.0,
+              100.0,
+              93.0
+            ],
+            "paint_signed_delta_rgb": [
+              8.0,
+              -6.0,
+              -3.0
+            ],
+            "paint_rgb_mae": 15.245985,
+            "glass_rgb_mae": 19.413406,
+            "wheel_rgb_mae": 12.573055,
+            "far_sky_rgb_mae": 20.969791,
+            "whole_rgb_mae": 15.750393,
+            "far_sky_median_rgb": [
+              215.0,
+              199.0,
+              159.0
+            ]
+          },
+          {
+            "frame_in_middle_shot": 132,
+            "paint_median_rgb": [
+              107.0,
+              70.0,
+              70.0
+            ],
+            "paint_signed_delta_rgb": [
+              23.0,
+              -12.0,
+              -7.0
+            ],
+            "paint_rgb_mae": 14.681868,
+            "glass_rgb_mae": 8.79358,
+            "wheel_rgb_mae": 14.206154,
+            "far_sky_rgb_mae": 21.250946,
+            "whole_rgb_mae": 15.96798,
+            "far_sky_median_rgb": [
+              215.0,
+              199.0,
+              160.0
+            ]
+          }
+        ],
+        "medians_across_frames": {
+          "paint_rgb_mae": 17.520554,
+          "glass_rgb_mae": 8.79358,
+          "wheel_rgb_mae": 13.682693,
+          "far_sky_rgb_mae": 20.511227,
+          "whole_rgb_mae": 15.878967
+        }
+      },
+      "aligned_glass_and_wheel_gradient_cosines": {
+        "glass": [
+          0.88109,
+          0.867957,
+          0.984739,
+          0.955404,
+          0.875809
+        ],
+        "wheel": [
+          0.743639,
+          0.619162,
+          0.602659,
+          0.660896,
+          0.794884
+        ]
+      }
+    }
+  }
+}
