@@ -23,6 +23,10 @@
 
 发布范围为这条母版的研究演示。实车色号匹配、不同母版迁移、真实天气和太阳位置替换、商业签收以及 5 母版加 800 变体的产能都需要新的证据。 [Word 研究报告](../../汽车视频广告技术验证报告.docx) · [离线工作台下载](https://github.com/AAAAyano206/video-ad-research/releases/tag/paint-grid-20261203)
 
+## 替换范围预检
+
+原 H3 的当前 ModelArts 部署提供首尾帧、参考图与参考视频入口。通用 ControlNet 装载节点存在，原 H3 视频节点没有直接的 ControlNet 参数。现有外景的 49 个取样时刻都缺少可靠人物骨架和脸向。已有轮毂核心掩码覆盖 144 帧，在潜变量网格中的连通宽度 P10 约 1.8 格。小件路线先验证高分辨率跟踪、旋转和遮挡，再决定潜变量的作用。 [预检及吞吐估算口径](evidence/replacement-preflight.json) · [视频 ControlNet 权重兼容性](../controlnet/README.md)
+
 ## 复跑入口
 
 - [共享母版、颜色与光色潜变量](render.py) 使用 ModelArts 上的已知研究工作位，从冻结母版和同镜头红车校准开始。

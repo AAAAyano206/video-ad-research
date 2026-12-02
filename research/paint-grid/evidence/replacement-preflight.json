@@ -1,0 +1,114 @@
+{
+  "scope": "replacement onboarding from the actual frozen native H3 source; read-only runtime lookup and geometry readiness",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "structure_track_frames": 144,
+  "outside_master_pose_frames_sampled": 49,
+  "reliable_driver_body_frames": 0,
+  "reliable_driver_face_frames": 0,
+  "wheel_core_frames_with_connected_area": 144,
+  "wheel_core_audit_frames": 144,
+  "connected_core_width_in_native_vae_cells_p10_p50_p90": [
+    1.809,
+    4.641,
+    5.344
+  ],
+  "wheel_limit": "core mask from a protected part, no wheel rotation calibration or badge registration done",
+  "h3_native_graph": {
+    "operation": "read-only node schema lookup on the original H3 ModelArts research worker",
+    "text_to_video_calls": 0,
+    "original_model_loaded_or_modified": false,
+    "nodes": [
+      {
+        "node": "ControlNetApplyAdvanced",
+        "input_fields": {
+          "required": [
+            "control_net",
+            "end_percent",
+            "image",
+            "negative",
+            "positive",
+            "start_percent",
+            "strength"
+          ],
+          "optional": [
+            "vae"
+          ]
+        },
+        "explicit_control_fields": [
+          "control_net"
+        ]
+      },
+      {
+        "node": "ControlNetLoader",
+        "input_fields": {
+          "required": [
+            "control_net_name"
+          ]
+        },
+        "explicit_control_fields": [
+          "control_net_name"
+        ]
+      },
+      {
+        "node": "MiniMaxH3ImageToVideo",
+        "input_fields": {
+          "required": [
+            "clip",
+            "height",
+            "length",
+            "prompt",
+            "vae",
+            "width"
+          ],
+          "optional": [
+            "first_frame",
+            "last_frame"
+          ]
+        },
+        "explicit_control_fields": []
+      },
+      {
+        "node": "MiniMaxH3ReferenceToVideo",
+        "input_fields": {
+          "required": [
+            "audio_vae",
+            "clip",
+            "height",
+            "length",
+            "prompt",
+            "ref_image_size",
+            "vae",
+            "width"
+          ],
+          "optional": [
+            "ref_audios",
+            "ref_images",
+            "ref_video_audios",
+            "ref_videos"
+          ]
+        },
+        "explicit_control_fields": []
+      },
+      {
+        "node": "MiniMaxH3TurboSampler",
+        "input_fields": {
+          "required": []
+        },
+        "explicit_control_fields": []
+      }
+    ]
+  },
+  "new_replacement_video_generation_calls": 0,
+  "gitee_default_branch_matches_checked_out": {
+    "h3-image-controlnet": "f5ca67ffa757473022b3e24ed40a5a4d24fce3cb",
+    "aigc-h3-latent": "a32389c3683a10682ee169751b92b2e4aa33da02",
+    "audiospeed": "95540d8f7d0049cbc5f02f7004650118d0acd7ae"
+  },
+  "capacity_basis_observed_same_clip": {
+    "native_vae_variant_count": 100,
+    "native_decode_task_seconds_total": 954.011,
+    "native_decode_task_seconds_median": 9.562,
+    "ideal_two_worker_decode_minutes_at_800_same_length": 63.601,
+    "excludes": "master preparation, references, rendering, I/O, retries, Hypit, quality review"
+  }
+}
