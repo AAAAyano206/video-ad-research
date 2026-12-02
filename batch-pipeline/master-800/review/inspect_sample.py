@@ -111,7 +111,7 @@ def main():
     out = args.stills
     out.mkdir(parents=True, exist_ok=True)
     plan = json.loads((HERE/"plan.json").read_text())
-    master = HERE.parents[2]/"汽车广告演示/media/red-red.mp4"
+    master = HERE.parents[2]/"汽车广告演示-中间段是提示语生成的/media/red-red.mp4"
     audio = pcm(master)
     entries = plan['sample']
     with ThreadPoolExecutor(3) as pool:

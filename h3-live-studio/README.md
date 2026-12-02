@@ -24,7 +24,7 @@
 
 - [现行 50 条演示包与样片](evidence/story50/README.md)用于播放和移交。在线工作台中的当前样批读取这里的 ZIP。
 - [原 H3 两条参考编辑](evidence/story-h3-pilot/README.md)记录生成模型在换车型、场景与运镜时的偏差。 [早期包装实验](evidence/prompt50/README.md)保留原任务证据。
-- `.runtime/jobs/` 保存已登记任务及可回放成片，`.runtime/archive/render-intermediates/` 归档历次已通过任务的可复算中间画面。两处都只留在本机。根目录的[离线工作台](../汽车广告演示/index.html)与[整包 ZIP](../汽车广告演示.zip)包含原 H3＋Hypit 的 1 条母版和 50 条变体。
+- `.runtime/jobs/` 保存已登记任务及可回放成片，`.runtime/archive/render-intermediates/` 归档历次已通过任务的可复算中间画面。两处留在本机。[离线工作台](../汽车广告演示/index.html)可切换原 H3 提示语＋参考视频版及潜空间实测版。各有独立离线 ZIP。 [提示语 ZIP](../汽车广告演示-中间段是提示语生成的.zip) · [潜空间 ZIP](../汽车广告演示-中间段是潜空间生成的.zip)
 
 ## 从旧母版替换一个镜头
 

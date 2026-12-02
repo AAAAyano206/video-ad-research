@@ -1,0 +1,177 @@
+{
+  "source_case": "holdout--vehicle.paint_color--forest-arrival--seed-9207",
+  "middle_start_seconds": 6,
+  "middle_end_seconds": 12,
+  "source": "ModelArts archive; assembled in Hypit in this demo",
+  "new_modelarts_runs": 0,
+  "group_blind_review": {
+    "n": 9,
+    "target": 9,
+    "stable": 9,
+    "strict": 0,
+    "body_pass": 0,
+    "scene_pass": 3,
+    "camera_pass": 0,
+    "other_pass": 0
+  },
+  "cases": {
+    "T0": {
+      "final_file": "original.mp4",
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "settings": {
+        "duration": 6,
+        "width": 384,
+        "height": 256,
+        "steps": 4,
+        "reference_model": false
+      },
+      "seed": 9207,
+      "source_mp4_sha256": "26baa1e294d6fc2e72f27667a0bec58ace26831fd14773b825d5cd94d2804741",
+      "h3_generation_id": "29de4e16-4506-46e3-843b-3b480aa44758",
+      "h3_generation_calls": 1,
+      "workflow_sha256": "fcac0d5e4f5c7540ea1f5e00bee154022057fcee8c89f94130fdc73ac17f569f",
+      "workflow_text_input": false,
+      "condition_loader": "LienyuH3LoadConditionPackage",
+      "noise_loader": "LienyuH3ReplayInitialNoise",
+      "localized_sampler": "LienyuLocalizedH3Sampler",
+      "sampler_mode": "record",
+      "tensors": {
+        "conditioning": "e1914287296cc3a03c4ce9fe755e695b3afdc5d31b44b4a283b77ad17bc06a95",
+        "latent": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+        "noise": "4f546559c3d3400de1768ba7a77c946fa05d9d7c31b3958b5f401a20424d6887"
+      },
+      "mask_sha256": "a6a62a307b6534aedb1fcc69cbd383b4132f01ccc0e34604336dbe472ab809e5",
+      "trajectory_sha256": "004c4446a22200acdda149186e138d4b58be7774e0cebb10cf66c49a34e6cd00",
+      "original_replay_verification": {
+        "v": true,
+        "a": true
+      },
+      "blind_review": null,
+      "hypit": {
+        "build_id": "bld_20261202T063206432Z_B3E4A018D2",
+        "baseline_build_id": null,
+        "file_sha256": "b39833322f13f60cf9d3c3341ae749617c7a0f9c12938ae875ba9b108cab3d9f",
+        "frames": 432,
+        "seconds": 18,
+        "changed_hero_frames": 0,
+        "protected_frames_by_shot": [
+          144,
+          144
+        ],
+        "protected_identical_frames": 288,
+        "decoded_pcm_sha256": "5ee91f3c5be5ae49aa21309f7bd032e32f9e9e97ef12942b02fbc6e763dff805",
+        "hypit_h3_calls": 0
+      }
+    },
+    "M1": {
+      "final_file": "latent-target.mp4",
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "settings": {
+        "duration": 6,
+        "width": 384,
+        "height": 256,
+        "steps": 4,
+        "reference_model": false
+      },
+      "seed": 9207,
+      "source_mp4_sha256": "10c9dd879b33cacaf6f926c718308f80af94833004ec977268206ef6249eae28",
+      "h3_generation_id": "38c9cf45-7767-41af-bb03-8cfed12b527e",
+      "h3_generation_calls": 1,
+      "workflow_sha256": "b9856c4db2a74db459ecd73a9e44ce200ae65540b818773d3ed4edef31e3449c",
+      "workflow_text_input": false,
+      "condition_loader": "LienyuH3LoadConditionPackage",
+      "noise_loader": "LienyuH3ReplayInitialNoise",
+      "localized_sampler": "LienyuLocalizedH3Sampler",
+      "sampler_mode": "lock",
+      "tensors": {
+        "conditioning": "638d1e410ec7b60b1752105b85b45a6caa398ff6eab88fca2960208a33071352",
+        "latent": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+        "noise": "4f546559c3d3400de1768ba7a77c946fa05d9d7c31b3958b5f401a20424d6887"
+      },
+      "mask_sha256": "af3c3423396f0999f3a86505a2f54bc194e7904b34d9d627e3a0e20ca467ef8b",
+      "trajectory_sha256": "004c4446a22200acdda149186e138d4b58be7774e0cebb10cf66c49a34e6cd00",
+      "original_replay_verification": {
+        "audio_exact": true
+      },
+      "blind_review": {
+        "target": "P",
+        "stable": "P",
+        "body": "F",
+        "scene": "P",
+        "camera": "F",
+        "other": "F",
+        "strict": false
+      },
+      "hypit": {
+        "build_id": "bld_20261202T063246433Z_8FC8292A73",
+        "baseline_build_id": "bld_20261202T063206432Z_B3E4A018D2",
+        "file_sha256": "9874c211ee2232eef1f7b0740f53639f7c9d300d309f77b0e7e00e0a8fdcf131",
+        "frames": 432,
+        "seconds": 18,
+        "changed_hero_frames": 144,
+        "protected_frames_by_shot": [
+          144,
+          144
+        ],
+        "protected_identical_frames": 288,
+        "decoded_pcm_sha256": "5ee91f3c5be5ae49aa21309f7bd032e32f9e9e97ef12942b02fbc6e763dff805",
+        "hypit_h3_calls": 0
+      }
+    },
+    "M2": {
+      "final_file": "latent-random.mp4",
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "settings": {
+        "duration": 6,
+        "width": 384,
+        "height": 256,
+        "steps": 4,
+        "reference_model": false
+      },
+      "seed": 9207,
+      "source_mp4_sha256": "09e9c742b2c5e5acdfbdac6c708b95883d1c01b4dac626e8d7054f456594688d",
+      "h3_generation_id": "3506a497-510b-4837-86dd-b7f72c9aaceb",
+      "h3_generation_calls": 1,
+      "workflow_sha256": "415cee129bb72a0e1541c7d8f6eaf83b349f31523d9538a4584d117bf0142b74",
+      "workflow_text_input": false,
+      "condition_loader": "LienyuH3LoadConditionPackage",
+      "noise_loader": "LienyuH3ReplayInitialNoise",
+      "localized_sampler": "LienyuLocalizedH3Sampler",
+      "sampler_mode": "lock",
+      "tensors": {
+        "conditioning": "cdde2e131021a66dae424b5f629b4a5a18879b354568c4653a9f6d16cf7d6029",
+        "latent": "3f5a124615d73ed3a3d60fabd0a75583518147e64b3ff183d10212b505936d14",
+        "noise": "4f546559c3d3400de1768ba7a77c946fa05d9d7c31b3958b5f401a20424d6887"
+      },
+      "mask_sha256": "af3c3423396f0999f3a86505a2f54bc194e7904b34d9d627e3a0e20ca467ef8b",
+      "trajectory_sha256": "004c4446a22200acdda149186e138d4b58be7774e0cebb10cf66c49a34e6cd00",
+      "original_replay_verification": {
+        "audio_exact": true
+      },
+      "blind_review": {
+        "target": "F",
+        "stable": "F",
+        "body": "F",
+        "scene": "P",
+        "camera": "F",
+        "other": "F",
+        "strict": false
+      },
+      "hypit": {
+        "build_id": "bld_20261202T063302321Z_1CE6044523",
+        "baseline_build_id": "bld_20261202T063206432Z_B3E4A018D2",
+        "file_sha256": "7adba8b9d56d874fb5b0532d8217e6295d8782cc520e5c5998355eb52a98bab7",
+        "frames": 432,
+        "seconds": 18,
+        "changed_hero_frames": 144,
+        "protected_frames_by_shot": [
+          144,
+          144
+        ],
+        "protected_identical_frames": 288,
+        "decoded_pcm_sha256": "5ee91f3c5be5ae49aa21309f7bd032e32f9e9e97ef12942b02fbc6e763dff805",
+        "hypit_h3_calls": 0
+      }
+    }
+  }
+}

@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 from inspect_sample import HERE, pcm, correlation, read
 
-SOURCE = HERE.parents[2]/"汽车广告演示/media/red-red.mp4"
+SOURCE = HERE.parents[2]/"汽车广告演示-中间段是提示语生成的/media/red-red.mp4"
 SHORT = HERE.parent/"exports/wide-15-slope-t2-c3-a2.mp4"
 FIXED = HERE/"short-source-audio.mp4"
 
