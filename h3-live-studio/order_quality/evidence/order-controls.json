@@ -1,0 +1,207 @@
+{
+  "method": "两份实际 MP4 及额外连续音乐对照。受控承诺或测量故障仅改订单字段／音轨／边界元数据，逐一核对原因。",
+  "source": "red-red.mp4",
+  "source_sha256": "d8e22c9c8f3cfc7fcf3cef61d1934db048e6c2f989fba30a38f299cecc1ad28b",
+  "original_sha256": "a8e6c5810ccc51c804a7ea77d9aa9ab96c10df130510bbe2ddb1089f582e4e5c",
+  "fixed_sha256": "15e59d069fdfa105189e4088302bac760b32ed1324836aa129856e191686325e",
+  "checks": [
+    {
+      "case": "城市仅为投放标签且原声跟镜",
+      "status": "pending_review",
+      "technical_pass": true,
+      "reasons": [],
+      "expected": []
+    },
+    {
+      "case": "同一张城市标签改作实际取景声明",
+      "status": "blocked",
+      "technical_pass": true,
+      "reasons": [
+        "city"
+      ],
+      "expected": [
+        "city"
+      ]
+    },
+    {
+      "case": "同一条外观片承诺片中可看内饰",
+      "status": "blocked",
+      "technical_pass": true,
+      "reasons": [
+        "interior"
+      ],
+      "expected": [
+        "interior"
+      ]
+    },
+    {
+      "case": "指定具体车型却没有对应商品参考",
+      "status": "blocked",
+      "technical_pass": true,
+      "reasons": [
+        "vehicle"
+      ],
+      "expected": [
+        "vehicle"
+      ]
+    },
+    {
+      "case": "要求副驾从开拍即在座而无座舱证据",
+      "status": "blocked",
+      "technical_pass": true,
+      "reasons": [
+        "passenger"
+      ],
+      "expected": [
+        "passenger"
+      ]
+    },
+    {
+      "case": "实际原音床与提前的收尾不同步",
+      "status": "blocked",
+      "technical_pass": false,
+      "reasons": [
+        "audio_clock"
+      ],
+      "expected": [
+        "audio_clock"
+      ]
+    },
+    {
+      "case": "注入越界的字形框坐标",
+      "status": "blocked",
+      "technical_pass": false,
+      "reasons": [
+        "text_safe_area"
+      ],
+      "expected": [
+        "text_safe_area"
+      ]
+    },
+    {
+      "case": "同一画面配完整连续测试乐句",
+      "status": "pending_review",
+      "technical_pass": true,
+      "reasons": [],
+      "expected": []
+    },
+    {
+      "case": "把连续测试乐句当作跟镜原声",
+      "status": "blocked",
+      "technical_pass": false,
+      "reasons": [
+        "audio_clock"
+      ],
+      "expected": [
+        "audio_clock"
+      ]
+    }
+  ],
+  "original_source_audio": [
+    {
+      "delivered_start": 4.5,
+      "source_start": 4.5,
+      "seconds": 0.5,
+      "r": 0.99995
+    },
+    {
+      "delivered_start": 12.0,
+      "source_start": 15.0,
+      "seconds": 0.5,
+      "r": -0.08999
+    }
+  ],
+  "fixed_source_audio": [
+    {
+      "delivered_start": 4.5,
+      "source_start": 4.5,
+      "seconds": 0.5,
+      "r": 0.99995
+    },
+    {
+      "delivered_start": 12.0,
+      "source_start": 15.0,
+      "seconds": 0.5,
+      "r": 0.99987
+    }
+  ],
+  "continuous_test_music": [
+    {
+      "delivered_start": 7.5,
+      "source_start": 7.5,
+      "seconds": 0.5,
+      "r": 1.0
+    }
+  ],
+  "music_asset_sha256": "68a34041d639da56ecc35d02fb79573d274a93be142607b889e63c11f25237a5",
+  "visual_transcription": {
+    "2s": "周末向外走",
+    "7.5s": "成都站",
+    "12s": "看看内饰"
+  },
+  "ocr_city_recognized": false,
+  "actual_overlay_observations": {
+    "control-0.png": [
+      {
+        "box": [
+          52,
+          30,
+          114,
+          48
+        ],
+        "confidence": 1,
+        "text": "出行灵感"
+      },
+      {
+        "box": [
+          52,
+          56,
+          184,
+          82
+        ],
+        "confidence": 1,
+        "text": "周末向外走"
+      }
+    ],
+    "control-1.png": [
+      {
+        "box": [
+          52,
+          27,
+          114,
+          49
+        ],
+        "confidence": 0.5,
+        "text": "城市出行"
+      }
+    ],
+    "control-2.png": [
+      {
+        "box": [
+          58,
+          30,
+          98,
+          44
+        ],
+        "confidence": 1,
+        "text": "下一步"
+      },
+      {
+        "box": [
+          52,
+          56,
+          158,
+          82
+        ],
+        "confidence": 0.3,
+        "text": "看看内饰"
+      }
+    ]
+  },
+  "proof_frame_times": [
+    2,
+    7.5,
+    12
+  ],
+  "limits": "OCR检查三个时点；越界是故意写错布局坐标的规则测试；音乐是合成校准素材。没有品牌商品签收。"
+}

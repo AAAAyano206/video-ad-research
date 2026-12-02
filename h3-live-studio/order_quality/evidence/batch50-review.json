@@ -1,0 +1,439 @@
+{
+  "master_sha256": "65c23a68696a185a200ed9343f9574e8e2816866d51e93051966b41a65e9582f",
+  "sample_size": 10,
+  "movie_frame_samples": 30,
+  "sampling": "sample-plan.json；横竖成对读片，两种画幅、五种剪辑、五城均覆盖。",
+  "counterexamples": "城市名是投放标签；产品品牌、相机运动、镜头内容新意和听感需要独立审核。",
+  "max_mean_8bit_rgb_error": 1.214,
+  "audio_windows": 16,
+  "identifiable_audio_windows": 16,
+  "min_identifiable_audio_r": 0.99992,
+  "samples": [
+    {
+      "id": "variant-001",
+      "city": "上海",
+      "theme": "完整展映",
+      "cta": "感受设计",
+      "format": "wide",
+      "seconds": 15,
+      "sha256": "efa48964b90c54725eaa6902035669a4d53c10d71d5c87c2745f6782f7cbcf8d",
+      "picture_samples": [
+        {
+          "final_seconds": 0,
+          "source_seconds": 0,
+          "mean_8bit_rgb_error": 0.809
+        },
+        {
+          "final_seconds": 7.5,
+          "source_seconds": 7.5,
+          "mean_8bit_rgb_error": 1.001
+        },
+        {
+          "final_seconds": 14,
+          "source_seconds": 14,
+          "mean_8bit_rgb_error": 1.09
+        }
+      ],
+      "audio_checks": [
+        {
+          "delivered_start": 7.5,
+          "source_start": 7.5,
+          "seconds": 0.5,
+          "r": 0.99995
+        }
+      ],
+      "ocr_frames_matching": {
+        "theme": 3,
+        "city": 3,
+        "cta": 3
+      }
+    },
+    {
+      "id": "variant-002",
+      "city": "上海",
+      "theme": "完整展映",
+      "cta": "感受设计",
+      "format": "vertical",
+      "seconds": 15,
+      "sha256": "e43e142252f790ad9c70a627d47f151d8e97e959e30e159a2a0b239bf24372ec",
+      "picture_samples": [
+        {
+          "final_seconds": 0,
+          "source_seconds": 0,
+          "mean_8bit_rgb_error": 0.91
+        },
+        {
+          "final_seconds": 7.5,
+          "source_seconds": 7.5,
+          "mean_8bit_rgb_error": 1.114
+        },
+        {
+          "final_seconds": 14,
+          "source_seconds": 14,
+          "mean_8bit_rgb_error": 1.19
+        }
+      ],
+      "audio_checks": [
+        {
+          "delivered_start": 7.5,
+          "source_start": 7.5,
+          "seconds": 0.5,
+          "r": 0.99995
+        }
+      ],
+      "ocr_frames_matching": {
+        "theme": 3,
+        "city": 3,
+        "cta": 3
+      }
+    },
+    {
+      "id": "variant-003",
+      "city": "杭州",
+      "theme": "开场精选",
+      "cta": "探索细节",
+      "format": "wide",
+      "seconds": 12,
+      "sha256": "6af7154c4d1e14d183bcc3c9879374bc3a54eb8351e83252fd656016c02f05ed",
+      "picture_samples": [
+        {
+          "final_seconds": 0,
+          "source_seconds": 0,
+          "mean_8bit_rgb_error": 0.809
+        },
+        {
+          "final_seconds": 6.0,
+          "source_seconds": 6.0,
+          "mean_8bit_rgb_error": 1.019
+        },
+        {
+          "final_seconds": 11,
+          "source_seconds": 11,
+          "mean_8bit_rgb_error": 1.044
+        }
+      ],
+      "audio_checks": [
+        {
+          "delivered_start": 6.0,
+          "source_start": 6.0,
+          "seconds": 0.5,
+          "r": 0.99995
+        }
+      ],
+      "ocr_frames_matching": {
+        "theme": 3,
+        "city": 3,
+        "cta": 3
+      }
+    },
+    {
+      "id": "variant-004",
+      "city": "杭州",
+      "theme": "开场精选",
+      "cta": "探索细节",
+      "format": "vertical",
+      "seconds": 12,
+      "sha256": "ab73928f37badbd0157311126924e333b335f2a9e6e7674f896d07ae38c36168",
+      "picture_samples": [
+        {
+          "final_seconds": 0,
+          "source_seconds": 0,
+          "mean_8bit_rgb_error": 0.91
+        },
+        {
+          "final_seconds": 6.0,
+          "source_seconds": 6.0,
+          "mean_8bit_rgb_error": 1.152
+        },
+        {
+          "final_seconds": 11,
+          "source_seconds": 11,
+          "mean_8bit_rgb_error": 1.203
+        }
+      ],
+      "audio_checks": [
+        {
+          "delivered_start": 6.0,
+          "source_start": 6.0,
+          "seconds": 0.5,
+          "r": 0.99995
+        }
+      ],
+      "ocr_frames_matching": {
+        "theme": 3,
+        "city": 3,
+        "cta": 3
+      }
+    },
+    {
+      "id": "variant-005",
+      "city": "成都",
+      "theme": "收尾精选",
+      "cta": "了解更多",
+      "format": "wide",
+      "seconds": 12,
+      "sha256": "4e94e4afdccb19180877902678c55f41c35b82401983d4a20de494e0d708e93c",
+      "picture_samples": [
+        {
+          "final_seconds": 0,
+          "source_seconds": 3,
+          "mean_8bit_rgb_error": 0.888
+        },
+        {
+          "final_seconds": 6.0,
+          "source_seconds": 9.0,
+          "mean_8bit_rgb_error": 1.036
+        },
+        {
+          "final_seconds": 11,
+          "source_seconds": 14,
+          "mean_8bit_rgb_error": 1.076
+        }
+      ],
+      "audio_checks": [
+        {
+          "delivered_start": 6.0,
+          "source_start": 9.0,
+          "seconds": 0.5,
+          "r": 0.99994
+        }
+      ],
+      "ocr_frames_matching": {
+        "theme": 3,
+        "city": 3,
+        "cta": 3
+      }
+    },
+    {
+      "id": "variant-006",
+      "city": "成都",
+      "theme": "收尾精选",
+      "cta": "了解更多",
+      "format": "vertical",
+      "seconds": 12,
+      "sha256": "2da1e70d8d22df7fef400aecae884b79ce2a5ac722f4a3e9571a24c0753b8473",
+      "picture_samples": [
+        {
+          "final_seconds": 0,
+          "source_seconds": 3,
+          "mean_8bit_rgb_error": 0.993
+        },
+        {
+          "final_seconds": 6.0,
+          "source_seconds": 9.0,
+          "mean_8bit_rgb_error": 1.179
+        },
+        {
+          "final_seconds": 11,
+          "source_seconds": 14,
+          "mean_8bit_rgb_error": 1.166
+        }
+      ],
+      "audio_checks": [
+        {
+          "delivered_start": 6.0,
+          "source_start": 9.0,
+          "seconds": 0.5,
+          "r": 0.99994
+        }
+      ],
+      "ocr_frames_matching": {
+        "theme": 3,
+        "city": 3,
+        "cta": 3
+      }
+    },
+    {
+      "id": "variant-007",
+      "city": "武汉",
+      "theme": "双段剪辑",
+      "cta": "查看亮点",
+      "format": "wide",
+      "seconds": 9,
+      "sha256": "301f47023458d09aa2769c7ffb47af918da0c69d3a4107faaf8c8fb7c2937fbb",
+      "picture_samples": [
+        {
+          "final_seconds": 0,
+          "source_seconds": 0,
+          "mean_8bit_rgb_error": 0.809
+        },
+        {
+          "final_seconds": 4.5,
+          "source_seconds": 10.5,
+          "mean_8bit_rgb_error": 1.094
+        },
+        {
+          "final_seconds": 8,
+          "source_seconds": 14,
+          "mean_8bit_rgb_error": 1.081
+        }
+      ],
+      "audio_checks": [
+        {
+          "delivered_start": 2.0,
+          "source_start": 2.0,
+          "seconds": 0.5,
+          "r": 0.99994
+        },
+        {
+          "delivered_start": 6.5,
+          "source_start": 12.5,
+          "seconds": 0.5,
+          "r": 0.99994
+        }
+      ],
+      "ocr_frames_matching": {
+        "theme": 3,
+        "city": 3,
+        "cta": 3
+      }
+    },
+    {
+      "id": "variant-008",
+      "city": "武汉",
+      "theme": "双段剪辑",
+      "cta": "查看亮点",
+      "format": "vertical",
+      "seconds": 9,
+      "sha256": "aa1582309dfc1868e75d8e9b47535f385825a7bb38cf87c8b2cce00ce4e7bc04",
+      "picture_samples": [
+        {
+          "final_seconds": 0,
+          "source_seconds": 0,
+          "mean_8bit_rgb_error": 0.91
+        },
+        {
+          "final_seconds": 4.5,
+          "source_seconds": 10.5,
+          "mean_8bit_rgb_error": 1.103
+        },
+        {
+          "final_seconds": 8,
+          "source_seconds": 14,
+          "mean_8bit_rgb_error": 1.198
+        }
+      ],
+      "audio_checks": [
+        {
+          "delivered_start": 2.0,
+          "source_start": 2.0,
+          "seconds": 0.5,
+          "r": 0.99994
+        },
+        {
+          "delivered_start": 6.5,
+          "source_start": 12.5,
+          "seconds": 0.5,
+          "r": 0.99994
+        }
+      ],
+      "ocr_frames_matching": {
+        "theme": 3,
+        "city": 3,
+        "cta": 3
+      }
+    },
+    {
+      "id": "variant-009",
+      "city": "广州",
+      "theme": "三段剪辑",
+      "cta": "发现更多",
+      "format": "wide",
+      "seconds": 9,
+      "sha256": "2cfa40df9983fabd6522f9d9467db5d8cf9ed77b393a2873f6578a499ecd129b",
+      "picture_samples": [
+        {
+          "final_seconds": 0,
+          "source_seconds": 0,
+          "mean_8bit_rgb_error": 0.809
+        },
+        {
+          "final_seconds": 4.5,
+          "source_seconds": 7.5,
+          "mean_8bit_rgb_error": 1.009
+        },
+        {
+          "final_seconds": 8,
+          "source_seconds": 14,
+          "mean_8bit_rgb_error": 1.067
+        }
+      ],
+      "audio_checks": [
+        {
+          "delivered_start": 1.5,
+          "source_start": 1.5,
+          "seconds": 0.5,
+          "r": 0.99993
+        },
+        {
+          "delivered_start": 4.5,
+          "source_start": 7.5,
+          "seconds": 0.5,
+          "r": 0.99994
+        },
+        {
+          "delivered_start": 7.5,
+          "source_start": 13.5,
+          "seconds": 0.5,
+          "r": 0.99992
+        }
+      ],
+      "ocr_frames_matching": {
+        "theme": 3,
+        "city": 3,
+        "cta": 3
+      }
+    },
+    {
+      "id": "variant-010",
+      "city": "广州",
+      "theme": "三段剪辑",
+      "cta": "发现更多",
+      "format": "vertical",
+      "seconds": 9,
+      "sha256": "18ce5ef610fa30500fc3de95e3a6a08be9f24973342f2217ad88407d833a68e9",
+      "picture_samples": [
+        {
+          "final_seconds": 0,
+          "source_seconds": 0,
+          "mean_8bit_rgb_error": 0.91
+        },
+        {
+          "final_seconds": 4.5,
+          "source_seconds": 7.5,
+          "mean_8bit_rgb_error": 1.099
+        },
+        {
+          "final_seconds": 8,
+          "source_seconds": 14,
+          "mean_8bit_rgb_error": 1.214
+        }
+      ],
+      "audio_checks": [
+        {
+          "delivered_start": 1.5,
+          "source_start": 1.5,
+          "seconds": 0.5,
+          "r": 0.99993
+        },
+        {
+          "delivered_start": 4.5,
+          "source_start": 7.5,
+          "seconds": 0.5,
+          "r": 0.99994
+        },
+        {
+          "delivered_start": 7.5,
+          "source_start": 13.5,
+          "seconds": 0.5,
+          "r": 0.99992
+        }
+      ],
+      "ocr_frames_matching": {
+        "theme": 3,
+        "city": 3,
+        "cta": 3
+      }
+    }
+  ]
+}
