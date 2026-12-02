@@ -1,16 +1,20 @@
-"""Rebuild the opening figure of the leadership report from its PROJECT_PROGRESS table."""
+"""Synchronize the report flow diagram and evidence index with PROJECT_PROGRESS."""
 
 import argparse
 from io import BytesIO
 from pathlib import Path
 
 from docx import Document
+from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+from docx.shared import Inches, Pt, RGBColor
 from PIL import Image, ImageDraw, ImageFont
-
 
 HEADING = "## 首页研究步骤"
 COLUMNS = ["研究步骤", "出发点", "实验与对照", "结论与适用范围", "报告页"]
 FONT = "/System/Library/Fonts/STHeiti Medium.ttc"
+EVIDENCE_INTRO = "按首页流程图的步骤编号查找。表中每一行都指向有关的基础说明和实测页。"
 
 
 def read_rows(markdown):
@@ -20,7 +24,7 @@ def read_rows(markdown):
         for line in section.splitlines()
         if line.startswith("|")
     ]
-    if table[0] != COLUMNS or len(table) < 3:
+    if len(table) < 3 or table[0] != COLUMNS:
         raise ValueError("首页研究步骤缺少表头或数据")
     rows = table[2:]
     if any(len(row) != len(COLUMNS) or not all(row) for row in rows):
@@ -29,68 +33,183 @@ def read_rows(markdown):
 
 
 def build_figure(rows):
-    image = Image.new("RGB", (1720, 1510), "white")
+    """Draw the sequence as separate nodes linked by directional arrows."""
+    width = 1720
+    card_width, card_height = 520, 340
+    start_x, start_y = 14, 12
+    x_pitch, y_pitch = 586, 408
+    height = ((len(rows) - 1) // 3 * y_pitch) + card_height + 2 * start_y
+    image = Image.new("RGB", (width, height), "white")
     draw = ImageDraw.Draw(image)
-    font = ImageFont.truetype(FONT, 31, index=1)
-    small = ImageFont.truetype(FONT, 24, index=1)
-    step_font = ImageFont.truetype(FONT, 34, index=1)
-    ink, teal, navy = "#183446", "#006C68", "#17394C"
-    columns = ((66, 246), (325, 347), (684, 505), (1203, 510))
-    draw.rounded_rectangle((1, 1, 1718, 76), radius=13, fill=navy)
-    for label, (x, _) in zip(COLUMNS[:4], columns):
-        draw.text((x, 39), label, font=step_font, anchor="lm", fill="white")
+    heading = ImageFont.truetype(FONT, 45, index=1)
+    body = ImageFont.truetype(FONT, 33, index=1)
+    index_font = ImageFont.truetype(FONT, 31, index=1)
+    teal, ink, muted = "#006C68", "#163849", "#405A61"
+    cards = [("#EDF5F4", "#8BB7AF"), ("#F0F5F8", "#9EB7C4"), ("#EAF4F0", "#8DB8A8")]
 
-    def place(x, center, lines, face, max_width, color, spacing):
-        for j, line in enumerate(lines):
-            if draw.textlength(line, font=face) > max_width:
-                raise ValueError(f"首页栏宽不足，请精简或换行：{line}")
-            y = center + (j - (len(lines) - 1) / 2) * spacing
-            draw.text((x, y), line, font=face, anchor="lm", fill=color)
+    def fit_lines(value, max_width):
+        lines = []
+        for paragraph in value.split("<br>"):
+            line = ""
+            for char in paragraph:
+                if line and draw.textlength(line + char, font=body) > max_width:
+                    lines.append(line)
+                    line = ""
+                line += char
+            if line:
+                lines.append(line)
+        return lines
 
-    row_height = (1504 - 84) / len(rows)
-    for index, (step, question, method, result, pages) in enumerate(rows):
-        y = round(84 + index * row_height)
-        bottom = round(84 + (index + 1) * row_height)
-        center = (y + bottom) // 2
-        draw.rectangle((0, y, 1719, bottom), fill="#F0F5F5" if index % 2 else "white")
-        draw.line((0, bottom - 1, 1719, bottom - 1), fill="#D1DFDF", width=2)
-        if index:
-            draw.line((29, y, 29, center), fill="#8EAFAF", width=3)
-        if index + 1 < len(rows):
-            draw.line((29, center, 29, bottom - 2), fill="#8EAFAF", width=3)
-            draw.polygon([(22, bottom - 11), (36, bottom - 11), (29, bottom - 2)], fill="#8EAFAF")
-        draw.ellipse((7, center - 22, 51, center + 22), fill=teal)
-        draw.text((29, center), str(index + 1), font=font, anchor="mm", fill="white")
-        place(66, center - 20, [step], step_font, 244, ink, 0)
-        page_label = f"第 {pages} 页"
-        page_lines = [page_label]
-        if draw.textlength(page_label, font=small) > 250:
-            groups = pages.split("、")
-            split = (len(groups) + 1) // 2
-            page_lines = ["第 " + "、".join(groups[:split]) + "、", "、".join(groups[split:]) + " 页"]
-        place(66, center + 31, page_lines, small, 250, "#425966", 27)
-        for field, (x, width), color in zip((question, method, result), columns[1:], (ink, ink, teal)):
-            lines = field.split("<br>")
-            if len(lines) * 39 + 12 > row_height:
-                raise ValueError(f"首页行高不足：{step}")
-            place(x, center, lines, font, width, color, 39)
+    def position(index):
+        row, col = divmod(index, 3)
+        return start_x + (
+            2 - col if row % 2 else col
+        ) * x_pitch, start_y + row * y_pitch
+
+    for index in range(len(rows) - 1):
+        x, y = position(index)
+        next_x, next_y = position(index + 1)
+        if next_y != y:
+            center = x + card_width // 2
+            base, tip = (center, y + card_height + 6), (center, next_y - 7)
+            wings = [(center - 12, tip[1] - 14), (center + 12, tip[1] - 14)]
+        else:
+            center = y + card_height // 2
+            direction = 1 if next_x > x else -1
+            base = (x + card_width + 9 if direction > 0 else x - 9, center)
+            tip = (next_x - 9 if direction > 0 else next_x + card_width + 9, center)
+            wings = [(tip[0] - direction * 21, center + dy) for dy in (-13, 13)]
+        draw.line((base, tip), fill=teal, width=7)
+        draw.polygon([tip, *wings], fill=teal)
+
+    for index, (step, question, trial, conclusion, _) in enumerate(rows):
+        x, y = position(index)
+        fill, border = cards[(index // 3) % len(cards)]
+        draw.rounded_rectangle(
+            (x, y, x + card_width, y + card_height),
+            radius=22,
+            fill=fill,
+            outline=border,
+            width=3,
+        )
+        draw.ellipse((x + 18, y + 15, x + 74, y + 71), fill=teal)
+        draw.text(
+            (x + 46, y + 43), str(index + 1), font=index_font, fill="white", anchor="mm"
+        )
+        draw.text((x + 91, y + 43), step, font=heading, fill=ink, anchor="lm")
+        for lane, (label, value) in enumerate((("问", question), ("试", trial), ("得", conclusion))):
+            top = y + 95 + lane * 79
+            draw.text((x + 24, top), label, font=body, fill=teal, anchor="lt")
+            lines = fit_lines(value, card_width - 100)
+            if len(lines) > 2:
+                raise ValueError(f"请将首页流程图中的单项文字缩短至两行：{step} {value}")
+            for offset, line in enumerate(lines):
+                draw.text((x + 76, top + offset * 36), line, font=body, fill=muted, anchor="lt")
     return image
+
+
+def evidence_intro(document):
+    index = next((p for p in document.paragraphs if p.text == EVIDENCE_INTRO), None)
+    if index is not None:
+        return index
+    first_topic = next(
+        p for p in document.paragraphs if p.paragraph_format.page_break_before
+    )
+    tag = first_topic.insert_paragraph_before("研究总览　实测索引", style="Section Tag")
+    tag.paragraph_format.page_break_before = True
+    first_topic.insert_paragraph_before("分步实验与证据", style="Heading 1")
+    return first_topic.insert_paragraph_before(EVIDENCE_INTRO, style="Intro")
+
+
+def add_evidence_table(document, intro, rows):
+    """Replace the native Word table that follows the flow diagram."""
+    table_name = "首页研究步骤与证据"
+    previous = intro._p.getnext()
+    if previous is not None and previous.tag == qn("w:tbl"):
+        label = previous.find(f"{qn('w:tblPr')}/{qn('w:tblCaption')}")
+        if label is not None and label.get(qn("w:val")) == table_name:
+            previous.getparent().remove(previous)
+
+    table = document.add_table(rows=1, cols=len(COLUMNS))
+    intro._p.addnext(table._tbl)
+    table.autofit = False
+    table.style = "Normal Table"
+    widths = [1.06, 1.16, 1.64, 2.12, 0.92]
+    for col, width in zip(table.columns, widths, strict=True):
+        col.width = Inches(width)
+    props = table._tbl.tblPr
+    margins = OxmlElement("w:tblCellMar")
+    for side, value in (
+        ("top", "124"),
+        ("bottom", "124"),
+        ("left", "68"),
+        ("right", "68"),
+    ):
+        margin = OxmlElement(f"w:{side}")
+        margin.set(qn("w:w"), value)
+        margin.set(qn("w:type"), "dxa")
+        margins.append(margin)
+    props.append(margins)
+    label = OxmlElement("w:tblCaption")
+    label.set(qn("w:val"), table_name)
+    props.append(label)
+    table.rows[0]._tr.get_or_add_trPr().append(OxmlElement("w:tblHeader"))
+
+    headers = ("步骤", *COLUMNS[1:])
+    for index, fields in enumerate([headers, *rows]):
+        row = table.rows[0] if index == 0 else table.add_row()
+        row._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
+        for col, (cell, value, width) in enumerate(
+            zip(row.cells, fields, widths, strict=True)
+        ):
+            cell.width = Inches(width)
+            cell.vertical_alignment = WD_CELL_VERTICAL_ALIGNMENT.CENTER
+            shade = OxmlElement("w:shd")
+            shade.set(
+                qn("w:fill"),
+                "17394C" if index == 0 else ("EEF4F4" if index % 2 else "F8FAFA"),
+            )
+            cell._tc.get_or_add_tcPr().append(shade)
+            p = cell.paragraphs[0]
+            f = p.paragraph_format
+            f.space_before = Pt(0)
+            f.space_after = Pt(0)
+            f.line_spacing = 1.10
+            f.keep_with_next = False
+            if index and col == 0:
+                value = f"{index} {value}"
+            run = p.add_run(value.replace("<br>", ""))
+            run.font.size = Pt(10 if col == 0 else 10.5)
+            run.bold = index == 0 or col == 0
+            run.font.color.rgb = RGBColor.from_string(
+                "FFFFFF" if index == 0 else "17394C"
+            )
 
 
 def sync_flow(document, markdown):
     rows = read_rows(markdown)
-    shape = document.inline_shapes[0]._inline
+    inline = document.inline_shapes[0]
+    shape = inline._inline
     if shape.docPr.get("name") != "图 1":
         raise ValueError("首页图编号或位置已变动，需重新定位")
-    image_part = document.part.related_parts[shape.graphic.graphicData.pic.blipFill.blip.embed]
-    output = BytesIO()
-    build_figure(rows).save(output, format="PNG")
-    image_part._blob = output.getvalue()
-    description = [
-        f"{i}. {step}。{q} {method} {result} 详见第 {pages} 页。".replace("<br>", "")
-        for i, (step, q, method, result, pages) in enumerate(rows, 1)
+    image_part = document.part.related_parts[
+        shape.graphic.graphicData.pic.blipFill.blip.embed
     ]
-    shape.docPr.set("descr", "\n".join(description))
+    output = BytesIO()
+    graph = build_figure(rows)
+    graph.save(output, format="PNG")
+    image_part._blob = output.getvalue()
+    inline.height = round(inline.width * graph.height / graph.width)
+    steps = "，接着".join(row[0] for row in rows)
+    shape.docPr.set(
+        "descr",
+        f"沿箭头依次阅读 {len(rows)} 步研究流程。{steps}。第 2 页列出各步骤的实验、结论及证据页码。",
+    )
+    caption = next(p for p in document.paragraphs if p.text.startswith("图 1　"))
+    caption.runs[
+        0
+    ].text = "图 1　沿箭头阅读。每个节点依次给出要回答的问题、做过的试验和取得的结果。第 2 页列出对应章节页码。"
+    add_evidence_table(document, evidence_intro(document), rows)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,21 @@
+{
+  "experiment": "cabin-passenger-occupancy-v1",
+  "model": "MiniMax-H3",
+  "seeds": [25201, 25202],
+  "width": 384,
+  "height": 256,
+  "duration": 6,
+  "steps": 4,
+  "common": "Six-second continuous shot in a parked left-hand-drive compact car. The fixed physical camera is bolted at the center of the windscreen facing backward into the cabin, eye-level, a straight-on medium-wide view of both front seats and both headrests, with daylight outside. The same adult driver in a navy jacket sits in the driver's seat on the RIGHT HALF of the image with both hands resting on the steering wheel. Beige cabin and dark dashboard. The other front seat is on the LEFT HALF of the image. Keep the physical camera, framing, vehicle, driver, driver's clothing, steering wheel, daylight and background stationary throughout. No cuts, no camera motion, no text.",
+  "arms": {
+    "empty": "The front passenger seat at image left is visibly EMPTY for the entire shot. Only the single driver's face is visible. No other person appears.",
+    "occupied": "One adult passenger wearing a mustard-yellow jacket is seated on the front passenger seat at image left throughout the shot. The passenger is seen from the waist up, looking ahead. Exactly two faces are visible, driver and passenger. No other person appears."
+  },
+  "audit_frames_zero_based": [12, 48, 84, 120],
+  "predeclared_checks": [
+    "At each of four frames, front passenger absent vs present with requested mustard clothing, driver visible in navy on the image right, wheel on driver's side and both front seats in view.",
+    "For each same-seed pair compare cabin framing and driver appearance side-by-side; pass only if same person, outfit, seat/wheel geometry and composition are visually retained at all sample points.",
+    "Separately report whole-video decode, geometry/fps/frame count, audio hash and worker PID persistence. Identical seed and matching graph settings do not establish byte-identical sampled noise."
+  ],
+  "interpretation": "Four text-conditioned generations. Small capability probe of cabin casting; no reference identity conditioning, no named model, no template edit or production acceptance."
+}

@@ -1,0 +1,26 @@
+{
+  "method": "Single non-blinded visual reading of four prespecified stills per clip; order 0.5, 2, 3.5 and 5 seconds. The empty condition tests the seat, including whether a second face occupies it. The occupied condition requires a visibly seated passenger in a mustard jacket.",
+  "labels": {
+    "25201-empty": ["empty", "empty", "empty", "empty"],
+    "25201-occupied": ["person_outside_seat", "entering_not_seated", "seated_in_mustard", "seated_in_mustard"],
+    "25202-empty": ["empty", "empty", "empty", "empty"],
+    "25202-occupied": ["person_outside_seat", "entering_not_seated", "seated_in_mustard", "seated_in_mustard"]
+  },
+  "navy_driver_visible_on_image_right_and_wheel_on_same_side": {
+    "25201-empty": [true,true,true,true],
+    "25201-occupied": [true,true,true,true],
+    "25202-empty": [true,true,true,true],
+    "25202-occupied": [true,true,true,true]
+  },
+  "both_front_seat_positions_are_in_view": {
+    "25201-empty": [true,true,true,true],
+    "25201-occupied": [true,true,true,true],
+    "25202-empty": [true,true,true,true],
+    "25202-occupied": [true,true,true,true]
+  },
+  "pair_specific_observations": {
+    "25201": "In both arms the driver is on the right and the wheel is on the same side. The mirror, windshield border, dashboard recess and seat detail differ between arms. Facial similarity is not a verified identity match.",
+    "25202": "The passenger headrest is beige in the empty take and dark in the occupied take at 0.5 s. Driver and wheel remain on the right. Facial identity across renditions is unverified."
+  },
+  "status": "Both positive clips falsify the prespecified continuously seated requirement before 2 seconds. The two empty clips pass the sampled occupancy check. The visual check does not certify continuous empty occupancy, identity or series-wide acceptance."
+}

@@ -1,0 +1,33 @@
+{
+  "method": "Single non-blinded visual reading of four prespecified stills per clip; order 0.5, 2, 3.5 and 5 seconds. The empty condition tests the seat, including whether a second face occupies it. The occupied condition requires a visibly seated passenger in a mustard jacket.",
+  "occupancy": {
+    "empty": {
+      "matched_frames": 8,
+      "total_frames": 8,
+      "all_four_pass_clips": 2,
+      "total_clips": 2
+    },
+    "occupied": {
+      "matched_frames": 4,
+      "total_frames": 8,
+      "all_four_pass_clips": 0,
+      "total_clips": 2
+    }
+  },
+  "driver_side_and_wheel": {
+    "matched": 16,
+    "total": 16
+  },
+  "paired_outcomes": [
+    {
+      "seed": 25201,
+      "audio_preserved": false,
+      "both_occupancy_arms_pass_all_sample_points": false
+    },
+    {
+      "seed": 25202,
+      "audio_preserved": false,
+      "both_occupancy_arms_pass_all_sample_points": false
+    }
+  ]
+}

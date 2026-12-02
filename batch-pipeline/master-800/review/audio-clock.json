@@ -1,0 +1,32 @@
+{
+  "source": "red-red.mp4",
+  "prior_file": "wide-15-slope-t2-c3-a2.mp4",
+  "fixed_file": "short-source-audio.mp4",
+  "source_sha256": "d8e22c9c8f3cfc7fcf3cef61d1934db048e6c2f989fba30a38f299cecc1ad28b",
+  "prior_sha256": "a8e6c5810ccc51c804a7ea77d9aa9ab96c10df130510bbe2ddb1089f582e4e5c",
+  "fixed_sha256": "15e59d069fdfa105189e4088302bac760b32ed1324836aa129856e191686325e",
+  "decoded_video_frames": 360,
+  "identical_decoded_video_frames": 360,
+  "comparison": "Pearson correlation on 24,000 mono PCM samples resampled to 12kHz; delivered 9–11s vs original 9–11s or 12–14s.",
+  "filter": "[1:a]asplit=2[left][right];[left]atrim=start_sample=0:end_sample=432000,asetpts=PTS-STARTPTS,afade=t=out:st=8.995:d=0.005[a];[right]atrim=start_sample=576000:end_sample=864000,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.005,afade=t=out:st=5.75:d=0.25[b];[a][b]concat=n=2:v=0:a=1[bed]",
+  "edited_streams": [
+    {
+      "codec_type": "video",
+      "duration": "15.000000",
+      "nb_frames": "360"
+    },
+    {
+      "codec_type": "audio",
+      "duration": "15.000000",
+      "nb_frames": "705"
+    }
+  ],
+  "prior": {
+    "r_original_clock": 0.99965,
+    "r_source_close": 0.03786
+  },
+  "fixed": {
+    "r_original_clock": 0.03837,
+    "r_source_close": 0.99992
+  }
+}

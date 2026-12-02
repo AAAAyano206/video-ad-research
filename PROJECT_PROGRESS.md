@@ -1,24 +1,79 @@
-# 视频广告研究总览
+# 一条汽车广告母版到 800 条流水线视频
 
-更新于 2026-12-01（北京时间）。本目录研究如何从一条 15–60 秒汽车广告母版出发，批量生成指定变体，保住原剧情、机位、非目标部件和跨镜头连续性，并降低每条合格成片的成本。
+更新于 2026-12-02（北京时间）。[研究手册](汽车视频广告技术验证报告.docx)供项目使用者理解技术、提取证据与制作 PPT。同一个问题的试验做法、原图、结论与重开条件放在同一章。
 
-**当前进度**　车漆严格通过 R2 自动 0/9、补标 1/9，R3 五组严格通过均为 0/9，整片准入线 8/9。修复反光漏漆后，窗轮边沿仍会漏选或误选。原 H3 同噪声对照中车辆与机位指令共同满足 2/12。Hypit 已验证并发恢复、硬切与叠化复用，17 秒样片按段复用与全量分段重编精确一致。半秒新模板的知识卡提前命中全部 144 个变化帧。18 秒四格、17 秒叠化和 6 秒车型对照已交付离线演示。新建的实时工程从浏览器分别发起开场和收尾两次 H3 生成，Hypit 均导出 18 秒成片，母版与成片可同步播放。两笔从提交到完成用时 70.2 和 77.4 秒，入口及回执见第 13 轮。同一收尾镜头已加测 H3 换色强度与生成后局部改色（第 14 轮）。第 15 轮验证固定硬切模板可只渲染末镜并复用前两段。第 16 轮拆分五笔任务的服务和排队耗时。第 17 轮同一进程连续生成三条，远端耗时减少 40.3%。端到端推理加速和每条合格广告成本仍待测。
+**当前执行批次**　现场 Demo 收紧到 1 条提示词、1 条新母版、最多 50 份派生视频。新根任务只取一次原 H3 母版推理；座舱参考的配对研究另计。旧 800 文件仅作为已归档的封装与错车基线。本轮分别记录车型身份、座舱初始状态、订单承诺与声音。
+
+**已实现的规模**　一个 18 秒 Hypit 母版加一段既有 H3 开场，组合为 8 种基础剪辑、每种 100 个文字版本。实际交付到本地 800 个可播放文件，800/800 份技术验收通过，316,800 帧及 800 条音床均与各自订单匹配。本批没有新增 H3 推理。独立抽看的 16 条里，主角车外形跨镜保持为 0/16。商业合格条数和每条合格成本待业务审定；原材料中的百条是旧的阶段里程碑，当前目标为 800 条可交付视频。
+
+**覆盖清点**　以轮次标题的登记编号核算，旧 01–17 轮覆盖 16 项中的 10 项，另 6 项包括早期实测、协作者记录和待补验证。5 轮涉及方向 05。新第 18 轮补做方向 10 的座舱实验，第 19 轮推进方向 16 的实际规模组装，第 20 轮把 15 秒原声错位定位并闭环一条（11、16）。已明确的正负结论封存；新实验要能改变一项实际制作决策。
 
 ## 首页研究步骤
 
-下表同时用于 Word 首页流程图。页码指向问题的基础说明和带图实测，一项研究可以覆盖多个步骤。
+与 Word 首页图和第 2 页证据索引共用。第 3 页按原 16 个编号查状态。
 
 | 研究步骤 | 出发点 | 实验与对照 | 结论与适用范围 | 报告页 |
 | --- | --- | --- | --- | --- |
-| 母版重放 | 同样的输入能否<br>还原同一条母版？ | 保存生成条件和实际噪声，<br>换进程重放并逐帧核对音画。 | 匹配环境下 36/36 组音画一致。<br>R3 九条母版也全部重放一致。 | 2、23–24 |
-| 属性编辑 | 改车色或车型，<br>其他属性会跟着变吗？ | 固定噪声，分别改车色、车型、<br>人物和场景，在固定帧验目标。 | 车色、粗车型各命中 9/9。<br>换人时保住原车和动作的为 0/9。 | 3、37 |
-| 提取分镜 | 只有 MP4，能找回<br>哪些镜头拼接点？ | 在 12 条自产留出片上，分别用<br>画面盲评和制作时间线核对切点。 | 看得出的切换找到 3/3。<br>制作记录的拼接点只找到 3/5。 | 4、26 |
-| 视频车漆 | 整车能否全程变蓝，<br>同时保住窗、轮和背景？ | 对九条新片做全程盲评，另排查<br>反光、边沿与 H3 强度。 | R3 五组严格通过均为 0/9。<br>放宽边沿补回 2/7 个已知漏点，<br>高强度也改动原车之外的背景。 | 5–8、23–24、29–30、39 |
-| 静图供色 | 静图改色的效果，<br>能带进视频吗？ | 复算王味雅的静图归档，另在<br>同一视频里比较静图和视频供色。 | 静图色差改善，开发为 95.99%，<br>留出为 82.40%。一条旧片用两种<br>供体取到同一色相，画面相同。 | 9 |
-| Hypit 组片 | 修改一个镜头，哪些素材<br>和转场必须重做？ | 网页实测 H3 生成与组片。对照<br>硬切仅重渲染末镜及叠化重算。 | 17 秒叠化按范围重编结果一致。<br>18 秒硬切仅重渲染末镜，<br>与全量分段版 432/432 帧一致。 | 10–11、31、33、38、40 |
-| 车辆与机位 | 车在倒退，还是机位<br>移动让车看似后退？ | 三个种子各试四种车与机位指令，<br>分别盲评车轮对地运动和背景位移。 | 车辆运动与机位共同符合 2/12。<br>三条倒车指令都出现前行。<br>指定车型与乘员仍待验证。 | 12、32 |
-| 推理计算复用 | 换色时，哪些内部<br>计算可以安全复用？ | 在原 H3 取样注意力数据，再将<br>核对局部写回，并做远端批次对照。 | 首步第 0 块写回，3/3 音画一致。<br>第 25 块写回，三条音画均改变。<br>同进程三变体远端耗时少 40%。 | 13、27–28、42 |
-| 整片与成本 | 一条母版能交几条片，<br>每条合格片花多少？ | 设定单镜准入线。拆分五笔<br>真实在线任务的耗时。 | 整片试验准入为严格通过 8/9。<br>H3 图执行占服务时间约 26%。<br>指定车型合格率与单位成本待测。 | 14、24、36–38、41 |
+| 保存母版 | 新进程能重放母版吗 | 换进程重放36组 | 36组音画一致 | 4 |
+| 找回分镜 | 外来成片能还原剪辑吗 | 两种真值核对12条片 | 命中3/5个制作切点 | 5–6 |
+| 固定车与机位 | 换车型能保住原机位吗 | 固定噪声测车型和运镜 | 车与机位同时符合2/12 | 7–8 |
+| 改座舱与动作 | 乘客能独立增减吗 | 原H3做同种子座舱对照 | 四处均已就坐0/2条 | 9–11 |
+| 限制改漆范围 | 局部换色能交片吗 | 九个新镜头做整段盲评 | 五组严格通过各0/9 | 12–16 |
+| 把选项绑到镜头 | 选一项会动哪些素材 | 四版组片、复核规则 | 半秒转场命中144帧 | 17–19 |
+| 保住公共镜头 | 只换末镜会波及前段吗 | 分段与全量逐帧对照 | 硬切432帧全部一致 | 20–21 |
+| 核算复用收益 | 省掉哪部分才会更快 | 实测耗时与局部写回 | 同进程三条远端省40% | 22–25 |
+| 组装与验收 | 一条母版能出800版吗 | 六项选择实际导出MP4 | 800份通过技术核验 | 26–30 |
+
+## 研究更新 20　方向 11／16　审片后修正一条短版的原声
+
+**问题与对照**　先于看片登记 16 份分层抽样。核对订单文字、画幅、主体身份、地点含义和声音时钟。另做一条 15 秒跟镜原声对照，只复用原视频流，将母版声音 0–9 秒与 12–18 秒拼接。
+
+**实测**　16 份的文案匹配；开场与结尾的车辆外形差异使同车贯穿项 0/16。五城共用雾桥。8 条短版的收尾提前至 9 秒，原音床仍按原时钟播放。单条修正后 360/360 帧一致，第 9–11 秒与母版收尾声音相关由 0.03786 升至 0.99992。原 800 份是本轮基线，修正片另存。
+
+**方向更新**　按车型参考先审源素材，在模板里区分跟镜原声和连续音乐。原声时段对应已有一条实证，音乐卡拍与听感另验。审片是独立 AI 的有目的抽样，无总体业务通过率。[审片、原图与修正片](batch-pipeline/master-800/review/README.md)
+
+## 研究更新 19　方向 16　单母版组装并逐件解码 800 份
+
+**输入与方法**　一份三镜母版和一段既有 H3 果园开场，2 个画幅 × 2 个片长 × 2 个开场 × 4 个主题 × 5 个城市标签 × 5 个行动文案。生成 46 段画面组件和 2 条音床，以 FFmpeg 实际封装 800 个 MP4。
+
+**实测**　800 份全部通过订单技术检查；文件与解码画面序列各有 800 个唯一摘要。4 路并行单次本机预制 2.95 秒、封装 7.48 秒、全量核验 100.45 秒。故意交换城市只在指定 144 帧检出差异，将音量降低只在 PCM 检出差异。
+
+**方向更新**　该模板的封装规模结题，停止原样重复。独立控制车型、乘员、现场声、投放承诺和商业合格成本。新批次只在素材准入或模板规则变更时回归。[方法与实际成片](batch-pipeline/master-800/README.md) · [逐件清单](batch-pipeline/master-800/results/manifest.jsonl)
+
+## 研究更新 18　方向 10　用原 H3 单独改变座舱副驾
+
+**输入与方法**　两个种子，每个各生成空座和开拍前已坐好黄衣乘客的六秒片。通过 ModelArts 空闲服务的标准接口提交，使用独立输出，前后四个生产服务 PID 均相同。单个非盲评审按预定四个时点检查副驾和驾驶位。
+
+**实测**　空座 8/8 个时点符合。有乘客 4/8 个时点坐好，两个有乘客版本全程抽点要求为 0/2。驾驶员和方向盘侧别 16/16 符合；两组原声均变，一组头枕变色。
+
+**方向更新**　停止同条件随机扩样。候选是共同底图、已就坐首帧和局部座位约束。保持驾驶员身份、手与方向盘关系、乘客从何时出现，要分项检查。[对照影片、回执与图](lienyu-h3-ad-workbench/cabin-passenger-pilot/README.md)
+
+## 后续探索全表（16 项）
+
+早期结论和新证据一并列出。封存有明确适用范围；以下各行说明范围改变时的重开条件。对应手册按流程而非日期编排。
+
+| 方向 | 证据状态及结果 | 停做／重开条件 | 手册页 |
+| --- | --- | --- | --- |
+| 01　无提示词重放与条件包交付 | 同环境结题。同一台 ModelArts 机器的独立进程中，36/36 组解码音画一致。另一组车辆实验中，48/48 个原包也能重放。只压缩条件的5例小样里，FP16 载荷约减半，INT8 剩28%–29%，画面均出现变化。 [记录](batch-pipeline/README.md) | 条件包跨环境的复验只由交付需求触发。带同一包到第二台机器，先比模型、节点和采样签名，再比 RGB／PCM 指纹。若客户只要查看结果，交付可播放成片即可，无需为每个订单重复 36 组基线。 | 4 |
+| 02　仅从 MP4 提取分镜和要素 | 自产留出已测／外片待测。旧直方图法在留出集找到3/3处可见切换、零误报，对5处制作拼接只找到3处。新增颜色和边缘法分别为2/3和2/5，各有1处误报。更早的60秒开发片上，旧方法对制作拼接是0/3。红色追踪覆盖1439/1440帧，却常只框住高亮和保险杠。 [记录](h3-ad-template-extraction/cut-validation/results/score.json) | 拿到外部实拍母版时，留存人工剪辑表与独立视觉标注两套真值。分别量硬切、渐变和连续机位的漏报；在低置信镜头登记补标分钟数，才能估算首次模板建档成本。 | 5 |
+| 03　分清车辆运动与摄影机运动 | 同噪声小样已测／运动控制未解。车身朝向和镜头连续各12/12；车辆动作符合3/12，机位符合3/12，二者共同符合2/12，均来自停车＋后撤组。9条固定机位指令全部出现其他运镜，3条倒车指令全部呈前行，其中两条车中心确实向画面左移。 [记录](lienyu-h3-ad-workbench/camera-vehicle-pilot/visual-review/results/score.json) | 以已知轨迹统一拍“车静、相机动／车动、相机静”。冻结车头方向、轮胎接地点和背景参照物，分别验车和相机。任一边无可辨证据就标不可判断。 | 8 |
+| 04　生成时改条件，还是生成后局部编辑 | 同镜强度对照已测。零强度144/144帧、声音均精确一致。正强度1.5、3.5、4.5的蓝色像素比例中位数依次0.3%、76.0%、75.2%，车外平均绝对像素差依次26.05、44.52、51.99（0–255）；三条原 H3 音轨都变了。局部方案为92.2%、1.42，原声保持。 [记录](lienyu-h3-ad-workbench/live-color-dose/results/receipt.json) | 生成前编辑和生成后改色只在输入差异可归因时重开。用同一供色、同一材料真值、同一组母版，分别量漆面、非漆部件和原音轨。当前车库强度曲线封存。 | 15 |
+| 05　车漆严格盲评与部件保护 | 负结果成立／原方案停止扩测。R2 自动0/9、补标1/9。R3纯H3、自动、原补标、修订补标和随机供色对照五组各0/9。边沿修补在三条已揭盲开发片上，只补回7个已确认漏点中的2个；另抽47个新增点，双方确认为漆面25个，还有非漆部件和背景各1个。 [记录](lienyu-h3-ad-workbench/r2/results/review/report.json) | 新材料算法先在独立开发镜头上与旧规则对同点，再冻结并转到新九镜。8/9 是进入后续车漆整片试验的门槛，9/9 是该小批全过，均不能外推任意广告保证。 | 12 |
+| 06　静图隐藏状态注入与视频迁移 | 协作者归档复算／视频注入待测。同一车的开发种子为87.1172→3.4912，改善95.99%；留出种子为78.9019→13.8861，改善82.40%。留出背景差10.93，高于直接蓝参考的5.95。视频供色对照取到的两种色相都是108，同设定下144帧与音轨一致。 [记录](lienyu-h3-ad-workbench/paint-qualification/donor-audit.json) | 真正复放静图注入需原图、区域、目标隐藏差值与对应模型接口。先做原样、零强度、等范数随机对照，再在新车与新光照上评背景和漆面。视频的时间稳定另计。 | 14 |
+| 07　不同语义、动作与干预时机 | 本地属性对照／逐语义窗口待测。在固定第3秒的宽口径观察中，颜色与SUV大类各9/9；换人目标出现9/9，但原车和广告情节保留0/9；海岸改雪路的目标0/9。测试的8行条件中逐行清零都会改变车身细节或机位，未找到专属于某个属性的行。上游第25层五档动作注入均未有效迁移动作。 [记录](h3-auto-ad-vector-edit/generalization-evaluation.json) | 车型、动作与表情的有用干预窗口可能不同。只选一个带结构真值的动作，逐项比目标条件、零改动、随机方向及相反方向，量动作和原外观保留。没有真值时先不扫全网层步。 | 11 |
+| 08　结构控制分支、白模与草图 | 协作者图像小样／本地视频待测。协作者记录的归一化关节误差从0.139307降至0.045854，约降67.1%。该提交有代码和训练日记，未随仓提供可直接在本地验证的训练权重与原始验证图。本工程没有给这项记一笔汽车视频模型实测。 [记录](../h3-research-references/h3-image-controlnet/docs/training-diary.md) | 取得匹配权重后，先在未参与训练的座舱上测单骨架、面部朝向、深度或轮廓，再试组合；每组固定种子与原机位，分别报关节距离、遮挡和外观变化。 | 9、11 |
+| 09　保持原机位，换指定车型与车标 | 大类实测／指定商品待测。纯向量轿跑变SUV目标命中、稳定各9/9，严格保护0/9。区域约束后目标9/9、稳定6/9、严格0/9；车外变化大于20/255的像素比例中位数从88.07%降至34.47%，仍不能锁住机位。独立部件试验中轮毂目标3/9，后侧窗目标2/9且稳定0/9。 [记录](h3-hypit-vehicle-edit-lab/results/independent-review/report.json) | 给每个商品建立参考卡，至少包含前后侧、车标、轮毂与内饰实图。对同一剪辑用无结构约束、白模和多视图参考各出小批，逐镜登记可辨部件及机位，错款直接淘汰。 | 7、28 |
+| 10　座舱半身乘员、身份与动作 | 座舱已上机／起始就坐失败。原 H3 两个种子各做空座／黄衣副驾，共四条六秒片。空座 8/8 个抽帧符合；有乘客仅 4/8 个抽帧坐好，四点全满足 0/2 条。驾驶员与方向盘侧别 16/16 次符合。 [记录](lienyu-h3-ad-workbench/cabin-passenger-pilot/README.md) | 能够提供同一底图后，只比较自由生成、已就坐首帧和座位区域约束。另记开场是否在座、驾驶员是否同一人及双手与方向盘的接触。两个座位均稳定后才扩到动作库。 | 9–11 |
+| 11　镜间接缝、逐段编码与音轨 | 已测硬切与固定叠化结题。硬切按段复用后，开场和河景各144/144帧不变；与完整分段版432/432帧相同，音轨和MP4字节相同。单次在已有缓存下，19.8秒降至10.8秒。叠化视觉从第264帧开始变；连续编码已在238帧出现差异。若从288帧才替换，残留24帧旧转场。 [记录](lienyu-h3-ad-workbench/live-hypit-isolation/results/receipt.json) | 把通过的硬切和固定叠化变成回归样例。出现新字幕、混音或时长调整时，由模板先预测帧区间和音频采样区间，再拿完整渲染逐帧、逐轨核对。 | 20–21、29 |
+| 12　Hypit 组件、依赖与在线入口 | 固定模板生产链实测。四种组合各432帧并保持同一音轨。一个需新生成的收尾，在相同请求并发及已保存服务端任务号的恢复场景中只调用H3一次，本地构建操作9项减至5项。浏览器两次端到端分别70.2、77.4秒；新镜头与成片目标时段约39 dB，均越过30 dB绑定核验线。 [记录](lienyu-h3-ad-workbench/hypit-component-pilot/results/summary.json) | 只有出现确认丢失、素材升级或历史产物失效时重开恢复测试。用一份任务键多次提交，追踪远端任务号、实际新增生成次数、模板版本与最后交付片。 | 17 |
+| 13　相同请求缓存、批处理与 Chorus | 精确缓存可用／跨请求近似只见外部结果。完全相同内容的两笔热命中约1.03秒，冷请求15.315秒；内容修改后正确未命中。三张图的完整远端时钟145.8→87.1秒，减少40.3%，432/432帧、3/3条音轨与各自独立生成一致。五笔去排队的服务为68.7–77.4秒，H3图执行占比中位26.0%。 [记录](h3-auto-ad-vector-edit/cache-evaluation.json) | 若日后有同时到达的交互和批量订单，记录两者首条等待、已完成单数和错误重试。用同批输出质量衡量绝对节约；继续复用已经测过的相同请求缓存。 | 23 |
+| 14　按局部画面单元复用与 TimeRipple | 真实写回已测／实跳计算未测。相同输入重复采样13,824/13,824组逐位相同；换条件仍相同1,152组，均在首步第0块。首块母版写回3/3音画精确；换到第25块，432/432帧和3条音轨均变，平均RGB差10.37/255。时间邻居近似的误差统计0.1619，比固定乱序2.8395低。 [记录](lienyu-h3-ad-workbench/attention-pilot/results/analysis/analysis.json) | 真正跳过可复用的投影后才跑端到端对照。保留完整推理原片，单列显存、算子耗时、特征搬运、全图用时和音画损伤；收益不足或主体串入就停止该配置。 | 22 |
+| 15　版本化知识卡与独立交接 | 半秒转场交接结题。0–275帧相同，276–419帧变化，声音相同。程序和独立执行者均提前找齐144个变化帧。若照搬旧硬切规则漏12帧，若照搬上个样例的起始帧号则多算12帧。 [记录](lienyu-h3-ad-workbench/research-cards/results/before-build.json) | 新卡由实际失效触发。例如遇到跟镜原声与连续配乐的选择，先用一份新模板预测错误范围，再与实物核对。旧卡保留版本，避免为每个新订单重写相同经验。 | 19 |
+| 16　一条母版的批量成片、评分与单位成本 | 800份已导出／业务验收待做。800 个实际 MP4，316,800 帧匹配预期镜头，800 条完整音轨匹配指定音床。16 条分层抽查发现车型身份和原声时钟缺口，一条修正版保留全部 360 帧。 [记录](batch-pipeline/master-800/README.md) | 从同一份产品资料和已批准镜头开始，先交两款指定车的少量完整片，再放大合格镜头的包装版本。记录每次返工和实际通过数，才能比较全量生成与按需组装的合格单价。 | 26–30 |
+
+## 前期研究归档
+
+以下为 2026-12-01 及此前的当轮记录。日期、待办和旧版页码属于当时状态；本轮执行依据为上方现行方向表、首页页码及各轮原始回执。
 
 ## 研究更新 17　方向 13／16　同一进程连续生成，能省多少时间？
 
@@ -32,7 +87,7 @@
 
 **探索方向更新**　新增跨模板蓄积任务、交互和批量的公平排队及首个结果等待对照。加入中途失败的释放与重试验证，再计进生产吞吐。方向 14 的局部 token 或 TimeRipple 仍以真实跳过计算后的耗时与画质单独验收。
 
-证据见[逐任务及音画校验](lienyu-h3-ad-workbench/live-h3-batch/results/score.json)、[远端运行回执](lienyu-h3-ad-workbench/live-h3-batch/results/remote.json)、[复算方法](lienyu-h3-ad-workbench/live-h3-batch/README.md)。领导报告第 42 页给出实测。
+证据见[逐任务及音画校验](lienyu-h3-ad-workbench/live-h3-batch/results/score.json)、[远端运行回执](lienyu-h3-ad-workbench/live-h3-batch/results/remote.json)、[复算方法](lienyu-h3-ad-workbench/live-h3-batch/README.md)。相关图证已归入新版同主题章节。
 
 ## 研究更新 16　方向 13／16　在线制作的时间，主要花在哪里？
 
@@ -46,7 +101,7 @@
 
 **探索方向更新**　新增同一远端进程连续处理多镜头的对照，计准备、恢复、排队、失败重试和吞吐。局部 token 与 TimeRipple 分别测注意力、图执行及服务总时间，和 Hypit 分段复用收益分开计入业务成本。
 
-证据见[五笔任务分段回执](lienyu-h3-ad-workbench/live-latency/results/receipt.json)、[计时口径与复算](lienyu-h3-ad-workbench/live-latency/README.md)。领导报告第 41 页给出实测。
+证据见[五笔任务分段回执](lienyu-h3-ad-workbench/live-latency/results/receipt.json)、[计时口径与复算](lienyu-h3-ad-workbench/live-latency/README.md)。相关图证已归入新版同主题章节。
 
 ## 研究更新 15　方向 11／12　只重渲染收尾，能逐帧保住前两镜吗？
 
@@ -60,7 +115,7 @@
 
 **探索方向更新**　硬切模板可按镜头复用已编码片段。接下来在工作台把缓存与模板版本、素材和编码参数绑定，逐项验证字幕跨切点、叠化、混音，以及改色同时改声时哪些片段必须重渲染。
 
-证据见[构建与逐帧验收](lienyu-h3-ad-workbench/live-hypit-isolation/results/receipt.json)、[单镜复用成片](lienyu-h3-ad-workbench/live-hypit-isolation/results/shot-only-reuse.mp4)、[全量分段成片](lienyu-h3-ad-workbench/live-hypit-isolation/results/all-segments.mp4)、[复现实验](lienyu-h3-ad-workbench/live-hypit-isolation/README.md)。领导报告第 40 页给出实测。
+证据见[构建与逐帧验收](lienyu-h3-ad-workbench/live-hypit-isolation/results/receipt.json)、[单镜复用成片](lienyu-h3-ad-workbench/live-hypit-isolation/results/shot-only-reuse.mp4)、[全量分段成片](lienyu-h3-ad-workbench/live-hypit-isolation/results/all-segments.mp4)、[复现实验](lienyu-h3-ad-workbench/live-hypit-isolation/README.md)。相关图证已归入新版同主题章节。
 
 ## 研究更新 14　方向 04／05　调高换色强度，会一起改变车库吗？
 
@@ -74,7 +129,7 @@
 
 **探索方向更新**　把全片 H3 强度调节与区域内颜色迁移并列验证。下一次固定相同供色和蒙版，在有反光与遮挡的多镜头上，对照生成后局部改色与生成时限制更新区域，分别记录真实漆面覆盖及玻璃、轮拱和背景误改。母版坐标上的蓝色比例只作诊断，严格九镜头盲评仍按至少 8/9 准入。
 
-证据见[六组测量与 H3 回执](lienyu-h3-ad-workbench/live-color-dose/results/receipt.json)、[同帧原图](lienyu-h3-ad-workbench/live-color-dose/results/comparison.jpg)、[复算方法](lienyu-h3-ad-workbench/live-color-dose/README.md)。领导报告第 39 页给出实测。
+证据见[六组测量与 H3 回执](lienyu-h3-ad-workbench/live-color-dose/results/receipt.json)、[同帧原图](lienyu-h3-ad-workbench/live-color-dose/results/comparison.jpg)、[复算方法](lienyu-h3-ad-workbench/live-color-dose/README.md)。相关图证已归入新版同主题章节。
 
 ## 研究更新 13　方向 12　在现场换一个镜头，多久能看到新广告？
 
@@ -90,13 +145,13 @@
 
 **探索方向更新**　在多模板上复测排队、任务恢复与渲染耗时。用同一套九镜头盲评标准检验改色稳定性、车身和场景保护，严格通过至少 8/9 后，再测指定车型四版的合格成本。
 
-证据见[两笔作业回执](h3-live-studio/evidence/live-check.json)、[开场成片](h3-live-studio/evidence/opening-ad.mp4)、[收尾成片](h3-live-studio/evidence/closing-ad.mp4)、[开场逐帧复核](h3-live-studio/evidence/opening-frame-audit.json)、[收尾逐帧复核](h3-live-studio/evidence/closing-frame-audit.json)。领导报告第 38 页给出实测。
+证据见[两笔作业回执](h3-live-studio/evidence/live-check.json)、[开场成片](h3-live-studio/evidence/opening-ad.mp4)、[收尾成片](h3-live-studio/evidence/closing-ad.mp4)、[开场逐帧复核](h3-live-studio/evidence/opening-frame-audit.json)、[收尾逐帧复核](h3-live-studio/evidence/closing-frame-audit.json)。相关图证已归入新版同主题章节。
 
 ## 研究更新 12　方向 15　半秒转场，知识卡能算准重做范围吗？
 
 <!-- h3-round:hypit-versioned-card-unseen-duration -->
 
-广告末镜从红车换成蓝车，河景还没结束，蓝车就已淡入。胡斌建议把经验写成带适用条件的知识卡。换一种转场长度，新执行者能否在渲染前算准边界？
+广告末镜从红车换成蓝车，河景还没结束，蓝车就已淡入。协作者建议把经验写成带适用条件的知识卡。换一种转场长度，新执行者能否在渲染前算准边界？
 
 **实验与对照**　保留旧版硬切规则，把一秒叠化中验证的规律写成新版卡。向独立 AI 执行者只提供新版卡和半秒转场模板。程序与执行者分别预测并封存答案，再用 Hypit 0.3.3 原生构建红蓝两版，逐帧比较浏览器交给编码器的图像。
 
@@ -104,7 +159,7 @@
 
 **范围与后续**　使用同一组原 H3 素材，仅检验一种新转场时长。结果只衡量应重做的画面范围。人工作业耗时、端到端节省和更多模板的命中率仍需测量。 把经验证的规则扩展到跨镜字幕、多层遮罩与音频淡入淡出。每类用未参与编卡的新模板交给独立执行者，记录漏算、多算、人工复核时间与实际构建时间。
 
-证据见[封存的两份预测](lienyu-h3-ad-workbench/research-cards/results/before-build.json) · [新版转场知识卡](lienyu-h3-ad-workbench/research-cards/library/tail-visual-range-v2.json) · [逐帧对照与错误计数](lienyu-h3-ad-workbench/research-cards/results/score.json) · [半秒叠化成片](lienyu-h3-ad-workbench/research-cards/half-second/results/native/blue-tail/final.mp4)。领导报告第 33 页给出图示。
+证据见[封存的两份预测](lienyu-h3-ad-workbench/research-cards/results/before-build.json) · [新版转场知识卡](lienyu-h3-ad-workbench/research-cards/library/tail-visual-range-v2.json) · [逐帧对照与错误计数](lienyu-h3-ad-workbench/research-cards/results/score.json) · [半秒叠化成片](lienyu-h3-ad-workbench/research-cards/half-second/results/native/blue-tail/final.mp4)。相关图证已归入新版同主题章节。
 
 ## 研究更新 11　方向 03　车往左移，是在倒车，还是摄影机跟着跑？
 
@@ -118,7 +173,7 @@
 
 **范围与后续**　12/12 均保持连续镜头与车头向右。计分依据是生成画面中可见的车辆、地面和远景关系。一种试车场、三个种子的结果不能代替三维机位真值；这批视频的目标与九镜头车漆评分不同。 给母版分别记录车轮接地点、对地行驶轨迹与相机轨迹。用已知位姿的参考场景对照固定机位、倒车和后撤，随后把约束用于同机位换车与镜头编排。
 
-证据见[12 条成片与实际噪声](lienyu-h3-ad-workbench/camera-vehicle-pilot/results/native/audit.json) · [逐条盲评与裁决](lienyu-h3-ad-workbench/camera-vehicle-pilot/visual-review/results/score.json) · [12 条结果图](lienyu-h3-ad-workbench/camera-vehicle-pilot/visual-review/results/qualification.jpg) · [车辆与背景的像素测量](lienyu-h3-ad-workbench/camera-vehicle-pilot/motion-audit/results/measurements.json)。领导报告第 32 页给出图示。
+证据见[12 条成片与实际噪声](lienyu-h3-ad-workbench/camera-vehicle-pilot/results/native/audit.json) · [逐条盲评与裁决](lienyu-h3-ad-workbench/camera-vehicle-pilot/visual-review/results/score.json) · [12 条结果图](lienyu-h3-ad-workbench/camera-vehicle-pilot/visual-review/results/qualification.jpg) · [车辆与背景的像素测量](lienyu-h3-ad-workbench/camera-vehicle-pilot/motion-audit/results/measurements.json)。相关图证已归入新版同主题章节。
 
 ## 研究更新 10　方向 11　换最后一辆车，前一镜要从哪一帧重算？
 
@@ -132,7 +187,7 @@
 
 **范围与后续**　每版原生构建都执行了 11 项本地操作，新增 H3 调用为零。四段编码变为只重编两段的数字只适用于下游编码。固定配乐下各版完整音轨相同；更换声音时的交叠混音另测。 把实际重叠时段写入镜头依赖，并将规则推广到跨切点字幕、多层遮罩、可变时长和声音淡入淡出。按像素和声音采样点分别核对重算边界。
 
-证据见[原生计划与构建](lienyu-h3-ad-workbench/hypit-transition-pilot/results/native/summary.json) · [逐帧复核](lienyu-h3-ad-workbench/hypit-transition-pilot/isolated-encode/results/score.json) · [正确复用的成片](lienyu-h3-ad-workbench/hypit-transition-pilot/isolated-encode/results/blue-overlap-reuse.mp4) · [晚一秒切换的对照](lienyu-h3-ad-workbench/hypit-transition-pilot/isolated-encode/results/blue-late-reuse.mp4)。领导报告第 31 页给出图示。
+证据见[原生计划与构建](lienyu-h3-ad-workbench/hypit-transition-pilot/results/native/summary.json) · [逐帧复核](lienyu-h3-ad-workbench/hypit-transition-pilot/isolated-encode/results/score.json) · [正确复用的成片](lienyu-h3-ad-workbench/hypit-transition-pilot/isolated-encode/results/blue-overlap-reuse.mp4) · [晚一秒切换的对照](lienyu-h3-ad-workbench/hypit-transition-pilot/isolated-encode/results/blue-late-reuse.mp4)。相关图证已归入新版同主题章节。
 
 ## 研究更新 09　方向 05　贴着车窗和轮拱补漆，能避开玻璃和背景吗？
 
@@ -146,7 +201,7 @@
 
 **范围与后续**　原环境重放的三条基线文件与上轮逐字节一致，六条成片均保住原音轨。该规则会误选背景，不能直接作为全自动补漆规则。三个已揭盲镜头的点检保留在开发记录中。 把窗框密封条、玻璃内区和涂漆金属分开标出，用连续帧确认遮挡位置及窄边走向。再在独立镜头核对真实补漆和背景误染，达到开发要求后才冻结九镜头新盲测。
 
-证据见[三条新旧规则对照图](lienyu-h3-ad-workbench/paint-boundary-material-r3-dev/original-runtime/results/comparison.jpg) · [71 点双评](lienyu-h3-ad-workbench/paint-boundary-material-r3-dev/material-audit/results/score.json) · [六条成片与音轨](lienyu-h3-ad-workbench/paint-boundary-material-r3-dev/original-runtime/results/receipt.json) · [逐帧新增区域](lienyu-h3-ad-workbench/paint-boundary-material-r3-dev/results/summary.json)。领导报告第 30 页给出图示。
+证据见[三条新旧规则对照图](lienyu-h3-ad-workbench/paint-boundary-material-r3-dev/original-runtime/results/comparison.jpg) · [71 点双评](lienyu-h3-ad-workbench/paint-boundary-material-r3-dev/material-audit/results/score.json) · [六条成片与音轨](lienyu-h3-ad-workbench/paint-boundary-material-r3-dev/original-runtime/results/receipt.json) · [逐帧新增区域](lienyu-h3-ad-workbench/paint-boundary-material-r3-dev/results/summary.json)。相关图证已归入新版同主题章节。
 
 ## 研究更新 08　方向 05　车漆返红，究竟是哪里的反光被排除了？
 
@@ -160,7 +215,7 @@
 
 **范围与后续**　三条均是已知失败片。原环境三条基线文件精确重现，九条渲染均保住音轨。替代位置对照只在有新增像素的 212/288 帧做到同面积。R3 严格成绩仍为 0/9。 把车窗上沿的漆带、轮拱外沿和侧裙从玻璃、车轮及遮挡物中分出来。用源片点检验被补回的漆面和误选部件，再冻结规则，在九条新镜头复核。
 
-证据见[原环境九次渲染](lienyu-h3-ad-workbench/paint-mask-causal-r3-dev/original-runtime/results/receipt.json) · [原片材料采样图](lienyu-h3-ad-workbench/paint-mask-causal-r3-dev/material-audit/results/material_examples.jpg) · [逐点双评审](lienyu-h3-ad-workbench/paint-mask-causal-r3-dev/material-audit/results/consensus.json) · [面积与对照](lienyu-h3-ad-workbench/paint-mask-causal-r3-dev/results/summary.json)。领导报告第 29 页给出图示。
+证据见[原环境九次渲染](lienyu-h3-ad-workbench/paint-mask-causal-r3-dev/original-runtime/results/receipt.json) · [原片材料采样图](lienyu-h3-ad-workbench/paint-mask-causal-r3-dev/material-audit/results/material_examples.jpg) · [逐点双评审](lienyu-h3-ad-workbench/paint-mask-causal-r3-dev/material-audit/results/consensus.json) · [面积与对照](lienyu-h3-ad-workbench/paint-mask-causal-r3-dev/results/summary.json)。相关图证已归入新版同主题章节。
 
 ## 研究更新 07　方向 14　把原车的局部数据放回去，成片会变吗？
 
@@ -174,7 +229,7 @@
 
 **范围与后续**　这是指定层、指定位置的因果对照。像素或波形有差异尚不能判定观感质量。此轮仍执行完整投影再写回，尚无 NPU 耗时节省数据。 在不产生搬运开销的条件下验证首层可否跳过实际投影，分别测端到端耗时与成片质量；中间层的近似复用需另测更少位置、阈值及可感知的音画损伤。
 
-证据见[九次运行与层步配置](lienyu-h3-ad-workbench/attention-pilot/writeback/results/design.json) · [逐镜逐帧及音轨复核](lienyu-h3-ad-workbench/attention-pilot/writeback/results/analysis/score.json) · [独立进程回执](lienyu-h3-ad-workbench/attention-pilot/writeback/results/run.log)。领导报告第 28 页给出图示。
+证据见[九次运行与层步配置](lienyu-h3-ad-workbench/attention-pilot/writeback/results/design.json) · [逐镜逐帧及音轨复核](lienyu-h3-ad-workbench/attention-pilot/writeback/results/analysis/score.json) · [独立进程回执](lienyu-h3-ad-workbench/attention-pilot/writeback/results/run.log)。相关图证已归入新版同主题章节。
 
 ## 研究更新 06　方向 14　换车色后，哪些内部计算还有机会复用？
 
@@ -188,7 +243,7 @@
 
 **范围与后续**　取样覆盖第 0、25、49 块及两个注意力头。比例仅描述这批抽样记录。所有运行保留原计算，速度收益仍待实际替换和计时。论文完整方法与本轮邻居对照有不同的计算范围。 保持相同车色编辑，在首步首层及中间层分别写回相同位置的原片 Q/K，比较与精确目标视频的画面及音轨；再测 NPU 上真正跳过计算时的墙钟时间。
 
-证据见[三场景逐层统计](lienyu-h3-ad-workbench/attention-pilot/results/analysis/analysis.json) · [12 次音画复核](lienyu-h3-ad-workbench/attention-pilot/results/stream-audit.json) · [模型与采样冻结记录](lienyu-h3-ad-workbench/attention-pilot/results/design.json)。领导报告第 27 页给出图示。
+证据见[三场景逐层统计](lienyu-h3-ad-workbench/attention-pilot/results/analysis/analysis.json) · [12 次音画复核](lienyu-h3-ad-workbench/attention-pilot/results/stream-audit.json) · [模型与采样冻结记录](lienyu-h3-ad-workbench/attention-pilot/results/design.json)。相关图证已归入新版同主题章节。
 
 ## 研究更新 05　方向 02　只有 MP4，能找回哪几处剪接？
 
@@ -202,7 +257,7 @@
 
 **范围与后续**　12 条均为本工程 H3 素材，三个拼接时间线中有两条共用河景。这里的 3/3 指留出集的三个可见切换。尚缺外部真实商业片及叠化样本。 自产母版保存真实编辑时间线。收到外部 MP4 时给出候选切点和相邻帧供复核，另测叠化、转场及连续机位，再接车辆与部件跟踪。
 
-证据见[分镜成绩与逐片记录](h3-ad-template-extraction/cut-validation/results/score.json) · [盲标与裁决](h3-ad-template-extraction/cut-validation/results/visual-freeze.json) · [开发片三个可见硬切](h3-ad-template-extraction/cut-validation/results/development-disagreements.jpg)。领导报告第 26 页给出图示。
+证据见[分镜成绩与逐片记录](h3-ad-template-extraction/cut-validation/results/score.json) · [盲标与裁决](h3-ad-template-extraction/cut-validation/results/visual-freeze.json) · [开发片三个可见硬切](h3-ad-template-extraction/cut-validation/results/development-disagreements.jpg)。相关图证已归入新版同主题章节。
 
 ## 研究更新 04　方向 12　只换收尾镜头，两次提交会算几次？
 
@@ -216,7 +271,7 @@
 
 **范围与后续**　中断发生在任务号已保存之后。本轮三次 Hypit 构建分别用于基线、全量对照和复用对照。原生整片编码会使河景的 34 帧出现细微差异。新收尾的广告质量另行验收。 把依赖扩到镜间过渡、字幕和混音。对任务已送达但本地未收到确认、历史构建不可用、组件升级三种情况，检验恢复与缓存失效。
 
-证据见[真实请求与恢复](lienyu-h3-ad-workbench/hypit-production-entry/results/modelarts/trial.json) · [Hypit 复用与热命中](lienyu-h3-ad-workbench/hypit-production-entry/results/native/receipts/summary.json) · [成片与逐帧复核](lienyu-h3-ad-workbench/hypit-production-entry/results/audit/receipt.json)。领导报告第 25 页给出图示。
+证据见[真实请求与恢复](lienyu-h3-ad-workbench/hypit-production-entry/results/modelarts/trial.json) · [Hypit 复用与热命中](lienyu-h3-ad-workbench/hypit-production-entry/results/native/receipts/summary.json) · [成片与逐帧复核](lienyu-h3-ad-workbench/hypit-production-entry/results/audit/receipt.json)。相关图证已归入新版同主题章节。
 
 ## 研究更新 03　方向 05　九条新镜头能否完整换成蓝色车漆？
 
@@ -230,7 +285,7 @@
 
 **范围与后续**　原条件重放 9/9 解码音画完全一致。成绩以六秒镜头为单位。修订组使用源片 AI 标注，8/9 是进入整片试验的门槛；这轮尚无合格整片成本。 在已揭盲镜头定位残红、随反光移动的色块及误染部件，区分确有损伤和源片细节不可辨。冻结修复后，用另一批新镜头按同一门槛复验。
 
-证据见[九镜头逐项矩阵](lienyu-h3-ad-workbench/paint-qualification/r3-run/cohort/results/review/qualification/matrix.png) · [分组验收及音画核验](lienyu-h3-ad-workbench/paint-qualification/r3-run/cohort/results/review/qualification/gate.json) · [逐片判断与分歧理由](lienyu-h3-ad-workbench/paint-qualification/r3-run/cohort/results/review/qualification/report.json)。领导报告第 24 页给出图示。
+证据见[九镜头逐项矩阵](lienyu-h3-ad-workbench/paint-qualification/r3-run/cohort/results/review/qualification/matrix.png) · [分组验收及音画核验](lienyu-h3-ad-workbench/paint-qualification/r3-run/cohort/results/review/qualification/gate.json) · [逐片判断与分歧理由](lienyu-h3-ad-workbench/paint-qualification/r3-run/cohort/results/review/qualification/report.json)。相关图证已归入新版同主题章节。
 
 ## 研究更新 02　方向 05　九条新母版已生成，进入换色对照准备
 
@@ -244,7 +299,7 @@
 
 **范围与后续**　9/9 表示母版文件和输入均已核验。R3 尚无换色严格评分。上一轮 R2 的严格通过为自动组 0/9、源片补标组 1/9。 仅查看新源片完成补标并冻结；再使用同一份噪声无提示词重放原条件、目标方向及等强度随机方向。两位评审分别盲评完整视频，自动组与补标组各自统计。
 
-证据见[九条母版与重放输入核查](lienyu-h3-ad-workbench/paint-qualification/r3-run/cohort/capture-audit/receipt.json) · [生成前的配置与冻结记录](lienyu-h3-ad-workbench/paint-qualification/r3-run/cohort/frozen-code/generation-design-freeze.json)。领导报告第 23 页给出图示。
+证据见[九条母版与重放输入核查](lienyu-h3-ad-workbench/paint-qualification/r3-run/cohort/capture-audit/receipt.json) · [生成前的配置与冻结记录](lienyu-h3-ad-workbench/paint-qualification/r3-run/cohort/frozen-code/generation-design-freeze.json)。相关图证已归入新版同主题章节。
 
 ## 研究更新 01　方向 11　按镜头编码，保住未修改的河景
 
@@ -258,11 +313,11 @@
 
 **范围与后续**　定位到该模板的整片编码环节。逐镜编码是工作台增加的导出方式。使用已有镜头，没有新增 H3 推理；此轮没有测成片质量或单位合格成本。 在叠化、跨切点图层、音轨混合和不同镜头长度上检查哪些区间能独立编码，并复核过渡和声音边界。
 
-证据见[编码对照与媒体回执](lienyu-h3-ad-workbench/hypit-component-pilot/segment-isolation/results/receipt.json) · [逐帧哈希记录](lienyu-h3-ad-workbench/hypit-component-pilot/segment-isolation/results/frame-hashes.json.gz)。领导报告第 22 页给出图示。
+证据见[编码对照与媒体回执](lienyu-h3-ad-workbench/hypit-component-pilot/segment-isolation/results/receipt.json) · [逐帧哈希记录](lienyu-h3-ad-workbench/hypit-component-pilot/segment-isolation/results/frame-hashes.json.gz)。相关图证已归入新版同主题章节。
 
 ## 12 月 1 日成果与三方后续协作
 
-当天完成 17 轮编号实测，另核对了王味雅的 v2 归档、胡斌分享的三个 Gitee 工程，以及早先换色样片上的两个局部修复。模型生成沿用原 H3 和 ModelArts NPU。前 12 轮逐项证据在报告第 22–33 页，三方协作汇总在第 34–35 页。第 13 轮两笔在线生成、组片与同帧对照见第 38 页。
+当天完成 17 轮编号实测，另核对了协作者的 v2 归档、协作者分享的三个 Gitee 工程，以及早先换色样片上的两个局部修复。模型生成沿用原 H3 和 ModelArts NPU。前 12 轮逐项证据在报告第 23–34 页，三方协作汇总在第 35–36 页。第 13 轮两笔在线生成、组片与同帧对照见第 39 页。
 
 | 今天回答的问题 | 结果及适用范围 |
 | --- | --- |
@@ -271,13 +326,13 @@
 | 哪些漏漆能实修？ | 旧 R2 的已标尾灯核心区，红转蓝计数从 972,389 个像素帧降至 0，车身上沿残红代理计数下降 48.6%。R3 的三个开发片中，放开部分反光保护在两条补回车漆，玻璃廊道一条无变化。扩选窗轮边沿补回 2/7 个已知漏点，亦选中非漆部件和背景各一点。开发片的改善单独记分。 |
 | Hypit 能精确复用到哪里？ | 四种 18 秒素材组合均导出。硬切逐镜编码保住 144/144 帧公共河景。并发重复提交加中断恢复只新增一次 H3 作业，Hypit 本地操作 9 项降至 5 项。17 秒叠化样片只重编后两段，与全量分段重编文件相同。半秒新模板上，知识卡与独立执行者均提前命中全部 144 个变化帧。 |
 | 只有 MP4，或只有车辆运动指令，能恢复多少？ | 12 条自产留出片中，原检测器找到 3/3 处可见切换、0 误报，制作时间线的 5 处拼接只找回 3 处。另做 12 条同噪声配对的原 H3 试车场视频，车与机位共同符合 2/12。三条要求倒车的片都呈前行，两条在屏幕上向左移。 |
-| 静图改色和视频内部复用各能证明什么？ | 按王味雅 v2 的记录复算，同车静图开发与留出色差改善分别为 95.99% 与 82.40%，留出背景仍漂移。视频侧重复取样 13,824/13,824 条一致。首步第 0 块局部写回 3/3 音画一致，第 25 块写回后 432/432 帧和三条音轨均有变化。实际跳过计算后的端到端提速待测。 |
+| 静图改色和视频内部复用各能证明什么？ | 按协作者 v2 的记录复算，同车静图开发与留出色差改善分别为 95.99% 与 82.40%，留出背景仍漂移。视频侧重复取样 13,824/13,824 条一致。首步第 0 块局部写回 3/3 音画一致，第 25 块写回后 432/432 帧和三条音轨均有变化。实际跳过计算后的端到端提速待测。 |
 
 三条线使用同一条母版、同一批允许改变的属性和同一份质量门槛，最终交付两款指定车型各两色的四条广告。下列编号对应完整的 16 项方向，表示讨论来源与配合关系。
 
-- 李恩雨（月月）提出的生成端无提示词、组件拼接与成片验收，贯穿 01、04、05、09–12、16。用未见镜头检查漏染、反光、车型身份、座舱半身人物与切镜，记录生成和复核用时。
-- 胡斌提出的生成后编辑、SVML 主角与保持要素、二维与三维分工、白模草图、ControlNet、驾驶／乘坐动作库、TimeRipple 及知识卡，落在 02–04、07–12、14–16。用成对素材分别验车辆、机位和结构，用留出模板验局部重编。
-- 王味雅提出的目标隐藏状态差值、各语义的干预窗口、Chorus I/II 负例和局部 token 复用，落在 04–08、13–14、16。以精确计算为基线，分别报告漆面色差、背景和部件损伤、视频时序、分段耗时与合格成本。
+- 协作者（协作者）提出的生成端无提示词、组件拼接与成片验收，贯穿 01、04、05、09–12、16。用未见镜头检查漏染、反光、车型身份、座舱半身人物与切镜，记录生成和复核用时。
+- 协作者提出的生成后编辑、SVML 主角与保持要素、二维与三维分工、白模草图、ControlNet、驾驶／乘坐动作库、TimeRipple 及知识卡，落在 02–04、07–12、14–16。用成对素材分别验车辆、机位和结构，用留出模板验局部重编。
+- 协作者提出的目标隐藏状态差值、各语义的干预窗口、Chorus I/II 负例和局部 token 复用，落在 04–08、13–14、16。以精确计算为基线，分别报告漆面色差、背景和部件损伤、视频时序、分段耗时与合格成本。
 - 三人共享的放大目标为一条高质量母版扩展 100 条达到 80 分的变体，检验 50% 以上降本。先写定评分和淘汰项。同批比较全量生成与按需重算，总投入含生成、编排、审核、补标和返工。合格数为零时列总投入与失败原因。
 
 本日核对见[九条视频盲评](lienyu-h3-ad-workbench/paint-qualification/r3-run/cohort/results/review/qualification/gate.json)、[静图归档](lienyu-h3-ad-workbench/paint-qualification/donor-audit.json)、[Hypit 叠化比对](lienyu-h3-ad-workbench/hypit-transition-pilot/isolated-encode/results/score.json)、[知识卡留出检验](lienyu-h3-ad-workbench/research-cards/results/score.json)、[车辆与机位盲评](lienyu-h3-ad-workbench/camera-vehicle-pilot/visual-review/results/score.json)和[模型内部写回](lienyu-h3-ad-workbench/attention-pilot/writeback/results/analysis/score.json)。
@@ -292,11 +347,11 @@
 
 文件方式打开并强制断网，在 Chromium 实测三种模式的播放、暂停和逐帧前后移动，10 个时间线节点定位准确，四种开收组合各自打开正确影片。只放一路声音，全屏和片尾重播均已验收。桌面 1366×768 主控可见，390 像素宽页面无横向溢出，HTTP 请求和脚本错误均为零。八条源片与归档逐字节一致；18 秒 1080p 四格 MP4 的解码音轨与四个单版一致。可将[整包下载](汽车广告演示.zip)后解压演示。
 
-四种组合复用了既有原 H3 素材，本次工作验证展示与播放。完整业务目标仍为两款指定车型各两色、四条合格广告。车漆主组九镜头严格通过至少八条后进入整片试验，再核算每条合格广告成本。领导报告第 36 页保留设计，第 37 页附已交付界面截图与演示入口。
+四种组合复用了既有原 H3 素材，本次工作验证展示与播放。完整业务目标仍为两款指定车型各两色、四条合格广告。车漆主组九镜头严格通过至少八条后进入整片试验，再核算每条合格广告成本。相关图证已归入新版同主题章节。
 
 ## 首个业务 Demo 的展示设计
 
-对应探索方向 16，验收设计见领导报告第 36 页。该方案拟订时已完成前 12 轮。后续在线单镜替换见第 13 轮，指定车型四版仍待验收。
+对应探索方向 16，验收设计见相关图证已归入新版同主题章节。该方案拟订时已完成前 12 轮。后续在线单镜替换见第 13 轮，指定车型四版仍待验收。
 
 - 交付一条约 24 秒的母版、两款可核对品牌与型号的指定车各两种颜色的四个 MP4、可离线播放的四格同步对照页，并附每版质量与实际制作记录。母版制作端保存条件和实际噪声，变体端读取条件包。需要补算的镜头由原 H3 在 ModelArts 上执行，Hypit 负责组片。
 - 建议分镜依次为外景入镜（0–5 秒）、车身或轮毂／车标特写（5–9 秒）、带半身司机的座舱（9–14 秒）、无车河景（14–18 秒）、由河景叠化到收尾车（18–24 秒）。车型与车漆构成四格，司机、动作、机位和剪辑节奏共用。可单独演示更换乘员，以免影响主组归因。
@@ -316,11 +371,11 @@
 
 人工补标输出上的上部漆面边界修订采用同一规则处理全部九条。对配对视频用相同设置重编码并解码，在固定区域中，残红代理计数从 3,563 降至 1,832，减少 48.6%。七条下降，一条持平，一条从 3 增至 4，代理区域也可能含有反射光。正式严格通过仍为自动组 0/9、人工补标组 1/9。[边界试验](lienyu-h3-ad-workbench/paint-boundary-pilot/README.md)
 
-已预设三个新场景、九个种子和独立评分规则，沿用 8/9 整片准入线，以 9/9 为目标。随后 R3 九条新镜头已完成盲评，自动与补标修订均为 0/9（研究更新 03）。整片验收及合格成片成本仍待实测。[新留出设计](lienyu-h3-ad-workbench/paint-qualification/experiment.json) · [领导汇报](汽车视频广告技术验证报告.docx)
+已预设三个新场景、九个种子和独立评分规则，沿用 8/9 整片准入线，以 9/9 为目标。随后 R3 九条新镜头已完成盲评，自动与补标修订均为 0/9（研究更新 03）。整片验收及合格成片成本仍待实测。[新留出设计](lienyu-h3-ad-workbench/paint-qualification/experiment.json) · [研究手册](汽车视频广告技术验证报告.docx)
 
 ## 12 月 1 日协作方 H3-Image 结果核对
 
-王味雅提供了原试验 v2 归档。按其验证脚本核对口径，并以记录的车漆色差复算。对同一辆车，第 49 块、第 1 个去噪步的目标隐状态全局注入（强度 1.5），使开发种子 42 的距离从 87.1172 降至 3.4912，改善 95.99%。冻结配置后，留出种子 101 的距离从 78.9019 降至 13.8861，改善 82.40%。同范数随机方向在两例上均未改善。留出图背景平均绝对差为 10.93，同种子直接蓝参考为 5.95。当前证据适用于同车静态图像。正式视频主组沿用已有视频供色，验证漆面和部件边界。原图像方案单列重放、供色迁移和成本。展厅旧样本 12102 已完成一次离线供色对照。蓝车图与原视频供体取出的色相均为 108，相同蒙版和编码下，两路 144 帧与音频完全相同。这个镜头的原有边界问题仍需通过蒙版处理。[单镜头视频试验](lienyu-h3-ad-workbench/paint-qualification/image-palette-pilot/README.md)[归档复算](lienyu-h3-ad-workbench/paint-qualification/donor-audit.json) · [验证设计](lienyu-h3-ad-workbench/paint-qualification/README.md)
+协作者提供了原试验 v2 归档。按其验证脚本核对口径，并以记录的车漆色差复算。对同一辆车，第 49 块、第 1 个去噪步的目标隐状态全局注入（强度 1.5），使开发种子 42 的距离从 87.1172 降至 3.4912，改善 95.99%。冻结配置后，留出种子 101 的距离从 78.9019 降至 13.8861，改善 82.40%。同范数随机方向在两例上均未改善。留出图背景平均绝对差为 10.93，同种子直接蓝参考为 5.95。当前证据适用于同车静态图像。正式视频主组沿用已有视频供色，验证漆面和部件边界。原图像方案单列重放、供色迁移和成本。展厅旧样本 12102 已完成一次离线供色对照。蓝车图与原视频供体取出的色相均为 108，相同蒙版和编码下，两路 144 帧与音频完全相同。这个镜头的原有边界问题仍需通过蒙版处理。[单镜头视频试验](lienyu-h3-ad-workbench/paint-qualification/image-palette-pilot/README.md)[归档复算](lienyu-h3-ad-workbench/paint-qualification/donor-audit.json) · [验证设计](lienyu-h3-ad-workbench/paint-qualification/README.md)
 
 ## 工程地图
 
@@ -349,65 +404,15 @@
 
 | 仓库与本次版本 | 核读文件及发现 | 对广告研究的影响 |
 | --- | --- | --- |
-| [aigc-h3-latent](https://gitee.com/hubinix/aigc-h3-latent/tree/a32389c3683a10682ee169751b92b2e4aa33da02) · `a32389c` | [运动注入](../h3-research-references/aigc-h3-latent/docs/motion-latent-experiment.md)、[骨架对照](../h3-research-references/aigc-h3-latent/docs/skeleton-motion-experiment.md)、[前缀与局部编辑](../h3-research-references/aigc-h3-latent/docs/latent-uses-and-validation.md)、[目标位置捕获与注入](../h3-research-references/aigc-h3-latent/sglang/python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/minimax_h3/stages/motion_experiments.py)。第 25 层五档强度都未迁移动作，直接骨架条件能控制姿势。第 3 步热缓存分叉快 30.97%，三色未可靠分开。 | 显式结构、特征注入和共享前缀分别设对照。公开实现能保存差值文件，注入读取本进程缓存；需核对王味雅实验专用接口、原图、蒙版和逐步注入语义。 |
+| [aigc-h3-latent](https://gitee.com/hubinix/aigc-h3-latent/tree/a32389c3683a10682ee169751b92b2e4aa33da02) · `a32389c` | [运动注入](../h3-research-references/aigc-h3-latent/docs/motion-latent-experiment.md)、[骨架对照](../h3-research-references/aigc-h3-latent/docs/skeleton-motion-experiment.md)、[前缀与局部编辑](../h3-research-references/aigc-h3-latent/docs/latent-uses-and-validation.md)、[目标位置捕获与注入](../h3-research-references/aigc-h3-latent/sglang/python/sglang/multimodal_gen/runtime/pipelines_core/stages/model_specific_stages/minimax_h3/stages/motion_experiments.py)。第 25 层五档强度都未迁移动作，直接骨架条件能控制姿势。第 3 步热缓存分叉快 30.97%，三色未可靠分开。 | 显式结构、特征注入和共享前缀分别设对照。公开实现能保存差值文件，注入读取本进程缓存；需核对协作者实验专用接口、原图、蒙版和逐步注入语义。 |
 | [h3-image-controlnet](https://gitee.com/hubinix/h3-image-controlnet/tree/4b574b7f0d14b2879ea535857c1ab1215cc271d6) · `4b574b7` | [蒸馏设计](../h3-research-references/h3-image-controlnet/docs/training-design.md)、[训练日记](../h3-research-references/h3-image-controlnet/docs/training-diary.md)、[训练实现](../h3-research-references/h3-image-controlnet/experiments/h3-image-controlnet/train_controlnet.py)。冻结主干，只训练控制输出投影。24 对姿态小样本训练 240 步，恢复到 242；六组训练分布内同种子对照，关节误差 0.139307 → 0.045854。 | 仓库本提交未含训练权重和原始验证图，正式数据目标为三类各 1,200 对。需分别验证未见姿态、表情、空间结构、多条件，以及迁移到广告视频后的时序。 |
 | [audiospeed](https://gitee.com/hubinix/audiospeed/tree/95540d8f7d0049cbc5f02f7004650118d0acd7ae) · `95540d8` | [技能卡规则](../h3-research-references/audiospeed/skills/AGENTS.md)、[记忆管理员](../h3-research-references/audiospeed/roles/librarian.md)、[能力演进](../h3-research-references/audiospeed/skills/cards/capability_evolution.md)。这是 Android 任务执行器。按阶段提供经验，同类卡追加新版本、旧版留存；频繁失败降权，过期会话定位记录可删除。 | 本地采用浅层、按需检出的 Git 副本，已取得所需源码与文档。已在视频工程应用其版本管理与按需发卡做法。研究更新 12 用新转场模板检验了规则能否独立交接。 |
 
 本轮是源码核读。上表里的模型输出或训练指标来自对应仓库的作者记录，未在本轮重新运行。
 
-## 后续探索全表（16 项）
-
-编号用于 Word 与工程记录之间的对照，同一行分别给出现状、拟做的试验和验收依据。来源包括胡斌与李恩雨提出的工作流、几何与动作，王味雅的干预窗口和算力复用，三人共同的规模目标，以及三个上游仓库暴露的具体问题。具体的实验设计与指标是本工程的拟议方案。
-
-### 母版与可编辑模板
-
-生成过程能否留下可复用的资产？外来的一条成片，又能恢复多少？
-
-| 方向 | 已有证据 | 拟做的实验 | 验收依据 |
-| --- | --- | --- | --- |
-| 01　无提示词重放和条件包交付 | 匹配环境下，36/36 组可在独立进程精确重放。 | 封存模型与节点版本、采样参数、条件和实际音视频噪声。在第二台机器及目标设备验证传输、解码，再测 FP16、INT8 的压缩边界。 | 报完整包大小、延迟和解码音画差异；更换模型版本后单独报告兼容性。 |
-| 02　从外来 MP4 提取分镜 | 已有 60 秒成片的三个真实切点全部漏检；参考生成能再现部分元素。 轮次更新：12 条留出视频里，原检测器找齐 3 处可见切换，复原 5 处制作拼接中的 3 处。 | 给母版与外部 MP4 标同一套真值，比较切镜、主体分割、部件、遮挡和跨镜跟踪。保留参考生成路线，记录低置信镜头需谁补标。 据本轮更新：自产母版保存真实编辑时间线。收到外部 MP4 时给出候选切点和相邻帧供复核，另测叠化、转场及连续机位，再接车辆与部件跟踪。 | 报切点召回和误报、主角身份是否丢失、可见区间与部件蒙版准确度。 |
-| 03　理解相机、车辆和主角关系 | 曾有把相机后撤读成倒车的例子。 同噪声比较 12 条原 H3 片，车和机位共同符合 2/12；三条倒车指令均呈前行。 | 给母版分别记录车轮接地点、对地行驶轨迹与相机轨迹。用已知位姿的参考场景对照固定机位、倒车和后撤，随后把约束用于同机位换车与镜头编排。 | 分别给车辆和相机判方向，检查主体身份、镜头依赖和遮挡顺序。 |
-| 04　比较生成前编辑与生成后改色 | 条件向量能让车变蓝；同一旧镜头两种供体取出的蓝色色相相同。第 14 轮在同一收尾镜头比较 0、1.5、3.5、4.5 与生成后局部改色，量出了漆色、原车外背景差异（第 39 页）。 | 同源片、同噪声比较编辑 H3 条件、逐步限制车身区域、生成后只迁移原片漆色。后续固定同一供色与区域，用强度扫描加局部约束，检验能否减少背景漂移。另选目标色确有差别的图像和视频供体，交叉两种蒙版。 | 逐项报颜色和受保护区域误差、音轨保持与额外计算，明确每种方法适用的素材。 |
-
-### 颜色、运动与结构控制
-
-生成模型能否改对目标，同时保住光影、背景和不相干的部件？
-
-| 方向 | 已有证据 | 拟做的实验 | 验收依据 |
-| --- | --- | --- | --- |
-| 05　车漆质量与九条独立盲评 | R2 自动与补标为 0/9、1/9，R3 两组均为 0/9。反光修正在两条开发片补回部分蓝色。 边沿规则补回旧样点中的 2/7，另抽样确认误选一个非漆部件和一个背景点。 | 把窗框密封条、玻璃内区和涂漆金属分开标出，用连续帧确认遮挡位置及窄边走向。再在独立镜头核对真实补漆和背景误染，将强度扫描与真实材料标注交叉核验。达到开发要求后才冻结九镜头新盲测。 | 逐条评目标、时间稳定、车身、场景、相对机位、保护部件。8/9 为整片准入线，目标 9/9。 |
-| 06　王味雅的颜色注入及视频迁移 | 归档的同车静图，开发色差改善 95.99%，留出 82.40%，留出背景有漂移。 | 补齐原图、蒙版和定制推理接口，重放第 49 块、第 1 个去噪步、强度 1.5 的结果，加零强度与等范数随机方向。视频单独核对帧与注入区域的对应关系。 | 在新车、新色、新光照上记录漆面色差、背景与轮毂差异；视频另报闪烁和严格通过率。 |
-| 07　不同语义的干预时机与运动 | 组内已有静图颜色和运动干预的记录；本工程改人物会连带改车和动作，海岸换雪路曾 0/9 命中。 | 颜色、车型、人物、动作、场景分别扫描层号、去噪步和强度。保持噪声相同，设原样、随机方向和相反方向对照。用轮迹或骨架分别衡量运动与外观。 | 分别报告目标改变、机位漂移、背景损伤和跨主体泛化，保留失败的层、步与强度，比较相同动作跨外观的迁移。 |
-| 08　胡斌的 ControlNet 结构控制 | 上游针对六步 H3-Image 的图像控制分支已有姿态试验。 | 把视频现有控制分支与图像自蒸馏分开。对未见样本分别测试姿态骨架、表情点、深度、物体布局、轮廓线；同种子比较无控制、有控制和不同强度。 | 量关节误差、布局框位置、表情、轮廓贴合和外观损失；图像的有效条件另做视频时序验证。 |
-
-### 汽车、乘员与成片编排
-
-客户选了一辆车和一个动作，如何让每个相关镜头都跟着改对？
-
-| 方向 | 已有证据 | 拟做的实验 | 验收依据 |
-| --- | --- | --- | --- |
-| 09　同机位换指定车型与车标 | 粗车型可命中，指定品牌型号、多视角车标和原机位仍缺严格通过样片。 | 用“0 镜头”保存指定车型的前后侧视、内饰、轮毂等设定。对照纯向量、局部约束、白模和黑白草图，固定相机、路线和遮挡。 | 逐镜核对车型身份、朝向、轮胎落点、轮毂、侧窗和各处车标，检查车漆和背景。 |
-| 10　座舱半身人物与动作组件 | 已有含司机的参考生成；独立换人并保住原车和动作仍有缺口。 | 对照无乘员、司机、乘客，不同坐姿、视线、表情和动作。用黑白纹理、漫画式骨架与朝向圆片分开标身份和方向，建立驾驶／乘坐动作库。 | 检验跨帧身份、手和方向盘、座椅遮挡、视线、动作节奏，以及换动作时车辆是否稳定。 |
-| 11　跨镜头接缝、编码与音轨 | 硬切模板逐镜编码，三组公共河景均 144/144 帧保持。 17 秒叠化模板从第 264 帧重编，两段复用的成片与全量分段版逐字节一致；迟一秒会留下 24 帧旧转场。第 15 轮让 Hypit 只重渲染实际新末镜，与全量分段版 432/432 帧解码一致，前两镜各保住 144 帧（第 40 页）。 | 把实际重叠时段写入镜头依赖，并将规则推广到跨切点字幕、多层遮罩、可变时长和声音淡入淡出。按像素和声音采样点分别核对重算边界。 | 逐段对齐帧、切点和音轨，报告差异从哪一环出现，同时查颜色跳变、额外切镜和节奏。 |
-| 12　Hypit 组件、依赖与生产入口 | 同一模板已导出四个 18 秒组件组合，车辆可见关系由人声明。 同一请求并发时原 H3 只算一次，本地操作由 9 项减至 5 项。新工作台开场与收尾各实调一次原 H3，再由 Hypit 原生导出（第 38 页）。 | 将业务选项、来源轮和组件版本绑定到镜头、实体、部件和首末帧。比较自动影响清单与人工真值；命中用已有素材，缺失项调 H3，实测失败恢复、并发重试和重复提交。 将真实提交、重连和回执用于不同模板的回归，逐段核对来源、像素与音轨。按模板版本、素材来源和编码参数绑定硬切分段缓存，验证上线流程。把依赖扩到镜间过渡、字幕和混音。对任务已送达但本地未收到确认、历史构建不可用、组件升级三种情况，检验恢复与缓存失效。 | 验计划漏选／误选、缓存失效、素材与作业回执、无关镜头和音轨，核算真实 H3 调用。 |
-
-### 计算复用、团队方法与交付
-
-用同一批任务把节省的计算、返工和最终交付数量放在一起衡量。
-
-| 方向 | 已有证据 | 拟做的实验 | 验收依据 |
-| --- | --- | --- | --- |
-| 13　相同请求缓存与 Chorus 对照 | 精确输入缓存已实测；王味雅在 H3-Image 上报告 Chorus I 串主体，Chorus II 覆盖有限。五笔原 H3 在线任务已拆出各阶段，图执行占服务时间中位数 26.0%（第 41 页）。固定三组输入后，同一进程连续执行的远端用时减少 40.3%，与逐次启停相比 432/432 帧一致，完整音轨一致 3/3（第 42 页）。 | 在同一批素材上复测跨模板多作业驻留，记录首条可见时间、排队公平、失败释放与实际吞吐。固定质量比较全量重算、同输入缓存、跨请求整步 latent 复用与历史稀疏注意力。核对协作方约 1.5% 的严格场景理想降本口径。 | 报命中条件、总时延、注意力核心耗时占比、旧主体残留、背景误差和合格率。 |
-| 14　局部 token 与 TimeRipple | 局部写回已有 H3 成片对照，实际跳过计算后的端到端提速仍待实测。以五笔在线任务的全链路时钟为测量底稿。 轮次更新：首步第 0 块写回母版数据，3/3 音画精确。第 25 块相同操作使 432/432 帧及三条音轨变化。 | 一组只复用判定不变的局部画面单元，另一组按时空相关性复用部分注意力分数。对照完整推理，覆盖静止背景、镜头运动、快速动作和遮挡。 据本轮更新：在不产生搬运开销的条件下验证首层可否跳过实际投影，分别测端到端耗时与成片质量；中间层的近似复用需另测更少位置、阈值及可感知的音画损伤。 | 同时量端到端时间、显存、闪烁、背景与目标外观，明确在哪类镜头实际有收益。 |
-| 15　把知识卡片用于视频研究 | 借鉴胡斌推荐的 audiospeed 知识卡，已保留历史版并绑定规则来源。 半秒新模板提前命中全部 144 个变化帧；套用旧硬切会漏 12 帧。 | 把经验证的规则扩展到跨镜字幕、多层遮罩与音频淡入淡出。每类用未参与编卡的新模板交给独立执行者，记录漏算、多算、人工复核时间与实际构建时间。 | 看同一素材能否复现原结论、误用旧卡能否被查出，并记录检索和人工复核工作量。 |
-| 16　1:n:m 演示、评分与合格成本 | 四种开场与收尾组合已可离线同步播放（第 37 页）。实时工作台新增两笔 18 秒技术样片，从提交到完成分别为 70.2 和 77.4 秒（第 38 页）。后续五笔任务拆分见第 41 页，最后一笔等待 138.7 秒。同进程三变体的远端开销对照见第 42 页。两款指定车型各两色的交付质量、百条产能和 50% 降本仍待测。 | 从一条母版交付两款指定车各两色的四条 15–60 秒广告，再验证扩大批次。预先固定整片 80 分评分表和淘汰条件，同批比较整片重做与按需重算。 | 计推理、编排、补标、审核和返工，总投入除以合格条数。记录合格率、交付时长，检验百条与降本目标。 |
-
-### 上游实验衍生的对照
+## 上游衍生假设（归档）
 
 - **显式动作与可迁移表示**。直接输入骨架、只在关节区域注入、把关节和朝向编码成可复用的动作单元，采用相同输入对照。分开检查对齐误差、关节位置、主体身份和背景。用未见人物、服装和座舱检验跨外观迁移。
 - **把结构与颜色分离**。上游移除雨伞时连构图也改变。用严格对齐的图像对、局部蒙版、VAE 均值编码或共享后验噪声，分离编码噪声和属性差值；交叉参考图、种子、分辨率与母版描述测泛化。
 - **共享生成前缀与多版本分叉**。分别测第 2、3 步分叉，比较在参考条件和分叉点目标状态中改色。区分冷、热缓存，比较三路顺序续跑和真正批处理。在 1K 配置复做历史 2K 对照，核对目标色及含编码、传输、解码的总用时。
 - **多条件、图像到视频与训练恢复**。从未见姿态扩到面部表情、深度、布局和线条，逐项及组合比较。用三维场景导出的深度、法线和线稿固定车辆相机关系；再绑定成逐帧约束。训练中断后验证参数、优化器状态及样本顺序连续。
-
-实验归档时分别注明本工程实测、协作方原始结果、复算与待验证。每轮新增证据、负例、流程图与对应的效果图同步写入同一份[领导汇报](汽车视频广告技术验证报告.docx)。
