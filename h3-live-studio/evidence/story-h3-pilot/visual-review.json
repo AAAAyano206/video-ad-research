@@ -1,0 +1,43 @@
+{
+  "method": "提前登记的五个时点逐处观察，并回看邻帧 RGB 均差最高处。类别按可辨识的车身、可见主漆、可辨识场景与构图评级。光照和轮圈细节另记录。",
+  "sample_times": [0.5, 4, 8, 12.5, 14.5],
+  "master": {
+    "angles": ["后侧", "后侧偏正侧", "后侧偏正侧", "近正侧", "正侧"],
+    "background": "银灰色车库或展厅外墙",
+    "preidentified_issue": "8.167 秒附近有照度跳动，开头车牌位置有类字形。"
+  },
+  "cases": [
+    {
+      "id": "red-pickup-coast",
+      "vehicle": "五个时点均为双排开放货斗皮卡",
+      "paint": "五个时点均可辨红色漆",
+      "environment": "五个时点均为临海停靠空间，可见蓝色水面或海平线",
+      "angles": ["后侧", "后侧偏正侧", "近正侧", "正侧偏前", "明显前侧"],
+      "story": "从一辆静止车辆的后侧连续移动；中段更早到正侧，尾段越过母版的正侧终点到前侧。",
+      "side_effects": "车尾或前脸存在疑似装饰标，约 2.292 秒出现明显照度和色相闪变，单靠邻帧差无法认为切镜。",
+      "scene_attributes_pass": true,
+      "camera_endpoint_pass": false,
+      "strict_story_and_attributes_pass": false
+    },
+    {
+      "id": "white-suv-showroom",
+      "vehicle": "五个时点均为封闭尾部高车顶 SUV",
+      "paint": "五个时点均可辨白或银白漆，珠光材料无法从图像单独确认",
+      "environment": "五个时点都保留了母版车库外墙，未出现封闭的展厅内部",
+      "angles": ["后侧", "后侧偏正侧", "后侧偏正侧", "近正侧", "正侧"],
+      "story": "五个时点保住从停车后侧移到正侧的取景顺序，未做空间坐标级轨迹估计。",
+      "side_effects": "尾部有类字形位置，约 8.167 秒出现闪变，与母版亮度突变处相同。",
+      "scene_attributes_pass": false,
+      "camera_endpoint_pass": true,
+      "strict_story_and_attributes_pass": false
+    }
+  ],
+  "clip_counts": {
+    "body_type": [2, 2],
+    "visible_paint_family": [2, 2],
+    "environment": [1, 2],
+    "camera_endpoint": [1, 2],
+    "all_attributes_and_camera_endpoint": [0, 2]
+  },
+  "limits": "固定一个实际母版和一个种子，两次原模型调用。白色漆只判可见色族。停车状态按镜头观测，未读取三维地面轨迹。未做品牌年款核实或业务签收。"
+}

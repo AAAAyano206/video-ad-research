@@ -1,0 +1,255 @@
+{
+  "sample_times": [
+    0.5,
+    4,
+    8,
+    12.5,
+    14.5
+  ],
+  "cases": [
+    {
+      "clip": "prompt50/master.mp4",
+      "sha256": "65c23a68696a185a200ed9343f9574e8e2816866d51e93051966b41a65e9582f",
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 384,
+          "height": 256,
+          "avg_frame_rate": "24/1",
+          "duration": "15.000000",
+          "nb_frames": "360"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0",
+          "duration": "15.000000",
+          "nb_frames": "470"
+        }
+      ],
+      "decoded_frames": 360,
+      "distinct_rgb_frames": 360,
+      "adjacent_rgb_mae_percentiles": [
+        4.936,
+        13.248,
+        15.885,
+        25.481,
+        37.211
+      ],
+      "largest_adjacent_changes": [
+        [
+          196,
+          8.167,
+          37.211
+        ],
+        [
+          332,
+          13.833,
+          32.141
+        ],
+        [
+          55,
+          2.292,
+          28.262
+        ],
+        [
+          243,
+          10.125,
+          26.813
+        ],
+        [
+          201,
+          8.375,
+          24.516
+        ],
+        [
+          255,
+          10.625,
+          22.061
+        ],
+        [
+          178,
+          7.417,
+          21.14
+        ],
+        [
+          248,
+          10.333,
+          20.654
+        ],
+        [
+          81,
+          3.375,
+          20.066
+        ],
+        [
+          13,
+          0.542,
+          19.872
+        ]
+      ]
+    },
+    {
+      "clip": "story-h3-pilot/red-pickup-coast.mp4",
+      "sha256": "edaa7c5c0dc905e78ad891054151e38d7db076a587a2c5810386d9c9f1169beb",
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 384,
+          "height": 256,
+          "avg_frame_rate": "24/1",
+          "duration": "15.000000",
+          "nb_frames": "360"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0",
+          "duration": "15.000000",
+          "nb_frames": "470"
+        }
+      ],
+      "decoded_frames": 360,
+      "distinct_rgb_frames": 360,
+      "adjacent_rgb_mae_percentiles": [
+        5.776,
+        14.024,
+        18.445,
+        29.238,
+        36.817
+      ],
+      "largest_adjacent_changes": [
+        [
+          55,
+          2.292,
+          36.817
+        ],
+        [
+          196,
+          8.167,
+          33.143
+        ],
+        [
+          178,
+          7.417,
+          31.717
+        ],
+        [
+          332,
+          13.833,
+          29.422
+        ],
+        [
+          76,
+          3.167,
+          29.105
+        ],
+        [
+          13,
+          0.542,
+          25.998
+        ],
+        [
+          69,
+          2.875,
+          24.492
+        ],
+        [
+          172,
+          7.167,
+          24.468
+        ],
+        [
+          244,
+          10.167,
+          23.943
+        ],
+        [
+          282,
+          11.75,
+          23.53
+        ]
+      ]
+    },
+    {
+      "clip": "story-h3-pilot/white-suv-showroom.mp4",
+      "sha256": "ef7a9cef1d979b0d604759b95f1c93ba84c64b1beebdc13e32c894f04c4723c0",
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 384,
+          "height": 256,
+          "avg_frame_rate": "24/1",
+          "duration": "15.000000",
+          "nb_frames": "360"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0",
+          "duration": "15.000000",
+          "nb_frames": "470"
+        }
+      ],
+      "decoded_frames": 360,
+      "distinct_rgb_frames": 360,
+      "adjacent_rgb_mae_percentiles": [
+        6.393,
+        16.133,
+        19.073,
+        30.416,
+        41.582
+      ],
+      "largest_adjacent_changes": [
+        [
+          196,
+          8.167,
+          41.582
+        ],
+        [
+          55,
+          2.292,
+          34.018
+        ],
+        [
+          178,
+          7.417,
+          30.993
+        ],
+        [
+          332,
+          13.833,
+          30.809
+        ],
+        [
+          129,
+          5.375,
+          30.133
+        ],
+        [
+          244,
+          10.167,
+          27.959
+        ],
+        [
+          172,
+          7.167,
+          27.778
+        ],
+        [
+          76,
+          3.167,
+          26.579
+        ],
+        [
+          248,
+          10.333,
+          25.353
+        ],
+        [
+          81,
+          3.375,
+          24.934
+        ]
+      ]
+    }
+  ],
+  "metric_notes": "RGB mean absolute difference between adjacent frames, scale 0\u2013255. Large changes identify review points and can result from lighting rather than a hard cut. Small changes do not certify story preservation."
+}
