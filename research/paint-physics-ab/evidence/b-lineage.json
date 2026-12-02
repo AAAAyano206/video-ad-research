@@ -1,0 +1,147 @@
+{
+  "route": "calibrated_silver_differential_through_stock_H3_VAE",
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "baseline_red_sha256": "39aef4ee17f3beb62a2a4ecff4fdaa6c37845c584e65e901ab3b3cdf3cc9c1e6",
+  "silver_calibration_receipt_sha256": "6966e1738f4a4b1ee50d34b53ebf970debd4f65341d4c470087c822009f17d77",
+  "physical_mask_sha256": "baf70ac4ac52bfdafbef7df2afb68431bd07c47d290c423af64570427447ac85",
+  "physical_reference_sha256": "4dfc66b7c6ddde2def7c3cea0662eec0989561b6da0ce02e462e598e72282ab4",
+  "reference_encode": {
+    "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+    "operation": "encode",
+    "worker": 4,
+    "input_sha256": "4dfc66b7c6ddde2def7c3cea0662eec0989561b6da0ce02e462e598e72282ab4",
+    "output_sha256": "01e562a9fe721b39c16e57c0caeeff0d7384a824c2e2156cc36c1c86e7fbff77",
+    "prompt_id": "a934f1ad-924d-4f91-bc09-f2d08b24fb08",
+    "graph": {
+      "1": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoadVideo",
+        "inputs": {
+          "file": "latent-ad-encode-4dfc66b7c6ddde2def7c3cea0662eec0989561b6da0ce02e462e598e72282ab4.mp4"
+        }
+      },
+      "3": {
+        "class_type": "GetVideoComponents",
+        "inputs": {
+          "video": [
+            "2",
+            0
+          ]
+        }
+      },
+      "4": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "vae": [
+            "1",
+            0
+          ],
+          "pixels": [
+            "3",
+            0
+          ]
+        }
+      },
+      "5": {
+        "class_type": "SaveLatent",
+        "inputs": {
+          "samples": [
+            "4",
+            0
+          ],
+          "filename_prefix": "lienyu-vae-latent-ad/latent-ad-encode-4dfc66b7c6ddde2def7c3cea0662eec0989561b6da0ce02e462e598e72282ab4"
+        }
+      }
+    },
+    "seconds": 3.033
+  },
+  "edited_decode": {
+    "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+    "operation": "decode",
+    "worker": 4,
+    "input_sha256": "41c9d810cb45dcfe6ed193152f26da80cbfb096e69f569d3d8d5b4c3c0b991e7",
+    "output_sha256": "4d175b26a61670a820465cb9fe88eb4cf7e48fdae332229ca6442c09bd0c4727",
+    "prompt_id": "63a58428-34c0-425f-9c46-066a61c5e57e",
+    "graph": {
+      "1": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoadLatent",
+        "inputs": {
+          "latent": "latent-ad-decode-41c9d810cb45dcfe6ed193152f26da80cbfb096e69f569d3d8d5b4c3c0b991e7.latent"
+        }
+      },
+      "3": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "vae": [
+            "1",
+            0
+          ],
+          "samples": [
+            "2",
+            0
+          ]
+        }
+      },
+      "4": {
+        "class_type": "ImageFromBatch",
+        "inputs": {
+          "image": [
+            "3",
+            0
+          ],
+          "batch_index": 0,
+          "length": 144
+        }
+      },
+      "5": {
+        "class_type": "CreateVideo",
+        "inputs": {
+          "images": [
+            "4",
+            0
+          ],
+          "fps": 24.0
+        }
+      },
+      "6": {
+        "class_type": "SaveVideo",
+        "inputs": {
+          "video": [
+            "5",
+            0
+          ],
+          "filename_prefix": "lienyu-vae-latent-ad/latent-ad-decode-41c9d810cb45dcfe6ed193152f26da80cbfb096e69f569d3d8d5b4c3c0b991e7",
+          "format": "mp4",
+          "codec": "h264"
+        }
+      }
+    },
+    "seconds": 3.017
+  },
+  "isolated_projection": {
+    "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+    "projection": "post_quant_conv",
+    "rank": 1,
+    "relative_change": 0.013999999999999999,
+    "test_cells": 604,
+    "guard_activation_rmse_before": 0.01583362539025774,
+    "guard_activation_rmse_after": 0.015495349966579764,
+    "equivalence_abs_max": 1.2803941421002385e-08
+  },
+  "out_of_matte_pixels_changed_before_encoding": 0,
+  "median_matte_area_px": 6628.0,
+  "new_H3_denoiser_calls": 0,
+  "new_text_to_video_calls": 0,
+  "selected_picture_sha256": "d6d674a45bb7f9c0169ee3735aa49d3b0f2cff9803abecbcffb5f0a63903586f"
+}

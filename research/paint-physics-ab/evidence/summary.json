@@ -1,0 +1,114 @@
+{
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "frames_each": 144,
+  "original_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+  "baseline": {
+    "video_sha256": "c26ce156612cbbaf4490b3b4cf2c6b8810c3f6608b9107b1f820c0cf6f39a424",
+    "frames": 144,
+    "pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+    "background_zero_shift_frames": 144,
+    "background_gradient_p05": 0.860038,
+    "glass_wheel_rgb_mae": {
+      "glass": 1.399306,
+      "wheel": 1.438079
+    },
+    "hood_door_p95_jump": {
+      "hood": 2.353489,
+      "door": 1.474603
+    },
+    "hood_door_color_coverage": {
+      "hood": 100.0,
+      "door": 100.0
+    }
+  },
+  "cases": {
+    "A": {
+      "status": "candidate",
+      "presentation_label": "A 遮罩去噪 2 步",
+      "video_sha256": "176e7c8d373e50d8d5f9d46308c74900cabefd346097bc1210f617706f102feb",
+      "frames": 144,
+      "pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "background_zero_shift_frames": 144,
+      "background_gradient_p05": 0.853742,
+      "glass_wheel_rgb_mae": {
+        "glass": 1.394097,
+        "wheel": 1.468171
+      },
+      "hood_door_p95_jump": {
+        "hood": 2.933239,
+        "door": 2.421705
+      },
+      "hood_door_color_coverage": {
+        "hood": 100.0,
+        "door": 95.833333
+      },
+      "guard_within_current_red_allowance": true,
+      "audio_matches_master": true,
+      "actual_source_sha256": "bceea283e0747ed23fca7432b08781e7395bfd0a3f2377fad0532cc162a7ad56",
+      "hypit_build_id": "bld_20261202T133355369Z_27A45914A3"
+    },
+    "B": {
+      "status": "candidate",
+      "presentation_label": "B 差分反射",
+      "video_sha256": "33bede600f6120b1f0f06a609d735227e600b11bab9879f651c15a40c4405962",
+      "frames": 144,
+      "pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "background_zero_shift_frames": 144,
+      "background_gradient_p05": 0.860179,
+      "glass_wheel_rgb_mae": {
+        "glass": 1.433449,
+        "wheel": 1.491898
+      },
+      "hood_door_p95_jump": {
+        "hood": 2.166587,
+        "door": 2.131623
+      },
+      "hood_door_color_coverage": {
+        "hood": 100.0,
+        "door": 100.0
+      },
+      "guard_within_current_red_allowance": true,
+      "audio_matches_master": true,
+      "actual_source_sha256": "d6d674a45bb7f9c0169ee3735aa49d3b0f2cff9803abecbcffb5f0a63903586f",
+      "hypit_build_id": "bld_20261202T133355369Z_27A45914A3"
+    }
+  },
+  "hypit_local_operations": 9,
+  "hypit_build_wall_s": 8.393,
+  "scope": "one fixed silver master and one target paint; technical proxies are separate from visual acceptance",
+  "timings": {
+    "A": [
+      {
+        "label": "weak",
+        "steps": 2,
+        "seconds": 13.954
+      },
+      {
+        "label": "moderate",
+        "steps": 3,
+        "seconds": 5.617
+      }
+    ],
+    "A_note": "The second run shared a warm worker/cache. Times include the job graph and are not a controlled comparison between steps.",
+    "B": {
+      "fit_s": 0.662,
+      "render_144_s": 0.789,
+      "local_total_including_encoding_s": 3.441,
+      "vae_encode_s": 3.033,
+      "vae_decode_s": 3.017,
+      "h3_denoiser_calls": 0
+    }
+  },
+  "visual": {
+    "A": {
+      "approval": "未通过",
+      "observation": "4.33、5.58 秒暖色肩线明显改善，但后轮前方出现类似进气口的假暗凹，2.67 秒机盖也有折痕状反光。",
+      "selected": "弱档 2 步"
+    },
+    "B": {
+      "approval": "未通过",
+      "observation": "保住原车门板结构，机盖和肩线偏蓝紫，亮带发软。银灰留出帧显示机盖与门板的亮带中心仍偏离。"
+    }
+  },
+  "batch_100_status": "三色整段观感验收前暂停。100条通过后再讨论换母版和车型。"
+}

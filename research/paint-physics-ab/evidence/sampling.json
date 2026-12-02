@@ -1,0 +1,449 @@
+{
+  "status": "ok",
+  "prompt_id": "2e1341df-569d-4f6d-855e-2bde80557f82",
+  "checkpoint": {
+    "filename": "minimax_h3_fl2va_int8_convrot.safetensors",
+    "bytes": 34038892334,
+    "header_sha256": "a3eceea5f2b61fda66340dec46cfff63e27ab967b2a73b409798b7d082f9176d",
+    "selected_shapes": {
+      "blocks.0.adaln_proj.linear.weight": [
+        96768,
+        2688
+      ],
+      "blocks.0.adaln_proj.linear.weight_scale": [
+        96768,
+        1
+      ]
+    }
+  },
+  "graph": {
+    "1": {
+      "class_type": "UNETLoader",
+      "inputs": {
+        "unet_name": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    "2": {
+      "class_type": "CLIPLoader",
+      "inputs": {
+        "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+        "type": "minimax",
+        "device": "default"
+      }
+    },
+    "3": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+      }
+    },
+    "4": {
+      "class_type": "VAELoader",
+      "inputs": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      }
+    },
+    "5": {
+      "class_type": "MultiNPUParallelConfig",
+      "inputs": {
+        "model": [
+          "6",
+          0
+        ],
+        "clip": [
+          "2",
+          0
+        ],
+        "video_vae": [
+          "3",
+          0
+        ],
+        "audio_vae": [
+          "4",
+          0
+        ],
+        "npu_count": "2"
+      }
+    },
+    "6": {
+      "class_type": "LoraLoaderModelOnly",
+      "inputs": {
+        "model": [
+          "1",
+          0
+        ],
+        "lora_name": "minimax_h3_fl2v_turbo_4step_v1.1_768p_comfyui_bf16.safetensors",
+        "strength_model": 1.0
+      }
+    },
+    "7": {
+      "class_type": "MiniMaxH3ImageToVideo",
+      "inputs": {
+        "clip": [
+          "5",
+          1
+        ],
+        "vae": [
+          "5",
+          2
+        ],
+        "prompt": "Six-second live-action automotive commercial, the same deep burgundy red metallic sports coupe, same coastal scene and locked existing motion. Natural optical clearcoat, one narrow warm guardrail reflection following the shoulder and bending across the front fender into the door, a broad soft cool sky reflection curving over the hood, separate darker cool reflected road at the lower door. Keep existing bumper, hood folds, side contours, wheels, lamps, windows, mirror, driver, ground, shadow and perspective. Continuous, realistic polished car paint with restrained sheen, no text.",
+        "width": 384,
+        "height": 256,
+        "length": 144
+      }
+    },
+    "8": {
+      "class_type": "RandomNoise",
+      "inputs": {
+        "noise_seed": 778307403
+      }
+    },
+    "9": {
+      "class_type": "MiniMaxH3TurboSampler",
+      "inputs": {}
+    },
+    "10": {
+      "class_type": "BasicScheduler",
+      "inputs": {
+        "model": [
+          "5",
+          0
+        ],
+        "scheduler": "beta",
+        "steps": 4,
+        "denoise": 1.0
+      }
+    },
+    "11": {
+      "class_type": "BasicGuider",
+      "inputs": {
+        "model": [
+          "5",
+          0
+        ],
+        "conditioning": [
+          "7",
+          0
+        ]
+      }
+    },
+    "12": {
+      "class_type": "SamplerCustomAdvanced",
+      "inputs": {
+        "noise": [
+          "8",
+          0
+        ],
+        "guider": [
+          "11",
+          0
+        ],
+        "sampler": [
+          "9",
+          0
+        ],
+        "sigmas": [
+          "29",
+          1
+        ],
+        "latent_image": [
+          "28",
+          0
+        ]
+      }
+    },
+    "13": {
+      "class_type": "MiniMaxH3VAEDecodeParallel",
+      "inputs": {
+        "samples": [
+          "30",
+          0
+        ],
+        "vae": [
+          "5",
+          2
+        ],
+        "model": [
+          "5",
+          0
+        ]
+      }
+    },
+    "15": {
+      "class_type": "CreateVideo",
+      "inputs": {
+        "images": [
+          "31",
+          0
+        ],
+        "fps": 24,
+        "bit_depth": 8
+      }
+    },
+    "16": {
+      "class_type": "SaveVideo",
+      "inputs": {
+        "video": [
+          "15",
+          0
+        ],
+        "filename_prefix": "h3-paint-mask-ab/5b8165368200148c23e908f3/raw",
+        "format": "mp4",
+        "codec": "h264"
+      }
+    },
+    "20": {
+      "class_type": "LoadLatent",
+      "inputs": {
+        "latent": "paint-mask-ab-5b8165368200148c23e908f3.latent"
+      }
+    },
+    "21": {
+      "class_type": "LoadVideo",
+      "inputs": {
+        "file": "paint-mask-ab-5b8165368200148c23e908f3.mkv"
+      }
+    },
+    "22": {
+      "class_type": "GetVideoComponents",
+      "inputs": {
+        "video": [
+          "21",
+          0
+        ]
+      }
+    },
+    "23": {
+      "class_type": "ImageToMask",
+      "inputs": {
+        "image": [
+          "22",
+          0
+        ],
+        "channel": "red"
+      }
+    },
+    "24": {
+      "class_type": "SetLatentNoiseMask",
+      "inputs": {
+        "samples": [
+          "20",
+          0
+        ],
+        "mask": [
+          "23",
+          0
+        ]
+      }
+    },
+    "25": {
+      "class_type": "LTXVSeparateAVLatent",
+      "inputs": {
+        "av_latent": [
+          "7",
+          1
+        ]
+      }
+    },
+    "26": {
+      "class_type": "SolidMask",
+      "inputs": {
+        "value": 0.0,
+        "width": 263,
+        "height": 2
+      }
+    },
+    "27": {
+      "class_type": "SetLatentNoiseMask",
+      "inputs": {
+        "samples": [
+          "25",
+          1
+        ],
+        "mask": [
+          "26",
+          0
+        ]
+      }
+    },
+    "28": {
+      "class_type": "LTXVConcatAVLatent",
+      "inputs": {
+        "video_latent": [
+          "24",
+          0
+        ],
+        "audio_latent": [
+          "27",
+          0
+        ]
+      }
+    },
+    "29": {
+      "class_type": "SplitSigmas",
+      "inputs": {
+        "sigmas": [
+          "10",
+          0
+        ],
+        "step": 2
+      }
+    },
+    "30": {
+      "class_type": "LTXVSeparateAVLatent",
+      "inputs": {
+        "av_latent": [
+          "12",
+          0
+        ]
+      }
+    },
+    "31": {
+      "class_type": "ImageFromBatch",
+      "inputs": {
+        "image": [
+          "13",
+          0
+        ],
+        "batch_index": 0,
+        "length": 144
+      }
+    },
+    "32": {
+      "class_type": "SaveLatent",
+      "inputs": {
+        "samples": [
+          "30",
+          0
+        ],
+        "filename_prefix": "h3-paint-mask-ab/5b8165368200148c23e908f3/video"
+      }
+    },
+    "33": {
+      "class_type": "SaveLatent",
+      "inputs": {
+        "samples": [
+          "30",
+          1
+        ],
+        "filename_prefix": "h3-paint-mask-ab/5b8165368200148c23e908f3/empty-audio"
+      }
+    }
+  },
+  "base_workflow_sha256": "a7ca5c1ea599cb0e6f8706801a6efeedb35fc962415f449c4f0b442d8c6e7979",
+  "processes_unchanged": true,
+  "seconds": 13.954,
+  "stock_scheduler": "4-step beta tail",
+  "actual_main_model_steps": 2,
+  "output_sha256": {
+    "video": "faf6169e307cd1558310d26c9fcdb884955e297b9ba12737de9979d1fb3d30ca",
+    "latent": "5e3fd4f2d07d90a664f29e7f807e62c2ac11d8cb4fdb18701c6688e29643857a",
+    "audio_latent": "b88db1da52537b93cca9ebcd8ec7f1d34823c31c08d7766a71612e16a6c165f4"
+  },
+  "clock": {
+    "fps": 24,
+    "delivered_video_frames": 144,
+    "aligned_internal_frames": 158,
+    "shape_padded_audio": [
+      1,
+      32,
+      2,
+      263
+    ]
+  },
+  "h3_full_video_regenerations": 0,
+  "h3_masked_dit_runs": 1,
+  "worker": 2,
+  "seed": 778307403,
+  "skipped_sigmas": 2,
+  "latent_sha256": "a2334030513327227a14b7a24208a28c67a3b3f0c3d9a210732edf64bd5d9b10",
+  "mask_sha256": "624f28b7fb60bc495b665180f527f504248c3a474037b9f87cff3effc54333e6",
+  "prompt": "Six-second live-action automotive commercial, the same deep burgundy red metallic sports coupe, same coastal scene and locked existing motion. Natural optical clearcoat, one narrow warm guardrail reflection following the shoulder and bending across the front fender into the door, a broad soft cool sky reflection curving over the hood, separate darker cool reflected road at the lower door. Keep existing bumper, hood folds, side contours, wheels, lamps, windows, mirror, driver, ground, shadow and perspective. Continuous, realistic polished car paint with restrained sheen, no text.",
+  "experiment_label": "weak",
+  "matte": {
+    "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "source_detail_masks_sha256": {
+      "lamp-window.npz": "06d65284e4b6499eb1cb867b50507efd41a244d91a5fe5ef0bf77b3bd26909ec",
+      "mirror-masks.npz": "0e5fb8fdbdaa602261d68c564d987ec93d5c260b3da21a8177b48d75e271068f"
+    },
+    "source_frame_indices": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      17,
+      21,
+      25,
+      29,
+      33,
+      34,
+      38,
+      42,
+      46,
+      50,
+      51,
+      55,
+      59,
+      63,
+      67,
+      68,
+      72,
+      76,
+      80,
+      84,
+      85,
+      89,
+      93,
+      97,
+      101,
+      102,
+      106,
+      110,
+      114,
+      118,
+      119,
+      123,
+      127,
+      131,
+      135,
+      136,
+      140,
+      143,
+      143,
+      143,
+      143,
+      143
+    ],
+    "source_fields_sha256": "fb999a3f99538375c9ed86d71379d0818ae7360280981746b89eb2c7a52f31db",
+    "matte_rgb_roundtrip_exact": true,
+    "mkv_sha256": "624f28b7fb60bc495b665180f527f504248c3a474037b9f87cff3effc54333e6",
+    "matte_shape": [
+      47,
+      16,
+      24
+    ],
+    "latent_nonzero_cells": 1522,
+    "latent_full_strength_cells": 727,
+    "latent_total_cells": 18048,
+    "pixel_region_frames": 144
+  },
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "verification": {
+    "protected_video_latent_max_abs_error": 4.76837158203125e-07,
+    "protected_video_latent_nonzero_error_count": 122013,
+    "paint_latent_change_mean_abs": 0.23672237992286682,
+    "paint_latent_change_max_abs": 3.4274370670318604,
+    "synthetic_audio_latent_max_abs": 2.9802322387695312e-08,
+    "decoded": {
+      "codec_type": "video",
+      "width": 384,
+      "height": 256,
+      "r_frame_rate": "24/1",
+      "duration": "6.000000",
+      "nb_read_frames": "144"
+    }
+  }
+}

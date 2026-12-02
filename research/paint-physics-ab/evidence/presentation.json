@@ -1,0 +1,143 @@
+{
+  "lanes": [
+    {
+      "id": "master",
+      "label": "银灰母版",
+      "status": "source",
+      "input": {
+        "file_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "frames": 144,
+        "fps": 24,
+        "seconds": 6,
+        "width": 384,
+        "height": 256
+      }
+    },
+    {
+      "id": "baseline",
+      "label": "当前红车试片",
+      "status": "baseline",
+      "input": {
+        "file_sha256": "c26ce156612cbbaf4490b3b4cf2c6b8810c3f6608b9107b1f820c0cf6f39a424",
+        "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "frames": 144,
+        "fps": 24,
+        "seconds": 6,
+        "width": 384,
+        "height": 256
+      }
+    },
+    {
+      "id": "A",
+      "label": "A 遮罩去噪 2 步",
+      "status": "candidate",
+      "input": {
+        "file_sha256": "bceea283e0747ed23fca7432b08781e7395bfd0a3f2377fad0532cc162a7ad56",
+        "seconds": 6.0,
+        "fps": 24,
+        "frames": 144,
+        "width": 384,
+        "height": 256
+      },
+      "method_receipt_sha256": "3c0f115874bcf113c37788aab6b58d84cb73d8430c86e77ba909eb34b7f5fe84",
+      "method_selected_input_verified": true,
+      "delivered": {
+        "file": "variants/variant-001.mp4",
+        "file_sha256": "176e7c8d373e50d8d5f9d46308c74900cabefd346097bc1210f617706f102feb",
+        "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "frames": 144,
+        "fps": 24,
+        "seconds": 6,
+        "width": 384,
+        "height": 256
+      }
+    },
+    {
+      "id": "B",
+      "label": "B 差分反射",
+      "status": "candidate",
+      "input": {
+        "file_sha256": "d6d674a45bb7f9c0169ee3735aa49d3b0f2cff9803abecbcffb5f0a63903586f",
+        "seconds": 6.0,
+        "fps": 24,
+        "frames": 144,
+        "width": 384,
+        "height": 256
+      },
+      "method_receipt_sha256": "ab46fd40a95f9c41ef0c6214daedf21e0bb06a9759a31e207068e4ebc8529a36",
+      "method_selected_input_verified": true,
+      "delivered": {
+        "file": "variants/variant-002.mp4",
+        "file_sha256": "33bede600f6120b1f0f06a609d735227e600b11bab9879f651c15a40c4405962",
+        "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "frames": 144,
+        "fps": 24,
+        "seconds": 6,
+        "width": 384,
+        "height": 256
+      }
+    }
+  ],
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+  "baseline_audit_sha256": "e1d50dfe94513aded1193b227b548f4e472ec631ee91128b5df5452e005052fa",
+  "comparison": {
+    "file": "red-ab-comparison.mp4",
+    "file_sha256": "d167f4a563605c9fe06975a37e8cad43d5a90eb2bb89f10e32576c271e24eb64",
+    "pcm48k_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+    "frames": 144,
+    "fps": 24,
+    "seconds": 6,
+    "width": 816,
+    "height": 632
+  },
+  "contact": {
+    "file": "red-ab-contact.jpg",
+    "file_sha256": "3b53210ff59955d476100b7b4909c45b07662129b208f6a89f41ff2b64f01ec6",
+    "frames": [
+      64,
+      104,
+      134
+    ],
+    "crop_landmarks_sha256": "2f6ed6080371ad4a45cb4a37b9d3508a4fc4c3a3e51dc2fe7142b258e9097823"
+  },
+  "hypit": {
+    "builds": [
+      {
+        "name": "mother",
+        "build_id": "bld_20261202T133351724Z_9505CFE243",
+        "targets": [
+          "master"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 2.41,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      },
+      {
+        "name": "group-001",
+        "build_id": "bld_20261202T133355369Z_27A45914A3",
+        "targets": [
+          "variant-001",
+          "variant-002"
+        ],
+        "local_operations": 6,
+        "external_provider_requests": 0,
+        "build_wall_s": 2.134,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      }
+    ],
+    "local_operations": 9,
+    "external_provider_requests": 0,
+    "scoped_h264_crf": 8
+  }
+}
