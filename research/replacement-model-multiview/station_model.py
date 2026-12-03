@@ -27,6 +27,7 @@ DELIVERY = (576, 384)
 COUNT = 144
 SCALE = DELIVERY[0] / NATIVE[0]
 DONOR_FRAME = 126
+WAGON_SHA = '5e01a524864dc2ed00a69b2c9535b248b4de0afc022b626a39aa7559a50e1a65'
 
 # Native 384x256 observations read from the actual input clips. Each row is
 # frame, rear center, front center, rear tire contact, front tire contact.
@@ -141,17 +142,17 @@ def audio_bytes(path: Path) -> bytes:
                                     '-ac', '2', '-ar', '48000', '-f', 's16le', '-'], timeout=25)
 
 
-def figure(path: Path, actual: np.ndarray, guide: np.ndarray, donor: np.ndarray, mask: np.ndarray):
+def figure(path: Path, actual: np.ndarray, guide: np.ndarray, donor: np.ndarray, mask: np.ndarray, donor_label: str):
     panel = Image.new('RGB', (1190, 1050), '#152431')
     draw = ImageDraw.Draw(panel)
     title = ImageFont.truetype(FONT, 24)
     font = ImageFont.truetype(FONT, 17)
-    draw.text((16, 8), '原 H3 双门跑车母版 · 试车场四门轿车真实供体 · 整车 CPU 配准', font=title, fill='white')
+    draw.text((16, 8), f'原 H3 双门跑车母版 · {donor_label} · 整车 CPU 配准', font=title, fill='white')
     draw.text((16, 40), '核对四门、车顶、前后灯及接地，原声不换。此处显示控制预览。', font=font, fill='#ade1e8')
     selected = np.where(mask[..., None], donor, 27).astype(np.uint8)
     for row, f in enumerate((0, 36, 72, 108, 143)):
         y = 75+row*193
-        items = ((actual[f], '原母版'), (guide[f], '完整控制'), (selected, '原 H3 供体'))
+        items = ((actual[f], '原母版'), (guide[f], '完整控制'), (selected, donor_label))
         for col, (img, label) in enumerate(items):
             x = 16+col*395
             draw.text((x, y), f'{f/24:.2f} 秒 {label}' if col != 2 else label, font=font, fill='white')
@@ -163,16 +164,75 @@ def figure(path: Path, actual: np.ndarray, guide: np.ndarray, donor: np.ndarray,
     panel.save(path, quality=94, subsampling=0)
 
 
-def prepare(out: Path) -> None:
+def donor_input(wagon: Path | None):
+    if wagon is None:
+        return (load_frame(DONOR/'video.mp4', DONOR_FRAME), DONOR_BODY, DONOR_CENTERS, DONOR_CONTACT,
+                archive_meta(DONOR), DONOR_FRAME)
+    if digest(wagon) != WAGON_SHA:
+        raise ValueError('Use the registered synthetic wagon reference for these observed landmarks.')
+    with Image.open(wagon) as photo:
+        if photo.size != (1536, 1024):
+            raise ValueError('Wagon landmarks require the original 1536 by 1024 plate.')
+        donor = np.asarray(photo.convert('RGB').resize(NATIVE, Image.Resampling.LANCZOS)).copy()
+    outlines = np.float32([
+        [79,612],[96,598],[96,531],[107,500],[129,456],[150,413],[168,369],[182,359],
+        [232,357],[274,339],[315,334],[709,334],[754,341],[797,355],[859,368],
+        [911,393],[970,436],[1034,480],[1102,490],[1276,510],[1370,526],[1415,550],
+        [1436,574],[1443,601],[1463,623],[1460,678],[1448,710],[1406,721],[1314,739],
+        [1291,743],[1272,765],[1241,782],[1195,787],[1151,778],[1111,761],[1088,736],
+        [517,733],[487,748],[469,766],[438,781],[390,786],[352,782],[321,765],
+        [299,741],[284,716],[245,716],[122,702],[91,685],[81,653],
+    ]) / 4
+    centers = np.float32([[394,686],[1196,686]]) / 4
+    contact = np.float32([[394,786],[1196,787]]) / 4
+    ref = {'stage': 'ImageGen fictional unbranded photorealistic reference still', 'image_sha256': WAGON_SHA,
+           'vehicle_shape': 'estate wagon', 'used_as_direct_final_video_or_h3_video': False,
+           'camera_reference': archive_meta(DONOR), 'camera_reference_frame': DONOR_FRAME}
+    return donor, outlines, centers, contact, ref, None
+
+
+def wagon_ground_references(original, marks, frame, exposed, yy, xx):
+    """Recover a covered contact shadow only when the same shot supplies it."""
+    contacts = marks[frame, 2:]*SCALE
+    axle = marks[frame, :2]*SCALE
+    plausible = np.zeros_like(exposed)
+    for (wheel_x, floor_y), (_, axle_y) in zip(contacts, axle, strict=True):
+        plausible |= ((np.abs(xx-wheel_x) <= 45) & (yy >= axle_y+.59*(floor_y-axle_y))
+                      & (yy <= floor_y+7))
+    ys, xs = np.where(exposed & plausible)
+    patch = np.zeros_like(original[frame])
+    support = np.zeros_like(exposed)
+    if not len(ys):
+        return patch, support
+    samples = []
+    for offset in (-12,-9,-6,-3,3,6,9,12):
+        ref = frame+offset
+        if not 0 <= ref < COUNT:
+            continue
+        xy = np.rint(fitted_xy(affine(contacts, marks[ref,2:]*SCALE), np.column_stack((xs,ys)))).astype(int)
+        px = original[ref, np.clip(xy[:,1],0,DELIVERY[1]-1), np.clip(xy[:,0],0,DELIVERY[0]-1)]
+        samples.append(px)
+    stack = np.stack(samples)
+    brightest = stack.max(axis=2)
+    eligible = (brightest < 65) & (brightest-stack.min(axis=2) < 20)
+    use = eligible.sum(axis=0) >= 3
+    if use.any():
+        reference = np.nanmedian(np.where(eligible[:,use,None],stack[:,use],np.nan),axis=0)
+        patch[ys[use],xs[use]] = np.rint(reference).astype(np.uint8)
+        support[ys[use],xs[use]] = True
+    return patch, support
+
+
+def prepare(out: Path, wagon: Path | None = None) -> None:
     cv2.setNumThreads(2)
     out.mkdir(parents=True, exist_ok=True)
-    origin, appearance = archive_meta(SOURCE), archive_meta(DONOR)
+    origin = archive_meta(SOURCE)
+    donor, body, donor_centers, donor_contact, appearance, donor_frame = donor_input(wagon)
     master, _, _ = prepare_master(out/'master-prep', (SOURCE/'video.mp4', origin['video_sha256']))
     origin_path = out/'master-receipt.json'
     origin_path.write_text(json.dumps(origin, ensure_ascii=False, indent=2)+'\n')
     original = high.read(master)
-    donor = load_frame(DONOR/'video.mp4', DONOR_FRAME)
-    donor_fg = mask_polygon(donor, DONOR_BODY)
+    donor_fg = mask_polygon(donor, body)
     d_alpha = feather(donor_fg, 1.8)
     donor_color = color_paint(donor, donor_fg)
     # Premultiply before warping so station rail colors never leak off the
@@ -187,7 +247,7 @@ def prepare(out: Path) -> None:
     for f, picture in enumerate(original):
         source_transform = affine(source_fit, marks[f, 2:])
         master_car = mask_polygon(picture, fitted_xy(source_transform, SOURCE_START)*SCALE, narrow=11)
-        warp = affine(DONOR_CONTACT, marks[f, 2:]) * SCALE
+        warp = affine(donor_contact, marks[f, 2:]) * SCALE
         body_alpha = cv2.warpAffine(d_alpha, warp, DELIVERY, flags=cv2.INTER_LINEAR)
         body_rgb = cv2.warpAffine(premultiplied, warp, DELIVERY, flags=cv2.INTER_LINEAR)
         old_visible = master_car & (body_alpha < .20)
@@ -199,12 +259,32 @@ def prepare(out: Path) -> None:
         lower_plane = (center[1]+(contact[1]-center[1])*.53)*SCALE
         contact_shadow = old_visible & (yy >= lower_plane) & (image_high < 86) & (image_high-image_low < 28)
         contact_shadow &= (xx >= marks[f, 2, 0]*SCALE-13) & (xx <= marks[f, 3, 0]*SCALE+13)
+        if wagon:
+            # The exposed dark crescent at the front tire footprint belongs to
+            # the original road shadow. Keep it below the tire's contact arc
+            # and separate from the bright body and the forward bumper tip.
+            front_x, front_y = marks[f, 3]*SCALE
+            axle_y = marks[f, 1, 1]*SCALE
+            ground_crescent = ((xx >= front_x+10) & (xx <= front_x+43)
+                               & (yy >= axle_y+.61*(front_y-axle_y)) & (yy <= front_y+5)
+                               & (image_high < 65) & (image_high-image_low < 20))
+            contact_shadow |= old_visible & ground_crescent
         exposed = old_visible & ~contact_shadow
-        exposed_pad = cv2.dilate(exposed.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
         exposed_thickness = float(cv2.distanceTransform(exposed.astype(np.uint8), cv2.DIST_L2, 5).max())
+        supported_shadow = np.zeros_like(exposed)
+        if wagon and exposed_thickness > 6:
+            shadow_rgb, supported_shadow = wagon_ground_references(original, marks, f, exposed, yy, xx)
+        unsupported = exposed & ~supported_shadow
+        exposed_pad = cv2.dilate(exposed.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+        unsupported_pad = cv2.dilate(unsupported.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+        unsupported_pad &= ~supported_shadow
+        exposed_thickness = float(cv2.distanceTransform(unsupported.astype(np.uint8), cv2.DIST_L2, 5).max())
         # Restore just the old edge exposed by the new silhouette. The clip is
         # rejected if the uncovered strip cannot be restored locally.
-        backdrop = cv2.inpaint(picture, exposed_pad.astype(np.uint8), 3, cv2.INPAINT_TELEA)
+        clean = picture.copy()
+        if supported_shadow.any():
+            clean[supported_shadow] = shadow_rgb[supported_shadow]
+        backdrop = cv2.inpaint(clean, unsupported_pad.astype(np.uint8), 3, cv2.INPAINT_TELEA)
         light = np.clip((color_paint(picture, master_car)/max(donor_color, 1.))**.5, .82, 1.28)
         merged = backdrop.astype(np.float32)*(1-body_alpha[..., None]) + body_rgb*light
         wheels = np.zeros(picture.shape[:2], np.float32)
@@ -220,7 +300,7 @@ def prepare(out: Path) -> None:
         guide.append(merged)
         mattes.append(scope)
         contact_shadows.append(contact_shadow)
-        centers_fit = fitted_xy(warp, DONOR_CENTERS)
+        centers_fit = fitted_xy(warp, donor_centers)
         center_error = np.linalg.norm(centers_fit - marks[f, :2]*SCALE, axis=1)
         shadow_delta = np.count_nonzero((scope == 0) & np.any(merged != picture, axis=-1))
         roof_source = np.argwhere(master_car)[:, 0].min()
@@ -228,6 +308,7 @@ def prepare(out: Path) -> None:
         frame_notes.append({'frame': f, 'source_mask_pixels': int(np.count_nonzero(master_car)),
             'edited_pixels': int(np.any(merged != picture, axis=-1).sum()),
             'same_frame_source_exposed_pixels': int(np.count_nonzero(exposed)),
+            'supported_temporal_shadow_pixels': int(np.count_nonzero(supported_shadow)),
             'original_contact_shadow_pixels_retained': int(np.count_nonzero(contact_shadow)),
             'restore_max_half_width_px': round(exposed_thickness, 3),
             'outside_protection_changed_pixels': int(shadow_delta),
@@ -259,7 +340,7 @@ def prepare(out: Path) -> None:
     report = {'stage': '144-frame original-H3 whole-car and wheel-ground CPU control',
               'delivery_claim': 'none; visual admission is separate from VAE/Hypit and commercial approval',
               'source_sha256': origin['video_sha256'], 'sized_source_sha256': digest(master),
-              'source_asset': origin, 'donor_asset': appearance, 'donor_frame': DONOR_FRAME,
+              'source_asset': origin, 'donor_asset': appearance, 'donor_frame': donor_frame,
               'frames': COUNT, 'output_size': list(DELIVERY),
               'grade': eval_quality, 'admit_controls': all(eval_quality.values()),
               'heldout_wheel_center_error_median_max_px': [round(float(np.median(center_max)),3),
@@ -271,7 +352,8 @@ def prepare(out: Path) -> None:
                   [row['original_contact_shadow_pixels_retained'] for row in frame_notes])), 3),
               'roof_elevation_median_px': round(float(np.median([row['new_roof_elevation_px'] for row in frame_notes])),3),
               'frames_detail': frame_notes}
-    figure(out/'station-control-comparison.jpg', original, picture, donor, donor_fg)
+    figure(out/'station-control-comparison.jpg', original, picture, donor, donor_fg,
+           '虚构旅行车参考静帧' if wagon else '试车场四门轿车真实供体')
     rgb_output(out/'control-preview.mp4', picture, master)
     if audio_bytes(out/'control-preview.mp4') != audio_bytes(master):
         raise ValueError('Original audio PCM changed in the preview.')
@@ -289,4 +371,8 @@ def prepare(out: Path) -> None:
 if __name__ == '__main__':
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('--out', type=Path, default=WORK)
-    prepare(cli.parse_args().out.resolve())
+    cli.add_argument('--wagon-photo', type=Path)
+    args = cli.parse_args()
+    if args.wagon_photo and args.out == WORK:
+        cli.error('Use a separate output directory for the experimental wagon reference.')
+    prepare(args.out.resolve(), args.wagon_photo)

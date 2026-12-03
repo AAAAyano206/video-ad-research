@@ -1,0 +1,109 @@
+{
+  "thresholds": [0.12, 0.12, 0.07],
+  "masters": [
+    {
+      "seed": 12103,
+      "side": "nose-left",
+      "cleanliness": "Clean studio background and road at sampled frames. Parked car. Camera sweeps from rear-side toward rear.",
+      "anchors": {
+        "0": [[18, 144, 44, 192], [161, 150, 197, 212]],
+        "24": [[23, 144, 49, 192], [155, 150, 188, 213]],
+        "48": [[33, 145, 56, 193], [147, 150, 176, 214]],
+        "72": [[40, 145, 58, 192], [140, 151, 164, 215]],
+        "96": [[49, 145, 66, 191], [132, 151, 153, 215]],
+        "120": [[53, 145, 69, 191], [129, 152, 147, 215]],
+        "143": [[65, 144, 78, 190], [120, 153, 134, 214]]
+      }
+    },
+    {
+      "seed": 12104,
+      "side": "nose-left",
+      "cleanliness": "No obvious chromatic flashes at sampled frames. Parked car and reflective pavement. Rear face becomes visible during arc.",
+      "anchors": {
+        "0": [[42, 149, 71, 186], [221, 151, 260, 195]],
+        "24": [[39, 149, 64, 186], [207, 150, 249, 198]],
+        "48": [[35, 145, 61, 188], [192, 154, 232, 201]],
+        "72": [[34, 146, 55, 189], [176, 152, 213, 202]],
+        "96": [[35, 147, 55, 186], [157, 155, 191, 205]],
+        "120": [[40, 148, 57, 185], [142, 152, 170, 206]],
+        "143": [[51, 147, 64, 185], [132, 152, 153, 211]]
+      }
+    },
+    {
+      "seed": 23101,
+      "side": "nose-right",
+      "cleanliness": "Overcast tracking shot used by real wheel run. No visible rainbow flashes at sampled frames. Rolling wheels and tram behind it will need temporal control.",
+      "anchors": {
+        "0": [[341, 150, 357, 191], [215, 162, 246, 225]],
+        "24": [[328, 143, 343, 184], [200, 159, 233, 220]],
+        "48": [[314, 138, 331, 177], [194, 154, 226, 212]],
+        "72": [[322, 137, 339, 177], [204, 153, 237, 212]],
+        "96": [[331, 144, 346, 185], [214, 157, 245, 216]],
+        "120": [[326, 144, 340, 186], [211, 159, 243, 219]],
+        "143": [[327, 148, 342, 188], [212, 157, 242, 221]]
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "Volvo V70 P2, rear-left",
+      "filename": "Volvo_V70_rear.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Volvo_V70_rear.jpg",
+      "license": "Public domain; PD-self",
+      "sha256": "ec65675fc326291383426fe93dc9005dd98d28ac20e2bd7de0c49a11e422623d",
+      "side": "nose-left",
+      "view": "rear three-quarter",
+      "wheels": [[51, 187, 90, 248], [340, 213, 397, 289]]
+    },
+    {
+      "id": "Toyota RAV4 XA30, rear-left 2009-03-14",
+      "filename": "Toyota_Rav4_III_20090314_rear.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_Rav4_III_20090314_rear.jpg",
+      "license": "Public domain; PD-self",
+      "sha256": "6545a1c29a2fd9e3b03461c6ebce8dc4b8e164e86ba033200938555d66d4b55f",
+      "side": "nose-left",
+      "view": "rear three-quarter",
+      "wheels": [[30, 240, 55, 321], [205, 322, 255, 447]]
+    },
+    {
+      "id": "Toyota RAV4 XA30, rear-left 2009-06-11",
+      "filename": "Toyota_Rav4_III_20090611_rear.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_Rav4_III_20090611_rear.JPG",
+      "license": "Public domain; PD-self",
+      "sha256": "31d2fef634b4d01662d8acf041cb2089e6dba7f11a710b44e4a30d72f6924828",
+      "side": "nose-left",
+      "view": "rear three-quarter",
+      "wheels": [[32, 250, 65, 331], [228, 324, 294, 453]]
+    },
+    {
+      "id": "Volvo V70 P3, rear-right 2008-01-23",
+      "filename": "2008_Volvo_V70_rear_DC.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:2008_Volvo_V70_rear_DC.JPG",
+      "license": "Public domain; PD-self",
+      "sha256": "46d3960a3981484a000b2e159f5b0a36ff536918cb41751b6ec968b40d68995b",
+      "side": "nose-right",
+      "view": "rear three-quarter",
+      "wheels": [[665, 205, 698, 275], [369, 266, 435, 369]]
+    },
+    {
+      "id": "Volvo V70 P3, rear-right 2009-09-05",
+      "filename": "Volvo_V70_III_20090905_rear.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Volvo_V70_III_20090905_rear.JPG",
+      "license": "Attribution-only license; creator handle M 93; changes in board limited to scaling and rim annotations",
+      "sha256": "416bd10becfa08493f6bff3bd4ccaaec005ba93c012adabe1458826390a2e783",
+      "side": "nose-right",
+      "view": "rear three-quarter",
+      "wheels": [[664, 179, 697, 252], [387, 258, 457, 370]]
+    },
+    {
+      "id": "Volvo V70 LW, rear-right 2024-05-20",
+      "filename": "2000_Volvo_V70,_rear_right,_05-20-2024.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2000_Volvo_V70,_rear_right,_05-20-2024.jpg",
+      "license": "CC BY-SA 4.0; creator handle MercurySable99; modified board tile stays under CC BY-SA 4.0",
+      "sha256": "8598126be177a9bdb17c129ead250ee31fe8fc52f482c23ea8dab5ba4df214af",
+      "side": "nose-right",
+      "view": "rear three-quarter",
+      "wheels": [[648, 238, 680, 302], [339, 280, 402, 368]]
+    }
+  ]
+}

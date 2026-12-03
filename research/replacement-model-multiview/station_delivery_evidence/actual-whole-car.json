@@ -101,6 +101,164 @@
       "file": "master.mp4",
       "source_sha256": "f027b0bdf4113c8a482cfebf35162f42d26f6f6ea3d88b04f3b367742a494d8a",
       "original_input_sha256": "846b41c89f88a8fce0b8ed07ed7b939e551b4cf65406b67e8995da06ee6b1820",
+      "hypit_build_id": "bld_20261203T072644648Z_A3BB91BC73",
+      "delivery_crf": 1
+    },
+    "variant": {
+      "file_sha256": "bb7fe036eee214dfb74c32190be9cd0bac2443ebd1f29c020f6d7d944afb1c6f",
+      "hypit_picture_archive_sha256": "a648f8a36607f3ff4b5a6e92c0ff5012c916f5ecbd03eaa151cfc5ec1049acb1",
+      "decoded_rgb_frames_sha256": "2252ed3924418d7c3c722211146585e3412eae9683280c9995e555e89ed1f0cb",
+      "decoded_pcm_sha256": "06b3b5c796f7394fc8268b2a39ed20cb48da0a39ed12a8215c72d540b60a4f2c",
+      "decoded_frames": 144,
+      "id": "replacement",
+      "file": "replacement.mp4",
+      "source_sha256": "8e7e67606c7668bf82fb81516cca8292a95576f0ef0ecbe2fc327ba98dedd6d4",
+      "original_input_sha256": "8e7e67606c7668bf82fb81516cca8292a95576f0ef0ecbe2fc327ba98dedd6d4",
+      "hypit_build_id": "bld_20261203T072653058Z_62F540B81C",
+      "delivery_crf": 1,
+      "changed_frames_vs_master": 144
+    },
+    "timeline": {
+      "width": 576,
+      "height": 384,
+      "fps": 24,
+      "frames": 144,
+      "duration_s": 6.0
+    },
+    "hypit_builds": [
+      {
+        "name": "mother",
+        "build_id": "bld_20261203T072644648Z_A3BB91BC73",
+        "targets": [
+          "master"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 6.607,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      },
+      {
+        "name": "delivery",
+        "build_id": "bld_20261203T072653058Z_62F540B81C",
+        "targets": [
+          "replacement"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 6.679,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      }
+    ],
+    "hypit_local_operations": 6,
+    "hypit_external_provider_requests": 0,
+    "audio": {
+      "source_decoded_pcm_sha256": "06b3b5c796f7394fc8268b2a39ed20cb48da0a39ed12a8215c72d540b60a4f2c",
+      "delivery_decoded_pcm_sha256": "06b3b5c796f7394fc8268b2a39ed20cb48da0a39ed12a8215c72d540b60a4f2c",
+      "pcm_identical_to_source": true,
+      "source_samples_per_channel": 288000,
+      "delivery_decode_samples_per_channel": 288000,
+      "timeline_samples_per_channel": 288000,
+      "verification_pcm_sample_rate": 48000,
+      "delivery_aac_sample_rate": 32000,
+      "audio_mode": "copy original AAC packets"
+    },
+    "native_receipt_sha256": "726aadef5bedd320232fb0b9dc3a0fa2d992b747dd63abc4c6be7895c61767da",
+    "candidate": {
+      "sha256": "8e7e67606c7668bf82fb81516cca8292a95576f0ef0ecbe2fc327ba98dedd6d4",
+      "native_decode": "orchard-four-door-isolated",
+      "highpass_guide_share": 0.3,
+      "cpu_residual_flare_correction_sha256": "759214029c32e7c9a8cb1ed08459c2fedc21554dd67c943227d3d2f0c4439b63",
+      "previous_hypit_delivery_sha256": "42d63831ebe515cb2a319f772edd42edc736bf84d183b4a02b256928a47c5b64",
+      "pre_mux_preview_sha256": "d33c73c98025b9c2ac2300dc4abb1d2cba2ea793ff00bd5258fa75f856fee91f",
+      "bit_exact_video_only_image_sha256": "SHA256=493f0d5c0c7bb0d15bc770c7a8b83015385b462143960430ef119f4e2f83d411"
+    }
+  },
+  "source_controls": {
+    "source_sha256": "846b41c89f88a8fce0b8ed07ed7b939e551b4cf65406b67e8995da06ee6b1820",
+    "controls_sha256": "a0af1b4f4c15233d5ba1f896039ba8c769061f837b36ed341fad39ba722af8ad",
+    "frames": 144
+  },
+  "initial_source_protection": {
+    "source_to_guide": {
+      "frames": 144,
+      "median_frame_rgb_mae": 41.953034158206336,
+      "p95_frame_rgb_mae": 55.4399260905539
+    },
+    "candidate_to_guide": {
+      "frames": 144,
+      "median_frame_rgb_mae": 7.738551637198642,
+      "p95_frame_rgb_mae": 9.198988805115242
+    },
+    "candidate_to_source_in_edit": {
+      "frames": 144,
+      "median_frame_rgb_mae": 45.55907851326013,
+      "p95_frame_rgb_mae": 59.73682912778904
+    },
+    "candidate_to_source_in_protected": {
+      "ground": {
+        "frames": 144,
+        "median_frame_rgb_mae": 0.5370255835933875,
+        "p95_frame_rgb_mae": 0.6644861919157113
+      },
+      "upper": {
+        "frames": 144,
+        "median_frame_rgb_mae": 0.9950095315904139,
+        "p95_frame_rgb_mae": 1.1752937772331153
+      },
+      "contact_shadow": {
+        "frames": 144,
+        "median_frame_rgb_mae": 2.101660274664077,
+        "p95_frame_rgb_mae": 3.2869042766782894
+      },
+      "outside": {
+        "frames": 144,
+        "median_frame_rgb_mae": 0.9481831678435411,
+        "p95_frame_rgb_mae": 1.029360931181773
+      }
+    }
+  },
+  "correction": {
+    "stage": "Registered temporal reconstruction on a genuine delivered variant, CPU candidate",
+    "source_hypit_receipt_sha256": "2f798044163e56e95e378c7fbdd9316da06c0354d570036d3a149ecf87aeb487",
+    "source_actual_video_sha256": "2264bece817b0e7e5824088bca0b73b89db4cabac45e690e8e3fe30bd8ba94f7",
+    "controls_sha256": "a0af1b4f4c15233d5ba1f896039ba8c769061f837b36ed341fad39ba722af8ad",
+    "changed_pixels_outside_independent_mother_flare_mask": 0,
+    "background_warps_exclude_reference_vehicle_mask": true,
+    "audio_pcm_unchanged_in_local_candidate": true,
+    "new_modelarts_calls": 0,
+    "new_hypit_calls": 0,
+    "frames_total": 144,
+    "frames_with_supported_flare_repair": 62,
+    "median_affected_pixels_of_repaired_frames": 23130,
+    "mean_per_frame_rgb_mae_before_after_to_registered_temporal_reference": [
+      51.808,
+      17.492
+    ],
+    "anchor_time_screening": "Manual source-only still review, followed by robust feature and original-image chroma checks",
+    "candidate_sha256": "beb3bce765131f539aa2c8a8185aa260fd781e693d5410de21f39ebccb81541f"
+  },
+  "classification": "one full-car side-view research clip; final Hypit redelivery; brief background haze remains; independent commercial visual approval pending",
+  "first_repair_hypit": {
+    "scope": "one actual same-shot part replacement and its original Hypit comparison",
+    "original_master_sha256": "846b41c89f88a8fce0b8ed07ed7b939e551b4cf65406b67e8995da06ee6b1820",
+    "master": {
+      "file_sha256": "81504af64f4304bb105dbdae6ec2cdff09490aa769aace8128b545b1564935d5",
+      "hypit_picture_archive_sha256": "77f35faf324e1685f1d42e23812ba0e1c7ccdfb3e9597c0c19804a4d4d6c0196",
+      "decoded_rgb_frames_sha256": "38c125581b982720e741e741c17e0a925e1131149775973bafb3a0ee7d7a60e3",
+      "decoded_pcm_sha256": "06b3b5c796f7394fc8268b2a39ed20cb48da0a39ed12a8215c72d540b60a4f2c",
+      "decoded_frames": 144,
+      "id": "master",
+      "file": "master.mp4",
+      "source_sha256": "f027b0bdf4113c8a482cfebf35162f42d26f6f6ea3d88b04f3b367742a494d8a",
+      "original_input_sha256": "846b41c89f88a8fce0b8ed07ed7b939e551b4cf65406b67e8995da06ee6b1820",
       "hypit_build_id": "bld_20261203T065303896Z_221031A92F",
       "delivery_crf": 1
     },
@@ -180,69 +338,303 @@
       "bit_exact_video_only_image_sha256": "SHA256=523fe50cb88ea6828c97745fb87610c13569dda1d98b1658f3bf68e56b55f2ea"
     }
   },
-  "source_controls": {
-    "source_sha256": "846b41c89f88a8fce0b8ed07ed7b939e551b4cf65406b67e8995da06ee6b1820",
-    "controls_sha256": "a0af1b4f4c15233d5ba1f896039ba8c769061f837b36ed341fad39ba722af8ad",
-    "frames": 144
-  },
-  "initial_source_protection": {
-    "source_to_guide": {
-      "frames": 144,
-      "median_frame_rgb_mae": 41.953034158206336,
-      "p95_frame_rgb_mae": 55.4399260905539
-    },
-    "candidate_to_guide": {
-      "frames": 144,
-      "median_frame_rgb_mae": 7.738551637198642,
-      "p95_frame_rgb_mae": 9.198988805115242
-    },
-    "candidate_to_source_in_edit": {
-      "frames": 144,
-      "median_frame_rgb_mae": 45.55907851326013,
-      "p95_frame_rgb_mae": 59.73682912778904
-    },
-    "candidate_to_source_in_protected": {
-      "ground": {
-        "frames": 144,
-        "median_frame_rgb_mae": 0.5370255835933875,
-        "p95_frame_rgb_mae": 0.6644861919157113
-      },
-      "upper": {
-        "frames": 144,
-        "median_frame_rgb_mae": 0.9950095315904139,
-        "p95_frame_rgb_mae": 1.1752937772331153
-      },
-      "contact_shadow": {
-        "frames": 144,
-        "median_frame_rgb_mae": 2.101660274664077,
-        "p95_frame_rgb_mae": 3.2869042766782894
-      },
-      "outside": {
-        "frames": 144,
-        "median_frame_rgb_mae": 0.9481831678435411,
-        "p95_frame_rgb_mae": 1.029360931181773
-      }
-    }
-  },
-  "correction": {
-    "stage": "Registered temporal reconstruction on a genuine delivered variant, CPU candidate",
-    "source_hypit_receipt_sha256": "2f798044163e56e95e378c7fbdd9316da06c0354d570036d3a149ecf87aeb487",
-    "source_actual_video_sha256": "2264bece817b0e7e5824088bca0b73b89db4cabac45e690e8e3fe30bd8ba94f7",
-    "controls_sha256": "a0af1b4f4c15233d5ba1f896039ba8c769061f837b36ed341fad39ba722af8ad",
-    "changed_pixels_outside_independent_mother_flare_mask": 0,
-    "background_warps_exclude_reference_vehicle_mask": true,
-    "audio_pcm_unchanged_in_local_candidate": true,
-    "new_modelarts_calls": 0,
-    "new_hypit_calls": 0,
-    "frames_total": 144,
-    "frames_with_supported_flare_repair": 62,
-    "median_affected_pixels_of_repaired_frames": 23130,
-    "mean_per_frame_rgb_mae_before_after_to_registered_temporal_reference": [
-      51.808,
-      17.492
+  "residual_flare_correction": {
+    "source_hypit_receipt_sha256": "42d63831ebe515cb2a319f772edd42edc736bf84d183b4a02b256928a47c5b64",
+    "source_video_sha256": "e44058c603af0af3b6ea66d4a3ec93207115de89203903843c803d709b1a203a",
+    "video_file_sha256": "d33c73c98025b9c2ac2300dc4abb1d2cba2ea793ff00bd5258fa75f856fee91f",
+    "frames": 144,
+    "checked_event_spans": [
+      [
+        0,
+        4,
+        [
+          271,
+          301,
+          537,
+          384
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      [
+        13,
+        17,
+        [
+          32,
+          213,
+          334,
+          384
+        ],
+        [
+          12,
+          18
+        ]
+      ],
+      [
+        17,
+        23,
+        [
+          0,
+          0,
+          459,
+          182
+        ],
+        [
+          12,
+          25
+        ]
+      ],
+      [
+        19,
+        23,
+        [
+          0,
+          284,
+          222,
+          384
+        ],
+        [
+          18,
+          24
+        ]
+      ],
+      [
+        27,
+        33,
+        [
+          325,
+          167,
+          576,
+          384
+        ],
+        [
+          25,
+          39
+        ]
+      ],
+      [
+        32,
+        38,
+        [
+          0,
+          0,
+          228,
+          175
+        ],
+        [
+          26,
+          40
+        ]
+      ],
+      [
+        33,
+        39,
+        [
+          110,
+          137,
+          545,
+          384
+        ],
+        [
+          27,
+          40
+        ]
+      ],
+      [
+        39,
+        46,
+        [
+          340,
+          0,
+          576,
+          205
+        ],
+        [
+          36,
+          47
+        ]
+      ],
+      [
+        47,
+        54,
+        [
+          0,
+          0,
+          315,
+          187
+        ],
+        [
+          46,
+          57
+        ]
+      ],
+      [
+        60,
+        66,
+        [
+          324,
+          0,
+          576,
+          384
+        ],
+        [
+          58,
+          67
+        ]
+      ],
+      [
+        64,
+        71,
+        [
+          115,
+          277,
+          420,
+          384
+        ],
+        [
+          62,
+          76
+        ]
+      ],
+      [
+        67,
+        77,
+        [
+          0,
+          0,
+          476,
+          201
+        ],
+        [
+          65,
+          79
+        ]
+      ],
+      [
+        69,
+        76,
+        [
+          10,
+          187,
+          224,
+          384
+        ],
+        [
+          60,
+          79
+        ]
+      ],
+      [
+        81,
+        90,
+        [
+          0,
+          144,
+          498,
+          384
+        ],
+        [
+          80,
+          92
+        ]
+      ],
+      [
+        99,
+        105,
+        [
+          0,
+          0,
+          266,
+          208
+        ],
+        [
+          98,
+          106
+        ]
+      ],
+      [
+        104,
+        112,
+        [
+          123,
+          152,
+          527,
+          384
+        ],
+        [
+          101,
+          113
+        ]
+      ],
+      [
+        103,
+        106,
+        [
+          29,
+          3,
+          267,
+          146
+        ],
+        [
+          100,
+          107
+        ]
+      ],
+      [
+        131,
+        135,
+        [
+          100,
+          0,
+          518,
+          186
+        ],
+        [
+          125,
+          139
+        ]
+      ],
+      [
+        127,
+        135,
+        [
+          19,
+          200,
+          334,
+          384
+        ],
+        [
+          123,
+          138
+        ]
+      ],
+      [
+        133,
+        138,
+        [
+          336,
+          0,
+          576,
+          233
+        ],
+        [
+          124,
+          141
+        ]
+      ]
     ],
-    "anchor_time_screening": "Manual source-only still review, followed by robust feature and original-image chroma checks",
-    "candidate_sha256": "beb3bce765131f539aa2c8a8185aa260fd781e693d5410de21f39ebccb81541f"
-  },
-  "classification": "one full-car research clip, no commercial sign-off, residual road highlight"
+    "changed_frames": 92,
+    "area_mean_pmax_percent": [
+      4.994283291538066,
+      24.461082175925927
+    ],
+    "decoded_original_pcm_identical": true,
+    "pixel_changes_outside_masks_before_encoding": 0,
+    "mean_registered_neighbor_mae_before_after": [
+      33.83535869565217,
+      18.206478260869563
+    ]
+  }
 }

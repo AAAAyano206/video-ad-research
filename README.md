@@ -2,39 +2,22 @@
 
 用同一条广告母版派生不同车型、人物、时间和环境的样片，同时保留剧情、运镜、未编辑镜头与相关声音。目标是减少高耗时的视频模型调用，用更少的时间和 token 支持**每天 5 条精细广告样片和 800 条流水线变体**。统计交付量时，分别记录实际导出、技术校验、整片审片和业务签收。
 
-## 当前交付
+## 当前样片和离线包
 
-**百条新一轮严格色度压测从 75/100 经 80/100 提升到 83/100。** 原通过片无回退，主技术筛查和 900 组配对差异继续通过。改善来自实测选择性编码，剩余 17 条待处理。 [车漆编码档位复核](research/paint-grid-fidelity/README.md) · [中间像素格式复核](research/paint-grid-format/README.md)
+**同母版变体已经按方向完成六类百条实际导出。** 每次研究输出和验收按六秒镜头统计。技术检查、独立全段审片及商业签收分别登记。可以下载各方向的离线包，解压后在浏览器打开。首页流程图、目录和技术边界在 10 页报告中。[Word 报告](automotive-ad-research-report.docx) · [最新进展与图证](PROJECT_PROGRESS.md)
 
-**新增完整研究样片。** 车型用真实 H3 参考替换后段的后侧窗和车顶，车标用 H3 特写更换盾牌内图。另已导出第二母版后轮、远景电车站、薄海雾、坐稳副驾及门板柔光试样。各试样的覆盖范围和后续缺口在研究进展中逐项标记。 [车型局部派生](research/replacement-model-registered/README.md) · [车标特写](research/replacement-badge-closeup/README.md) · [研究进展](PROJECT_PROGRESS.md)
+| 方向 | 已实测范围与离线入口 |
+| --- | --- |
+| 车漆 | 十种漆色和光色的同母版批次，常规 100/100，严格颜色时序 83/100。[换漆演示 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/paint-showcase-20261203/automotive-paint-showcase.zip) · [车漆百条成片](https://github.com/AAAAyano206/video-ad-research/releases/tag/paint-grid-20261203) |
+| 轮毂 | 十种轮辐和十种材质，八项运动与保护门槛 100/100。[轮毂 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/wheel-grid-20261203/automotive-wheel-100.zip) |
+| 车标 | 同一盾形的色底和原创银纹，100/100 技术通过。[车标 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/badge-grid-20261203/automotive-badge-100.zip) |
+| 环境 | 108 个真实地点候选已出片，选 100 条，远景 4,950 对达到差异门槛。[实景远景 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/environment-grid-20261203/environment-review.zip) |
+| 天气 | 100 条远景雾，覆盖不同出现和消散方式，保留原车、道路和原声。[远景雾 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/far-fog-grid-20261203/automotive-far-fog-100.zip) |
+| 光照 | 100 条车身补光，保留原影与原声。[车身补光 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/body-light-grid-20261203/automotive-body-light-100.zip) |
+| 车型 | 原 H3 双门跑车改为四门轿车已实际交付研究样片。不同视角和批量样片另行验收。[同秒实片](research/replacement-model-multiview/station_delivery_evidence/actual-whole-car.jpg) |
+| 人物 | 固定机位副驾已实际验证，批次正在检查脸部、领口及驾驶员保护。[人物实片与保护对照](research/replacement-cabin-transfer/synthetic_pilot_evidence/actual-identities.jpg) |
 
-**换漆演示默认展示同一光色下的十种车漆。** 在本地用浏览器打开 `research/paint-showcase-demo/index.html` 即可离线播放。还有百条成片同秒总览、逐条解码时长和 Hypit 交付明细。轮毂试样与 H3 参考设计可从补充入口查看。[换漆演示入口](research/paint-showcase-demo/index.html) · [换漆离线演示说明](research/paint-showcase-demo/README.md) · [实测耗时与成本口径](research/cost-audit/README.md)
-
-早期汽车广告入口在 [automotive-ad-demo](automotive-ad-demo/index.html)。独立分享潜空间样片时，复制整个 [automotive-ad-latent-demo](automotive-ad-latent-demo/index.html) 目录。
-
-**盾形车标 1 条母版加 100 条变体已实际导出。** 十种珐琅底色与十款原创银纹，固定同一外框、运镜和原声，自动技术筛查 100/100。ZIP 内包括全部 101 条视频、同秒总览和逐条文件回执。[下载车标百条 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/badge-grid-20261203/automotive-badge-100.zip) · [车标复现与验收](research/replacement-badge-batch/README.md)
-
-**轮毂 1 条母版加 100 条变体已实测。** 十种轮辐与十种材质，八项运动及保护技术筛查 100/100。离线包内可播放全部视频、定位相同时刻并查看每条作业回执。[下载轮毂百条 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/wheel-grid-20261203/automotive-wheel-100.zip) · [轮毂结果与失败修复](research/replacement-wheel-batch/README.md)
-
-**同母版换轮毂已完成一条实片验证。** 前后轮都改为五组分叉轮辐，使用原 H3 潜变量、隔离权重和 Hypit 交付。实际成片通过八项检查，保留轮拱、接地区域和原声。滚动参考含图像估计与减速曲线的假设。
-
-[原片、换轮毂成片和同秒图](research/replacement-wheel/README.md)
-
-**同母版换车标完成一条小区域实片。** 跟踪机盖标记后放大进入原 H3 潜空间，在 ModelArts 用隔离权重解码，再由 Hypit 交付。原标记近景约 **5 × 3 像素**，成片验证了位置、轮廓提示和颜色，品牌字样需要更清楚的近景母版。
-
-[换车标成片和同秒放大图](research/replacement-badge/README.md)
-
-**车型先导试验验证了车顶和后侧窗可随同一运镜变形。** 实际导出保住前车身、轮位、路面和原声，后立柱和侧窗仍有局部折痕。下一步用 H3 同机位参考图约束目标车身，分开验收轮距、灯具、门线和接地。
-
-[车型先导的同秒对照与实测](research/replacement-body/README.md)
-
-**用原 H3 在 ModelArts 生成了两张真实车型参考图。** 一版因裁掉车尾留作对照。用原场景构图生成的一版得到完整的银色快背造型，后轮仍须配准才能写回同一母版。 [实际参考图与回执](research/h3-reference-stills/README.md)
-
-**同一条 6 秒母版派生的 100 条实际 Hypit 成片已全部通过研究演示验收。** 这批覆盖十种车漆和十种光色处理，保留车身、司机、海岸、运镜和原声。100 条独立潜变量在 ModelArts 上用原 H3 VAE 解码，使用同一套隔离权重干预与批量验收方法。新增文生视频调用为 **0 次**。
-
-逐帧主检查通过 **100/100**，检查 **900** 组同漆不同光、同光不同漆的成片差异，全部通过。每条查看八个时刻，并复看额外颜色压测标出的连续帧。以红车校准的跨漆色色度压测通过 **75/100**，保留在报告中。实际车型、人物、天气和光照方向的替换属于后续验证。
-
-[本轮方法、图片和实测回执](research/paint-grid/README.md) · [Word 研究报告](automotive-ad-research-report.docx) · [100 条离线工作台](https://github.com/AAAAyano206/video-ad-research/releases/tag/paint-grid-20261203)
+派生继续沿用原 H3 VAE、ModelArts 研究工位、隔离权重和 Hypit。业务目标是每天 5 条母版、800 个合格派生订单，六秒的研究样片逐类记录。[模型和完整时间成本口径](research/cost-audit/README.md)
 
 ## 同母版车漆预演
 
