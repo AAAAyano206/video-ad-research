@@ -4,9 +4,21 @@
 
 **目标**　尽量减少文生视频主模型调用，验证每天精细制作 5 条广告样片、流水线快速生成 800 条变体。变体可指定车型、人物、时间和环境。分别记录实际导出、技术验收和独立整片过审。
 
+## 选择性 Hypit 高保真编码复核
+
+**问题与实测**　发布的百条整批严格色度压测 **75/100**。仍失败的 25 条中，015 已用 CRF 1，另 **24 条**使用 CRF 8。保留原 H3 VAE 的输入画面、音频和固定门槛，实跑两档 Hypit 编码；再用原通过的 **3 条**检查回退。门板和机盖测随车跟踪区域连续三帧的色向二阶变化。012、014、071、009、081 换档恢复。016 则在高保真档由合格变为门板超限，保留它已通过的原档。[同秒实际成片抽帧](research/paint-grid-fidelity/evidence/recorded-crop-comparison.jpg) · [原片相邻帧](research/paint-grid-fidelity/evidence/recorded-continuity.jpg) · [单片回执](research/paint-grid-fidelity/evidence/summary.json)
+
+**混合档全批**　只采用已实际验证的 009、012、014、071、081 五条，其他 **95 条与发布文件逐字节一致**，原通过片 **0 回退**。冻结两套算法重新测完整百条，严格 **75/100→80/100**、主技术筛查 **100/100**，固定同色或同光的 **900/900** 对均通过。百条 MP4 增加 **14,547,251 字节（5.40%）**。实际重建 **4 次 Hypit**，记录耗时合计 **30.218 秒**、本地操作 **72 项**，无新增 VAE 或文生视频。混合档是本轮验证成果，现有发布包仍保留其原始文件与 **75/100** 回执。剩余 **20 条**留给运动配准、颜料稳定和整段观感核验。[全量复查](research/paint-grid-fidelity/evidence/mixed-summary.json) · [复现方法](research/paint-grid-fidelity/README.md)
+
+## H3 参考配准后的车顶与后侧窗
+
+**实际工程**　上一版拉伸母版原后窗纹理，交界有折线和重影。本轮用 B 组 ModelArts 实出 PNG 的后侧窗和附近车顶纹理，以前后轮心和后视镜三个点贴合母版，用遮罩写回。前 **83 帧**保持合成前原图，后 **61 帧**有结构引导；从成片中按有效遮罩选出 **57 帧**测核心区域。进入原 H3 VAE 做成对编码与实解码，临时秩三的留出激活误差 **0.01076→0.01048**，生产未改权重。隔离权重对可见边缘收益有限，最终在编辑区加回来源可核验的参考高频细节。Hypit 实跑 **6 项本地操作**，144 帧、6 秒、原声逐样本一致；派生环节新文生视频 **0 次**。[实际同秒对照](research/replacement-model-registered/evidence/comparison.jpg) · [参考引导](research/replacement-model-registered/evidence/guide.jpg) · [完整成片](research/replacement-model-registered/evidence/registered-variant.mp4)
+
+**画面核验**　57 帧核心区域对配准引导的逐帧 RGB 均差中位数，母版 **33.41**，成片 **4.85**。该数值衡量目标参考贴合程度。成片保护区逐帧均差 P95 为车头 **0.81**、路面 **0.83**、后视镜 **1.50**、轮毂 **1.29**、驾驶员 **0.81**。后段车顶与后侧窗弧线较清楚，渐入区仍有两套轮廓混合；早段没有足够接近的目标参考，未证明整条换车型。下一轮车型需要同一目标车的多个可配准角度；环境和人物环节也需各自的参考图与结构证据。[成片及模型实测](research/replacement-model-registered/evidence/summary.json) · [保护区验证](research/replacement-model-registered/evidence/verified.json)
+
 ## 原 H3 车型参考图试验
 
-**实测输入与输出**　从同一银灰母版 5.58 秒取帧，在隔离 ModelArts 工位执行原 H3 Ref2VA 和原四步 Turbo，同权重、步数与种子。A 输入含原车的整帧，要求改变车顶后段。B 擦除输入中的旧车保留道路和海岸构图，并调整提示以要求完整的新车。两次参考模型各运行一次，内部处理 158 帧，从原视频 VAE 解码直接保存 384×256 的 PNG，生产进程标识保持一致。这一阶段的产物是两张独立参考图，整车替换与 Hypit 导出等待配准试验。[图像对照](research/h3-reference-stills/evidence/reference-comparison.jpg) · [A 回执](research/h3-reference-stills/evidence/full-source/receipt.json) · [B 回执](research/h3-reference-stills/evidence/scene-only-shooting-brake/receipt.json)
+**实测输入与输出**　从同一银灰母版 5.58 秒取帧，在隔离 ModelArts 工位执行原 H3 Ref2VA 和原四步 Turbo，同权重、步数与种子。A 输入含原车的整帧，要求改变车顶后段。B 擦除输入中的旧车保留道路和海岸构图，并调整提示以要求完整的新车。两次参考模型各运行一次，内部处理 158 帧，从原视频 VAE 解码直接保存 384×256 的 PNG，生产进程标识保持一致。这一阶段的产物是两张独立参考图。B 后续用于后段局部 Hypit 试样，见上方；整车替换仍待验证。[图像对照](research/h3-reference-stills/evidence/reference-comparison.jpg) · [A 回执](research/h3-reference-stills/evidence/full-source/receipt.json) · [B 回执](research/h3-reference-stills/evidence/scene-only-shooting-brake/receipt.json)
 
 **能不能进派生**　按 384×256 原始网格人工估计，A 前轮向左约 **42 像素**，车尾和后轮被裁掉，无法核对车顶。B 两轮完整入画、后侧窗连贯，可以作为银色新车型的外形参考。B 左边距约 **4 像素**，母版约 **33 像素**，前、后轮中心分别约左移 **3、18 像素**。输入条件、提示词和工位都不同，两组各一张，当前只支持选 B 为造型参考，接着要用目标车前后轮心、轴距、地面接触和后侧轮廓做配准，再以局部潜变量、隔离权重及 Hypit 验证整段。[轮位复看](research/h3-reference-stills/evidence/visual-review.json) · [复跑](research/h3-reference-stills/README.md)
 
@@ -103,6 +115,8 @@
 | 上车身局部改型 | 验证拉长车顶和后侧窗 | 纹理重投影、潜变量、秩三 | 轮廓可移动，后柱仍有折痕 | 12 |
 | 实测耗时与演练 | 核算省时和现场运行 | 同长模型对照、轮毂在线复跑 | 换漆模型约省四成，<br>轮毂实跑 53 秒 | 13 |
 | 车型参考图试验 | 建立独立车型外形参考 | 同源整帧与纯场景试跑 | 两张实出，轮位待对齐 | 14 |
+| 选择性高保真编码 | 检查压缩造成的色向告警 | 原 H3 不变，实跑 Hypit 两档 | 严格 80/100，新增 5 条 | 15 |
+| 后侧窗与车顶配准 | 让 H3 参考随车对齐 | 三锚点、原 VAE、隔离秩三 | 后段入画，整车待多视角 | 16 |
 
 ## 同母版预演的阶段结果
 

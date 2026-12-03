@@ -4,6 +4,8 @@
 
 ## 当前交付
 
+**新一轮复测把百条车漆严格色度压测提升到 80/100。** 原发布版的 75 条通过片无回退，主技术筛查和 900 组配对差异继续通过。H3 车型参考也已用于后侧窗与车顶的真实局部派生。 [车漆编码复核](research/paint-grid-fidelity/README.md) · [真实 H3 车型参考派生](research/replacement-model-registered/README.md)
+
 **换漆演示默认展示同一光色下的十种车漆。** 离线包还包括百条成片同秒总览、逐条解码时长和 Hypit 交付明细。轮毂试样与 H3 参考设计可以在补充入口查看。 [换漆离线演示](research/leadership-demo/README.md) · [实测耗时与成本口径](research/cost-audit/README.md)
 
 **同母版换轮毂已完成一条实片验证。** 前后轮都改为五组分叉轮辐，使用原 H3 潜变量、隔离权重和 Hypit 交付。实际成片通过八项检查，保留轮拱、接地区域和原声。滚动参考含图像估计与减速曲线的假设。

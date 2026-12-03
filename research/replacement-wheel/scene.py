@@ -9,7 +9,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-from run import MASTER_SHA256, SIZE, deliver, digest, dump, high, native_part, part_picture, prepare_master
+from run import FROZEN_MASTER, SIZE, deliver, digest, dump, high, native_part, part_picture, prepare_master
 
 
 def draw_comparison(path, sequences, frame_ids, crop):
@@ -50,13 +50,13 @@ def picture_measurement(original, edited, guide, support, guards):
             "candidate_to_source_in_protected": {name: summarize(delta, mask) for name, mask in guards.items()}}
 
 
-def run(work, controls, name, frames, crop, strength, detail):
+def run(work, controls, name, frames, crop, strength, detail, master=FROZEN_MASTER):
     cv2.setNumThreads(2)
     work.mkdir(parents=True, exist_ok=True)
     meta = json.loads(controls.with_name("control.json").read_text())
-    if meta["source_sha256"] != MASTER_SHA256 or meta["controls_sha256"] != digest(controls):
+    if meta["source_sha256"] != master[1] or meta["controls_sha256"] != digest(controls):
         raise ValueError("The control fields must be registered to the frozen original H3 shot.")
-    master_path = prepare_master(work)[0]
+    master_path = prepare_master(work, master)[0]
     if meta["sized_source_sha256"] != digest(master_path):
         raise ValueError("The control fields were measured on a different prepared comparison.")
     original = high.read(master_path)
@@ -69,7 +69,7 @@ def run(work, controls, name, frames, crop, strength, detail):
         raise ValueError("An edit overlaps its protected geometry.")
     if not (matte > .6).any() or not np.array_equal(guide[matte == 0], original[matte == 0]):
         raise ValueError("Registered guide changes must stay inside the editable geometry.")
-    native = native_part(work, original, {name: guide}, matte, strength=strength)
+    native = native_part(work, original, {name: guide}, matte, strength=strength, master_sha=master[1])
     native_key = f"{name}-isolated"
     pure = part_picture(original, matte, native[f"{name}-latent-only"])
     isolated = part_picture(original, matte, native[native_key])
@@ -83,12 +83,12 @@ def run(work, controls, name, frames, crop, strength, detail):
     high.output(candidate, selected, 0)
     dump(work / "candidates.json", {name: {"sha256": digest(candidate), "native_decode": native_key,
                                          "highpass_guide_share": detail}})
-    receipt = deliver(work, candidate, work / "delivery")
+    receipt = deliver(work, candidate, work / "delivery", master)
     delivered_master, delivered_candidate = (high.read(work / "delivery" / f"{key}.mp4")
                                               for key in ("master", "replacement"))
     if delivered_candidate.shape != original.shape or not receipt["audio"]["pcm_identical_to_source"]:
         raise ValueError("Hypit changed the original frame sequence length or audio samples.")
-    stats = {"original_master_sha256": MASTER_SHA256, "controls_sha256": digest(controls),
+    stats = {"original_master_sha256": master[1], "controls_sha256": digest(controls),
              "controls": meta, "editable_core_frames": int(np.count_nonzero(support.any(axis=(1, 2)))),
              "pre_encode_ablation": pre, "outside_edit_pixels_changed_before_encoding": 0,
              "actual_hypit_delivery": picture_measurement(delivered_master, delivered_candidate, guide, support, guards),
@@ -102,13 +102,30 @@ def run(work, controls, name, frames, crop, strength, detail):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--work", type=Path, required=True)
-    parser.add_argument("--controls", type=Path, required=True)
-    parser.add_argument("--name", required=True)
+    stage = parser.add_mutually_exclusive_group(required=True)
+    stage.add_argument("--controls", type=Path)
+    stage.add_argument("--prepare-master", action="store_true")
+    parser.add_argument("--name")
+    parser.add_argument("--master", type=Path)
+    parser.add_argument("--master-receipt", type=Path)
     parser.add_argument("--frames", nargs="+", type=int, default=[24, 83, 134])
     parser.add_argument("--crop", nargs=4, type=int, default=(0, 0, 576, 384))
     parser.add_argument("--strength", type=float, default=1.10)
     parser.add_argument("--detail", type=float, default=0.)
     args = parser.parse_args()
+    if bool(args.master) != bool(args.master_receipt) or (args.controls and not args.name):
+        parser.error("Custom sources require --master and --master-receipt. Edits require --name.")
+    master = FROZEN_MASTER
+    if args.master:
+        receipt = json.loads(args.master_receipt.read_text())
+        checkpoint = receipt.get("checkpoint", receipt.get("model", ""))
+        fingerprint = receipt.get("video_sha256")
+        if not (checkpoint.startswith("minimax_h3_") and fingerprint == digest(args.master)):
+            parser.error("The original H3 source does not match its model receipt.")
+        master = (args.master.resolve(), fingerprint)
+    if args.prepare_master:
+        print(prepare_master(args.work.resolve(), master)[0])
+        raise SystemExit(0)
     if not 0 < args.strength <= 1.5 or not 0 <= args.detail <= 1 or not all(0 <= i < SIZE[0] for i in args.frames):
         parser.error("Edit strength, detail share or comparison frames are out of range.")
-    run(args.work.resolve(), args.controls.resolve(), args.name, args.frames, args.crop, args.strength, args.detail)
+    run(args.work.resolve(), args.controls.resolve(), args.name, args.frames, args.crop, args.strength, args.detail, master)

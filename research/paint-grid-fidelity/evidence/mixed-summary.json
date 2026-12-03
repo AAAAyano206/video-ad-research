@@ -1,0 +1,134 @@
+{
+  "scope": "100 real Hypit deliveries with selected CRF1 repairs and unchanged H3 picture inputs.",
+  "baseline_strict_pass": 75,
+  "mixed_strict_pass": 80,
+  "measured_variants": 100,
+  "mixed_main_proxy_pass": 100,
+  "byte_identical_unchanged_files_verified": 95,
+  "byte_identical_accepted_repairs_verified": 5,
+  "newly_passed": [
+    "variant-009",
+    "variant-012",
+    "variant-014",
+    "variant-071",
+    "variant-081"
+  ],
+  "regressed": [],
+  "failed_ids": [
+    "variant-002",
+    "variant-003",
+    "variant-005",
+    "variant-010",
+    "variant-013",
+    "variant-015",
+    "variant-018",
+    "variant-019",
+    "variant-020",
+    "variant-023",
+    "variant-030",
+    "variant-072",
+    "variant-073",
+    "variant-075",
+    "variant-076",
+    "variant-079",
+    "variant-082",
+    "variant-083",
+    "variant-089",
+    "variant-090"
+  ],
+  "pair_count": 900,
+  "failed_sibling_pairs": {
+    "within_paint_across_lights": 0,
+    "within_light_across_paints": 0
+  },
+  "old_variant_bytes": 269365011,
+  "mixed_variant_bytes": 283912262,
+  "variant_bytes_increase_pct": 5.4,
+  "hypit_artifact_builds_including_master": 16,
+  "newly_executed_builds": [
+    {
+      "name": "group-002",
+      "build_id": "bld_20261203T013823094Z_E7D0186600",
+      "targets": [
+        "variant-010",
+        "variant-011",
+        "variant-013",
+        "variant-016",
+        "variant-017"
+      ],
+      "local_operations": 15,
+      "external_provider_requests": 0,
+      "build_wall_s": 6.593,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    },
+    {
+      "name": "group-009",
+      "build_id": "bld_20261203T013823096Z_2E0004DECF",
+      "targets": [
+        "variant-066",
+        "variant-067",
+        "variant-068",
+        "variant-069",
+        "variant-070",
+        "variant-072",
+        "variant-073"
+      ],
+      "local_operations": 21,
+      "external_provider_requests": 0,
+      "build_wall_s": 7.612,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    },
+    {
+      "name": "group-010",
+      "build_id": "bld_20261203T013833852Z_EE77A1295A",
+      "targets": [
+        "variant-074",
+        "variant-075",
+        "variant-076",
+        "variant-077",
+        "variant-078",
+        "variant-079",
+        "variant-080"
+      ],
+      "local_operations": 21,
+      "external_provider_requests": 0,
+      "build_wall_s": 7.201,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    },
+    {
+      "name": "group-015",
+      "build_id": "bld_20261203T013835390Z_464458FBB6",
+      "targets": [
+        "variant-009",
+        "variant-012",
+        "variant-014",
+        "variant-071",
+        "variant-081"
+      ],
+      "local_operations": 15,
+      "external_provider_requests": 0,
+      "build_wall_s": 8.812,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    }
+  ],
+  "new_text_to_video_or_vae_jobs": 0,
+  "published_batch_changed": false,
+  "receipt_sha256": "964d5318e3192b88babce32e5fe99571f0e470e854379889fb27e6232160a85f",
+  "strict_report_sha256": "09de06ec3ee10e09b87446e9789ecf8687708fa3686d4a1b5598b0751244f629"
+}

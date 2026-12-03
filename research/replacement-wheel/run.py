@@ -20,20 +20,22 @@ from render import model_run, projected, projection, save_latent
 from native_vae_budget import bounded_vae, state, stock_budget
 
 SIZE = (high.N, high.H, high.W)
+FROZEN_MASTER = (MASTER, MASTER_SHA256)
 DELIVERY = importlib.util.spec_from_file_location("part_hypit", HERE.parent / "paint-grid/delivery.py")
 delivery = importlib.util.module_from_spec(DELIVERY)
 DELIVERY.loader.exec_module(delivery)
 
 
-def prepare_master(work):
-    if digest(MASTER) != MASTER_SHA256:
+def prepare_master(work, master=FROZEN_MASTER):
+    path, fingerprint = master
+    if digest(path) != fingerprint:
         raise ValueError("The frozen original H3 master has changed.")
     build = work / "hypit"
     build.mkdir(parents=True, exist_ok=True)
     ffmpeg, ffprobe = (shutil.which(tool) for tool in ("ffmpeg", "ffprobe"))
     if not ffmpeg or not ffprobe:
         raise RuntimeError("FFmpeg and ffprobe are required for native Hypit delivery.")
-    original = delivery.group_build(build, "mother", {"master": MASTER}, {"master": MASTER_SHA256},
+    original = delivery.group_build(build, "mother", {"master": path}, {"master": fingerprint},
                                     ffmpeg, ffprobe, 2, 1, None, None)
     master_path = build / original["run"] / "sized-master.mp4"
     sound = (build / original["run"] / "continuous-audio.m4a", original["audio"])
@@ -89,7 +91,7 @@ def selected_workers(budget):
     return available, process_ids
 
 
-def native_part(work, original, references, matte, *, strength):
+def native_part(work, original, references, matte, *, strength, master_sha=MASTER_SHA256):
     if matte.shape != SIZE or not np.isfinite(matte).all() or matte.min() < 0 or matte.max() > 1:
         raise ValueError("The tracked part matte must align to the entire frozen original H3 shot.")
     budget = stock_budget()
@@ -129,7 +131,7 @@ def native_part(work, original, references, matte, *, strength):
     unchanged = state(workers[0])["pids"] == processes
     if not unchanged:
         raise RuntimeError("Original H3 resident processes changed across this experiment.")
-    proof = {"master_sha256": MASTER_SHA256, "original_h3_vae_native_shape": SHAPE,
+    proof = {"master_sha256": master_sha, "original_h3_vae_native_shape": SHAPE,
              "native_resolution": [high.W, high.H], "variant_text_to_video_calls": 0,
              "main_model_denoising_steps": 0, "resident_processes_unchanged": unchanged,
              "strength": strength, "weight_interventions": weight_evidence,
@@ -155,22 +157,22 @@ def part_picture(original, matte, native_delta, guide=None, detail=0.):
     return edited
 
 
-def deliver(work, source, output):
+def deliver(work, source, output, master=FROZEN_MASTER):
     native_receipt = work / "native.json"
     model = json.loads(native_receipt.read_text())
     candidate = json.loads((work / "candidates.json").read_text()).get(source.stem, {})
     expected = digest(source)
-    if (model["master_sha256"] != MASTER_SHA256 or not model["resident_processes_unchanged"]
+    if (model["master_sha256"] != master[1] or not model["resident_processes_unchanged"]
             or candidate.get("sha256") != expected or candidate.get("native_decode") not in model["decodes"]):
         raise ValueError("The target does not match a registered original H3 reconstruction.")
     build = work / "hypit"
-    _, mother, sound = prepare_master(work)
+    _, mother, sound = prepare_master(work, master)
     key = "replacement"
     ffmpeg, ffprobe = (shutil.which(tool) for tool in ("ffmpeg", "ffprobe"))
     result = delivery.group_build(build, output.name, {key: source}, {key: expected}, ffmpeg, ffprobe, 2, 1,
                                   sound, mother["master_frame_hashes"])
     original, edited = mother["outputs"][0], result["outputs"][0]
-    if edited["original_input_sha256"] != expected or original["original_input_sha256"] != MASTER_SHA256:
+    if edited["original_input_sha256"] != expected or original["original_input_sha256"] != master[1]:
         raise ArithmeticError("Unexpected master or part source at Hypit.")
     output.mkdir(parents=True, exist_ok=True)
     for row, record in ((original, mother), (edited, result)):
@@ -178,7 +180,7 @@ def deliver(work, source, output):
         shutil.copyfile(src, output / row["file"])
         delivery.require_hash(output / row["file"], row["file_sha256"])
     receipt = {"scope": "one actual same-shot part replacement and its original Hypit comparison",
-               "original_master_sha256": MASTER_SHA256, "master": original, "variant": edited,
+               "original_master_sha256": master[1], "master": original, "variant": edited,
                "timeline": delivery.TIMELINE, "hypit_builds": [mother["build"], result["build"]],
                "hypit_local_operations": mother["build"]["local_operations"] + result["build"]["local_operations"],
                "hypit_external_provider_requests": 0, "audio": mother["audio"],
