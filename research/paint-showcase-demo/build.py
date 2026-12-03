@@ -29,7 +29,7 @@ REFERENCE_FOLDERS = (
     HERE.parent / "h3-reference-stills" / "evidence" / REFERENCE_JOB,
     RUNTIME / "h3-reference-stills" / REFERENCE_JOB,
 )
-PACKAGE_NAME = "汽车广告-领导演示"
+PACKAGE_NAME = "汽车广告换漆演示"
 UI_FILES = ("style.css", "demo.js")
 COST_SLOT = "<!-- PAINT_COST_DATA -->"
 
@@ -233,7 +233,7 @@ def build(destination: Path, cost_path: Path) -> None:
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--output", type=Path, default=RUNTIME / "leadership-demo")
+    cli.add_argument("--output", type=Path, default=RUNTIME / HERE.name)
     cli.add_argument("--cost-json", type=Path, default=AUDIT_PATH, help="Final release cost audit used to render the timings.")
     args = cli.parse_args()
     build(args.output.resolve(), args.cost_json)

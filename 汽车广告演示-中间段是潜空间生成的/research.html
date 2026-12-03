@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>汽车广告演示｜中间段是潜空间生成的</title>
+<title>林间红车换蓝 · 条件向量编辑</title>
 <style>
 * { box-sizing: border-box; }
 body { margin: 0; color: #eef3f1; background: #10191d; font: 16px/1.55 system-ui, sans-serif; }
@@ -25,9 +25,9 @@ dt { font-weight: 700; } dd { margin: 0 0 10px; color: #bdcdce; }
 </head>
 <body>
 <main>
-  <h1>中间段是潜空间生成的</h1>
-  <p>ModelArts 原 H3 的真实归档样本。中间 6 秒从保存的条件包、初始潜变量和噪声重放。定向版改了条件向量，并在每步采样后把车外区域的 latent 写回原轨迹。</p>
-  <p class="muted">林间红车换蓝的一个研究样例。派生图没有文字输入和文本编码节点。旧批 9/9 命中蓝漆，严格保护车身、场景、机位和细节合计 0/9。</p>
+  <h1>林间红车换蓝 · 条件向量编辑</h1>
+  <p>ModelArts 原 H3 的机制验证。用原来的初始视频潜变量和噪声，加上「红漆到蓝漆」的条件方向，再让 H3 重跑四步。每一步把车外区域的中间潜变量写回原片同一步的状态，最后由视频 VAE 解码。</p>
+  <p class="muted">归档九条均命中蓝漆且颜色稳定，严格筛查 0/9。此条的车身、机位及保护细节未通过。派生图无新增文字输入或文本编码，使用固定原 H3 权重和原 Turbo 推理组件。</p>
   <div class="grid">
     <section class="card">
       <h2>T0 原样重放</h2>
@@ -56,8 +56,10 @@ dt { font-weight: 700; } dd { margin: 0 0 10px; color: #bdcdce; }
   <dl>
     <dt>三个中间镜头怎样比较</dt>
     <dd>T0 原样重放，M1 改目标方向，M2 换成同等强度的随机方向。三路的初始潜变量、音画噪声及四步采样一致。</dd>
+    <dt>颜色在哪一步变了</dt>
+    <dd>条件向量告诉 H3 车漆要往蓝色变化，原 H3 重新计算镜头。VAE 最后把结果解码成画面。后来的海岸百条实验则先做 VAE 成对编码，再直接编辑视频潜变量并解码。</dd>
     <dt>Hypit 怎样组回广告</dt>
-    <dd>共用开场和收尾，只重绑定 6–12 秒的车镜画面。两条变体的公共 288 帧与完整音轨通过一致性验证。</dd>
+    <dd>把已经生成的车镜放进 18 秒广告的 6–12 秒位置。两条对照的公共 288 帧与完整音轨通过一致性验证。</dd>
   </dl>
   <a href="evidence.json">查看实际生成回执、盲评与 Hypit 验证</a>
 </main>
