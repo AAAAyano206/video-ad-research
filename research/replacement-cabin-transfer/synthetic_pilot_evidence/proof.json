@@ -1,0 +1,107 @@
+{
+  "stage": "CPU 144-frame registered footage and original PCM preview; awaiting independent original H3 VAE and Hypit results",
+  "photos": "two distinct synthetic still portrait plates, same fictional identity within each four-angle plate",
+  "identities": {
+    "passenger-e": {
+      "source": {
+        "generator": "built-in ImageGen",
+        "image_id": "passenger-e",
+        "sha256": "8ffca5e55460ba32877cc82b7c7192a89b9af7e79dcb5db75da017657c3ecba7",
+        "entirely_fictional": true,
+        "original_h3_source": false,
+        "plate_resolution": [
+          1254,
+          1254
+        ],
+        "used_cell": "upper-left",
+        "nominal_view_yaw_degrees": 0,
+        "available_reference_yaw_degrees": [
+          0,
+          20,
+          40,
+          60
+        ],
+        "screen_rgb": [
+          41,
+          126,
+          79
+        ],
+        "despill": "sampled screen subtraction and edge-safe premultiplied resampling"
+      },
+      "control_sha256": "a62fdbc1f32fb4a6d1904523c68c8962c399821b21f1191be7820c147fda9801",
+      "preview_sha256": "663fe2b02d262112662228e7b8557eda8f2bed6860b4944befe7a6a6dfd8ec04",
+      "head_mask_high_weight_px_min_max": [
+        6077,
+        6747
+      ],
+      "protected_changes": {
+        "guard_driver": 0,
+        "guard_dashboard": 0,
+        "guard_glass_trim": 0,
+        "guard_outside": 0
+      },
+      "head_track_extent_px_xy": [
+        5.188,
+        4.066
+      ],
+      "max_head_track_step_px": 0.8080418953791161,
+      "preview_pcm_s16le_sha256": "4266e9e5247510cbb1af197d7423af1e1fc46d4d24f2d3f22fc20d125757c419"
+    },
+    "passenger-f": {
+      "source": {
+        "generator": "built-in ImageGen",
+        "image_id": "passenger-f",
+        "sha256": "831784b219809f35f0f2434d04f93c6c03ee3ddeeeb19ad3e84ac556cfac9d69",
+        "entirely_fictional": true,
+        "original_h3_source": false,
+        "plate_resolution": [
+          1254,
+          1254
+        ],
+        "used_cell": "upper-left",
+        "nominal_view_yaw_degrees": 0,
+        "available_reference_yaw_degrees": [
+          0,
+          20,
+          40,
+          60
+        ],
+        "screen_rgb": [
+          43,
+          130,
+          77
+        ],
+        "despill": "sampled screen subtraction and edge-safe premultiplied resampling"
+      },
+      "control_sha256": "0e5bed066e8ed7ab366c728dd4120f544e9839632c738a8fbf7c23b31379e4a9",
+      "preview_sha256": "6805498bc73fd5d06eedb4e1dca2683ec4dcb069a1d3bb54deda80ed85504368",
+      "head_mask_high_weight_px_min_max": [
+        5729,
+        6364
+      ],
+      "protected_changes": {
+        "guard_driver": 0,
+        "guard_dashboard": 0,
+        "guard_glass_trim": 0,
+        "guard_outside": 0
+      },
+      "head_track_extent_px_xy": [
+        5.188,
+        4.066
+      ],
+      "max_head_track_step_px": 0.8080418953791161,
+      "preview_pcm_s16le_sha256": "4266e9e5247510cbb1af197d7423af1e1fc46d4d24f2d3f22fc20d125757c419"
+    }
+  },
+  "mutual_strong_face_region_framewise_median_rgb_mae_min_max": [
+    21.0,
+    22.666666666666668
+  ],
+  "mask_common_face_px_min_max": [
+    4958,
+    5318
+  ],
+  "source_motion": "one original H3 B optical eye track and seat; fixed frontal view, no new yaw, no mouth/eyelid animation",
+  "source_h3_mother_sha256": "1e07c15725dfc4a958a086fc33025a678b4f9b68ac15bc92cfa6bc4409ea3f13",
+  "new_complete_Hypit_deliveries": 0
+}

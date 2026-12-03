@@ -1,0 +1,1664 @@
+{
+  "stage": "CPU source and appearance screening only; no NPU or Hypit dispatch in this audit",
+  "source_license": "https://polyhaven.com/license",
+  "catalog_api": "https://api.polyhaven.com/assets?t=hdris",
+  "catalog_sha256": "9c001dbd5315598fd635f3e921145306e6f2032462e5ca8f20e85004867802ce",
+  "catalog_assets_at_query": 1000,
+  "catalog_outdoor_daylight_siting_prefilter_distinct_900m": 149,
+  "yaw_screen_count": 20,
+  "prepared_controls": 17,
+  "approved_actual_variant_count_from_this_audit": 0,
+  "preview_pair_protocol": "Frame indices 8, 72, 134, far pixel ROI x44:540 and y44:134 every other pixel. Report median changed area with RGB mean absolute difference greater than 16.",
+  "preview_pairs": [
+    {
+      "a": "homecoming_center_rooftop",
+      "b": "nowhere_road",
+      "median_different_fraction_gt16": 0.35753,
+      "sample_rgb_mae": 37.0872
+    },
+    {
+      "a": "lakeside",
+      "b": "nowhere_road",
+      "median_different_fraction_gt16": 0.36075,
+      "sample_rgb_mae": 21.972
+    },
+    {
+      "a": "homecoming_center_rooftop",
+      "b": "pizzo_pernice",
+      "median_different_fraction_gt16": 0.36729,
+      "sample_rgb_mae": 38.5675
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "nowhere_road",
+      "median_different_fraction_gt16": 0.43145,
+      "sample_rgb_mae": 28.9349
+    },
+    {
+      "a": "pizzo_pernice",
+      "b": "nowhere_road",
+      "median_different_fraction_gt16": 0.43701,
+      "sample_rgb_mae": 30.2903
+    },
+    {
+      "a": "dry_cracked_lake",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.44642,
+      "sample_rgb_mae": 34.6414
+    },
+    {
+      "a": "poolbeg",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.44884,
+      "sample_rgb_mae": 30.6786
+    },
+    {
+      "a": "dry_cracked_lake",
+      "b": "poolbeg",
+      "median_different_fraction_gt16": 0.46093,
+      "sample_rgb_mae": 41.4219
+    },
+    {
+      "a": "lakeside",
+      "b": "homecoming_center_rooftop",
+      "median_different_fraction_gt16": 0.46398,
+      "sample_rgb_mae": 41.1924
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "homecoming_center_rooftop",
+      "median_different_fraction_gt16": 0.47159,
+      "sample_rgb_mae": 43.1723
+    },
+    {
+      "a": "sunny_country_road",
+      "b": "dry_cracked_lake",
+      "median_different_fraction_gt16": 0.49346,
+      "sample_rgb_mae": 36.6688
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.51066,
+      "sample_rgb_mae": 31.1095
+    },
+    {
+      "a": "lakeside",
+      "b": "pizzo_pernice",
+      "median_different_fraction_gt16": 0.51962,
+      "sample_rgb_mae": 28.9307
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "ludwikowice_farmland",
+      "median_different_fraction_gt16": 0.52088,
+      "sample_rgb_mae": 29.4373
+    },
+    {
+      "a": "dry_cracked_lake",
+      "b": "pizzo_pernice",
+      "median_different_fraction_gt16": 0.53172,
+      "sample_rgb_mae": 56.1594
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "poolbeg",
+      "median_different_fraction_gt16": 0.53701,
+      "sample_rgb_mae": 23.8437
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "pizzo_pernice",
+      "median_different_fraction_gt16": 0.53844,
+      "sample_rgb_mae": 20.3845
+    },
+    {
+      "a": "ludwikowice_farmland",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.54167,
+      "sample_rgb_mae": 25.5312
+    },
+    {
+      "a": "dry_cracked_lake",
+      "b": "homecoming_center_rooftop",
+      "median_different_fraction_gt16": 0.54256,
+      "sample_rgb_mae": 46.6088
+    },
+    {
+      "a": "dry_cracked_lake",
+      "b": "nowhere_road",
+      "median_different_fraction_gt16": 0.55108,
+      "sample_rgb_mae": 41.892
+    },
+    {
+      "a": "poolbeg",
+      "b": "nowhere_road",
+      "median_different_fraction_gt16": 0.5629,
+      "sample_rgb_mae": 30.0973
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "lakeside",
+      "median_different_fraction_gt16": 0.58065,
+      "sample_rgb_mae": 32.4076
+    },
+    {
+      "a": "cedar_bridge_2",
+      "b": "ludwikowice_farmland",
+      "median_different_fraction_gt16": 0.58468,
+      "sample_rgb_mae": 26.2374
+    },
+    {
+      "a": "pizzo_pernice",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.58746,
+      "sample_rgb_mae": 42.92
+    },
+    {
+      "a": "poolbeg",
+      "b": "homecoming_center_rooftop",
+      "median_different_fraction_gt16": 0.59185,
+      "sample_rgb_mae": 39.4336
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "nowhere_road",
+      "median_different_fraction_gt16": 0.59633,
+      "sample_rgb_mae": 31.5792
+    },
+    {
+      "a": "dry_cracked_lake",
+      "b": "lakeside",
+      "median_different_fraction_gt16": 0.59731,
+      "sample_rgb_mae": 43.4736
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "dry_cracked_lake",
+      "median_different_fraction_gt16": 0.59946,
+      "sample_rgb_mae": 46.3235
+    },
+    {
+      "a": "poolbeg",
+      "b": "pizzo_pernice",
+      "median_different_fraction_gt16": 0.61846,
+      "sample_rgb_mae": 27.2417
+    },
+    {
+      "a": "poolbeg",
+      "b": "ludwikowice_farmland",
+      "median_different_fraction_gt16": 0.61882,
+      "sample_rgb_mae": 32.751
+    },
+    {
+      "a": "dry_cracked_lake",
+      "b": "ludwikowice_farmland",
+      "median_different_fraction_gt16": 0.62312,
+      "sample_rgb_mae": 32.2193
+    },
+    {
+      "a": "sunny_country_road",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.62823,
+      "sample_rgb_mae": 45.7451
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "pizzo_pernice",
+      "median_different_fraction_gt16": 0.6302,
+      "sample_rgb_mae": 29.942
+    },
+    {
+      "a": "sunny_country_road",
+      "b": "nowhere_road",
+      "median_different_fraction_gt16": 0.63916,
+      "sample_rgb_mae": 56.427
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "homecoming_center_rooftop",
+      "median_different_fraction_gt16": 0.64229,
+      "sample_rgb_mae": 37.0588
+    },
+    {
+      "a": "cedar_bridge_2",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.64561,
+      "sample_rgb_mae": 33.2911
+    },
+    {
+      "a": "cannon",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.65663,
+      "sample_rgb_mae": 41.5415
+    },
+    {
+      "a": "lakeside",
+      "b": "poolbeg",
+      "median_different_fraction_gt16": 0.65932,
+      "sample_rgb_mae": 28.1332
+    },
+    {
+      "a": "nowhere_road",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.6595,
+      "sample_rgb_mae": 35.909
+    },
+    {
+      "a": "sunny_country_road",
+      "b": "poolbeg",
+      "median_different_fraction_gt16": 0.66201,
+      "sample_rgb_mae": 58.0769
+    },
+    {
+      "a": "shudu_lake",
+      "b": "dry_cracked_lake",
+      "median_different_fraction_gt16": 0.66667,
+      "sample_rgb_mae": 46.4639
+    },
+    {
+      "a": "cedar_bridge_2",
+      "b": "dry_cracked_lake",
+      "median_different_fraction_gt16": 0.66864,
+      "sample_rgb_mae": 40.9516
+    },
+    {
+      "a": "cedar_bridge_2",
+      "b": "cannon",
+      "median_different_fraction_gt16": 0.67088,
+      "sample_rgb_mae": 34.3638
+    },
+    {
+      "a": "homecoming_center_rooftop",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.67769,
+      "sample_rgb_mae": 41.184
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "poolbeg",
+      "median_different_fraction_gt16": 0.67841,
+      "sample_rgb_mae": 34.0496
+    },
+    {
+      "a": "shudu_lake",
+      "b": "nowhere_road",
+      "median_different_fraction_gt16": 0.68566,
+      "sample_rgb_mae": 76.1968
+    },
+    {
+      "a": "cannon",
+      "b": "ludwikowice_farmland",
+      "median_different_fraction_gt16": 0.69229,
+      "sample_rgb_mae": 37.3897
+    },
+    {
+      "a": "sunny_country_road",
+      "b": "homecoming_center_rooftop",
+      "median_different_fraction_gt16": 0.69418,
+      "sample_rgb_mae": 61.4215
+    },
+    {
+      "a": "sunny_country_road",
+      "b": "lakeside",
+      "median_different_fraction_gt16": 0.69901,
+      "sample_rgb_mae": 59.7257
+    },
+    {
+      "a": "shudu_lake",
+      "b": "poolbeg",
+      "median_different_fraction_gt16": 0.70134,
+      "sample_rgb_mae": 76.5942
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "cedar_bridge_2",
+      "median_different_fraction_gt16": 0.70341,
+      "sample_rgb_mae": 23.4765
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "cannon",
+      "median_different_fraction_gt16": 0.70556,
+      "sample_rgb_mae": 37.0051
+    },
+    {
+      "a": "shudu_lake",
+      "b": "pizzo_pernice",
+      "median_different_fraction_gt16": 0.70923,
+      "sample_rgb_mae": 95.1898
+    },
+    {
+      "a": "dry_cracked_lake",
+      "b": "cannon",
+      "median_different_fraction_gt16": 0.71013,
+      "sample_rgb_mae": 42.2336
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "sunny_country_road",
+      "median_different_fraction_gt16": 0.71048,
+      "sample_rgb_mae": 69.365
+    },
+    {
+      "a": "pizzo_pernice",
+      "b": "ludwikowice_farmland",
+      "median_different_fraction_gt16": 0.71389,
+      "sample_rgb_mae": 46.2977
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "simons_town_harbour",
+      "median_different_fraction_gt16": 0.72016,
+      "sample_rgb_mae": 35.2612
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.72079,
+      "sample_rgb_mae": 43.2107
+    },
+    {
+      "a": "sunny_country_road",
+      "b": "pizzo_pernice",
+      "median_different_fraction_gt16": 0.72294,
+      "sample_rgb_mae": 77.5715
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "shudu_lake",
+      "median_different_fraction_gt16": 0.72545,
+      "sample_rgb_mae": 86.7043
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "shudu_lake",
+      "median_different_fraction_gt16": 0.73719,
+      "sample_rgb_mae": 82.7259
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "lakeside",
+      "median_different_fraction_gt16": 0.73862,
+      "sample_rgb_mae": 29.8946
+    },
+    {
+      "a": "shudu_lake",
+      "b": "ludwikowice_farmland",
+      "median_different_fraction_gt16": 0.73996,
+      "sample_rgb_mae": 59.9893
+    },
+    {
+      "a": "shudu_lake",
+      "b": "sunny_country_road",
+      "median_different_fraction_gt16": 0.74077,
+      "sample_rgb_mae": 50.2413
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.74185,
+      "sample_rgb_mae": 45.6953
+    },
+    {
+      "a": "shudu_lake",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.7448,
+      "sample_rgb_mae": 61.1361
+    },
+    {
+      "a": "pizzo_pernice",
+      "b": "cannon",
+      "median_different_fraction_gt16": 0.74866,
+      "sample_rgb_mae": 45.5597
+    },
+    {
+      "a": "shudu_lake",
+      "b": "homecoming_center_rooftop",
+      "median_different_fraction_gt16": 0.75045,
+      "sample_rgb_mae": 75.081
+    },
+    {
+      "a": "poolbeg",
+      "b": "cannon",
+      "median_different_fraction_gt16": 0.75116,
+      "sample_rgb_mae": 39.8832
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "dry_cracked_lake",
+      "median_different_fraction_gt16": 0.75224,
+      "sample_rgb_mae": 56.7865
+    },
+    {
+      "a": "lakeside",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.75986,
+      "sample_rgb_mae": 36.811
+    },
+    {
+      "a": "cedar_bridge_2",
+      "b": "poolbeg",
+      "median_different_fraction_gt16": 0.76559,
+      "sample_rgb_mae": 31.3924
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "cannon",
+      "median_different_fraction_gt16": 0.77787,
+      "sample_rgb_mae": 47.688
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "ludwikowice_farmland",
+      "median_different_fraction_gt16": 0.78629,
+      "sample_rgb_mae": 47.2785
+    },
+    {
+      "a": "cedar_bridge_2",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.79203,
+      "sample_rgb_mae": 37.7913
+    },
+    {
+      "a": "nowhere_road",
+      "b": "ludwikowice_farmland",
+      "median_different_fraction_gt16": 0.79373,
+      "sample_rgb_mae": 37.6994
+    },
+    {
+      "a": "shudu_lake",
+      "b": "cannon",
+      "median_different_fraction_gt16": 0.79659,
+      "sample_rgb_mae": 68.3655
+    },
+    {
+      "a": "cedar_bridge_2",
+      "b": "pizzo_pernice",
+      "median_different_fraction_gt16": 0.79821,
+      "sample_rgb_mae": 38.9759
+    },
+    {
+      "a": "sunny_country_road",
+      "b": "ludwikowice_farmland",
+      "median_different_fraction_gt16": 0.80358,
+      "sample_rgb_mae": 45.4105
+    },
+    {
+      "a": "dry_cracked_lake",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.81416,
+      "sample_rgb_mae": 53.7158
+    },
+    {
+      "a": "cedar_bridge_2",
+      "b": "shudu_lake",
+      "median_different_fraction_gt16": 0.82043,
+      "sample_rgb_mae": 75.9407
+    },
+    {
+      "a": "homecoming_center_rooftop",
+      "b": "ludwikowice_farmland",
+      "median_different_fraction_gt16": 0.82473,
+      "sample_rgb_mae": 39.9192
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "sunny_country_road",
+      "median_different_fraction_gt16": 0.82581,
+      "sample_rgb_mae": 65.9211
+    },
+    {
+      "a": "sunny_country_road",
+      "b": "cannon",
+      "median_different_fraction_gt16": 0.82751,
+      "sample_rgb_mae": 55.6062
+    },
+    {
+      "a": "cedar_bridge_2",
+      "b": "sunny_country_road",
+      "median_different_fraction_gt16": 0.83253,
+      "sample_rgb_mae": 58.9083
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "cedar_bridge_2",
+      "median_different_fraction_gt16": 0.83351,
+      "sample_rgb_mae": 48.0688
+    },
+    {
+      "a": "cannon",
+      "b": "nowhere_road",
+      "median_different_fraction_gt16": 0.83387,
+      "sample_rgb_mae": 39.7554
+    },
+    {
+      "a": "shudu_lake",
+      "b": "lakeside",
+      "median_different_fraction_gt16": 0.83522,
+      "sample_rgb_mae": 79.0022
+    },
+    {
+      "a": "homecoming_center_rooftop",
+      "b": "cannon",
+      "median_different_fraction_gt16": 0.84041,
+      "sample_rgb_mae": 55.716
+    },
+    {
+      "a": "docklands_01",
+      "b": "ludwikowice_farmland",
+      "median_different_fraction_gt16": 0.85125,
+      "sample_rgb_mae": 46.5023
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.85582,
+      "sample_rgb_mae": 64.8378
+    },
+    {
+      "a": "flower_road",
+      "b": "nowhere_road",
+      "median_different_fraction_gt16": 0.86004,
+      "sample_rgb_mae": 81.9336
+    },
+    {
+      "a": "poolbeg",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.86183,
+      "sample_rgb_mae": 52.376
+    },
+    {
+      "a": "flower_road",
+      "b": "homecoming_center_rooftop",
+      "median_different_fraction_gt16": 0.86201,
+      "sample_rgb_mae": 77.0474
+    },
+    {
+      "a": "cannon",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.86308,
+      "sample_rgb_mae": 52.1396
+    },
+    {
+      "a": "dam_wall",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.86478,
+      "sample_rgb_mae": 49.5216
+    },
+    {
+      "a": "cedar_bridge_2",
+      "b": "nowhere_road",
+      "median_different_fraction_gt16": 0.86828,
+      "sample_rgb_mae": 42.1538
+    },
+    {
+      "a": "docklands_01",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.87007,
+      "sample_rgb_mae": 63.8786
+    },
+    {
+      "a": "sunny_country_road",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.87186,
+      "sample_rgb_mae": 66.5781
+    },
+    {
+      "a": "cedar_bridge_2",
+      "b": "docklands_01",
+      "median_different_fraction_gt16": 0.87563,
+      "sample_rgb_mae": 53.2202
+    },
+    {
+      "a": "nowhere_road",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.87715,
+      "sample_rgb_mae": 59.954
+    },
+    {
+      "a": "lakeside",
+      "b": "flower_road",
+      "median_different_fraction_gt16": 0.88047,
+      "sample_rgb_mae": 74.2103
+    },
+    {
+      "a": "homecoming_center_rooftop",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.88405,
+      "sample_rgb_mae": 51.6308
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "docklands_01",
+      "median_different_fraction_gt16": 0.88459,
+      "sample_rgb_mae": 69.6249
+    },
+    {
+      "a": "docklands_01",
+      "b": "nowhere_road",
+      "median_different_fraction_gt16": 0.8888,
+      "sample_rgb_mae": 57.757
+    },
+    {
+      "a": "docklands_01",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.89014,
+      "sample_rgb_mae": 48.6001
+    },
+    {
+      "a": "docklands_01",
+      "b": "flower_road",
+      "median_different_fraction_gt16": 0.89256,
+      "sample_rgb_mae": 58.7632
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "docklands_01",
+      "median_different_fraction_gt16": 0.89409,
+      "sample_rgb_mae": 56.6876
+    },
+    {
+      "a": "pizzo_pernice",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.89677,
+      "sample_rgb_mae": 60.1949
+    },
+    {
+      "a": "shudu_lake",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.90116,
+      "sample_rgb_mae": 79.3829
+    },
+    {
+      "a": "docklands_01",
+      "b": "homecoming_center_rooftop",
+      "median_different_fraction_gt16": 0.90914,
+      "sample_rgb_mae": 66.2236
+    },
+    {
+      "a": "ludwikowice_farmland",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.90932,
+      "sample_rgb_mae": 44.4384
+    },
+    {
+      "a": "docklands_01",
+      "b": "pizzo_pernice",
+      "median_different_fraction_gt16": 0.91595,
+      "sample_rgb_mae": 70.5242
+    },
+    {
+      "a": "lakeside",
+      "b": "docklands_01",
+      "median_different_fraction_gt16": 0.92133,
+      "sample_rgb_mae": 56.7296
+    },
+    {
+      "a": "docklands_01",
+      "b": "cannon",
+      "median_different_fraction_gt16": 0.92733,
+      "sample_rgb_mae": 54.9218
+    },
+    {
+      "a": "dry_cracked_lake",
+      "b": "docklands_01",
+      "median_different_fraction_gt16": 0.93011,
+      "sample_rgb_mae": 55.16
+    },
+    {
+      "a": "lakeside",
+      "b": "ludwikowice_farmland",
+      "median_different_fraction_gt16": 0.93665,
+      "sample_rgb_mae": 40.6179
+    },
+    {
+      "a": "flower_road",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.93665,
+      "sample_rgb_mae": 56.8425
+    },
+    {
+      "a": "lakeside",
+      "b": "dam_wall",
+      "median_different_fraction_gt16": 0.93728,
+      "sample_rgb_mae": 59.0932
+    },
+    {
+      "a": "docklands_01",
+      "b": "poolbeg",
+      "median_different_fraction_gt16": 0.93817,
+      "sample_rgb_mae": 60.4902
+    },
+    {
+      "a": "lakeside",
+      "b": "cannon",
+      "median_different_fraction_gt16": 0.93925,
+      "sample_rgb_mae": 41.695
+    },
+    {
+      "a": "sunny_country_road",
+      "b": "docklands_01",
+      "median_different_fraction_gt16": 0.93996,
+      "sample_rgb_mae": 58.1754
+    },
+    {
+      "a": "cedar_bridge_2",
+      "b": "homecoming_center_rooftop",
+      "median_different_fraction_gt16": 0.94041,
+      "sample_rgb_mae": 43.7205
+    },
+    {
+      "a": "shudu_lake",
+      "b": "docklands_01",
+      "median_different_fraction_gt16": 0.9483,
+      "sample_rgb_mae": 74.7168
+    },
+    {
+      "a": "dry_cracked_lake",
+      "b": "flower_road",
+      "median_different_fraction_gt16": 0.9509,
+      "sample_rgb_mae": 64.4442
+    },
+    {
+      "a": "flower_road",
+      "b": "ludwikowice_farmland",
+      "median_different_fraction_gt16": 0.95815,
+      "sample_rgb_mae": 64.043
+    },
+    {
+      "a": "flower_road",
+      "b": "derelict_airfield_01",
+      "median_different_fraction_gt16": 0.95923,
+      "sample_rgb_mae": 70.9737
+    },
+    {
+      "a": "sunny_country_road",
+      "b": "flower_road",
+      "median_different_fraction_gt16": 0.95986,
+      "sample_rgb_mae": 69.2472
+    },
+    {
+      "a": "flower_road",
+      "b": "pizzo_pernice",
+      "median_different_fraction_gt16": 0.9603,
+      "sample_rgb_mae": 83.5882
+    },
+    {
+      "a": "flower_road",
+      "b": "poolbeg",
+      "median_different_fraction_gt16": 0.97177,
+      "sample_rgb_mae": 76.2584
+    },
+    {
+      "a": "cedar_bridge_2",
+      "b": "flower_road",
+      "median_different_fraction_gt16": 0.97625,
+      "sample_rgb_mae": 57.0497
+    },
+    {
+      "a": "shudu_lake",
+      "b": "flower_road",
+      "median_different_fraction_gt16": 0.98163,
+      "sample_rgb_mae": 87.5243
+    },
+    {
+      "a": "flower_road",
+      "b": "cannon",
+      "median_different_fraction_gt16": 0.98459,
+      "sample_rgb_mae": 65.782
+    },
+    {
+      "a": "simons_town_harbour",
+      "b": "flower_road",
+      "median_different_fraction_gt16": 0.98665,
+      "sample_rgb_mae": 91.3362
+    },
+    {
+      "a": "cedar_bridge_2",
+      "b": "lakeside",
+      "median_different_fraction_gt16": 0.99803,
+      "sample_rgb_mae": 37.974
+    },
+    {
+      "a": "fouriesburg_mountain_midday",
+      "b": "flower_road",
+      "median_different_fraction_gt16": 0.99857,
+      "sample_rgb_mae": 72.9044
+    }
+  ],
+  "controls": [
+    {
+      "recipe": {
+        "asset_id": "fouriesburg_mountain_midday",
+        "yaw_degrees": 4,
+        "horizon_row_px": 141,
+        "scene": "山脉与开阔地"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "fouriesburg_mountain_midday",
+          "asset_url": "https://polyhaven.com/a/fouriesburg_mountain_midday",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/fouriesburg_mountain_midday_2k.hdr",
+          "official_md5": "1b1503a52b632930243b5d381869ce13",
+          "raw_sha256": "b90323b69c7945d739daa7a1152bd0fbc36f6d6307c7ba5a6b4aac111606d44c",
+          "raw_bytes": 5648460
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "4009f8598a26bdeed72a449adc448637eb8167b1acb9f43e60e90350cace7fe0",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 4.0,
+        "horizon_row_px": 141.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          0.9833800196647644,
+          0.9156299829483032,
+          0.7960000038146973
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 18.755411731670474,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.30988330975954737,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "52908868fc49c0d813dc3e1c91060325f03c0abcc0fccc115a684aef9d17c27b",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 6.073,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        -28.621,
+        28.2089
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "simons_town_harbour",
+        "yaw_degrees": 72,
+        "horizon_row_px": 139,
+        "scene": "帆船港口"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "simons_town_harbour",
+          "asset_url": "https://polyhaven.com/a/simons_town_harbour",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/simons_town_harbour_2k.hdr",
+          "official_md5": "b72043506e8853b7469cfdd6f2506ae7",
+          "raw_sha256": "dd33fa737855ef2272f872d5fc33f76de74c7c1a829dd95b81e22b364d58b631",
+          "raw_bytes": 6329630
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "abf98b6f401552b217cc2dea4cdc113b127f1c858e2bd22676abb24401644910",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 72.0,
+        "horizon_row_px": 139.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          3.0395400524139404,
+          2.752190113067627,
+          2.1724700927734375
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 41.00992873462933,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 2.3344800296356167,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "e5139a1949150f839bc2eaa3c017b2f2a797da0c38a5ff4d981dd00bc160b789",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 6.424,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        -34.192032,
+        18.432806
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "cedar_bridge_2",
+        "yaw_degrees": 14,
+        "horizon_row_px": 147,
+        "scene": "城市高架外的旷地"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "cedar_bridge_2",
+          "asset_url": "https://polyhaven.com/a/cedar_bridge_2",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/cedar_bridge_2_2k.hdr",
+          "official_md5": "17320939d3d10a68f1a0e2ab2db63cef",
+          "raw_sha256": "204d4874bdc3c611005275b657a5e554bd10b474c43b045c226358d41f34fb3b",
+          "raw_bytes": 6292380
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "dfa7a675afb63953018e1e650d895470fb63421a04dc09b0599b0f55334fa74f",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 14.0,
+        "horizon_row_px": 147.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          0.6330400109291077,
+          0.614080011844635,
+          0.5598999857902527
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 25.94142558295971,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.5499966323162928,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "aa099a6bd8225b3a901675b1cef8c0a9930c4adb2201eb1e992b89b6e8468537",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 6.065,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        -26.01935561168906,
+        28.001071983588016
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "shudu_lake",
+        "yaw_degrees": 47,
+        "horizon_row_px": 144,
+        "scene": "阴天林山湖泊",
+        "review": "阴天远景与车辆原高光不匹配，保留为对照"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "shudu_lake",
+          "asset_url": "https://polyhaven.com/a/shudu_lake",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/shudu_lake_2k.hdr",
+          "official_md5": "35c4d4e235e38b377027dffbdd6ae40a",
+          "raw_sha256": "939f053bf0b2d88f8159b591580ccf7da97c260d60627270d80fca0cd8e66f38",
+          "raw_bytes": 6510297
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "65ae25ea22aeedb86aae7764ed2d62fe7bf982a4fc1ca77c18fd17e1b64d6677",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 47.0,
+        "horizon_row_px": 144.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          0.3788500130176544,
+          0.3775100111961365,
+          0.32455000281333923
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 70.89965776445669,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.7723656294200849,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "21f5e0985280d7328a7b0da5b993b74bbaee7aa236744ae2d68a7f6c5a654480",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 6.414,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        27.904654,
+        99.938984
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "sunny_country_road",
+        "yaw_degrees": 149,
+        "horizon_row_px": 132,
+        "scene": "草坡和小塔"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "sunny_country_road",
+          "asset_url": "https://polyhaven.com/a/sunny_country_road",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/sunny_country_road_2k.hdr",
+          "official_md5": "0298e0ccf1628db7935a48acf20d1c0b",
+          "raw_sha256": "93e8875e95b7e398ca9d0b2f0203ddf5143682564cf3c11290b723c9097a3804",
+          "raw_bytes": 6456061
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "fbc708eb0da53393fb2922195efa7157b4957fd059bd58e106dbcd0388666209",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 149.0,
+        "horizon_row_px": 132.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          2.2881100177764893,
+          2.0236001014709473,
+          1.627959966659546
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 55.622090400199454,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 1.4537574930962485,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "c21208dd651569a24e36f07618f8c7f17c1441aa8f963ef295e086f14c52b463",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 8.252,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        50.455984,
+        16.341477
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "dry_cracked_lake",
+        "yaw_degrees": 229,
+        "horizon_row_px": 127,
+        "scene": "干湖床和灌木"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "dry_cracked_lake",
+          "asset_url": "https://polyhaven.com/a/dry_cracked_lake",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/dry_cracked_lake_2k.hdr",
+          "official_md5": "1526684813341d23432dde5e335ecab6",
+          "raw_sha256": "e0b7782fa6af0b21bdaceef44b14664e77287d8caffe237d74d6ef13ecdeba94",
+          "raw_bytes": 6139217
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "577a68ea3d586a3a08857d553879b24ca509a774899783a7a0ac15739cbfef2c",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 229.0,
+        "horizon_row_px": 127.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          2.3870599269866943,
+          2.2057199478149414,
+          1.8393900394439697
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 44.67292497183068,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.8146704721492558,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "8580d1139e6919750909f4eed8c2b62701d4bb888c8af5aad8094838d77e9ee4",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 9.971,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        -25.531355,
+        26.808768
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "lakeside",
+        "yaw_degrees": 169,
+        "horizon_row_px": 140,
+        "scene": "晴日湖岸"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "lakeside",
+          "asset_url": "https://polyhaven.com/a/lakeside",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/lakeside_2k.hdr",
+          "official_md5": "1cbbdf506a1b795d43bcc91319560cd1",
+          "raw_sha256": "9d8abff0b80a446b92af29cf99894babd87d07b22fb2090188cb80c1c398a962",
+          "raw_bytes": 6026852
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "18cff0bd832b529c84c06af3824d2a0f4e0f573fed3d9319cb44b03f14c85a7a",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 169.0,
+        "horizon_row_px": 140.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          2.620879888534546,
+          2.1482601165771484,
+          1.6756399869918823
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 31.578267879197107,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.3384698929076581,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "71626daa6b2b0c733942250c331faea1be59e02a20bd3fd0ced0e33a87209740",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 6.518,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        -28.482576,
+        29.014304
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "docklands_01",
+        "yaw_degrees": 191,
+        "horizon_row_px": 132,
+        "scene": "城市河湾与玻璃写字楼"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "docklands_01",
+          "asset_url": "https://polyhaven.com/a/docklands_01",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/docklands_01_2k.hdr",
+          "official_md5": "bb74ee2babe47d59ad092b3a3cd2059e",
+          "raw_sha256": "23b07370b526c97201ef49b432c920501239efba084ce6ea02cd90f0f996a01b",
+          "raw_bytes": 6369990
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "50f87f0c8555fb612d9096b253189795710e23bcd3cb24d78afc1b49799f0141",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 191.0,
+        "horizon_row_px": 132.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          0.8829500079154968,
+          0.822380006313324,
+          0.7766600251197815
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 55.12319544001488,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 3.3178975550616285,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "025a588f55a844fafe914251dd6d21c54a29abafce288cc214ee57b9118d9872",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 9.498,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        53.346038,
+        -6.237996
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "flower_road",
+        "yaw_degrees": 106,
+        "horizon_row_px": 127,
+        "scene": "山麓黄花农田"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "flower_road",
+          "asset_url": "https://polyhaven.com/a/flower_road",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/flower_road_2k.hdr",
+          "official_md5": "6cbe4aedcd7ebcd9f233829a4e6a8b6c",
+          "raw_sha256": "aa36ad9b4a9832097798de2a59a9009069c99f6cca1538722bd65e5c4af38c27",
+          "raw_bytes": 5153699
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "32c7e0404e6e0330d065d43131a46bd9e23c39553067f031494c24f6332eb87b",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 106.0,
+        "horizon_row_px": 127.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          4.528480052947998,
+          3.711869955062866,
+          2.8952600955963135
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 63.04858465752379,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 1.0095423317841987,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "b1102a2d34f085906780bcceb8674b9c1e81212d9867d3201b280176a71950e5",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 6.692,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        -33.021688,
+        18.997045
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "poolbeg",
+        "yaw_degrees": 257,
+        "horizon_row_px": 137,
+        "scene": "沿海旷地与工业烟囱"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "poolbeg",
+          "asset_url": "https://polyhaven.com/a/poolbeg",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/poolbeg_2k.hdr",
+          "official_md5": "7c1e085fb212240489332b883c26f33b",
+          "raw_sha256": "c64f1405016ffdef647d50820c353d979c0294136dbbf3a160ea4f00f1856aba",
+          "raw_bytes": 6416136
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "2ae82df651531707030353f76b734ff42104af84dc31f9fcc8ede8ab2aaed4da",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 257.0,
+        "horizon_row_px": 137.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          1.963129997253418,
+          1.6895300149917603,
+          1.381809949874878
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 30.408188473009375,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.914227621741766,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "be91efd7ba72dfa5bcf5a4ead7d732db319ae364dff9d1a731dcca1e8b7c67dc",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 6.182,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        53.337444,
+        -6.191095
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "homecoming_center_rooftop",
+        "yaw_degrees": 108,
+        "horizon_row_px": 146,
+        "scene": "城市楼群"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "homecoming_center_rooftop",
+          "asset_url": "https://polyhaven.com/a/homecoming_center_rooftop",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/homecoming_center_rooftop_2k.hdr",
+          "official_md5": "3981bb92752efb68e5001ce8f61326f0",
+          "raw_sha256": "7c8ec0494b6fd21cd638673cdce72fd7d23d0e30c34b98f5d0ce4b3213f3b04b",
+          "raw_bytes": 6193877
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "0b1e3cb1112e095965e3d01686c1214afb5c55c73381da1c672946d9c892db8b",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 108.0,
+        "horizon_row_px": 146.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          4.40693998336792,
+          3.6122500896453857,
+          2.81754994392395
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 42.486301280261,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.8538307402168789,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "7b7fa72e643a8656790efbac966462b74c4b399c27a914125e3d9c685a630777",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 6.17,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        -33.927152,
+        18.424947
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "pizzo_pernice",
+        "yaw_degrees": 17,
+        "horizon_row_px": 154,
+        "scene": "多层山脉和阿尔卑斯湖谷"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "pizzo_pernice",
+          "asset_url": "https://polyhaven.com/a/pizzo_pernice",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/pizzo_pernice_2k.hdr",
+          "official_md5": "da369c6fa2006059c08ff5336f944290",
+          "raw_sha256": "b483b72c2b2b2b8a9e2d89c3f2ec689a28228df3d1dc5c5473db8aa7af0047a6",
+          "raw_bytes": 6080816
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "69e7702bc27c35b16180326198e5cd8a6bfb551dfc9b4fe435f45c963f19ecfb",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 17.0,
+        "horizon_row_px": 154.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          1.442330002784729,
+          1.250499963760376,
+          1.0005799531936646
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 30.52665543042151,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.15763622280595405,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "25603ef9511919ad50c9a486eb74ed0c15dfa6bd394caaf6d942505d06c3656f",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 5.981,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        45.995926,
+        8.51848
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "cannon",
+        "yaw_degrees": 49,
+        "horizon_row_px": 143,
+        "scene": "海湾山脚镇"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "cannon",
+          "asset_url": "https://polyhaven.com/a/cannon",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/cannon_2k.hdr",
+          "official_md5": "dede8625d6ca239bf802cfa07d33cbce",
+          "raw_sha256": "8decf09d69aca7ccdd60ef5d01995eda85f1cd915ffc841dd3dd5ba4a496327f",
+          "raw_bytes": 5682084
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "1f469e0b0c45d16fdde2df04081d1511908c132a2a8d21c24cce53a53fe8f44d",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 49.0,
+        "horizon_row_px": 143.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          0.9312000274658203,
+          0.9056400060653687,
+          0.799560010433197
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 41.3102406794236,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.47579308951303295,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "531ff6cba2f0280a0a22fcb9a14de715de2b49dba7f29eea2caf36d5fbf12e43",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 5.926,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        -34.176869,
+        18.419998
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "nowhere_road",
+        "yaw_degrees": 5,
+        "horizon_row_px": 126,
+        "scene": "开阔半沙漠地带"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "nowhere_road",
+          "asset_url": "https://polyhaven.com/a/nowhere_road",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/nowhere_road_2k.hdr",
+          "official_md5": "4d5331d684f70117eedd6554854e1884",
+          "raw_sha256": "bf673ddeba8b1a71183ff3ec8bfc93e901d2ceed78883d68b0555b6bfa017861",
+          "raw_bytes": 6096509
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "911c6f4fec2875946d2c658bccd72a26fb658368e89ccfc5fdaaabda394a8eba",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 5.0,
+        "horizon_row_px": 126.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          6.958759784698486,
+          5.8526201248168945,
+          4.565040111541748
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 37.07756872994272,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.18858860375833503,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "4a98bc06571ee2e68caf4ee2d24b9b1e33a95148527c93910d364d1aad3f070f",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 6.069,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        -33.139348,
+        20.597021
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "ludwikowice_farmland",
+        "yaw_degrees": 250,
+        "horizon_row_px": 131,
+        "scene": "农田丘陵"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "ludwikowice_farmland",
+          "asset_url": "https://polyhaven.com/a/ludwikowice_farmland",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/ludwikowice_farmland_2k.hdr",
+          "official_md5": "590c2e145d40b10d8f71c79ff5db1b3f",
+          "raw_sha256": "060a0ae1c2a1746942b1beffc25661050bbd8f3815de5ff71a710adc3e3dae09",
+          "raw_bytes": 6487933
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "28e747ad57ae8a3c8a5f6a72dffd00ef6402f4c43a138b8acbd0c26f1b492ae1",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 250.0,
+        "horizon_row_px": 131.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          0.9710000157356262,
+          0.927649974822998,
+          0.8167600035667419
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 35.12035584051718,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.5573651242675288,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "1bef8f53ade65cf9abcad7e5e09af4c0877cc38a90d423297a9a5b67efc98923",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 5.984,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        50.615057414248554,
+        16.46248755817499
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "dam_wall",
+        "yaw_degrees": 283,
+        "horizon_row_px": 136,
+        "scene": "水坝和树谷"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "dam_wall",
+          "asset_url": "https://polyhaven.com/a/dam_wall",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/dam_wall_2k.hdr",
+          "official_md5": "33b05a652d5021d50fe26d52b2ca5ff2",
+          "raw_sha256": "55fa08c20aa29a70cc23d02eb75660aed94edd80fb90dab055187510c1ab021f",
+          "raw_bytes": 6234838
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "faff7dad210684ec64b771a52461a1020deeda36fd83d84176d982321ac8e8ce",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 283.0,
+        "horizon_row_px": 136.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          1.2950700521469116,
+          1.154170036315918,
+          0.9568600058555603
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 48.76071941256281,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 3.1279433555600455,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "e400c0eea2c9e11d1c282ffd80491aea4ad5fc72d5009046d386555b79bd9cbe",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 6.451,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        -28.508723,
+        26.777737
+      ]
+    },
+    {
+      "recipe": {
+        "asset_id": "derelict_airfield_01",
+        "yaw_degrees": 150,
+        "horizon_row_px": 149,
+        "scene": "旧机场草地"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "derelict_airfield_01",
+          "asset_url": "https://polyhaven.com/a/derelict_airfield_01",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/derelict_airfield_01_2k.hdr",
+          "official_md5": "605321832c0769ca689923d2fa405dd6",
+          "raw_sha256": "20c60479d45941b0a873d590c27c96a2470633228c48b787b1ed1e96d85bac0d",
+          "raw_bytes": 5729941
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "cda6ff855d7f3f02f5bf6c74db7ee3d1bc2368588958cd312751d0300de3fac4",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 150.0,
+        "horizon_row_px": 149.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          0.8586500287055969,
+          0.7187899947166443,
+          0.5606600046157837
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 39.13715499998054,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.640647942345255,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "94d60e6d72d91ed72c8dc91d1aa35e7d63a97d00a5d0609ffb2923573470f22d",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 6.069,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": null
+    }
+  ],
+  "remaining_analysis": "A verified public file and different sampled pixels do not prove temporal depth, consistent car reflections, marketable final quality or actual delivery."
+}

@@ -28,9 +28,9 @@ TRANSIENT = ("could not reserve its isolated tiled memory budget", "not respondi
              "is not eligible for the original H3 VAE decode")
 
 
-def control(path, original, source_sha):
+def control(path, original, source_sha, master_sha=FROZEN_MASTER[1]):
     description = json.loads(path.with_name("control.json").read_text())
-    if (description["source_sha256"] != FROZEN_MASTER[1] or description["sized_source_sha256"] != source_sha
+    if (description["source_sha256"] != master_sha or description["sized_source_sha256"] != source_sha
             or description["controls_sha256"] != digest(path)):
         raise ValueError(f"{path}: control is not bound to the original H3 mother.")
     with np.load(path, allow_pickle=False) as data:
@@ -119,12 +119,14 @@ def decode_group(base, lanes, jobs, out):
     return decoded, group
 
 
-def run(work, name, orders, workers, grouped_decode=False, shared_manifest=None):
+def run(work, name, orders, workers, grouped_decode=False, shared_manifest=None, master=FROZEN_MASTER):
     start = time.perf_counter()
     cv2.setNumThreads(2)
     work = work.resolve()
     experiment = work / "npu-runs" / name
     guides = {order: work / "guides" / order / "controls.npz" for order in orders}
+    if shared_manifest and master != FROZEN_MASTER:
+        raise ValueError("The shared fog anchors are registered only to the original coastal master.")
     if not all(path.is_file() for path in guides.values()):
         raise FileNotFoundError("Create every registered 144-frame control before dispatch.")
     if (experiment / "result.json").is_file():
@@ -149,7 +151,7 @@ def run(work, name, orders, workers, grouped_decode=False, shared_manifest=None)
                     raise
                 print(f"Waiting to retry the same {operation} input on research worker {worker}.", flush=True)
 
-    master_path, mother, sound = prepare_master(experiment)
+    master_path, mother, sound = prepare_master(experiment, master)
     master_hash = digest(master_path)
     original = high.read(master_path)
     ffmpeg, ffprobe = (shutil.which(tool) for tool in ("ffmpeg", "ffprobe"))
@@ -246,7 +248,7 @@ def run(work, name, orders, workers, grouped_decode=False, shared_manifest=None)
             continue
         batch = {}
         for key in members:
-            ref, matte, guards, description = control(guides[key], original, master_hash)
+            ref, matte, guards, description = control(guides[key], original, master_hash, master[1])
             order_folder = native / key
             order_folder.mkdir(exist_ok=True)
             batch[key] = (order_folder, ref, matte, guards, description)
@@ -332,7 +334,7 @@ def run(work, name, orders, workers, grouped_decode=False, shared_manifest=None)
     technical_count = sum(row["quality"]["technical_pass"] for row in results)
     pair_count = sum(value >= GATE for value, *_ in pairs)
     dump(experiment / "result.json", {
-        "status": "complete", "master": record, "original_master_sha256": FROZEN_MASTER[1],
+        "status": "complete", "master": record, "original_master_sha256": master[1],
         "actual_hypit_outputs": len(results), "technical_pass_count": technical_count,
         "qualification_pass": technical_count == len(results) and pair_count == len(pairs),
         "actual_decode_fog_pairwise": {"pairs": len(pairs), "passes": pair_count, "required": GATE,

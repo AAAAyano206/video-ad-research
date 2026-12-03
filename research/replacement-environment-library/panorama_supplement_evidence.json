@@ -1,0 +1,1168 @@
+{
+  "stage": "CPU guides only, before H3 VAE and Hypit",
+  "sample_frame_indices": [
+    8,
+    36,
+    72
+  ],
+  "fps": 24,
+  "roi_xyxy": [
+    44,
+    44,
+    540,
+    134
+  ],
+  "rgb_threshold": 16,
+  "minimum_site_distance_km": [
+    1.0847410425892825,
+    "simons_town_harbour",
+    "red_hill_curve"
+  ],
+  "baseline_weak_pairs": [
+    {
+      "a": "pizzo_pernice",
+      "b": "illovo_beach_balcony",
+      "median_different_fraction_gt16": 0.02195,
+      "sample_rgb_mae": 6.9205
+    },
+    {
+      "a": "kloofendal_43d_clear",
+      "b": "lonely_road_afternoon",
+      "median_different_fraction_gt16": 0.03961,
+      "sample_rgb_mae": 8.842
+    },
+    {
+      "a": "illovo_beach_balcony",
+      "b": "geislingen_an_der_steige",
+      "median_different_fraction_gt16": 0.04606,
+      "sample_rgb_mae": 7.8378
+    },
+    {
+      "a": "syferfontein_18d_clear",
+      "b": "geislingen_an_der_steige",
+      "median_different_fraction_gt16": 0.07823,
+      "sample_rgb_mae": 10.9434
+    },
+    {
+      "a": "valley_of_desolation",
+      "b": "geislingen_an_der_steige",
+      "median_different_fraction_gt16": 0.08629,
+      "sample_rgb_mae": 10.0304
+    },
+    {
+      "a": "illovo_beach_balcony",
+      "b": "valley_of_desolation",
+      "median_different_fraction_gt16": 0.08835,
+      "sample_rgb_mae": 13.6762
+    }
+  ],
+  "closest_among_supplements": {
+    "a": "shanghai_riverside",
+    "b": "blue_lagoon",
+    "different_area_fraction_by_frame": [
+      0.32912,
+      0.3181,
+      0.30681
+    ],
+    "min_different_area_fraction": 0.30681,
+    "mean_absolute_rgb": 15.2236
+  },
+  "supplements": [
+    {
+      "recipe": {
+        "asset_id": "dusseldorf_bridge",
+        "yaw_degrees": 64,
+        "horizon_row_px": 133,
+        "scene": "河港斜拉桥和远处城市塔楼"
+      },
+      "authors": {
+        "Greg Zaal": "All"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "dusseldorf_bridge",
+          "asset_url": "https://polyhaven.com/a/dusseldorf_bridge",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/dusseldorf_bridge_2k.hdr",
+          "official_md5": "0493fa1128fa26f917150c9f36fcc443",
+          "raw_sha256": "bea70d520a38ae2803b552a23f5e5e983da6774544b1276523df4e60d10b60eb",
+          "raw_bytes": 6200064
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "61c1d75054dfc2d02eabb795306fbcc830fd79720a80e989979fefd7fcc383a7",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 64.0,
+        "horizon_row_px": 133.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          0.35857000946998596,
+          0.3371500074863434,
+          0.2927899956703186
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 42.12291166276873,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.6695334074223749,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "3f0156894c20efb693f3f9f2277f3b717d93d606896a767beac206277ee40a11",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 23.255,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        51.215937,
+        6.753368
+      ],
+      "nearest_locked": {
+        "asset_id": "bloem_hill_03",
+        "different_area_fraction_by_frame": [
+          0.27177,
+          0.29265,
+          0.30914
+        ],
+        "min_different_area_fraction": 0.27177,
+        "mean_absolute_rgb": 19.9195
+      },
+      "nearest_weak": {
+        "asset_id": "pizzo_pernice",
+        "different_area_fraction_by_frame": [
+          0.71478,
+          0.72455,
+          0.73414
+        ],
+        "min_different_area_fraction": 0.71478,
+        "mean_absolute_rgb": 51.2582
+      },
+      "comparisons_to_all_weak_pair_members": {
+        "geislingen_an_der_steige": {
+          "different_area_fraction_by_frame": [
+            0.82625,
+            0.831,
+            0.83315
+          ],
+          "min_different_area_fraction": 0.82625,
+          "mean_absolute_rgb": 47.6995
+        },
+        "illovo_beach_balcony": {
+          "different_area_fraction_by_frame": [
+            0.87034,
+            0.87303,
+            0.87814
+          ],
+          "min_different_area_fraction": 0.87034,
+          "mean_absolute_rgb": 52.8797
+        },
+        "kloofendal_43d_clear": {
+          "different_area_fraction_by_frame": [
+            0.79435,
+            0.781,
+            0.76649
+          ],
+          "min_different_area_fraction": 0.76649,
+          "mean_absolute_rgb": 51.5464
+        },
+        "lonely_road_afternoon": {
+          "different_area_fraction_by_frame": [
+            0.76783,
+            0.75457,
+            0.73943
+          ],
+          "min_different_area_fraction": 0.73943,
+          "mean_absolute_rgb": 49.2338
+        },
+        "pizzo_pernice": {
+          "different_area_fraction_by_frame": [
+            0.71478,
+            0.72455,
+            0.73414
+          ],
+          "min_different_area_fraction": 0.71478,
+          "mean_absolute_rgb": 51.2582
+        },
+        "syferfontein_18d_clear": {
+          "different_area_fraction_by_frame": [
+            0.73934,
+            0.74731,
+            0.75296
+          ],
+          "min_different_area_fraction": 0.73934,
+          "mean_absolute_rgb": 42.176
+        },
+        "valley_of_desolation": {
+          "different_area_fraction_by_frame": [
+            0.76165,
+            0.76765,
+            0.77419
+          ],
+          "min_different_area_fraction": 0.76165,
+          "mean_absolute_rgb": 44.6778
+        }
+      }
+    },
+    {
+      "recipe": {
+        "asset_id": "shanghai_riverside",
+        "yaw_degrees": 235,
+        "horizon_row_px": 153,
+        "scene": "河湾远处高楼"
+      },
+      "authors": {
+        "Alex Radosnov": "All"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "shanghai_riverside",
+          "asset_url": "https://polyhaven.com/a/shanghai_riverside",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/shanghai_riverside_2k.hdr",
+          "official_md5": "8ba399d225cea90bac35c29dee96a77f",
+          "raw_sha256": "2d555d8f0529a000ee9ebcb72b0b7b08d55aad05eff8f1c55e047ce3b9129cf0",
+          "raw_bytes": 6407854
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "a46acb3574e57d2e0695da104c1e09e81ea15262a75a16e63959b83c7f0d9919",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 235.0,
+        "horizon_row_px": 153.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          1.7633800506591797,
+          1.5201599597930908,
+          1.2355899810791016
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 23.351783549007248,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.7415252239509665,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "f73b6e359a4c9476a141659e62ee017fc118a46b4702e93980bdb3b61b85d8aa",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 14.418,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        31.161925,
+        121.468183
+      ],
+      "nearest_locked": {
+        "asset_id": "fort_schanskop_morning",
+        "different_area_fraction_by_frame": [
+          0.20063,
+          0.1931,
+          0.18754
+        ],
+        "min_different_area_fraction": 0.18754,
+        "mean_absolute_rgb": 12.6715
+      },
+      "nearest_weak": {
+        "asset_id": "syferfontein_18d_clear",
+        "different_area_fraction_by_frame": [
+          0.37545,
+          0.40923,
+          0.44238
+        ],
+        "min_different_area_fraction": 0.37545,
+        "mean_absolute_rgb": 16.688
+      },
+      "comparisons_to_all_weak_pair_members": {
+        "geislingen_an_der_steige": {
+          "different_area_fraction_by_frame": [
+            0.58181,
+            0.6147,
+            0.64301
+          ],
+          "min_different_area_fraction": 0.58181,
+          "mean_absolute_rgb": 24.5512
+        },
+        "illovo_beach_balcony": {
+          "different_area_fraction_by_frame": [
+            0.63271,
+            0.65565,
+            0.68154
+          ],
+          "min_different_area_fraction": 0.63271,
+          "mean_absolute_rgb": 26.824
+        },
+        "kloofendal_43d_clear": {
+          "different_area_fraction_by_frame": [
+            0.63566,
+            0.61174,
+            0.58728
+          ],
+          "min_different_area_fraction": 0.58728,
+          "mean_absolute_rgb": 24.6296
+        },
+        "lonely_road_afternoon": {
+          "different_area_fraction_by_frame": [
+            0.63154,
+            0.60394,
+            0.57706
+          ],
+          "min_different_area_fraction": 0.57706,
+          "mean_absolute_rgb": 26.4599
+        },
+        "pizzo_pernice": {
+          "different_area_fraction_by_frame": [
+            0.62867,
+            0.64032,
+            0.64534
+          ],
+          "min_different_area_fraction": 0.62867,
+          "mean_absolute_rgb": 27.431
+        },
+        "syferfontein_18d_clear": {
+          "different_area_fraction_by_frame": [
+            0.37545,
+            0.40923,
+            0.44238
+          ],
+          "min_different_area_fraction": 0.37545,
+          "mean_absolute_rgb": 16.688
+        },
+        "valley_of_desolation": {
+          "different_area_fraction_by_frame": [
+            0.59928,
+            0.61935,
+            0.64597
+          ],
+          "min_different_area_fraction": 0.59928,
+          "mean_absolute_rgb": 26.2191
+        }
+      }
+    },
+    {
+      "recipe": {
+        "asset_id": "greenwich_park",
+        "yaw_degrees": 150,
+        "horizon_row_px": 137,
+        "scene": "晴阴交错的河谷天际线"
+      },
+      "authors": {
+        "Andreas Mischok": "All"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "greenwich_park",
+          "asset_url": "https://polyhaven.com/a/greenwich_park",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/greenwich_park_2k.hdr",
+          "official_md5": "52f0001a47985a0032cc21ac5e16c766",
+          "raw_sha256": "033f10a0fe70348530cca93ece6f2ec5bae0a0aed6472d4d4d3104694ad04d87",
+          "raw_bytes": 7033336
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "8c707f78ca684cc232b762debcc3aba8ccc1e66c57167296d0d6b7216cfbf89e",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 150.0,
+        "horizon_row_px": 137.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          2.3002700805664062,
+          1.994420051574707,
+          1.5556399822235107
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 38.28751956407214,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.8559136525897488,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "76c52098e0ce5c6b0bc9f41d0d8b738768271da48a8ecf6aea2a007c7553827e",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 14.597,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        51.478275,
+        -0.000731
+      ],
+      "nearest_locked": {
+        "asset_id": "frozen_lake",
+        "different_area_fraction_by_frame": [
+          0.36819,
+          0.36192,
+          0.37652
+        ],
+        "min_different_area_fraction": 0.36192,
+        "mean_absolute_rgb": 21.5567
+      },
+      "nearest_weak": {
+        "asset_id": "valley_of_desolation",
+        "different_area_fraction_by_frame": [
+          0.59686,
+          0.5862,
+          0.581
+        ],
+        "min_different_area_fraction": 0.581,
+        "mean_absolute_rgb": 32.4384
+      },
+      "comparisons_to_all_weak_pair_members": {
+        "geislingen_an_der_steige": {
+          "different_area_fraction_by_frame": [
+            0.62106,
+            0.61219,
+            0.60824
+          ],
+          "min_different_area_fraction": 0.60824,
+          "mean_absolute_rgb": 31.8714
+        },
+        "illovo_beach_balcony": {
+          "different_area_fraction_by_frame": [
+            0.631,
+            0.619,
+            0.61461
+          ],
+          "min_different_area_fraction": 0.61461,
+          "mean_absolute_rgb": 35.4563
+        },
+        "kloofendal_43d_clear": {
+          "different_area_fraction_by_frame": [
+            0.59185,
+            0.59373,
+            0.60072
+          ],
+          "min_different_area_fraction": 0.59185,
+          "mean_absolute_rgb": 32.4173
+        },
+        "lonely_road_afternoon": {
+          "different_area_fraction_by_frame": [
+            0.59265,
+            0.5983,
+            0.60959
+          ],
+          "min_different_area_fraction": 0.59265,
+          "mean_absolute_rgb": 32.8107
+        },
+        "pizzo_pernice": {
+          "different_area_fraction_by_frame": [
+            0.64131,
+            0.63934,
+            0.63002
+          ],
+          "min_different_area_fraction": 0.63002,
+          "mean_absolute_rgb": 37.8637
+        },
+        "syferfontein_18d_clear": {
+          "different_area_fraction_by_frame": [
+            0.60681,
+            0.60045,
+            0.59471
+          ],
+          "min_different_area_fraction": 0.59471,
+          "mean_absolute_rgb": 28.5981
+        },
+        "valley_of_desolation": {
+          "different_area_fraction_by_frame": [
+            0.59686,
+            0.5862,
+            0.581
+          ],
+          "min_different_area_fraction": 0.581,
+          "mean_absolute_rgb": 32.4384
+        }
+      }
+    },
+    {
+      "recipe": {
+        "asset_id": "castel_st_angelo_roof",
+        "yaw_degrees": 253,
+        "horizon_row_px": 142,
+        "scene": "古城天际线及远方穹顶"
+      },
+      "authors": {
+        "Andreas Mischok": "All"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "castel_st_angelo_roof",
+          "asset_url": "https://polyhaven.com/a/castel_st_angelo_roof",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/castel_st_angelo_roof_2k.hdr",
+          "official_md5": "564bd27feb8f81fa616f0bf1c19ae5f6",
+          "raw_sha256": "0d5690f8b6dfeeebbdb19841b8ee21e973e5a9c047af5dbdf2223a842d326aac",
+          "raw_bytes": 6438419
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "abd4992a1fd83f387cfadeee3bad33ac5b3ab5a53192631bcd2729d8d32f5963",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 253.0,
+        "horizon_row_px": 142.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          0.7886599898338318,
+          0.8041300177574158,
+          0.7580400109291077
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 36.94029294648295,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.3895517612985788,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "498a6930b6a2f895248fc97b6f871af4ba297c40b4ccdfd12da7a82d9a2d1b09",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 15.398,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        41.902965545570176,
+        12.46636020524761
+      ],
+      "nearest_locked": {
+        "asset_id": "bloem_hill_03",
+        "different_area_fraction_by_frame": [
+          0.37321,
+          0.39328,
+          0.40869
+        ],
+        "min_different_area_fraction": 0.37321,
+        "mean_absolute_rgb": 16.2484
+      },
+      "nearest_weak": {
+        "asset_id": "pizzo_pernice",
+        "different_area_fraction_by_frame": [
+          0.91873,
+          0.92142,
+          0.92303
+        ],
+        "min_different_area_fraction": 0.91873,
+        "mean_absolute_rgb": 50.702
+      },
+      "comparisons_to_all_weak_pair_members": {
+        "geislingen_an_der_steige": {
+          "different_area_fraction_by_frame": [
+            0.99453,
+            0.99489,
+            0.99435
+          ],
+          "min_different_area_fraction": 0.99435,
+          "mean_absolute_rgb": 47.6449
+        },
+        "illovo_beach_balcony": {
+          "different_area_fraction_by_frame": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "min_different_area_fraction": 1.0,
+          "mean_absolute_rgb": 52.5958
+        },
+        "kloofendal_43d_clear": {
+          "different_area_fraction_by_frame": [
+            0.95323,
+            0.94875,
+            0.94462
+          ],
+          "min_different_area_fraction": 0.94462,
+          "mean_absolute_rgb": 51.2997
+        },
+        "lonely_road_afternoon": {
+          "different_area_fraction_by_frame": [
+            0.97634,
+            0.9681,
+            0.9569
+          ],
+          "min_different_area_fraction": 0.9569,
+          "mean_absolute_rgb": 49.8005
+        },
+        "pizzo_pernice": {
+          "different_area_fraction_by_frame": [
+            0.91873,
+            0.92142,
+            0.92303
+          ],
+          "min_different_area_fraction": 0.91873,
+          "mean_absolute_rgb": 50.702
+        },
+        "syferfontein_18d_clear": {
+          "different_area_fraction_by_frame": [
+            0.95556,
+            0.9586,
+            0.95968
+          ],
+          "min_different_area_fraction": 0.95556,
+          "mean_absolute_rgb": 42.1063
+        },
+        "valley_of_desolation": {
+          "different_area_fraction_by_frame": [
+            0.9759,
+            0.9776,
+            0.9793
+          ],
+          "min_different_area_fraction": 0.9759,
+          "mean_absolute_rgb": 46.7124
+        }
+      }
+    },
+    {
+      "recipe": {
+        "asset_id": "blaubeuren_hillside",
+        "yaw_degrees": 135,
+        "horizon_row_px": 139,
+        "scene": "晴日山谷和远处红瓦小镇"
+      },
+      "authors": {
+        "Andreas Mischok": "All"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "blaubeuren_hillside",
+          "asset_url": "https://polyhaven.com/a/blaubeuren_hillside",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/blaubeuren_hillside_2k.hdr",
+          "official_md5": "d7c1c1e2c67d6d4d423f671152006bb3",
+          "raw_sha256": "45cf4af8df1cfbc04bcdbf481dbf00ca757a9e174c8cc8c42d9a746b9c3ae496",
+          "raw_bytes": 6787699
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "567ca74caf1f2e44eaa3284559ea2443c16aab6bb271bad6408b8524d025f21e",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 135.0,
+        "horizon_row_px": 139.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          3.301919937133789,
+          2.7526700496673584,
+          2.179680109024048
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 54.57243228977483,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.8223950966525223,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "6e46ba2648cae98a48b4a2ff0e0ed7e2108d3ee0bb24222b90f3262c973d9d40",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 11.059,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        48.400316,
+        9.812415
+      ],
+      "nearest_locked": {
+        "asset_id": "derelict_overpass",
+        "different_area_fraction_by_frame": [
+          0.35573,
+          0.35681,
+          0.37025
+        ],
+        "min_different_area_fraction": 0.35573,
+        "mean_absolute_rgb": 22.0058
+      },
+      "nearest_weak": {
+        "asset_id": "lonely_road_afternoon",
+        "different_area_fraction_by_frame": [
+          0.51129,
+          0.50556,
+          0.51183
+        ],
+        "min_different_area_fraction": 0.50556,
+        "mean_absolute_rgb": 61.353
+      },
+      "comparisons_to_all_weak_pair_members": {
+        "geislingen_an_der_steige": {
+          "different_area_fraction_by_frame": [
+            0.72222,
+            0.725,
+            0.72536
+          ],
+          "min_different_area_fraction": 0.72222,
+          "mean_absolute_rgb": 64.9635
+        },
+        "illovo_beach_balcony": {
+          "different_area_fraction_by_frame": [
+            0.74821,
+            0.74892,
+            0.74973
+          ],
+          "min_different_area_fraction": 0.74821,
+          "mean_absolute_rgb": 70.3956
+        },
+        "kloofendal_43d_clear": {
+          "different_area_fraction_by_frame": [
+            0.52312,
+            0.51792,
+            0.52527
+          ],
+          "min_different_area_fraction": 0.51792,
+          "mean_absolute_rgb": 62.999
+        },
+        "lonely_road_afternoon": {
+          "different_area_fraction_by_frame": [
+            0.51129,
+            0.50556,
+            0.51183
+          ],
+          "min_different_area_fraction": 0.50556,
+          "mean_absolute_rgb": 61.353
+        },
+        "pizzo_pernice": {
+          "different_area_fraction_by_frame": [
+            0.72446,
+            0.71998,
+            0.71962
+          ],
+          "min_different_area_fraction": 0.71962,
+          "mean_absolute_rgb": 71.5735
+        },
+        "syferfontein_18d_clear": {
+          "different_area_fraction_by_frame": [
+            0.69032,
+            0.68638,
+            0.6862
+          ],
+          "min_different_area_fraction": 0.6862,
+          "mean_absolute_rgb": 60.6759
+        },
+        "valley_of_desolation": {
+          "different_area_fraction_by_frame": [
+            0.64659,
+            0.64991,
+            0.65466
+          ],
+          "min_different_area_fraction": 0.64659,
+          "mean_absolute_rgb": 60.2133
+        }
+      }
+    },
+    {
+      "recipe": {
+        "asset_id": "blue_lagoon",
+        "yaw_degrees": 255,
+        "horizon_row_px": 130,
+        "scene": "海面和远处防波堤"
+      },
+      "authors": {
+        "Greg Zaal": "All"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "blue_lagoon",
+          "asset_url": "https://polyhaven.com/a/blue_lagoon",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/blue_lagoon_2k.hdr",
+          "official_md5": "b7b214ffbe189f661be2580f4373a281",
+          "raw_sha256": "213889ed038d751551b7ec43c4857eeac3e045247b3646b4d318f492eb7d7ab1",
+          "raw_bytes": 6081109
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "22bc0882cf2b741c3bc2c2fbc4e8c7ee359f77793be1371f3c3d60d91644c9de",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 255.0,
+        "horizon_row_px": 130.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          1.162369966506958,
+          1.1133999824523926,
+          0.9706500172615051
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 23.14531586048222,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.1356915538492625,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "fcc26f11dddc5d758002e8e3e59e9479fb712891585cfed445d44f807c77453c",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 14.063,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        -29.8126,
+        31.0405
+      ],
+      "nearest_locked": {
+        "asset_id": "snow_field",
+        "different_area_fraction_by_frame": [
+          0.20681,
+          0.17007,
+          0.13862
+        ],
+        "min_different_area_fraction": 0.13862,
+        "mean_absolute_rgb": 13.4804
+      },
+      "nearest_weak": {
+        "asset_id": "pizzo_pernice",
+        "different_area_fraction_by_frame": [
+          0.63136,
+          0.64158,
+          0.65341
+        ],
+        "min_different_area_fraction": 0.63136,
+        "mean_absolute_rgb": 32.7633
+      },
+      "comparisons_to_all_weak_pair_members": {
+        "geislingen_an_der_steige": {
+          "different_area_fraction_by_frame": [
+            0.71765,
+            0.73011,
+            0.744
+          ],
+          "min_different_area_fraction": 0.71765,
+          "mean_absolute_rgb": 30.2158
+        },
+        "illovo_beach_balcony": {
+          "different_area_fraction_by_frame": [
+            0.73781,
+            0.75538,
+            0.77133
+          ],
+          "min_different_area_fraction": 0.73781,
+          "mean_absolute_rgb": 34.2404
+        },
+        "kloofendal_43d_clear": {
+          "different_area_fraction_by_frame": [
+            0.7672,
+            0.74946,
+            0.72948
+          ],
+          "min_different_area_fraction": 0.72948,
+          "mean_absolute_rgb": 33.9424
+        },
+        "lonely_road_afternoon": {
+          "different_area_fraction_by_frame": [
+            0.75717,
+            0.73889,
+            0.71882
+          ],
+          "min_different_area_fraction": 0.71882,
+          "mean_absolute_rgb": 33.5868
+        },
+        "pizzo_pernice": {
+          "different_area_fraction_by_frame": [
+            0.63136,
+            0.64158,
+            0.65341
+          ],
+          "min_different_area_fraction": 0.63136,
+          "mean_absolute_rgb": 32.7633
+        },
+        "syferfontein_18d_clear": {
+          "different_area_fraction_by_frame": [
+            0.63898,
+            0.64848,
+            0.66425
+          ],
+          "min_different_area_fraction": 0.63898,
+          "mean_absolute_rgb": 23.7693
+        },
+        "valley_of_desolation": {
+          "different_area_fraction_by_frame": [
+            0.71371,
+            0.71927,
+            0.7319
+          ],
+          "min_different_area_fraction": 0.71371,
+          "mean_absolute_rgb": 31.3683
+        }
+      }
+    },
+    {
+      "recipe": {
+        "asset_id": "wobbly_bridge",
+        "yaw_degrees": 285,
+        "horizon_row_px": 140,
+        "scene": "远坡金绿色灌木和树林"
+      },
+      "authors": {
+        "Greg Zaal": "All"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "wobbly_bridge",
+          "asset_url": "https://polyhaven.com/a/wobbly_bridge",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/wobbly_bridge_2k.hdr",
+          "official_md5": "4efc4bf17c328e761e41d7e39ff52293",
+          "raw_sha256": "6ab6c9936f22f6a15d1bb687e9b2f8b515f0aa8d42025ba896941b344f5aa391",
+          "raw_bytes": 6182152
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "419d22772caeb93aa5afe2ac447cd2a3a510a5952bb71518a44bf95fa11b5710",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 285.0,
+        "horizon_row_px": 140.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          0.2612000107765198,
+          0.22906999289989471,
+          0.1786700040102005
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 69.62926397305648,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 2.029734121371321,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "1f656af5497c59a53b94b131a541ee446ec8adee8ec2ce3a3b80e35fabcf8006",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 15.374,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        -29.00795,
+        29.41795
+      ],
+      "nearest_locked": {
+        "asset_id": "sunny_country_road",
+        "different_area_fraction_by_frame": [
+          0.52742,
+          0.53073,
+          0.54077
+        ],
+        "min_different_area_fraction": 0.52742,
+        "mean_absolute_rgb": 37.5398
+      },
+      "nearest_weak": {
+        "asset_id": "kloofendal_43d_clear",
+        "different_area_fraction_by_frame": [
+          0.74892,
+          0.74892,
+          0.75116
+        ],
+        "min_different_area_fraction": 0.74892,
+        "mean_absolute_rgb": 89.2448
+      },
+      "comparisons_to_all_weak_pair_members": {
+        "geislingen_an_der_steige": {
+          "different_area_fraction_by_frame": [
+            0.88817,
+            0.88593,
+            0.88826
+          ],
+          "min_different_area_fraction": 0.88593,
+          "mean_absolute_rgb": 91.1033
+        },
+        "illovo_beach_balcony": {
+          "different_area_fraction_by_frame": [
+            0.89794,
+            0.8974,
+            0.89875
+          ],
+          "min_different_area_fraction": 0.8974,
+          "mean_absolute_rgb": 96.2262
+        },
+        "kloofendal_43d_clear": {
+          "different_area_fraction_by_frame": [
+            0.74892,
+            0.74892,
+            0.75116
+          ],
+          "min_different_area_fraction": 0.74892,
+          "mean_absolute_rgb": 89.2448
+        },
+        "lonely_road_afternoon": {
+          "different_area_fraction_by_frame": [
+            0.76237,
+            0.76434,
+            0.7664
+          ],
+          "min_different_area_fraction": 0.76237,
+          "mean_absolute_rgb": 87.7094
+        },
+        "pizzo_pernice": {
+          "different_area_fraction_by_frame": [
+            0.89901,
+            0.89785,
+            0.89973
+          ],
+          "min_different_area_fraction": 0.89785,
+          "mean_absolute_rgb": 96.557
+        },
+        "syferfontein_18d_clear": {
+          "different_area_fraction_by_frame": [
+            0.88289,
+            0.88342,
+            0.88199
+          ],
+          "min_different_area_fraction": 0.88199,
+          "mean_absolute_rgb": 86.2664
+        },
+        "valley_of_desolation": {
+          "different_area_fraction_by_frame": [
+            0.8319,
+            0.83306,
+            0.83423
+          ],
+          "min_different_area_fraction": 0.8319,
+          "mean_absolute_rgb": 87.8914
+        }
+      }
+    },
+    {
+      "recipe": {
+        "asset_id": "rogland_overcast",
+        "yaw_degrees": 135,
+        "horizon_row_px": 138,
+        "scene": "积雨云与远处干旱岩谷"
+      },
+      "authors": {
+        "Greg Zaal": "All"
+      },
+      "source": {
+        "stage": "CPU guide before original H3 VAE, isolated rank-3 correction and Hypit",
+        "donor": {
+          "asset_id": "rogland_overcast",
+          "asset_url": "https://polyhaven.com/a/rogland_overcast",
+          "license_id": "CC0-1.0",
+          "license_url": "https://polyhaven.com/license",
+          "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/rogland_overcast_2k.hdr",
+          "official_md5": "0fbacffd3a5db21603fca38105c8e542",
+          "raw_sha256": "fcbe1152eab6ab3a8b6dc3933491107864e4f59e0189b429b0b24bfdc7475257",
+          "raw_bytes": 5949699
+        },
+        "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+        "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+        "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+        "controls_sha256": "2743d4a93d3f79e242e3ef5100914aa2da06f1d610326513873361e55b27098c",
+        "frames": 144,
+        "fps": 24,
+        "yaw_degrees": 135.0,
+        "horizon_row_px": 138.0,
+        "focal_length_px": 495.0,
+        "constant_rgb_gain": [
+          1.4861400127410889,
+          1.2969599962234497,
+          1.0116300582885742
+        ],
+        "median_tracked_rail_columns": 338.0,
+        "median_core_rgb_change_0_to_255": 62.245044412958805,
+        "median_editable_core_pixels": 90310,
+        "uncomposited_background_rgb_step_p95": 0.7724969690846636,
+        "original_car_road_unmasked_pixels_changed": 0,
+        "preview_sha256": "ff3cf166243d0ff088a1a8b6c650f6b7c137715192aa87c6033d26d011a0002b",
+        "preview_original_pcm_identical": true,
+        "elapsed_s": 15.468,
+        "modelarts_requests": 0,
+        "hypit_outputs": 0
+      },
+      "catalog_site_coordinates": [
+        -29.68232655273397,
+        17.949190420193943
+      ],
+      "nearest_locked": {
+        "asset_id": "farm_field",
+        "different_area_fraction_by_frame": [
+          0.6302,
+          0.60547,
+          0.57446
+        ],
+        "min_different_area_fraction": 0.57446,
+        "mean_absolute_rgb": 35.2579
+      },
+      "nearest_weak": {
+        "asset_id": "lonely_road_afternoon",
+        "different_area_fraction_by_frame": [
+          0.80869,
+          0.80269,
+          0.79292
+        ],
+        "min_different_area_fraction": 0.79292,
+        "mean_absolute_rgb": 81.6879
+      },
+      "comparisons_to_all_weak_pair_members": {
+        "geislingen_an_der_steige": {
+          "different_area_fraction_by_frame": [
+            0.86004,
+            0.86102,
+            0.8603
+          ],
+          "min_different_area_fraction": 0.86004,
+          "mean_absolute_rgb": 81.0069
+        },
+        "illovo_beach_balcony": {
+          "different_area_fraction_by_frame": [
+            0.85968,
+            0.85977,
+            0.85959
+          ],
+          "min_different_area_fraction": 0.85959,
+          "mean_absolute_rgb": 86.4052
+        },
+        "kloofendal_43d_clear": {
+          "different_area_fraction_by_frame": [
+            0.85654,
+            0.85287,
+            0.84642
+          ],
+          "min_different_area_fraction": 0.84642,
+          "mean_absolute_rgb": 84.4278
+        },
+        "lonely_road_afternoon": {
+          "different_area_fraction_by_frame": [
+            0.80869,
+            0.80269,
+            0.79292
+          ],
+          "min_different_area_fraction": 0.79292,
+          "mean_absolute_rgb": 81.6879
+        },
+        "pizzo_pernice": {
+          "different_area_fraction_by_frame": [
+            0.85797,
+            0.85923,
+            0.85869
+          ],
+          "min_different_area_fraction": 0.85797,
+          "mean_absolute_rgb": 85.5915
+        },
+        "syferfontein_18d_clear": {
+          "different_area_fraction_by_frame": [
+            0.84946,
+            0.8509,
+            0.85063
+          ],
+          "min_different_area_fraction": 0.84946,
+          "mean_absolute_rgb": 76.5387
+        },
+        "valley_of_desolation": {
+          "different_area_fraction_by_frame": [
+            0.83978,
+            0.83996,
+            0.84319
+          ],
+          "min_different_area_fraction": 0.83978,
+          "mean_absolute_rgb": 78.0364
+        }
+      }
+    }
+  ]
+}

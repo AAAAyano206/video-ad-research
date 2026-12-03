@@ -1,0 +1,1539 @@
+{
+  "same_original_h3_cabin_master": true,
+  "real_original_h3_vae_runs": true,
+  "scope": "two fictional identity clips, fixed seating and small head motion",
+  "records": {
+    "E": {
+      "actual_hypit": {
+        "scope": "one actual same-shot part replacement and its original Hypit comparison",
+        "original_master_sha256": "1e07c15725dfc4a958a086fc33025a678b4f9b68ac15bc92cfa6bc4409ea3f13",
+        "master": {
+          "file_sha256": "8749b1ba8f2d9eec50adcbe5f022ba4dafacfab1b6915c1be688bc9342dcf9fe",
+          "hypit_picture_archive_sha256": "842a89e2ef60dd1423367644a168c6cf657576fe3c11e224d1f246b643b5820b",
+          "decoded_rgb_frames_sha256": "f145ae16db4da924b4fa5bbe7b2168d7be8a3e1c54b7710f0acd1920bb8deefe",
+          "decoded_pcm_sha256": "2c198ff4009f08f2a7a42f363932f27756157ad938bbe64059374ffa2a53f64f",
+          "decoded_frames": 144,
+          "id": "master",
+          "file": "master.mp4",
+          "source_sha256": "ba39d7bb1e17961267adbf56aa976c31c8679bd717ecc22110a02f35f3c0307d",
+          "original_input_sha256": "1e07c15725dfc4a958a086fc33025a678b4f9b68ac15bc92cfa6bc4409ea3f13",
+          "hypit_build_id": "bld_20261203T063943520Z_C1FAF4C7A6",
+          "delivery_crf": 1
+        },
+        "variant": {
+          "file_sha256": "843ff568697b4b9ffa8a3bbdde411df262c3b9bc230a21b9d70e689a0caf28d5",
+          "hypit_picture_archive_sha256": "f5e329dd05b4d0f70d93840da145bfee9b1cc01af53ba6a3560dceb3cf2a9536",
+          "decoded_rgb_frames_sha256": "2f23213097190ede5d93fe5c607b66310750a1b78d2544df2dbc13d236125509",
+          "decoded_pcm_sha256": "2c198ff4009f08f2a7a42f363932f27756157ad938bbe64059374ffa2a53f64f",
+          "decoded_frames": 144,
+          "id": "replacement",
+          "file": "replacement.mp4",
+          "source_sha256": "3a0e425878f30b53ec76a693d8cadc4ae7ea51ea6d41a4ca98425e841c87e359",
+          "original_input_sha256": "3a0e425878f30b53ec76a693d8cadc4ae7ea51ea6d41a4ca98425e841c87e359",
+          "hypit_build_id": "bld_20261203T064152847Z_59E5C4C62A",
+          "delivery_crf": 1,
+          "changed_frames_vs_master": 144
+        },
+        "timeline": {
+          "width": 576,
+          "height": 384,
+          "fps": 24,
+          "frames": 144,
+          "duration_s": 6.0
+        },
+        "hypit_builds": [
+          {
+            "name": "mother",
+            "build_id": "bld_20261203T063943520Z_C1FAF4C7A6",
+            "targets": [
+              "master"
+            ],
+            "local_operations": 3,
+            "external_provider_requests": 0,
+            "build_wall_s": 17.767,
+            "capabilities": [
+              "inspect-media",
+              "normalize-media",
+              "transform-media"
+            ]
+          },
+          {
+            "name": "delivery",
+            "build_id": "bld_20261203T064152847Z_59E5C4C62A",
+            "targets": [
+              "replacement"
+            ],
+            "local_operations": 3,
+            "external_provider_requests": 0,
+            "build_wall_s": 13.752,
+            "capabilities": [
+              "inspect-media",
+              "normalize-media",
+              "transform-media"
+            ]
+          }
+        ],
+        "hypit_local_operations": 6,
+        "hypit_external_provider_requests": 0,
+        "audio": {
+          "source_decoded_pcm_sha256": "2c198ff4009f08f2a7a42f363932f27756157ad938bbe64059374ffa2a53f64f",
+          "delivery_decoded_pcm_sha256": "2c198ff4009f08f2a7a42f363932f27756157ad938bbe64059374ffa2a53f64f",
+          "pcm_identical_to_source": true,
+          "source_samples_per_channel": 288000,
+          "delivery_decode_samples_per_channel": 288000,
+          "timeline_samples_per_channel": 288000,
+          "verification_pcm_sample_rate": 48000,
+          "delivery_aac_sample_rate": 32000,
+          "audio_mode": "copy original AAC packets"
+        },
+        "native_receipt_sha256": "c6fbf3640284c97f8678bea4b4f2a120b1600348564dc75ef7832b0d21d8a834",
+        "candidate": {
+          "sha256": "3a0e425878f30b53ec76a693d8cadc4ae7ea51ea6d41a4ca98425e841c87e359",
+          "native_decode": "passenger-e-isolated",
+          "highpass_guide_share": 0.18
+        }
+      },
+      "actual_protection": {
+        "source_to_guide": {
+          "frames": 144,
+          "median_frame_rgb_mae": 83.83728411169997,
+          "p95_frame_rgb_mae": 92.95566624287186
+        },
+        "candidate_to_guide": {
+          "frames": 144,
+          "median_frame_rgb_mae": 8.288221421402152,
+          "p95_frame_rgb_mae": 8.50013872589065
+        },
+        "candidate_to_source_in_edit": {
+          "frames": 144,
+          "median_frame_rgb_mae": 88.08583210967012,
+          "p95_frame_rgb_mae": 97.4378719095585
+        },
+        "candidate_to_source_in_protected": {
+          "driver": {
+            "frames": 144,
+            "median_frame_rgb_mae": 0.7267737814465409,
+            "p95_frame_rgb_mae": 0.8135002292976938
+          },
+          "dashboard": {
+            "frames": 144,
+            "median_frame_rgb_mae": 0.46813582598105896,
+            "p95_frame_rgb_mae": 0.5067851451669323
+          },
+          "glass_trim": {
+            "frames": 144,
+            "median_frame_rgb_mae": 0.7577675884645692,
+            "p95_frame_rgb_mae": 0.8440834113397536
+          },
+          "outside": {
+            "frames": 144,
+            "median_frame_rgb_mae": 0.7219446265748006,
+            "p95_frame_rgb_mae": 0.8139154382773589
+          }
+        }
+      },
+      "source_crop_scale_and_body": {
+        "id": "passenger-e",
+        "frames": 144,
+        "source_sha256": "1e07c15725dfc4a958a086fc33025a678b4f9b68ac15bc92cfa6bc4409ea3f13",
+        "sized_source_sha256": "ba39d7bb1e17961267adbf56aa976c31c8679bd717ecc22110a02f35f3c0307d",
+        "controls_sha256": "a62fdbc1f32fb4a6d1904523c68c8962c399821b21f1191be7820c147fda9801",
+        "preview_sha256": "663fe2b02d262112662228e7b8557eda8f2bed6860b4944befe7a6a6dfd8ec04",
+        "preview_pcm_identical": true,
+        "source": {
+          "generator": "built-in ImageGen",
+          "image_id": "passenger-e",
+          "sha256": "8ffca5e55460ba32877cc82b7c7192a89b9af7e79dcb5db75da017657c3ecba7",
+          "entirely_fictional": true,
+          "original_h3_source": false,
+          "plate_resolution": [
+            1254,
+            1254
+          ],
+          "used_cell": "upper-left",
+          "nominal_view_yaw_degrees": 0,
+          "available_reference_yaw_degrees": [
+            0,
+            20,
+            40,
+            60
+          ],
+          "screen_rgb": [
+            41,
+            126,
+            79
+          ],
+          "despill": "sampled screen subtraction and edge-safe premultiplied resampling"
+        },
+        "h3_posture_controls_sha256": "d5b451100163c1e3103337507aaf733fe0b339e4e24bedd3b40bbbb1b40ee2da",
+        "new_H3_jobs": 0,
+        "new_Hypit_builds": 0,
+        "new_delivery_clips": 0,
+        "stage": "CPU preview, still portrait tracking feasibility",
+        "protected_pixels_changed": {
+          "guard_driver": 0,
+          "guard_dashboard": 0,
+          "guard_glass_trim": 0,
+          "guard_outside": 0
+        },
+        "head_pixels_gt_0_8_range": [
+          6077,
+          6747
+        ],
+        "head_guard_clip_fraction_max": 0.006641366223908918,
+        "head_track_nonzero_motion_frames": 123,
+        "head_track_extent_px": [
+          5.188,
+          4.066
+        ],
+        "maximum_per_frame_head_motion_px": 0.8080418953791161,
+        "tracked_eye_midpoints_xy": [
+          [
+            184.706,
+            105.799
+          ],
+          [
+            184.713,
+            105.778
+          ],
+          [
+            184.728,
+            105.739
+          ],
+          [
+            184.754,
+            105.708
+          ],
+          [
+            184.803,
+            105.679
+          ],
+          [
+            184.865,
+            105.649
+          ],
+          [
+            184.913,
+            105.624
+          ],
+          [
+            184.94,
+            105.603
+          ],
+          [
+            184.959,
+            105.574
+          ],
+          [
+            184.978,
+            105.54
+          ],
+          [
+            184.994,
+            105.513
+          ],
+          [
+            185.004,
+            105.496
+          ],
+          [
+            185.015,
+            105.481
+          ],
+          [
+            185.027,
+            105.466
+          ],
+          [
+            185.035,
+            105.458
+          ],
+          [
+            185.029,
+            105.469
+          ],
+          [
+            184.996,
+            105.496
+          ],
+          [
+            184.929,
+            105.509
+          ],
+          [
+            184.848,
+            105.489
+          ],
+          [
+            184.789,
+            105.456
+          ],
+          [
+            184.759,
+            105.437
+          ],
+          [
+            184.739,
+            105.434
+          ],
+          [
+            184.72,
+            105.437
+          ],
+          [
+            184.701,
+            105.437
+          ],
+          [
+            184.675,
+            105.425
+          ],
+          [
+            184.627,
+            105.393
+          ],
+          [
+            184.567,
+            105.342
+          ],
+          [
+            184.556,
+            105.254
+          ],
+          [
+            184.706,
+            105.029
+          ],
+          [
+            185.099,
+            104.553
+          ],
+          [
+            185.621,
+            103.937
+          ],
+          [
+            186.007,
+            103.486
+          ],
+          [
+            186.152,
+            103.351
+          ],
+          [
+            186.152,
+            103.463
+          ],
+          [
+            186.119,
+            103.687
+          ],
+          [
+            186.1,
+            103.891
+          ],
+          [
+            186.083,
+            104.019
+          ],
+          [
+            186.05,
+            104.113
+          ],
+          [
+            186.015,
+            104.225
+          ],
+          [
+            185.994,
+            104.355
+          ],
+          [
+            185.987,
+            104.47
+          ],
+          [
+            185.977,
+            104.571
+          ],
+          [
+            185.95,
+            104.681
+          ],
+          [
+            185.919,
+            104.791
+          ],
+          [
+            185.919,
+            104.867
+          ],
+          [
+            185.986,
+            104.906
+          ],
+          [
+            186.133,
+            104.935
+          ],
+          [
+            186.321,
+            104.967
+          ],
+          [
+            186.498,
+            104.997
+          ],
+          [
+            186.678,
+            105.027
+          ],
+          [
+            186.907,
+            105.057
+          ],
+          [
+            187.2,
+            105.062
+          ],
+          [
+            187.521,
+            105.029
+          ],
+          [
+            187.813,
+            104.987
+          ],
+          [
+            188.054,
+            104.954
+          ],
+          [
+            188.296,
+            104.904
+          ],
+          [
+            188.59,
+            104.832
+          ],
+          [
+            188.908,
+            104.769
+          ],
+          [
+            189.194,
+            104.728
+          ],
+          [
+            189.414,
+            104.696
+          ],
+          [
+            189.556,
+            104.664
+          ],
+          [
+            189.634,
+            104.634
+          ],
+          [
+            189.693,
+            104.606
+          ],
+          [
+            189.744,
+            104.587
+          ],
+          [
+            189.653,
+            104.64
+          ],
+          [
+            189.248,
+            104.845
+          ],
+          [
+            188.682,
+            105.14
+          ],
+          [
+            188.345,
+            105.334
+          ],
+          [
+            188.293,
+            105.35
+          ],
+          [
+            188.295,
+            105.264
+          ],
+          [
+            188.272,
+            105.165
+          ],
+          [
+            188.281,
+            105.086
+          ],
+          [
+            188.338,
+            105.032
+          ],
+          [
+            188.409,
+            104.999
+          ],
+          [
+            188.457,
+            104.986
+          ],
+          [
+            188.47,
+            104.989
+          ],
+          [
+            188.457,
+            105.007
+          ],
+          [
+            188.434,
+            105.032
+          ],
+          [
+            188.42,
+            105.05
+          ],
+          [
+            188.425,
+            105.054
+          ],
+          [
+            188.452,
+            105.045
+          ],
+          [
+            188.487,
+            105.03
+          ],
+          [
+            188.515,
+            105.018
+          ],
+          [
+            188.544,
+            105.017
+          ],
+          [
+            188.596,
+            105.025
+          ],
+          [
+            188.653,
+            105.019
+          ],
+          [
+            188.683,
+            104.988
+          ],
+          [
+            188.699,
+            104.949
+          ],
+          [
+            188.732,
+            104.916
+          ],
+          [
+            188.787,
+            104.886
+          ],
+          [
+            188.844,
+            104.858
+          ],
+          [
+            188.879,
+            104.839
+          ],
+          [
+            188.878,
+            104.831
+          ],
+          [
+            188.842,
+            104.831
+          ],
+          [
+            188.789,
+            104.835
+          ],
+          [
+            188.748,
+            104.838
+          ],
+          [
+            188.726,
+            104.839
+          ],
+          [
+            188.711,
+            104.836
+          ],
+          [
+            188.693,
+            104.825
+          ],
+          [
+            188.651,
+            104.768
+          ],
+          [
+            188.521,
+            104.55
+          ],
+          [
+            188.23,
+            104.048
+          ],
+          [
+            187.84,
+            103.369
+          ],
+          [
+            187.532,
+            102.826
+          ],
+          [
+            187.387,
+            102.564
+          ],
+          [
+            187.355,
+            102.49
+          ],
+          [
+            187.369,
+            102.49
+          ],
+          [
+            187.39,
+            102.51
+          ],
+          [
+            187.402,
+            102.528
+          ],
+          [
+            187.407,
+            102.535
+          ],
+          [
+            187.412,
+            102.533
+          ],
+          [
+            187.42,
+            102.527
+          ],
+          [
+            187.43,
+            102.52
+          ],
+          [
+            187.448,
+            102.517
+          ],
+          [
+            187.483,
+            102.516
+          ],
+          [
+            187.528,
+            102.518
+          ],
+          [
+            187.56,
+            102.522
+          ],
+          [
+            187.571,
+            102.535
+          ],
+          [
+            187.565,
+            102.55
+          ],
+          [
+            187.558,
+            102.538
+          ],
+          [
+            187.57,
+            102.47
+          ],
+          [
+            187.61,
+            102.369
+          ],
+          [
+            187.693,
+            102.272
+          ],
+          [
+            187.847,
+            102.195
+          ],
+          [
+            188.053,
+            102.134
+          ],
+          [
+            188.24,
+            102.085
+          ],
+          [
+            188.386,
+            102.038
+          ],
+          [
+            188.533,
+            101.979
+          ],
+          [
+            188.686,
+            101.913
+          ],
+          [
+            188.817,
+            101.863
+          ],
+          [
+            188.929,
+            101.835
+          ],
+          [
+            189.044,
+            101.826
+          ],
+          [
+            189.146,
+            101.831
+          ],
+          [
+            189.217,
+            101.846
+          ],
+          [
+            189.277,
+            101.87
+          ],
+          [
+            189.355,
+            101.911
+          ],
+          [
+            189.436,
+            101.95
+          ],
+          [
+            189.466,
+            101.95
+          ],
+          [
+            189.421,
+            101.902
+          ],
+          [
+            189.296,
+            101.839
+          ],
+          [
+            189.094,
+            101.791
+          ],
+          [
+            188.886,
+            101.761
+          ],
+          [
+            188.775,
+            101.741
+          ],
+          [
+            188.753,
+            101.733
+          ]
+        ],
+        "pose_method": "reference frontal appearance; actual archived optical eye-track translation, scale and roll on 144 frames",
+        "view_changes_generated": false
+      }
+    },
+    "F": {
+      "actual_hypit": {
+        "scope": "one actual same-shot part replacement and its original Hypit comparison",
+        "original_master_sha256": "1e07c15725dfc4a958a086fc33025a678b4f9b68ac15bc92cfa6bc4409ea3f13",
+        "master": {
+          "file_sha256": "8749b1ba8f2d9eec50adcbe5f022ba4dafacfab1b6915c1be688bc9342dcf9fe",
+          "hypit_picture_archive_sha256": "842a89e2ef60dd1423367644a168c6cf657576fe3c11e224d1f246b643b5820b",
+          "decoded_rgb_frames_sha256": "f145ae16db4da924b4fa5bbe7b2168d7be8a3e1c54b7710f0acd1920bb8deefe",
+          "decoded_pcm_sha256": "2c198ff4009f08f2a7a42f363932f27756157ad938bbe64059374ffa2a53f64f",
+          "decoded_frames": 144,
+          "id": "master",
+          "file": "master.mp4",
+          "source_sha256": "ba39d7bb1e17961267adbf56aa976c31c8679bd717ecc22110a02f35f3c0307d",
+          "original_input_sha256": "1e07c15725dfc4a958a086fc33025a678b4f9b68ac15bc92cfa6bc4409ea3f13",
+          "hypit_build_id": "bld_20261203T064233798Z_7520C0523C",
+          "delivery_crf": 1
+        },
+        "variant": {
+          "file_sha256": "638fc9afc00c8093ecdc246563d8c4b6953f46208b96aa712749ff4d6e85102b",
+          "hypit_picture_archive_sha256": "32496f11b4cb77caec4069da31eb4164c16568d4bcb98c6ed4812c3a141fc4f0",
+          "decoded_rgb_frames_sha256": "7082391d7ea10a092f40740a00932d3552edee5b733924843e6bf95cc458a251",
+          "decoded_pcm_sha256": "2c198ff4009f08f2a7a42f363932f27756157ad938bbe64059374ffa2a53f64f",
+          "decoded_frames": 144,
+          "id": "replacement",
+          "file": "replacement.mp4",
+          "source_sha256": "0f5f355300897fa921f14b7ee0e5a865f8cf74b4419002e1c31c870278f2be71",
+          "original_input_sha256": "0f5f355300897fa921f14b7ee0e5a865f8cf74b4419002e1c31c870278f2be71",
+          "hypit_build_id": "bld_20261203T064422961Z_37E0B816F3",
+          "delivery_crf": 1,
+          "changed_frames_vs_master": 144
+        },
+        "timeline": {
+          "width": 576,
+          "height": 384,
+          "fps": 24,
+          "frames": 144,
+          "duration_s": 6.0
+        },
+        "hypit_builds": [
+          {
+            "name": "mother",
+            "build_id": "bld_20261203T064233798Z_7520C0523C",
+            "targets": [
+              "master"
+            ],
+            "local_operations": 3,
+            "external_provider_requests": 0,
+            "build_wall_s": 18.969,
+            "capabilities": [
+              "inspect-media",
+              "normalize-media",
+              "transform-media"
+            ]
+          },
+          {
+            "name": "delivery",
+            "build_id": "bld_20261203T064422961Z_37E0B816F3",
+            "targets": [
+              "replacement"
+            ],
+            "local_operations": 3,
+            "external_provider_requests": 0,
+            "build_wall_s": 4.996,
+            "capabilities": [
+              "inspect-media",
+              "normalize-media",
+              "transform-media"
+            ]
+          }
+        ],
+        "hypit_local_operations": 6,
+        "hypit_external_provider_requests": 0,
+        "audio": {
+          "source_decoded_pcm_sha256": "2c198ff4009f08f2a7a42f363932f27756157ad938bbe64059374ffa2a53f64f",
+          "delivery_decoded_pcm_sha256": "2c198ff4009f08f2a7a42f363932f27756157ad938bbe64059374ffa2a53f64f",
+          "pcm_identical_to_source": true,
+          "source_samples_per_channel": 288000,
+          "delivery_decode_samples_per_channel": 288000,
+          "timeline_samples_per_channel": 288000,
+          "verification_pcm_sample_rate": 48000,
+          "delivery_aac_sample_rate": 32000,
+          "audio_mode": "copy original AAC packets"
+        },
+        "native_receipt_sha256": "91cf661a00b9567f52677d4524935181e6b3d3e70aa08033676828f727277191",
+        "candidate": {
+          "sha256": "0f5f355300897fa921f14b7ee0e5a865f8cf74b4419002e1c31c870278f2be71",
+          "native_decode": "passenger-f-isolated",
+          "highpass_guide_share": 0.18
+        }
+      },
+      "actual_protection": {
+        "source_to_guide": {
+          "frames": 144,
+          "median_frame_rgb_mae": 84.73545653147092,
+          "p95_frame_rgb_mae": 94.50453075925478
+        },
+        "candidate_to_guide": {
+          "frames": 144,
+          "median_frame_rgb_mae": 8.287411756498962,
+          "p95_frame_rgb_mae": 8.50940718659473
+        },
+        "candidate_to_source_in_edit": {
+          "frames": 144,
+          "median_frame_rgb_mae": 89.00992105923632,
+          "p95_frame_rgb_mae": 99.0081734864444
+        },
+        "candidate_to_source_in_protected": {
+          "driver": {
+            "frames": 144,
+            "median_frame_rgb_mae": 0.7277319182389939,
+            "p95_frame_rgb_mae": 0.7926451126834381
+          },
+          "dashboard": {
+            "frames": 144,
+            "median_frame_rgb_mae": 0.46273012294816485,
+            "p95_frame_rgb_mae": 0.5056243279308692
+          },
+          "glass_trim": {
+            "frames": 144,
+            "median_frame_rgb_mae": 0.7547398816417838,
+            "p95_frame_rgb_mae": 0.8295321730208844
+          },
+          "outside": {
+            "frames": 144,
+            "median_frame_rgb_mae": 0.7208496211746563,
+            "p95_frame_rgb_mae": 0.7851431331520687
+          }
+        }
+      },
+      "source_crop_scale_and_body": {
+        "id": "passenger-f",
+        "frames": 144,
+        "source_sha256": "1e07c15725dfc4a958a086fc33025a678b4f9b68ac15bc92cfa6bc4409ea3f13",
+        "sized_source_sha256": "ba39d7bb1e17961267adbf56aa976c31c8679bd717ecc22110a02f35f3c0307d",
+        "controls_sha256": "0e5bed066e8ed7ab366c728dd4120f544e9839632c738a8fbf7c23b31379e4a9",
+        "preview_sha256": "6805498bc73fd5d06eedb4e1dca2683ec4dcb069a1d3bb54deda80ed85504368",
+        "preview_pcm_identical": true,
+        "source": {
+          "generator": "built-in ImageGen",
+          "image_id": "passenger-f",
+          "sha256": "831784b219809f35f0f2434d04f93c6c03ee3ddeeeb19ad3e84ac556cfac9d69",
+          "entirely_fictional": true,
+          "original_h3_source": false,
+          "plate_resolution": [
+            1254,
+            1254
+          ],
+          "used_cell": "upper-left",
+          "nominal_view_yaw_degrees": 0,
+          "available_reference_yaw_degrees": [
+            0,
+            20,
+            40,
+            60
+          ],
+          "screen_rgb": [
+            43,
+            130,
+            77
+          ],
+          "despill": "sampled screen subtraction and edge-safe premultiplied resampling"
+        },
+        "h3_posture_controls_sha256": "d5b451100163c1e3103337507aaf733fe0b339e4e24bedd3b40bbbb1b40ee2da",
+        "new_H3_jobs": 0,
+        "new_Hypit_builds": 0,
+        "new_delivery_clips": 0,
+        "stage": "CPU preview, still portrait tracking feasibility",
+        "protected_pixels_changed": {
+          "guard_driver": 0,
+          "guard_dashboard": 0,
+          "guard_glass_trim": 0,
+          "guard_outside": 0
+        },
+        "head_pixels_gt_0_8_range": [
+          5729,
+          6364
+        ],
+        "head_guard_clip_fraction_max": 0.0,
+        "head_track_nonzero_motion_frames": 123,
+        "head_track_extent_px": [
+          5.188,
+          4.066
+        ],
+        "maximum_per_frame_head_motion_px": 0.8080418953791161,
+        "tracked_eye_midpoints_xy": [
+          [
+            184.706,
+            105.799
+          ],
+          [
+            184.713,
+            105.778
+          ],
+          [
+            184.728,
+            105.739
+          ],
+          [
+            184.754,
+            105.708
+          ],
+          [
+            184.803,
+            105.679
+          ],
+          [
+            184.865,
+            105.649
+          ],
+          [
+            184.913,
+            105.624
+          ],
+          [
+            184.94,
+            105.603
+          ],
+          [
+            184.959,
+            105.574
+          ],
+          [
+            184.978,
+            105.54
+          ],
+          [
+            184.994,
+            105.513
+          ],
+          [
+            185.004,
+            105.496
+          ],
+          [
+            185.015,
+            105.481
+          ],
+          [
+            185.027,
+            105.466
+          ],
+          [
+            185.035,
+            105.458
+          ],
+          [
+            185.029,
+            105.469
+          ],
+          [
+            184.996,
+            105.496
+          ],
+          [
+            184.929,
+            105.509
+          ],
+          [
+            184.848,
+            105.489
+          ],
+          [
+            184.789,
+            105.456
+          ],
+          [
+            184.759,
+            105.437
+          ],
+          [
+            184.739,
+            105.434
+          ],
+          [
+            184.72,
+            105.437
+          ],
+          [
+            184.701,
+            105.437
+          ],
+          [
+            184.675,
+            105.425
+          ],
+          [
+            184.627,
+            105.393
+          ],
+          [
+            184.567,
+            105.342
+          ],
+          [
+            184.556,
+            105.254
+          ],
+          [
+            184.706,
+            105.029
+          ],
+          [
+            185.099,
+            104.553
+          ],
+          [
+            185.621,
+            103.937
+          ],
+          [
+            186.007,
+            103.486
+          ],
+          [
+            186.152,
+            103.351
+          ],
+          [
+            186.152,
+            103.463
+          ],
+          [
+            186.119,
+            103.687
+          ],
+          [
+            186.1,
+            103.891
+          ],
+          [
+            186.083,
+            104.019
+          ],
+          [
+            186.05,
+            104.113
+          ],
+          [
+            186.015,
+            104.225
+          ],
+          [
+            185.994,
+            104.355
+          ],
+          [
+            185.987,
+            104.47
+          ],
+          [
+            185.977,
+            104.571
+          ],
+          [
+            185.95,
+            104.681
+          ],
+          [
+            185.919,
+            104.791
+          ],
+          [
+            185.919,
+            104.867
+          ],
+          [
+            185.986,
+            104.906
+          ],
+          [
+            186.133,
+            104.935
+          ],
+          [
+            186.321,
+            104.967
+          ],
+          [
+            186.498,
+            104.997
+          ],
+          [
+            186.678,
+            105.027
+          ],
+          [
+            186.907,
+            105.057
+          ],
+          [
+            187.2,
+            105.062
+          ],
+          [
+            187.521,
+            105.029
+          ],
+          [
+            187.813,
+            104.987
+          ],
+          [
+            188.054,
+            104.954
+          ],
+          [
+            188.296,
+            104.904
+          ],
+          [
+            188.59,
+            104.832
+          ],
+          [
+            188.908,
+            104.769
+          ],
+          [
+            189.194,
+            104.728
+          ],
+          [
+            189.414,
+            104.696
+          ],
+          [
+            189.556,
+            104.664
+          ],
+          [
+            189.634,
+            104.634
+          ],
+          [
+            189.693,
+            104.606
+          ],
+          [
+            189.744,
+            104.587
+          ],
+          [
+            189.653,
+            104.64
+          ],
+          [
+            189.248,
+            104.845
+          ],
+          [
+            188.682,
+            105.14
+          ],
+          [
+            188.345,
+            105.334
+          ],
+          [
+            188.293,
+            105.35
+          ],
+          [
+            188.295,
+            105.264
+          ],
+          [
+            188.272,
+            105.165
+          ],
+          [
+            188.281,
+            105.086
+          ],
+          [
+            188.338,
+            105.032
+          ],
+          [
+            188.409,
+            104.999
+          ],
+          [
+            188.457,
+            104.986
+          ],
+          [
+            188.47,
+            104.989
+          ],
+          [
+            188.457,
+            105.007
+          ],
+          [
+            188.434,
+            105.032
+          ],
+          [
+            188.42,
+            105.05
+          ],
+          [
+            188.425,
+            105.054
+          ],
+          [
+            188.452,
+            105.045
+          ],
+          [
+            188.487,
+            105.03
+          ],
+          [
+            188.515,
+            105.018
+          ],
+          [
+            188.544,
+            105.017
+          ],
+          [
+            188.596,
+            105.025
+          ],
+          [
+            188.653,
+            105.019
+          ],
+          [
+            188.683,
+            104.988
+          ],
+          [
+            188.699,
+            104.949
+          ],
+          [
+            188.732,
+            104.916
+          ],
+          [
+            188.787,
+            104.886
+          ],
+          [
+            188.844,
+            104.858
+          ],
+          [
+            188.879,
+            104.839
+          ],
+          [
+            188.878,
+            104.831
+          ],
+          [
+            188.842,
+            104.831
+          ],
+          [
+            188.789,
+            104.835
+          ],
+          [
+            188.748,
+            104.838
+          ],
+          [
+            188.726,
+            104.839
+          ],
+          [
+            188.711,
+            104.836
+          ],
+          [
+            188.693,
+            104.825
+          ],
+          [
+            188.651,
+            104.768
+          ],
+          [
+            188.521,
+            104.55
+          ],
+          [
+            188.23,
+            104.048
+          ],
+          [
+            187.84,
+            103.369
+          ],
+          [
+            187.532,
+            102.826
+          ],
+          [
+            187.387,
+            102.564
+          ],
+          [
+            187.355,
+            102.49
+          ],
+          [
+            187.369,
+            102.49
+          ],
+          [
+            187.39,
+            102.51
+          ],
+          [
+            187.402,
+            102.528
+          ],
+          [
+            187.407,
+            102.535
+          ],
+          [
+            187.412,
+            102.533
+          ],
+          [
+            187.42,
+            102.527
+          ],
+          [
+            187.43,
+            102.52
+          ],
+          [
+            187.448,
+            102.517
+          ],
+          [
+            187.483,
+            102.516
+          ],
+          [
+            187.528,
+            102.518
+          ],
+          [
+            187.56,
+            102.522
+          ],
+          [
+            187.571,
+            102.535
+          ],
+          [
+            187.565,
+            102.55
+          ],
+          [
+            187.558,
+            102.538
+          ],
+          [
+            187.57,
+            102.47
+          ],
+          [
+            187.61,
+            102.369
+          ],
+          [
+            187.693,
+            102.272
+          ],
+          [
+            187.847,
+            102.195
+          ],
+          [
+            188.053,
+            102.134
+          ],
+          [
+            188.24,
+            102.085
+          ],
+          [
+            188.386,
+            102.038
+          ],
+          [
+            188.533,
+            101.979
+          ],
+          [
+            188.686,
+            101.913
+          ],
+          [
+            188.817,
+            101.863
+          ],
+          [
+            188.929,
+            101.835
+          ],
+          [
+            189.044,
+            101.826
+          ],
+          [
+            189.146,
+            101.831
+          ],
+          [
+            189.217,
+            101.846
+          ],
+          [
+            189.277,
+            101.87
+          ],
+          [
+            189.355,
+            101.911
+          ],
+          [
+            189.436,
+            101.95
+          ],
+          [
+            189.466,
+            101.95
+          ],
+          [
+            189.421,
+            101.902
+          ],
+          [
+            189.296,
+            101.839
+          ],
+          [
+            189.094,
+            101.791
+          ],
+          [
+            188.886,
+            101.761
+          ],
+          [
+            188.775,
+            101.741
+          ],
+          [
+            188.753,
+            101.733
+          ]
+        ],
+        "pose_method": "reference frontal appearance; actual archived optical eye-track translation, scale and roll on 144 frames",
+        "view_changes_generated": false
+      }
+    }
+  }
+}

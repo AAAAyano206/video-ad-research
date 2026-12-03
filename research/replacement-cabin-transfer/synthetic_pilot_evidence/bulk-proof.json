@@ -1,0 +1,3071 @@
+{
+  "source_sheets": {
+    "plate-a.png": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+    "plate-b.png": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+    "plate-c.png": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+    "plate-d.png": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6"
+  },
+  "independently_screened_5x5_source_input_cells": 100,
+  "face_source_gate_passed": 99,
+  "source_and_144_frame_guard_gates_passed": 98,
+  "rejected": {
+    "p-dc9c2e1354-24": {
+      "stage": "source screening",
+      "reason": "the full face cannot fit the permitted seat bounds using a single uniform scale: [61.400001525878906, 84.69999694824219, 47.0]",
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          752,
+          251,
+          1003,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 4
+      }
+    },
+    "p-a2c1b35cc2-52": {
+      "stage": "full frame guard screening",
+      "reason": "source silhouette clips against a protected pillar or mirror: [{'scale': 0.5253456221198156, 'head_guard_clip_fraction_max': 0.04125950054288816}, {'scale': 0.5148387096774193, 'head_guard_clip_fraction_max': 0.037919421229886494}, {'scale': 0.4990783410138248, 'head_guard_clip_fraction_max': 0.03238598810310641}, {'scale': 0.4928414598177095, 'head_guard_clip_fraction_max': 0.03087501685317514}]",
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          251,
+          1003,
+          502,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 2
+      }
+    }
+  },
+  "distinct_atlas_cpu_guides_by_source_sheet": {
+    "plate-a.png": 25,
+    "plate-d.png": 25,
+    "plate-c.png": 24,
+    "plate-b.png": 24
+  },
+  "existing_e_f_measured_Hypit_previews": 2,
+  "atlas_new_Hypit_output_count_at_cpu_verification": 0,
+  "selected_100_identities": [
+    {
+      "id": "passenger-e",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/passenger-e/controls.npz",
+      "control_sha256": "a62fdbc1f32fb4a6d1904523c68c8962c399821b21f1191be7820c147fda9801",
+      "source": {
+        "generator": "built-in ImageGen",
+        "image_id": "passenger-e",
+        "sha256": "8ffca5e55460ba32877cc82b7c7192a89b9af7e79dcb5db75da017657c3ecba7",
+        "entirely_fictional": true,
+        "original_h3_source": false,
+        "plate_resolution": [
+          1254,
+          1254
+        ],
+        "used_cell": "upper-left",
+        "nominal_view_yaw_degrees": 0,
+        "available_reference_yaw_degrees": [
+          0,
+          20,
+          40,
+          60
+        ],
+        "screen_rgb": [
+          41,
+          126,
+          79
+        ],
+        "despill": "sampled screen subtraction and edge-safe premultiplied resampling"
+      },
+      "stage": "H3_VAE_and_Hypit_output_verified",
+      "actual_video": ".runtime/remaining-delivery/passenger-e-actual/delivery/replacement.mp4",
+      "actual_video_sha256": "843ff568697b4b9ffa8a3bbdde411df262c3b9bc230a21b9d70e689a0caf28d5",
+      "actual_output_pcm_sha256": "2c198ff4009f08f2a7a42f363932f27756157ad938bbe64059374ffa2a53f64f"
+    },
+    {
+      "id": "passenger-f",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/passenger-f/controls.npz",
+      "control_sha256": "0e5bed066e8ed7ab366c728dd4120f544e9839632c738a8fbf7c23b31379e4a9",
+      "source": {
+        "generator": "built-in ImageGen",
+        "image_id": "passenger-f",
+        "sha256": "831784b219809f35f0f2434d04f93c6c03ee3ddeeeb19ad3e84ac556cfac9d69",
+        "entirely_fictional": true,
+        "original_h3_source": false,
+        "plate_resolution": [
+          1254,
+          1254
+        ],
+        "used_cell": "upper-left",
+        "nominal_view_yaw_degrees": 0,
+        "available_reference_yaw_degrees": [
+          0,
+          20,
+          40,
+          60
+        ],
+        "screen_rgb": [
+          43,
+          130,
+          77
+        ],
+        "despill": "sampled screen subtraction and edge-safe premultiplied resampling"
+      },
+      "stage": "H3_VAE_and_Hypit_output_verified",
+      "actual_video": ".runtime/remaining-delivery/passenger-f-actual/delivery/replacement.mp4",
+      "actual_video_sha256": "638fc9afc00c8093ecdc246563d8c4b6953f46208b96aa712749ff4d6e85102b",
+      "actual_output_pcm_sha256": "2c198ff4009f08f2a7a42f363932f27756157ad938bbe64059374ffa2a53f64f"
+    },
+    {
+      "id": "p-03f2dfc3fb-11",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-11/controls.npz",
+      "control_sha256": "bf6899866db4b690a75774476507f50ff36dbe75a03d216739d15bf822b11ed0",
+      "head_pixels_gt_0_8_range": [
+        5953,
+        6541
+      ],
+      "head_guard_clip_fraction_max": 0.002107310747284811,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          0,
+          0,
+          251,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "d3049d5146017752546569c1fa5d79e92a722f45ebf7a07bf2a767a9ae028cd4",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-12",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-12/controls.npz",
+      "control_sha256": "195434759a2611ee005bdd18a13c333a49ee6dfd6a612e623b4558d089fbf429",
+      "head_pixels_gt_0_8_range": [
+        7730,
+        8421
+      ],
+      "head_guard_clip_fraction_max": 0.009167204648160104,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          251,
+          0,
+          502,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "a74559161e76edccd0aab7e2623999c38af27de5d0afc557487961194176df77",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-13",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-13/controls.npz",
+      "control_sha256": "28e95d4c3a2e9a7b9383c77082916170e8fec897b7f9bdd80d5f35239a5552c5",
+      "head_pixels_gt_0_8_range": [
+        5422,
+        5921
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          502,
+          0,
+          752,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "6df9c2cd52c0a91d49b5be43270252b5f46b6ffb13f91edb44a74a2e9a8bfb43",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-14",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-14/controls.npz",
+      "control_sha256": "fa6c93b56f86db37fe3a950cab5bfb0c62be6ecb5bcd95b269ccfa8d8a5aeb15",
+      "head_pixels_gt_0_8_range": [
+        8017,
+        8818
+      ],
+      "head_guard_clip_fraction_max": 0.02873286847799952,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          752,
+          0,
+          1003,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "30582c7d7768336e597218f3e4fc00a04af9ab9d574bcc7af12ba9af497232d5",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-15",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-15/controls.npz",
+      "control_sha256": "ffb74999c834b5896af4e9d5562a6ac9fcc5d8184bfe760ee75717036989a1f0",
+      "head_pixels_gt_0_8_range": [
+        5654,
+        6250
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          1003,
+          0,
+          1254,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "e994b62db5dbefe7a1d732b82c2d43cf775105aa2113b6e3eb3bc4574e1f61f2",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-21",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-21/controls.npz",
+      "control_sha256": "57e8aed9781ef312102334ddfaa8b573649314bcbefd3ccbece966bc479bcab3",
+      "head_pixels_gt_0_8_range": [
+        5343,
+        5889
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          0,
+          251,
+          251,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "400193a958d725fcf277811061ac70c9c507b7498b3062b3b5752207349eb4f4",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-22",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-22/controls.npz",
+      "control_sha256": "c05b57e53baa17abb272dc1f739aa5bcfea99c3adb7cf431577458e3b256a204",
+      "head_pixels_gt_0_8_range": [
+        5992,
+        6630
+      ],
+      "head_guard_clip_fraction_max": 0.00427892234548336,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          251,
+          251,
+          502,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "ee201d9ecc356311a0cd1f8b1e03b2e53cbe08ff9bce9d008db98b2b202479b1",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-23",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-23/controls.npz",
+      "control_sha256": "d164c1da60bfcb05735f56628dbea7d7ed28226fdabf44e07611bf0b8af47184",
+      "head_pixels_gt_0_8_range": [
+        5383,
+        5902
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          502,
+          251,
+          752,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "64b085a9edd88b20e4772c212db2186a5e6f27edead8dffa77042adab402b58e",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-24",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-24/controls.npz",
+      "control_sha256": "43f736765146682f5d8213d3a15fae6076a5db3967bfa27bd2b2c0168ad2d21b",
+      "head_pixels_gt_0_8_range": [
+        7912,
+        8593
+      ],
+      "head_guard_clip_fraction_max": 0.01236125126135217,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          752,
+          251,
+          1003,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "522ac38bd3d47fdfefe046aa591a0c5b62e161c0213d3b18fdde4d19e3481cde",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-25",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-25/controls.npz",
+      "control_sha256": "d2eeee3692c147ee31ea5fd3ff98c0acfb5a89865b727a1ab9d70cfd9e2adcc8",
+      "head_pixels_gt_0_8_range": [
+        5603,
+        6157
+      ],
+      "head_guard_clip_fraction_max": 0.0012222804260520342,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          1003,
+          251,
+          1254,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "8a1cc332538731afb99bcfd727511671605652b8d3678c30d731faf8ca9878fd",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-31",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-31/controls.npz",
+      "control_sha256": "0c825dc05d886be33063091fd45f0c749917d5e76e11cbc4212997432708d20c",
+      "head_pixels_gt_0_8_range": [
+        6004,
+        6634
+      ],
+      "head_guard_clip_fraction_max": 0.012123145637262722,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          0,
+          502,
+          251,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "ba40d899d66c389bc1a81cb9571affbe7f624b3ff62cc1a82a7465e715153dd1",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-32",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-32/controls.npz",
+      "control_sha256": "3278049189ea4bb080a118b539090a5ae04fd4540f348b6d1b473980c0f6988f",
+      "head_pixels_gt_0_8_range": [
+        7286,
+        8096
+      ],
+      "head_guard_clip_fraction_max": 0.007879185817465528,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          251,
+          502,
+          502,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "906bb067555cc9fbe75b7fc188f2654206ee942e165d8517d56417959443e50f",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-33",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-33/controls.npz",
+      "control_sha256": "16f5b369828d398d1db8c5dfd77b3af6f738d812cab4c42870a18a3cb4266605",
+      "head_pixels_gt_0_8_range": [
+        5809,
+        6392
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          502,
+          502,
+          752,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "f6d4c044667579528f2a4b657208a3bcd1bcc5a4941c8d45531b145e2e56e62a",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-34",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-34/controls.npz",
+      "control_sha256": "a5291113a3544cfce5f670a4298057e7fd5d249a548627440eaaa7289b95b21a",
+      "head_pixels_gt_0_8_range": [
+        5323,
+        5890
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          752,
+          502,
+          1003,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "44893de27f480942fe4421eb6981cd113b630914ade03b385029256853d77335",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-35",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-35/controls.npz",
+      "control_sha256": "c29b291720fe64e7e652eacb95dd9359b977ffa6ef5b31c9d7258ddb21bf535b",
+      "head_pixels_gt_0_8_range": [
+        5725,
+        6292
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          1003,
+          502,
+          1254,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "313711a5d2957505a88b228464afeb016ad95870dd2c47b2e35c2f2871d6f94f",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-41",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-41/controls.npz",
+      "control_sha256": "05b930587e2652921a2e9adafe6e61e622fb1603c7e81e854ec4c440a5d9ed52",
+      "head_pixels_gt_0_8_range": [
+        7848,
+        8580
+      ],
+      "head_guard_clip_fraction_max": 0.008464939987365762,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          0,
+          752,
+          251,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "682e9067f49453eb17e1f5c95a049b8db0efdea3c80c4fa84718e200b9dc4e71",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-42",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-42/controls.npz",
+      "control_sha256": "0b80f9d1df4f35f0ec7f82504b078faa00b729e60cf520c17cb925fafdd81820",
+      "head_pixels_gt_0_8_range": [
+        5048,
+        5504
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          251,
+          752,
+          502,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "9edd4f6e50180ea0ddf223f6c38484ea95fabf5f26c012525d9c6afea8f60002",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-43",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-43/controls.npz",
+      "control_sha256": "7709f4bb45664f8192f9d8e4bb9d5040db43d73acd883a727cf94d38302d0d20",
+      "head_pixels_gt_0_8_range": [
+        8051,
+        8764
+      ],
+      "head_guard_clip_fraction_max": 0.010755346767214737,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          502,
+          752,
+          752,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "e47e12d52864b0cf91a50b750f039fbf1d1da7eae89753cd859336ba680e8531",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-44",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-44/controls.npz",
+      "control_sha256": "f69a5b87de5747b4eeefced3364856705da9f4deda686ac054c3eb8fbd170081",
+      "head_pixels_gt_0_8_range": [
+        5593,
+        6148
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          752,
+          752,
+          1003,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "624401378315c4536a8dd000cc134a1de43b074610f7e78233c66b808e13365e",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-45",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-45/controls.npz",
+      "control_sha256": "84ef1fc49c7c50539a72ce6dd1199a67a00dfbca6253b90aef42d1d3c62ab503",
+      "head_pixels_gt_0_8_range": [
+        7144,
+        7794
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          1003,
+          752,
+          1254,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "bc53a5a8e0a9fba6ca5b1f40017b69f5089b9ae4d8dfcc8d73cfa8eb4ab6787a",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-51",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-51/controls.npz",
+      "control_sha256": "cbbfb600234f7225bfb62840178e21e619c680343aa1c7b4eec021fb29ba8d9b",
+      "head_pixels_gt_0_8_range": [
+        5767,
+        6335
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          0,
+          1003,
+          251,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "a104d83f92ccb63202bc567f6004b614d3fcede6bd255ceda9b908664f6bd21b",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-52",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-52/controls.npz",
+      "control_sha256": "6ac549b8ea4c577fa5b127cac8580fc9756306a61c3f34eacaece7c0f0465cf6",
+      "head_pixels_gt_0_8_range": [
+        7740,
+        8472
+      ],
+      "head_guard_clip_fraction_max": 0.002705836876691148,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          251,
+          1003,
+          502,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "9ee64207759c6b3d1c253aab0dc4e2d4a2b26e199d51b5880f3adcd9a3e20747",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-53",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-53/controls.npz",
+      "control_sha256": "2bce6e6792521d834994c6bfac59d8499ad63e5ae5aa5a3395e61530e5bb1723",
+      "head_pixels_gt_0_8_range": [
+        6124,
+        6751
+      ],
+      "head_guard_clip_fraction_max": 0.009639696586599241,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          502,
+          1003,
+          752,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "cc0ee186672edf0ed240c2d656545e00eff4ebe12c84b67473eec560588ac56e",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-54",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-54/controls.npz",
+      "control_sha256": "5bb3aee4e28d1fdf152c670f357f2ff85e495be30f32ddc29120d84a5020a44d",
+      "head_pixels_gt_0_8_range": [
+        5660,
+        6217
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          752,
+          1003,
+          1003,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "ab19a6ffe30d2fb25f671f07e6c99b674e490efa3f7e3f189ab9759fea6fed03",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-03f2dfc3fb-55",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-03f2dfc3fb-55/controls.npz",
+      "control_sha256": "5a80abb3d7cb1482acfe30845198e828af4fec5046f8477dfb9935ad9c76543e",
+      "head_pixels_gt_0_8_range": [
+        5346,
+        5863
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-a.png",
+        "sheet_sha256": "03f2dfc3fb539fb16366ee1fdc6b8a6c9935b9bc7466489a66910642175df6eb",
+        "crop_xyxy": [
+          1003,
+          1003,
+          1254,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "9a459c3d6aeea455bc9624e4c7432d24caf61ea39534020dcd269c9a07c43e38",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-11",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-11/controls.npz",
+      "control_sha256": "71fc91a9a0295880d14d75060a2379813b49ceec2e061960392483f13c2d0b7f",
+      "head_pixels_gt_0_8_range": [
+        6620,
+        7362
+      ],
+      "head_guard_clip_fraction_max": 0.0034647033347769596,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          0,
+          0,
+          251,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "97a0c6f2435a750395ba94101485e1f6411db7fc4609ddd2277095e9b6a5fc31",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-12",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-12/controls.npz",
+      "control_sha256": "e9eb6aa3e062b1fbb3abd806678161618e3948b97d7c7c321d4536804cbc9eda",
+      "head_pixels_gt_0_8_range": [
+        5211,
+        5695
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          251,
+          0,
+          502,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "2f000f675cdc88694b67740b732b7547951056edd6bb8d700631d8c17cca8244",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-13",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-13/controls.npz",
+      "control_sha256": "c68e79f59743e494577c9306d72b283962a85add5b60abda2723224daa4f5a3c",
+      "head_pixels_gt_0_8_range": [
+        5787,
+        6381
+      ],
+      "head_guard_clip_fraction_max": 0.006371562709590879,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          502,
+          0,
+          752,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "15ebed7a2f19f03de49ed59156ca3eaf553279d3ae1db3018077446937cd81b4",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-14",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-14/controls.npz",
+      "control_sha256": "2104c6421ffcae993cb69b80c445ff790987891d71c004dbd59b04837ab17ecd",
+      "head_pixels_gt_0_8_range": [
+        4943,
+        5388
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          752,
+          0,
+          1003,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "8df0323793a28839a57d3d7c53eb15142aed5ad927c805a00f84bf98a1d9c4d3",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-15",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-15/controls.npz",
+      "control_sha256": "7d1776284fe0bb2d3fbd5a702548b78e9cafaffb239049b85363aab8a30fe08d",
+      "head_pixels_gt_0_8_range": [
+        6683,
+        7317
+      ],
+      "head_guard_clip_fraction_max": 0.029259896729776247,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          1003,
+          0,
+          1254,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "d43999c982b88cdef5d805fa14201688fc03fb33f82f5fd6f72f414e08cd64bf",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-21",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-21/controls.npz",
+      "control_sha256": "41845c418fe3052d645f02ba0270d9a7857b5eeec54f3a79af1e3dfb9492d4de",
+      "head_pixels_gt_0_8_range": [
+        5378,
+        5798
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          0,
+          251,
+          251,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "f25c4bd6a4eca7ef653f1d75637de5cbcfb6b3f1d0067d085bee02d16d811d06",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-22",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-22/controls.npz",
+      "control_sha256": "c26fa4dbd6c38837023c19a5be46294e0027b55ed2a143475bbbcf7a4f8f08fd",
+      "head_pixels_gt_0_8_range": [
+        6819,
+        7543
+      ],
+      "head_guard_clip_fraction_max": 0.027585250901025784,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          251,
+          251,
+          502,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "4fe78d195edd8270993d69ec2488f19158769e880afee16f1f1990999ed7987f",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-23",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-23/controls.npz",
+      "control_sha256": "25dd55c5ded07286e6b6caa1fc083a68dd5535a6f0c578b7f0357002a871a6df",
+      "head_pixels_gt_0_8_range": [
+        5080,
+        5515
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          502,
+          251,
+          752,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "fdeb713585209971b4431fe6df299509863e8c909170173b34e42924bdfe2486",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-24",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-24/controls.npz",
+      "control_sha256": "9363530244deffdbc5443872bcea487bb3fccd6439e99352a35e5ca03ba58e11",
+      "head_pixels_gt_0_8_range": [
+        7081,
+        7834
+      ],
+      "head_guard_clip_fraction_max": 0.009313792631146418,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          752,
+          251,
+          1003,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "481e76b5f0d781deba3283659aac3bf2d4295bf9cd87706f4529d5f5545d0c77",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-25",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-25/controls.npz",
+      "control_sha256": "9722464a53616d915caffe81592716886db9177c72fc568da72a23c13695cba8",
+      "head_pixels_gt_0_8_range": [
+        5484,
+        6056
+      ],
+      "head_guard_clip_fraction_max": 0.00017815784785319794,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          1003,
+          251,
+          1254,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "f64764659fc135a293e5eda8f918d02200362956a5b9dc9964c3469b3df4b764",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-31",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-31/controls.npz",
+      "control_sha256": "3f369140bc5664bf9421f6318d0b27fba9245bdb532d55f5678704cfa03c5af8",
+      "head_pixels_gt_0_8_range": [
+        6580,
+        7313
+      ],
+      "head_guard_clip_fraction_max": 0.004219409282700422,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          0,
+          502,
+          251,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "098b382838e94fba180d72cef3834e6f7ea8260b489802a9d1f22799967e2017",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-32",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-32/controls.npz",
+      "control_sha256": "1d059edd4bc5bfedb9b4bdf323c4ceed4bc5a25058b7eceac94a1fb5ac973f9c",
+      "head_pixels_gt_0_8_range": [
+        4980,
+        5461
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          251,
+          502,
+          502,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "8a4f1c547fa113d597ab0372e2c0808c795915cb8ec742bd512d5d7b642cc05d",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-33",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-33/controls.npz",
+      "control_sha256": "2002610d4352e0d8b00062b641284601be17ab0919da17e672ade6de73acdd2f",
+      "head_pixels_gt_0_8_range": [
+        6013,
+        6629
+      ],
+      "head_guard_clip_fraction_max": 0.00274858528698464,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          502,
+          502,
+          752,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "770cc07906f9b5dd8b3c3d57d52db9215e09d659176ec81516273cf7a8c5a748",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-34",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-34/controls.npz",
+      "control_sha256": "ef3bcd7aa36ce3c0f4d6fced8ea155391f5d99700ae86d152e4958a5b13e83e8",
+      "head_pixels_gt_0_8_range": [
+        5703,
+        6191
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          752,
+          502,
+          1003,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "8bf4a97ebe725f5300fd2a3c4391d2043c7dcd4f033bc1a89e127f56dc4c69ca",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-35",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-35/controls.npz",
+      "control_sha256": "7b86c7391e05e8bbf3bc4ba07541d8f7bcfa58c10e410db6a9410f5aa4328164",
+      "head_pixels_gt_0_8_range": [
+        6478,
+        7154
+      ],
+      "head_guard_clip_fraction_max": 0.019463285166617515,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          1003,
+          502,
+          1254,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "c2fe5ed137f570c2bec21cbd0bc4a1e3d7c343ed4ddd1f567676a552824b255c",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-41",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-41/controls.npz",
+      "control_sha256": "d9b69a115c31381bdfab02773602f14ac8203390f660576fc62b542595959b7b",
+      "head_pixels_gt_0_8_range": [
+        5289,
+        5793
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          0,
+          752,
+          251,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "2cc4f11566c5dcbda291b8e8d9eac7b6bcd4c3493ed63a4e2712d302fcad364a",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-42",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-42/controls.npz",
+      "control_sha256": "59d9ce1f17866eea67925ff720926efe1e282dd7ce1c415f59f45388a7529cd0",
+      "head_pixels_gt_0_8_range": [
+        7422,
+        8243
+      ],
+      "head_guard_clip_fraction_max": 0.018160741885625966,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          251,
+          752,
+          502,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "6aa70933352e13e0a48389ab4d6249b6b3f56ef57aaf18bb95228e508f2223b1",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-43",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-43/controls.npz",
+      "control_sha256": "9776c9daa5073ac4c39024c961b01194c06b488eb31fe8be4af8595123dcf6b1",
+      "head_pixels_gt_0_8_range": [
+        5715,
+        6241
+      ],
+      "head_guard_clip_fraction_max": 0.003626316698324987,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          502,
+          752,
+          752,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "cb52afef77c4a39d3c1dc59c481ed861652979884e0dcdddf8c80e99f1ace2da",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-44",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-44/controls.npz",
+      "control_sha256": "7c6928f3671aedc230ac1e02609a7fc3816f8506d1a638871be7b9bf00e85446",
+      "head_pixels_gt_0_8_range": [
+        6469,
+        7169
+      ],
+      "head_guard_clip_fraction_max": 0.009338867477023421,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          752,
+          752,
+          1003,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "2f4f7994847787dabfcd6cd70f7fc350bbed86b56823847fa13c20dbc349ab1d",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-45",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-45/controls.npz",
+      "control_sha256": "af762092e3d71dbdb5aa438779be9db3af9ff95f2fad5970a689c34592efe414",
+      "head_pixels_gt_0_8_range": [
+        5137,
+        5629
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          1003,
+          752,
+          1254,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "cf0e48409dff560f8085f55e2e7549e70899691fa9e120569871d6d3983a762e",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-51",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-51/controls.npz",
+      "control_sha256": "62838ea3bf1e4c98b192b8d3cd0b9e336527227e428108e529b567e2afc47d16",
+      "head_pixels_gt_0_8_range": [
+        6438,
+        7154
+      ],
+      "head_guard_clip_fraction_max": 0.00372079178449174,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          0,
+          1003,
+          251,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "33c73a1c73ee8a67228bc0069de9032c95fa24787082e66aa56af6a47d88a890",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-52",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-52/controls.npz",
+      "control_sha256": "75719e03cd1476c772fa56ff5f8ca41f6bd5e2ffd5d91e0f853d2e12b62dccd1",
+      "head_pixels_gt_0_8_range": [
+        5447,
+        5949
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          251,
+          1003,
+          502,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "8e115119cef0e3c747129eef09c421dbdb2cf9b3edcc35481da27baeb36446be",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-53",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-53/controls.npz",
+      "control_sha256": "91976baaa2d07b61457f382672a5744c0f9b5a6689ee3025bc6ab6ad6de3c11c",
+      "head_pixels_gt_0_8_range": [
+        7136,
+        7907
+      ],
+      "head_guard_clip_fraction_max": 0.02834915611814346,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          502,
+          1003,
+          752,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "96adc97a0e8df58770d127cce1f09224f94c7073cd376f368a52ef2b935b401f",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-54",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-54/controls.npz",
+      "control_sha256": "a97725186b733dfd72b45e4dcd5a2027265eb81e2d90e2ae31d6eac0e7803040",
+      "head_pixels_gt_0_8_range": [
+        5156,
+        5597
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          752,
+          1003,
+          1003,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "8736a5153e72a5f2ec4284e1365a159c54c2008476b5f695534087bae3af271b",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-3b4aadf22c-55",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-3b4aadf22c-55/controls.npz",
+      "control_sha256": "196d7a9126edfa3ccb13288aa8aafe6c414535a9ff1c17951dfe349ac32c564c",
+      "head_pixels_gt_0_8_range": [
+        6104,
+        6740
+      ],
+      "head_guard_clip_fraction_max": 0.015270780856423173,
+      "source": {
+        "sheet_file": "plate-d.png",
+        "sheet_sha256": "3b4aadf22cf93634b98a890139bff47ff88f063af0cdcfef870d6dbd49cccfb6",
+        "crop_xyxy": [
+          1003,
+          1003,
+          1254,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "b91b7b2d4fa332fd8b0b9a497cf689dceb6b970501a332f2da9f922aa6eb9e98",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-11",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-11/controls.npz",
+      "control_sha256": "778c5d66190ce8fef6dc6178c2b28e6fb002202329589b58a4ce820f710b957e",
+      "head_pixels_gt_0_8_range": [
+        5702,
+        6269
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          0,
+          0,
+          251,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "72967bf450d9c13943dbe0121a64a311c7d67ec81f1ce0d15e6ebe35aae697c8",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-12",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-12/controls.npz",
+      "control_sha256": "a70a916bdf79ec007afb0a444524cfbcce486c3986b2efed2d349b8caaf270b0",
+      "head_pixels_gt_0_8_range": [
+        7910,
+        8809
+      ],
+      "head_guard_clip_fraction_max": 0.022206388789929938,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          251,
+          0,
+          502,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "a374b884f0e8b087fe2e6a9257fffb65e1f7396e39a13b075f336c319e5f66be",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-13",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-13/controls.npz",
+      "control_sha256": "69703cc1f2505477ec078a3130f4c0c75d6fde536533c90308a0820b8b4add2b",
+      "head_pixels_gt_0_8_range": [
+        5108,
+        5581
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          502,
+          0,
+          752,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "1e180665ffe04fce43ceccb7e9110efdf50cc94158d49be91e50d1b212dc1210",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-14",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-14/controls.npz",
+      "control_sha256": "e4632362ddb5f7e3f66cd120a938d393952a794ca317278f94dc4e92c04f7504",
+      "head_pixels_gt_0_8_range": [
+        5681,
+        6293
+      ],
+      "head_guard_clip_fraction_max": 0.0003370975897522333,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          752,
+          0,
+          1003,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "166d7c2d5fa044593279d4abf409443744ed18dcde70263858cbe62745a0a4b9",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-15",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-15/controls.npz",
+      "control_sha256": "d41198264f55711a615bd170de806043886c8bd2d326eae3a9e06fd393183974",
+      "head_pixels_gt_0_8_range": [
+        5855,
+        6414
+      ],
+      "head_guard_clip_fraction_max": 0.000826856292376385,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          1003,
+          0,
+          1254,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "880d513481e2047bb236f3e5bbd4b800b2bfae22cfa1f8856f79f679c47449c5",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-21",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-21/controls.npz",
+      "control_sha256": "2400f853998d80ca7baf22383019415ffbbf0fc264cc74c2aee91974f832475f",
+      "head_pixels_gt_0_8_range": [
+        8062,
+        8887
+      ],
+      "head_guard_clip_fraction_max": 0.018325547969816745,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          0,
+          251,
+          251,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "c93f9f28424082a66437f75b043dfc1dcec435bcdac222534fcb1888dc704264",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-22",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-22/controls.npz",
+      "control_sha256": "a45911338f12a23869074776c4acb9dcaccac85c941f5f2aafddbd1f11eff320",
+      "head_pixels_gt_0_8_range": [
+        5668,
+        6242
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          251,
+          251,
+          502,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "bea481836ed59526054952571848c10ab6c1eb7eaf9502ef6546f3f6f0473fca",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-23",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-23/controls.npz",
+      "control_sha256": "b583b29fedaa4ca74a353cca7e0551d78bbe6a9bcd410267f9c36faa06f685f4",
+      "head_pixels_gt_0_8_range": [
+        7128,
+        7821
+      ],
+      "head_guard_clip_fraction_max": 0.0009761539534235114,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          502,
+          251,
+          752,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "219d39310d8f3e7283b0ae1847d65dd2a38863e2b7c18239133062d294e977f5",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-24",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-24/controls.npz",
+      "control_sha256": "5a0193fbf47c566f9e53250f49a30c8fbf8151b11aeceb56eeb54ed74c453257",
+      "head_pixels_gt_0_8_range": [
+        5360,
+        5814
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          752,
+          251,
+          1003,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "c0baee2df72209025ed07e73d21fd1786d67e1560cb993f5c86dec17841e35ec",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-25",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-25/controls.npz",
+      "control_sha256": "9905e5a32333ef257210e990a027acd5647d075e97c1b1794019a002c8357c03",
+      "head_pixels_gt_0_8_range": [
+        5173,
+        5675
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          1003,
+          251,
+          1254,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "d3b97a6ff6bdb096c6c7fc3f02d717398aaf748c02ec97fd57071a0a96285ce4",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-31",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-31/controls.npz",
+      "control_sha256": "5ca07d62a66fd67033b8985341e82176f872a018097682e23df74eae381480df",
+      "head_pixels_gt_0_8_range": [
+        5621,
+        6177
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          0,
+          502,
+          251,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "0fdcfba287879e3332b446dc999410c2a9c2dbaf2b8c0d7a0784adb5150db40c",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-32",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-32/controls.npz",
+      "control_sha256": "e43464881f8a286e5694aba0e544f5de219258d0a800984d4cce22e635432834",
+      "head_pixels_gt_0_8_range": [
+        8104,
+        8830
+      ],
+      "head_guard_clip_fraction_max": 0.011513963743263106,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          251,
+          502,
+          502,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "217e5c5373c31b2c5f59083015ac04cd375f94e27bb4229169218b708001ee02",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-33",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-33/controls.npz",
+      "control_sha256": "4a01c3c26495f4c2ff0416bb4c031b6d12ef9a9a52d40028b9cf8a6c94d0fb23",
+      "head_pixels_gt_0_8_range": [
+        5317,
+        5862
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          502,
+          502,
+          752,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "6f87345ed21ee7f184111aa03f2f882525b8ba4b3102ede29db9390ef8f4f3af",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-34",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-34/controls.npz",
+      "control_sha256": "331201ef6931e33fdbba5d2ef58fe48fc42aee132129abfabbbac45b74ec270c",
+      "head_pixels_gt_0_8_range": [
+        7715,
+        8600
+      ],
+      "head_guard_clip_fraction_max": 0.02872661436330718,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          752,
+          502,
+          1003,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "af91811b27885ad48fa591dac7862b2f6db309e0e4c6f6d8841562c67bf076dd",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-35",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-35/controls.npz",
+      "control_sha256": "a2daa13f5b5fa840786d23c6752670fb53efc66cc890e2e78f6909ca9314407d",
+      "head_pixels_gt_0_8_range": [
+        5394,
+        5901
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          1003,
+          502,
+          1254,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "ec792f7e34748ae4b4ea6235f257d251b2c5c967ccc39cfad48733435d3677fb",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-41",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-41/controls.npz",
+      "control_sha256": "efe110251c8a3e4678a84341383918c71b7d62634f2a082f92b8d5baef5f2962",
+      "head_pixels_gt_0_8_range": [
+        5624,
+        6246
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          0,
+          752,
+          251,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "2696b6734bc58eadaf89cfcffecfa1da04074608921f0d10001ce3c874035607",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-42",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-42/controls.npz",
+      "control_sha256": "b89ab49ccedf8c7a030f60c6f1cb77b3938c8f0e11050925667ff24747f3c6a4",
+      "head_pixels_gt_0_8_range": [
+        5122,
+        5598
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          251,
+          752,
+          502,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "455ccaab5f33cb7714a165be60b2a6832b4cd8c3e58f30d50d557687a56dcfb9",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-43",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-43/controls.npz",
+      "control_sha256": "77f67cabf969368756d07b34e0464076314a63cc63013076bd054ea1080dc1a3",
+      "head_pixels_gt_0_8_range": [
+        7729,
+        8410
+      ],
+      "head_guard_clip_fraction_max": 0.00980392156862745,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          502,
+          752,
+          752,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "8182e27d6593fa42de955bcab59315562b226eee226bec95af9983cd011e347a",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-44",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-44/controls.npz",
+      "control_sha256": "451aa1def73d5507869cb000b30b7470cf71b6cac99f35c79d900279fbc35ffb",
+      "head_pixels_gt_0_8_range": [
+        5560,
+        6131
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          752,
+          752,
+          1003,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "dda615d3cb657fd486c6dbb1aeca7a4c3bc9b283f8ff540129d7a76eafc35fa9",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-45",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-45/controls.npz",
+      "control_sha256": "3e1323f133b781d469712db7cd8309da8d46f72f40620c3b9ddea3cd11113bdb",
+      "head_pixels_gt_0_8_range": [
+        5638,
+        6209
+      ],
+      "head_guard_clip_fraction_max": 0.0008632596685082873,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          1003,
+          752,
+          1254,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "60ccafd5f65b1542d6bf1263c6d7c8c3463c2ae5e0744dd91a404908872e4479",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-51",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-51/controls.npz",
+      "control_sha256": "1c726acc10764529f5a1330dd6767a9e468292cda2d2626b8c3a120e6f8d2205",
+      "head_pixels_gt_0_8_range": [
+        4870,
+        5263
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          0,
+          1003,
+          251,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "624416f429e2aeebdb7131f9f2baa67d219f0b909a4b35d0d5a5aab3e1b3db23",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-53",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-53/controls.npz",
+      "control_sha256": "c320b6697bf12d5f49ed63e32d05ea571475e90bb9029eed7c6903c97e71612a",
+      "head_pixels_gt_0_8_range": [
+        5381,
+        5859
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          502,
+          1003,
+          752,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "59d298bd334a20db645deb8dc4043ce18a53254d5b81933c75414139e1c83647",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-54",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-54/controls.npz",
+      "control_sha256": "48d23d7a791db76d547086467fb03e0b8cd8e76582e0093ff6982bee5fa641fa",
+      "head_pixels_gt_0_8_range": [
+        5705,
+        6282
+      ],
+      "head_guard_clip_fraction_max": 0.003579952267303103,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          752,
+          1003,
+          1003,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "d49d02528eb6aabba60238ed5929225e9ace2700c65f1ed7dbd5043c844e7ea2",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-a2c1b35cc2-55",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-a2c1b35cc2-55/controls.npz",
+      "control_sha256": "178f112a32c18b37e33ff119a7b9f8b7df9a5fc378398a262fc3d07a477aa064",
+      "head_pixels_gt_0_8_range": [
+        6012,
+        6609
+      ],
+      "head_guard_clip_fraction_max": 0.0020880179890780596,
+      "source": {
+        "sheet_file": "plate-c.png",
+        "sheet_sha256": "a2c1b35cc206046c39e6f32ff9219cf55a7355251965c574ce3b9a6041ac188c",
+        "crop_xyxy": [
+          1003,
+          1003,
+          1254,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "2f7a19cb853fe2b03da594c6e988c81ea22bc875aa7e5a1c0cd5136045c49de6",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-11",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-11/controls.npz",
+      "control_sha256": "677a65a7fd4d856cc20f6b7a9a05625783861881537a8e66591540ab452cbc6c",
+      "head_pixels_gt_0_8_range": [
+        5452,
+        5930
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          0,
+          0,
+          251,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "db11515ff208adb8bab3b65e981ac9b0ad00a47b2c79373f440d05609954428f",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-12",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-12/controls.npz",
+      "control_sha256": "4205f1b11dff274ed81eb8b4c883e77b65be3a3bfa2f203bdb4afb4ed327829b",
+      "head_pixels_gt_0_8_range": [
+        5746,
+        6318
+      ],
+      "head_guard_clip_fraction_max": 0.0015077902496230524,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          251,
+          0,
+          502,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "86791c87ca42c1bb9384cee4c216e3f6afa23caaf7369f0875146f1634355fdd",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-13",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-13/controls.npz",
+      "control_sha256": "8ba542230cbdfeb37d795d98d7c91dbe8e76c1bfe9b768a668522018687721e8",
+      "head_pixels_gt_0_8_range": [
+        4800,
+        5233
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          502,
+          0,
+          752,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "973bf1342efc882908322a7894964f4d6c7855ddb761a679b94c3f6c226e5424",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-14",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-14/controls.npz",
+      "control_sha256": "63f329efb322577dc77b752173c4675fa2e8a9aebe94acbd9d1040279c54c2b1",
+      "head_pixels_gt_0_8_range": [
+        6143,
+        6763
+      ],
+      "head_guard_clip_fraction_max": 0.013481736949365105,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          752,
+          0,
+          1003,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "e61549e792dc171ca3dda335093069967f1711ad5a30fef68d0d91c1919bc8a2",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-15",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-15/controls.npz",
+      "control_sha256": "790c36a87d4e5106cac66ad64e9e1b8c88a64a24adcc164bfa6353d8ff9bbdd6",
+      "head_pixels_gt_0_8_range": [
+        4878,
+        5316
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          1003,
+          0,
+          1254,
+          251
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 1,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "75adbfc42b45355cde1174287accb60ef4fb9abbd90ac7a006a7463fb0b08dcc",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-21",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-21/controls.npz",
+      "control_sha256": "13fa129a7dc3c6a552fa7d1ba83d0e1f3493551e01ac0a497a721244cd5260c6",
+      "head_pixels_gt_0_8_range": [
+        5442,
+        5965
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          0,
+          251,
+          251,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "e9a5a879f7dc22df7025689c38bfba3da0f9d787a2cb608abb6debbfd1a6fcaa",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-22",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-22/controls.npz",
+      "control_sha256": "ef1711b768f739314f0946842031114b2f64e8d74e3f57188c49fbfd9f8d8b8e",
+      "head_pixels_gt_0_8_range": [
+        5399,
+        5876
+      ],
+      "head_guard_clip_fraction_max": 0.0021830089139530653,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          251,
+          251,
+          502,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "82f0c93f89f63403e3708e82817468bef6b7f824e935a0e4dd3e20fe6b37b124",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-23",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-23/controls.npz",
+      "control_sha256": "dfb6c73aeb941abfe9cf5321b66584ad239785b7c2f16038e13e2619ac5e47bb",
+      "head_pixels_gt_0_8_range": [
+        5222,
+        5714
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          502,
+          251,
+          752,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "b6a57a16400f8eb4d03dc32efed8ee5600479458ec2fd2868baeb9ececcee785",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-25",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-25/controls.npz",
+      "control_sha256": "65b22eccdba9ee7c1b8716608a1ff22d4342291e9930f1f4c9fd55f01c3595ed",
+      "head_pixels_gt_0_8_range": [
+        5844,
+        6364
+      ],
+      "head_guard_clip_fraction_max": 0.00596252129471891,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          1003,
+          251,
+          1254,
+          502
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 2,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "d6aca3dde0aa008350f486bb0a03df75781a142f0e72be99aa93b22a034f12e9",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-31",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-31/controls.npz",
+      "control_sha256": "7850e75674b54ce9e47e21ace15e4c3a0d47537d28121809a51b0de199fb4225",
+      "head_pixels_gt_0_8_range": [
+        4792,
+        5179
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          0,
+          502,
+          251,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "13d1895a34cb5bda9aa25ecde254f9b5e42585acab07f0ad1113b6aa7fe9a6f7",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-32",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-32/controls.npz",
+      "control_sha256": "65d98e1567681ccf9ed5c3d28eaf1761549d6e08d8c73ae3522fc2c30ebf1c23",
+      "head_pixels_gt_0_8_range": [
+        5512,
+        6004
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          251,
+          502,
+          502,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "ee47f0d625d21aaf9c15fc55137b2b7680df3174ffccc9717ac1dce1a96a285c",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-33",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-33/controls.npz",
+      "control_sha256": "ff57ebd9d590400eb7fa80c700e5d91ca0c1375f233e7ee0e67b9cd2e74a390e",
+      "head_pixels_gt_0_8_range": [
+        5535,
+        6012
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          502,
+          502,
+          752,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "a2853c19d6475ed1409209126d4bfed1bdabf547f29f63c92397e802ae45acbd",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-34",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-34/controls.npz",
+      "control_sha256": "617a4a1072bf77953027b32fc02474a1e4ab6d79cab83f7546ccf2c9e06cc46f",
+      "head_pixels_gt_0_8_range": [
+        5962,
+        6517
+      ],
+      "head_guard_clip_fraction_max": 0.0034866345674912833,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          752,
+          502,
+          1003,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "e18f14f3ac5e57d64cbebe06740113cbe9988c712e4dec1bac70316df92b6899",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-35",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-35/controls.npz",
+      "control_sha256": "94f5ec123cd1fb14506bf2fb1812849ca067430edf04f4f0455bb52d5169a88f",
+      "head_pixels_gt_0_8_range": [
+        5349,
+        5830
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          1003,
+          502,
+          1254,
+          752
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 3,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "e376b3fb36b0cbf865d695700f07029ecd4febbc6c2f00e7b7f376a34f1fadcb",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-41",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-41/controls.npz",
+      "control_sha256": "6cc0196d74379b1e1a5886fca678178aa4c5cbd72e349ad072836e7b0703657c",
+      "head_pixels_gt_0_8_range": [
+        6042,
+        6604
+      ],
+      "head_guard_clip_fraction_max": 0.0025727608940344106,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          0,
+          752,
+          251,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "8ced5fabdbffa6dab00fb3e7b412464a5fae9c1276662b8ff26a01f6e452197a",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-42",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-42/controls.npz",
+      "control_sha256": "0fa599ebf6ebdebfdb3129a258e36cdb23ef904d92614edf6ed36d16f9086490",
+      "head_pixels_gt_0_8_range": [
+        5068,
+        5495
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          251,
+          752,
+          502,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "21fe0bd1fa84d31ce19322a91e4ccf65d1d118d044ba389e50e9a213ca3c891f",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-43",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-43/controls.npz",
+      "control_sha256": "08df3c45532d80c579731a1a76bdeb169e5557c6a746fb32b475a86d5eb83b59",
+      "head_pixels_gt_0_8_range": [
+        4840,
+        5325
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          502,
+          752,
+          752,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "9f66d87c7e1c5d66df15643d9ecb15d84720d51b0ec0b3969b5b2d3e786b1dee",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-44",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-44/controls.npz",
+      "control_sha256": "69e78b3d458483a284de29419ec37d0729914822afe82142066582cde9706728",
+      "head_pixels_gt_0_8_range": [
+        5406,
+        5886
+      ],
+      "head_guard_clip_fraction_max": 0.0029493087557603687,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          752,
+          752,
+          1003,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "a92491646c69c9a8de920d0aa0a2f51d4f95177ff5a28bc48c4cec0fb1f3d7cf",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-45",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-45/controls.npz",
+      "control_sha256": "d88bf3474f4e52f8c622f306923f27db4ad8b454175ba24c9647d2b94a7fbf19",
+      "head_pixels_gt_0_8_range": [
+        5980,
+        6516
+      ],
+      "head_guard_clip_fraction_max": 0.001170177198261451,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          1003,
+          752,
+          1254,
+          1003
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 4,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "93e5525e2f5e5827c1b6dd38bbce66dc7713c185d8dd9920680b98452fbb58a5",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-51",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-51/controls.npz",
+      "control_sha256": "8b8be367dd617fbb37ed7211ecf0aefa684b9cea1780314ddb28ae307916a770",
+      "head_pixels_gt_0_8_range": [
+        4877,
+        5340
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          0,
+          1003,
+          251,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 1,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "32b8a223e75e4e50a58e2723415ba27937cb898f166a0351684c4e75906ce193",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-52",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-52/controls.npz",
+      "control_sha256": "c9ee6c590cb1265c45eff63df4002409ef07b1521a66246efbb0e79c971eb4d1",
+      "head_pixels_gt_0_8_range": [
+        5610,
+        6160
+      ],
+      "head_guard_clip_fraction_max": 0.0008745845723281442,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          251,
+          1003,
+          502,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 2,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "0c27bac58bcc019ff2815b000262c9f350d56cfc54b62a6980fe977fa9a4cec8",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-53",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-53/controls.npz",
+      "control_sha256": "77d1e41f2f63ef213e66add796160b91ff1855dacbedbbf8ffbce339cbea0ecb",
+      "head_pixels_gt_0_8_range": [
+        4988,
+        5407
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          502,
+          1003,
+          752,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 3,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "ed034608d766f90f9297bc639b600c007c06cdd3fc83672c0d5883070378cf7d",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-54",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-54/controls.npz",
+      "control_sha256": "ee61a9b0402ba9d9dc4cb80a7d920fa8efef2f60418a1713aae1a183b7b6c67d",
+      "head_pixels_gt_0_8_range": [
+        5276,
+        5847
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          752,
+          1003,
+          1003,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 4,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "528959f10b9ba26e593fedf949780b5611847f6a0724e794e9b59c0ff9ea029e",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    },
+    {
+      "id": "p-dc9c2e1354-55",
+      "control_path": ".runtime/remaining-delivery/person-synthetic/bulk-controls/p-dc9c2e1354-55/controls.npz",
+      "control_sha256": "879c7aa5b5dcc2f65c6b286c40b4e6c4de5341158ed3a650dc55145ab4d3b147",
+      "head_pixels_gt_0_8_range": [
+        4548,
+        4937
+      ],
+      "head_guard_clip_fraction_max": 0.0,
+      "source": {
+        "sheet_file": "plate-b.png",
+        "sheet_sha256": "dc9c2e1354b6087c49926932b5839835993a3c1e99e56475f601c830275bc7a8",
+        "crop_xyxy": [
+          1003,
+          1003,
+          1254,
+          1254
+        ],
+        "sheet_dimensions": [
+          1254,
+          1254
+        ],
+        "row": 5,
+        "column": 5,
+        "source_medium": "fictional ImageGen portrait grid",
+        "crop_sha256": "89185cb6d7ede0c7db459deb3d12f2bf4b79945c4b0d6eab91936435b7ac4ceb",
+        "original_h3_source": false
+      },
+      "stage": "CPU_guide_verified"
+    }
+  ]
+}
