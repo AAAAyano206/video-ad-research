@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>汽车广告变体演示</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div>
+        <h1>汽车广告变体演示</h1>
+        <p>原 H3 母版、潜空间编辑与 Hypit 实际成片</p>
+      </div>
+      <p id="collection-count" class="collection-count"></p>
+    </div>
+  </header>
+  <div class="layout" id="workbench" hidden>
+    <aside class="sidebar">
+      <h2 id="categories-heading">变体分类</h2>
+      <nav id="category-list" aria-labelledby="categories-heading"></nav>
+    </aside>
+    <main>
+      <section aria-labelledby="category-title">
+        <div class="category-heading">
+          <div>
+            <p id="category-english" class="english-label"></p>
+            <h2 id="category-title"></h2>
+            <p id="category-scope" class="category-scope"></p>
+          </div>
+          <p id="category-count" class="category-count"></p>
+        </div>
+
+        <div class="comparison">
+          <div class="film-pair">
+            <figure>
+              <figcaption>
+                <strong>原 H3 母版</strong>
+                <a id="master-file" aria-label="打开原 H3 母版 MP4">打开 MP4</a>
+              </figcaption>
+              <video id="master-video" aria-label="原 H3 母版" controls playsinline preload="metadata"></video>
+            </figure>
+            <figure>
+              <figcaption>
+                <strong id="variant-title"></strong>
+                <a id="variant-file" aria-label="打开当前变体 MP4">打开 MP4</a>
+              </figcaption>
+              <video id="variant-video" aria-label="当前变体" controls muted playsinline preload="metadata"></video>
+            </figure>
+          </div>
+
+          <div class="transport">
+            <div class="play-controls">
+              <button id="play-both" class="button button-primary" type="button">同步播放</button>
+              <button id="pause-both" class="button" type="button">暂停</button>
+            </div>
+            <div class="seek-controls">
+              <label for="shared-seek" class="sr-only">调整两条视频到同一时间</label>
+              <input id="shared-seek" type="range" min="0" max="6" value="0" step=".01">
+              <output id="clock" for="shared-seek">0.00 / 6.00 秒</output>
+            </div>
+            <div class="sample-jumps" aria-label="同秒对照位置">
+              <button class="button" type="button" data-time="0.5">0.50 秒</button>
+              <button class="button" type="button" data-time="3">3.00 秒</button>
+              <button class="button" type="button" data-time="5.58">5.58 秒</button>
+            </div>
+          </div>
+          <p id="playback-status" class="playback-status" role="status" hidden></p>
+        </div>
+        <details class="evidence">
+          <summary>这类样片验证了什么</summary>
+          <p id="category-detail"></p>
+          <p id="variant-note" hidden></p>
+          <dl id="receipt" hidden></dl>
+        </details>
+      </section>
+
+      <section class="gallery-section" aria-labelledby="gallery-heading">
+        <div class="gallery-heading">
+          <div>
+            <h2 id="gallery-heading">浏览变体</h2>
+            <p id="gallery-count" aria-live="polite"></p>
+          </div>
+          <div class="gallery-tools">
+            <div class="search">
+              <label for="variant-search" class="sr-only">搜索名称或编号</label>
+              <input id="variant-search" type="search" placeholder="搜索名称或编号">
+            </div>
+            <div class="variant-nav" aria-label="切换变体">
+              <button class="button" id="previous-variant" type="button">上一条</button>
+              <button class="button" id="next-variant" type="button">下一条</button>
+            </div>
+          </div>
+        </div>
+        <div class="gallery" id="gallery"></div>
+        <p id="no-results" class="empty" hidden>没有找到匹配的样片。</p>
+        <div class="pagination" id="pagination" aria-label="样片页码" hidden>
+          <button class="button" id="previous-page" type="button">上一页</button>
+          <span id="page-number"></span>
+          <button class="button" id="next-page" type="button">下一页</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <p id="catalog-status" class="catalog-status" role="status">正在读取本地影片目录…</p>
+  <noscript><p class="catalog-status">请启用浏览器的 JavaScript，然后重新打开此页面。</p></noscript>
+</body>
+</html>

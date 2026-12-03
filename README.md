@@ -2,6 +2,18 @@
 
 用同一条广告母版派生不同车型、人物、时间和环境的样片，同时保留剧情、运镜、未编辑镜头与相关声音。目标是减少高耗时的视频模型调用，用更少的时间和 token 支持**每天 5 条精细广告样片和 800 条流水线变体**。统计交付量时，分别记录实际导出、技术校验、整片审片和业务签收。
 
+## 汽车广告变体离线演示
+
+完整目录在 [automotive-ad-offline-demo](automotive-ad-offline-demo/)。包含 8 条分类母版和 702 条实际变体，目录约 3.7 GB。车漆、轮毂、车标、环境、人物、天气和光照各有 100 条，车型有 2 条。
+
+也可单独下载 `codex/offline-demo` 分支，将完整演示带到另一台电脑。
+
+```sh
+git clone --depth 1 --single-branch --branch codex/offline-demo https://github.com/AAAAyano206/video-ad-research.git video-ad-research-offline
+```
+
+进入 `automotive-ad-offline-demo` 文件夹，用 Chrome、Edge 或 Safari 双击 `index.html`。HTML、视频和海报都随文件夹一起复制，播放不需要网络、Python 或本地服务器。
+
 ## 当前样片和离线包
 
 **同母版变体已经按方向完成七类百条实际导出。** 每次研究输出和验收按六秒镜头统计。技术检查、独立全段审片及商业签收分别登记。可以下载各方向的离线包，解压后在浏览器打开。首页流程图、目录和技术边界在 10 页报告中。[Word 报告](automotive-ad-research-report.docx) · [最新进展与图证](PROJECT_PROGRESS.md)
