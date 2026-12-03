@@ -1,0 +1,702 @@
+{
+  "original_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "controls_sha256": "d0e1a1ba1cd6b91d0b25ddf803e3de2334327675bd19b15c826a1e099470def1",
+  "controls": {
+    "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+    "controls_sha256": "d0e1a1ba1cd6b91d0b25ddf803e3de2334327675bd19b15c826a1e099470def1",
+    "barrier_geometry_sha256": "ba406517d485ead80fb0731c06e4087b553a32da86dfe57d27d9d8b93d96eb4d",
+    "reference_sha256": "e5e343262c6544778d194df58c6545b2328b4219d029adbbceb6179455ff5944",
+    "reference_receipt_sha256": "9f92a507c9c122f4c7482db890f7d5f0e99699bd5867131bf411650e0eeeadac",
+    "reference_model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "reference_wall_s": 18.24,
+    "reference_roi_clear_luma_detail_std": 4.201462268829346,
+    "reference_roi_fog_luma_detail_std": 1.4123674631118774,
+    "ambient_rgb": [
+      243.0,
+      220.0,
+      190.0
+    ],
+    "peak_atmosphere_weight": 0.66,
+    "scope": "Thin coastal fog behind the original road barrier; vehicle, near asphalt, original geometry and sound locked."
+  },
+  "editable_core_frames": 144,
+  "pre_encode_ablation": {
+    "latent_only": {
+      "source_to_guide": {
+        "frames": 144,
+        "median_frame_rgb_mae": 6.070977849224645,
+        "p95_frame_rgb_mae": 14.461659161129052
+      },
+      "candidate_to_guide": {
+        "frames": 144,
+        "median_frame_rgb_mae": 1.5866333026795403,
+        "p95_frame_rgb_mae": 2.142323725460822
+      },
+      "candidate_to_source_in_edit": {
+        "frames": 144,
+        "median_frame_rgb_mae": 7.047529296249001,
+        "p95_frame_rgb_mae": 15.80557634662302
+      },
+      "candidate_to_source_in_protected": {
+        "vehicle": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "road_shadow": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "barrier": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "outside": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        }
+      }
+    },
+    "isolated": {
+      "source_to_guide": {
+        "frames": 144,
+        "median_frame_rgb_mae": 6.070977849224645,
+        "p95_frame_rgb_mae": 14.461659161129052
+      },
+      "candidate_to_guide": {
+        "frames": 144,
+        "median_frame_rgb_mae": 1.637546149022806,
+        "p95_frame_rgb_mae": 2.1825385796997723
+      },
+      "candidate_to_source_in_edit": {
+        "frames": 144,
+        "median_frame_rgb_mae": 7.062735529828608,
+        "p95_frame_rgb_mae": 15.774984783770345
+      },
+      "candidate_to_source_in_protected": {
+        "vehicle": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "road_shadow": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "barrier": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "outside": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        }
+      }
+    }
+  },
+  "outside_edit_pixels_changed_before_encoding": 0,
+  "actual_hypit_delivery": {
+    "source_to_guide": {
+      "frames": 144,
+      "median_frame_rgb_mae": 6.196002371748108,
+      "p95_frame_rgb_mae": 14.5728463096276
+    },
+    "candidate_to_guide": {
+      "frames": 144,
+      "median_frame_rgb_mae": 1.7086392996800388,
+      "p95_frame_rgb_mae": 2.2051547856973785
+    },
+    "candidate_to_source_in_edit": {
+      "frames": 144,
+      "median_frame_rgb_mae": 7.034663899062055,
+      "p95_frame_rgb_mae": 15.729135039945445
+    },
+    "candidate_to_source_in_protected": {
+      "vehicle": {
+        "frames": 144,
+        "median_frame_rgb_mae": 1.1740357160051318,
+        "p95_frame_rgb_mae": 1.30478311062953
+      },
+      "road_shadow": {
+        "frames": 144,
+        "median_frame_rgb_mae": 0.7812942728368204,
+        "p95_frame_rgb_mae": 0.8690678269494366
+      },
+      "barrier": {
+        "frames": 144,
+        "median_frame_rgb_mae": 0.805569298163784,
+        "p95_frame_rgb_mae": 0.8864742038786085
+      },
+      "outside": {
+        "frames": 144,
+        "median_frame_rgb_mae": 0.8176335116683603,
+        "p95_frame_rgb_mae": 0.8984454993181519
+      }
+    }
+  },
+  "native": {
+    "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "original_h3_vae_native_shape": [
+      1,
+      24,
+      47,
+      24,
+      36
+    ],
+    "native_resolution": [
+      576,
+      384
+    ],
+    "variant_text_to_video_calls": 0,
+    "main_model_denoising_steps": 0,
+    "resident_processes_unchanged": true,
+    "strength": 1.04,
+    "weight_interventions": {
+      "far-coast-mist": {
+        "projection": "post_quant_conv",
+        "rank": 3,
+        "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+        "production_weight_written": false,
+        "heldout_activation_rmse_before": 0.016222043748792683,
+        "heldout_activation_rmse_after": 0.01536541820478572,
+        "heldout_cells": 496,
+        "training_cells": 1437,
+        "equivalent_forward_max_abs_error": 1.787960322678639e-08,
+        "relative_weight_frobenius_change": 0.034
+      }
+    },
+    "encodes": {
+      "original": {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "operation": "encode",
+        "worker": 2,
+        "input_sha256": "6788571b084fc17545843ba9abe4d66845bb1fb01578fda4b7b3e480eeeca8d4",
+        "output_sha256": "444ddf69d7cccc1ffb4c421901f655caf04cac73390cad2707129c9eb19db318",
+        "prompt_id": "cf8a5789-b9cb-4561-a81d-3c96ecb1b789",
+        "graph": {
+          "1": {
+            "class_type": "VAELoader",
+            "inputs": {
+              "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+            }
+          },
+          "2": {
+            "class_type": "LoadVideo",
+            "inputs": {
+              "file": "latent-ad-encode-6788571b084fc17545843ba9abe4d66845bb1fb01578fda4b7b3e480eeeca8d4.mp4"
+            }
+          },
+          "3": {
+            "class_type": "GetVideoComponents",
+            "inputs": {
+              "video": [
+                "2",
+                0
+              ]
+            }
+          },
+          "4": {
+            "class_type": "VAEEncode",
+            "inputs": {
+              "vae": [
+                "1",
+                0
+              ],
+              "pixels": [
+                "3",
+                0
+              ]
+            }
+          },
+          "5": {
+            "class_type": "SaveLatent",
+            "inputs": {
+              "samples": [
+                "4",
+                0
+              ],
+              "filename_prefix": "lienyu-vae-latent-ad/latent-ad-encode-6788571b084fc17545843ba9abe4d66845bb1fb01578fda4b7b3e480eeeca8d4"
+            }
+          }
+        },
+        "seconds": 7.035,
+        "cache_hit": true,
+        "verified_vae_only_budget": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "weight_bytes": 2811065184,
+          "memory_estimator_sha256": "f4f7599f363655741466fe105c35e4112161060229ce119978889f3acf6d0b23",
+          "tile_implementation_sha256": "72b513c6df9386c9eb8eb18d9fff815e30680585dcd7709bff650894f180205b",
+          "encoder_tile_frames": 17,
+          "target_resolution": [
+            576,
+            384
+          ],
+          "max_input_frames": 158,
+          "reserve_bytes": 3221225472,
+          "weight_resident_upper_bytes": 11244260736,
+          "encode_activation_upper_bytes": 5503171410,
+          "decode_activation_upper_bytes": 2480228398,
+          "encode_required_free_bytes": 19968657618,
+          "decode_required_free_bytes": 16945714606
+        },
+        "free_bytes_before_operation": [
+          21337796608,
+          21556374528
+        ]
+      },
+      "far-coast-mist": {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "operation": "encode",
+        "worker": 4,
+        "input_sha256": "698e4933eb4cd09f866c28ef271fda1253bcea9c0ad784c1017cc24bdf5672e2",
+        "output_sha256": "11834f32bfb8c0cc9ac4a083238556b554f676a9cf665dae393e7300a11b2b3d",
+        "prompt_id": "bd677294-3897-4888-94e9-dbd203515b5b",
+        "graph": {
+          "1": {
+            "class_type": "VAELoader",
+            "inputs": {
+              "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+            }
+          },
+          "2": {
+            "class_type": "LoadVideo",
+            "inputs": {
+              "file": "latent-ad-encode-698e4933eb4cd09f866c28ef271fda1253bcea9c0ad784c1017cc24bdf5672e2.mp4"
+            }
+          },
+          "3": {
+            "class_type": "GetVideoComponents",
+            "inputs": {
+              "video": [
+                "2",
+                0
+              ]
+            }
+          },
+          "4": {
+            "class_type": "VAEEncode",
+            "inputs": {
+              "vae": [
+                "1",
+                0
+              ],
+              "pixels": [
+                "3",
+                0
+              ]
+            }
+          },
+          "5": {
+            "class_type": "SaveLatent",
+            "inputs": {
+              "samples": [
+                "4",
+                0
+              ],
+              "filename_prefix": "lienyu-vae-latent-ad/latent-ad-encode-698e4933eb4cd09f866c28ef271fda1253bcea9c0ad784c1017cc24bdf5672e2"
+            }
+          }
+        },
+        "seconds": 7.049,
+        "cache_hit": false,
+        "verified_vae_only_budget": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "weight_bytes": 2811065184,
+          "memory_estimator_sha256": "f4f7599f363655741466fe105c35e4112161060229ce119978889f3acf6d0b23",
+          "tile_implementation_sha256": "72b513c6df9386c9eb8eb18d9fff815e30680585dcd7709bff650894f180205b",
+          "encoder_tile_frames": 17,
+          "target_resolution": [
+            576,
+            384
+          ],
+          "max_input_frames": 158,
+          "reserve_bytes": 3221225472,
+          "weight_resident_upper_bytes": 11244260736,
+          "encode_activation_upper_bytes": 5503171410,
+          "decode_activation_upper_bytes": 2480228398,
+          "encode_required_free_bytes": 19968657618,
+          "decode_required_free_bytes": 16945714606
+        },
+        "free_bytes_before_operation": [
+          61000529408,
+          64473713152
+        ]
+      }
+    },
+    "decodes": {
+      "original": {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "operation": "decode",
+        "worker": 2,
+        "input_sha256": "444ddf69d7cccc1ffb4c421901f655caf04cac73390cad2707129c9eb19db318",
+        "output_sha256": "b1e75da64a1d1c1a33b120d0d7feda5e6f835e545063c63cd07cd3ecde4516b4",
+        "prompt_id": "b324a74d-4c8e-4a65-99ee-d220e392b78b",
+        "graph": {
+          "1": {
+            "class_type": "VAELoader",
+            "inputs": {
+              "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+            }
+          },
+          "2": {
+            "class_type": "LoadLatent",
+            "inputs": {
+              "latent": "latent-ad-decode-444ddf69d7cccc1ffb4c421901f655caf04cac73390cad2707129c9eb19db318.latent"
+            }
+          },
+          "3": {
+            "class_type": "VAEDecode",
+            "inputs": {
+              "vae": [
+                "1",
+                0
+              ],
+              "samples": [
+                "2",
+                0
+              ]
+            }
+          },
+          "4": {
+            "class_type": "ImageFromBatch",
+            "inputs": {
+              "image": [
+                "3",
+                0
+              ],
+              "batch_index": 0,
+              "length": 144
+            }
+          },
+          "5": {
+            "class_type": "CreateVideo",
+            "inputs": {
+              "images": [
+                "4",
+                0
+              ],
+              "fps": 24.0
+            }
+          },
+          "6": {
+            "class_type": "SaveVideo",
+            "inputs": {
+              "video": [
+                "5",
+                0
+              ],
+              "filename_prefix": "lienyu-vae-latent-ad/latent-ad-decode-444ddf69d7cccc1ffb4c421901f655caf04cac73390cad2707129c9eb19db318",
+              "format": "mp4",
+              "codec": "h264"
+            }
+          }
+        },
+        "seconds": 11.029,
+        "cache_hit": true,
+        "verified_vae_only_budget": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "weight_bytes": 2811065184,
+          "memory_estimator_sha256": "f4f7599f363655741466fe105c35e4112161060229ce119978889f3acf6d0b23",
+          "tile_implementation_sha256": "72b513c6df9386c9eb8eb18d9fff815e30680585dcd7709bff650894f180205b",
+          "encoder_tile_frames": 17,
+          "target_resolution": [
+            576,
+            384
+          ],
+          "max_input_frames": 158,
+          "reserve_bytes": 3221225472,
+          "weight_resident_upper_bytes": 11244260736,
+          "encode_activation_upper_bytes": 5503171410,
+          "decode_activation_upper_bytes": 2480228398,
+          "encode_required_free_bytes": 19968657618,
+          "decode_required_free_bytes": 16945714606
+        },
+        "free_bytes_before_operation": [
+          21337010176,
+          21556374528
+        ]
+      },
+      "far-coast-mist-isolated": {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "operation": "decode",
+        "worker": 2,
+        "input_sha256": "049a09ada7b3759f9e354d6b587793be8a7de127555d12a214367ccad2bbc44c",
+        "output_sha256": "bf1068c83559296d931a7c7d4539b841b07d8faae2a9a4c50ff634085fed1f08",
+        "prompt_id": "0f98e978-938c-498d-b2be-359d8f5232e5",
+        "graph": {
+          "1": {
+            "class_type": "VAELoader",
+            "inputs": {
+              "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+            }
+          },
+          "2": {
+            "class_type": "LoadLatent",
+            "inputs": {
+              "latent": "latent-ad-decode-049a09ada7b3759f9e354d6b587793be8a7de127555d12a214367ccad2bbc44c.latent"
+            }
+          },
+          "3": {
+            "class_type": "VAEDecode",
+            "inputs": {
+              "vae": [
+                "1",
+                0
+              ],
+              "samples": [
+                "2",
+                0
+              ]
+            }
+          },
+          "4": {
+            "class_type": "ImageFromBatch",
+            "inputs": {
+              "image": [
+                "3",
+                0
+              ],
+              "batch_index": 0,
+              "length": 144
+            }
+          },
+          "5": {
+            "class_type": "CreateVideo",
+            "inputs": {
+              "images": [
+                "4",
+                0
+              ],
+              "fps": 24.0
+            }
+          },
+          "6": {
+            "class_type": "SaveVideo",
+            "inputs": {
+              "video": [
+                "5",
+                0
+              ],
+              "filename_prefix": "lienyu-vae-latent-ad/latent-ad-decode-049a09ada7b3759f9e354d6b587793be8a7de127555d12a214367ccad2bbc44c",
+              "format": "mp4",
+              "codec": "h264"
+            }
+          }
+        },
+        "seconds": 11.149,
+        "cache_hit": false,
+        "verified_vae_only_budget": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "weight_bytes": 2811065184,
+          "memory_estimator_sha256": "f4f7599f363655741466fe105c35e4112161060229ce119978889f3acf6d0b23",
+          "tile_implementation_sha256": "72b513c6df9386c9eb8eb18d9fff815e30680585dcd7709bff650894f180205b",
+          "encoder_tile_frames": 17,
+          "target_resolution": [
+            576,
+            384
+          ],
+          "max_input_frames": 158,
+          "reserve_bytes": 3221225472,
+          "weight_resident_upper_bytes": 11244260736,
+          "encode_activation_upper_bytes": 5503171410,
+          "decode_activation_upper_bytes": 2480228398,
+          "encode_required_free_bytes": 19968657618,
+          "decode_required_free_bytes": 16945714606
+        },
+        "free_bytes_before_operation": [
+          21337268224,
+          21556374528
+        ]
+      },
+      "far-coast-mist-latent-only": {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "operation": "decode",
+        "worker": 4,
+        "input_sha256": "3ff6f271ddb40a6e8b82baefd674c58bc38c3c33fececd2d897b93b9c3e47c36",
+        "output_sha256": "fe0bd33f15ec6d35b8452519e5455bbae3d218f07788488f2ced14724f6fdb0d",
+        "prompt_id": "1119adad-ec2a-44f1-a501-d6a2e6bcd196",
+        "graph": {
+          "1": {
+            "class_type": "VAELoader",
+            "inputs": {
+              "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+            }
+          },
+          "2": {
+            "class_type": "LoadLatent",
+            "inputs": {
+              "latent": "latent-ad-decode-3ff6f271ddb40a6e8b82baefd674c58bc38c3c33fececd2d897b93b9c3e47c36.latent"
+            }
+          },
+          "3": {
+            "class_type": "VAEDecode",
+            "inputs": {
+              "vae": [
+                "1",
+                0
+              ],
+              "samples": [
+                "2",
+                0
+              ]
+            }
+          },
+          "4": {
+            "class_type": "ImageFromBatch",
+            "inputs": {
+              "image": [
+                "3",
+                0
+              ],
+              "batch_index": 0,
+              "length": 144
+            }
+          },
+          "5": {
+            "class_type": "CreateVideo",
+            "inputs": {
+              "images": [
+                "4",
+                0
+              ],
+              "fps": 24.0
+            }
+          },
+          "6": {
+            "class_type": "SaveVideo",
+            "inputs": {
+              "video": [
+                "5",
+                0
+              ],
+              "filename_prefix": "lienyu-vae-latent-ad/latent-ad-decode-3ff6f271ddb40a6e8b82baefd674c58bc38c3c33fececd2d897b93b9c3e47c36",
+              "format": "mp4",
+              "codec": "h264"
+            }
+          }
+        },
+        "seconds": 8.036,
+        "cache_hit": false,
+        "verified_vae_only_budget": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "weight_bytes": 2811065184,
+          "memory_estimator_sha256": "f4f7599f363655741466fe105c35e4112161060229ce119978889f3acf6d0b23",
+          "tile_implementation_sha256": "72b513c6df9386c9eb8eb18d9fff815e30680585dcd7709bff650894f180205b",
+          "encoder_tile_frames": 17,
+          "target_resolution": [
+            576,
+            384
+          ],
+          "max_input_frames": 158,
+          "reserve_bytes": 3221225472,
+          "weight_resident_upper_bytes": 11244260736,
+          "encode_activation_upper_bytes": 5503171410,
+          "decode_activation_upper_bytes": 2480228398,
+          "encode_required_free_bytes": 19968657618,
+          "decode_required_free_bytes": 16945714606
+        },
+        "free_bytes_before_operation": [
+          61001303552,
+          64473713152
+        ]
+      }
+    },
+    "latent_changed_cells_outside_support": 0
+  },
+  "hypit": {
+    "scope": "one actual same-shot part replacement and its original Hypit comparison",
+    "original_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "master": {
+      "file_sha256": "d59a2ab436a5612512cd5f20715520f1c5bde4b73cc943531826ff83635c4738",
+      "hypit_picture_archive_sha256": "6485de12e1784856db79ba243e8a6a312a8f2750f7bf1884575a329a866e5030",
+      "decoded_rgb_frames_sha256": "b4faeb439ec80b969f6a875a9da8cbe069845307b1a6f63be8246a8cb264cbdf",
+      "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "decoded_frames": 144,
+      "id": "master",
+      "file": "master.mp4",
+      "source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+      "original_input_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "hypit_build_id": "bld_20261203T015109032Z_F33143E985",
+      "delivery_crf": 1
+    },
+    "variant": {
+      "file_sha256": "53e63ecff4e33b80f1afb0f37b608dbf1cf2ca377d09c311bc7c721e9fcca975",
+      "hypit_picture_archive_sha256": "0496a722d928c516bd218de5f5db6b6eb610e5149ebda8a450a3ff439e9aaa25",
+      "decoded_rgb_frames_sha256": "2a62be435c1b8ce5876a146450ec64e8f31b085a71169881cadaf487820ae9f1",
+      "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "decoded_frames": 144,
+      "id": "replacement",
+      "file": "replacement.mp4",
+      "source_sha256": "231593b99c40b6ee1fd520b975cc364392491f83edc5fb6804aa8f99e2778ff3",
+      "original_input_sha256": "231593b99c40b6ee1fd520b975cc364392491f83edc5fb6804aa8f99e2778ff3",
+      "hypit_build_id": "bld_20261203T015200311Z_CE5C4D074F",
+      "delivery_crf": 1,
+      "changed_frames_vs_master": 144
+    },
+    "timeline": {
+      "width": 576,
+      "height": 384,
+      "fps": 24,
+      "frames": 144,
+      "duration_s": 6.0
+    },
+    "hypit_builds": [
+      {
+        "name": "mother",
+        "build_id": "bld_20261203T015109032Z_F33143E985",
+        "targets": [
+          "master"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 3.434,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      },
+      {
+        "name": "delivery",
+        "build_id": "bld_20261203T015200311Z_CE5C4D074F",
+        "targets": [
+          "replacement"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 4.193,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      }
+    ],
+    "hypit_local_operations": 6,
+    "hypit_external_provider_requests": 0,
+    "audio": {
+      "source_decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "delivery_decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "pcm_identical_to_source": true,
+      "source_samples_per_channel": 288000,
+      "delivery_decode_samples_per_channel": 288000,
+      "timeline_samples_per_channel": 288000,
+      "verification_pcm_sample_rate": 48000,
+      "delivery_aac_sample_rate": 32000,
+      "audio_mode": "copy original AAC packets"
+    },
+    "native_receipt_sha256": "0e9ba48c31d5105c96e410f728500888ac0e73171f74529acec723dff619bf65",
+    "candidate": {
+      "sha256": "231593b99c40b6ee1fd520b975cc364392491f83edc5fb6804aa8f99e2778ff3",
+      "native_decode": "far-coast-mist-isolated",
+      "highpass_guide_share": 0.0
+    }
+  }
+}

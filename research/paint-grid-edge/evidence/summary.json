@@ -1,0 +1,40 @@
+{
+  "scope": "fixed four-order edge temporal A/B; no NPU or new H3/VAE call",
+  "result": "negative correction result: primary 0/4 and followup 0/4; the zero-write lossless-RGB/Hypit control reached 1/4, so encoding-path sensitivity is larger than the measured benefit of this edge correction",
+  "arms": {
+    "control": {
+      "gain": 0.0,
+      "strict_color_pass_before": 0,
+      "strict_color_pass_after": 1,
+      "full_automatic_pass_after": 1,
+      "unchanged_thresholds": true,
+      "hypit_crf8_for_all": true
+    },
+    "primary": {
+      "gain": 0.56,
+      "strict_color_pass_before": 0,
+      "strict_color_pass_after": 0,
+      "full_automatic_pass_after": 0,
+      "unchanged_thresholds": true,
+      "hypit_crf8_for_all": true
+    },
+    "followup": {
+      "gain": 0.24,
+      "strict_color_pass_before": 0,
+      "strict_color_pass_after": 0,
+      "full_automatic_pass_after": 0,
+      "unchanged_thresholds": true,
+      "hypit_crf8_for_all": true
+    }
+  },
+  "manual_tuning_after_followup": false,
+  "reference_rgb_mixed_into_output": false,
+  "evidence": [
+    "primary/summary.json",
+    "followup/summary.json",
+    "control/summary.json",
+    "followup/comparison.jpg",
+    "followup/comparison-zoom.jpg",
+    "followup/pre-hypit-comparison-zoom.jpg"
+  ]
+}

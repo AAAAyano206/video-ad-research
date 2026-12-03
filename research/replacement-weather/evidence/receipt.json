@@ -1,0 +1,52 @@
+{
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "anchor_sha256": "b5c76159fbae11a7ed6b1bc445e28ab5e9ccf7781453c8af35a5d19f6fa29e6b",
+  "anchor_frame": 134,
+  "anchor_seconds": 5.583333333333333,
+  "extract_frame": 48,
+  "seed": 2012134,
+  "mode": "png",
+  "prompt": "Match the coastal turnout, concrete barrier, horizon, camera framing and foreground car of <Picture 1>. A thin but unmistakable silver-white coastal fog bank has rolled over the sea and distant shore at the level of the guard wall. Layers of fog make the ocean and the far horizon low contrast, while the car, dry asphalt and fence remain sharp and in dry natural daylight. Paint and clear glass remain silver with restrained cool reflections. Photographic automotive advertisement reference, no rain, no wet pavement, car fully visible, camera fixed.",
+  "frames": 158,
+  "width": 384,
+  "height": 256,
+  "steps": 4,
+  "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+  "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+  "decoded_output": "png",
+  "reference_input": "one mother PNG, no reference video",
+  "worker": 4,
+  "task": "49c0fa9cc9bf5c12be3ee2b194e406b0",
+  "prompt_id": "829a2920-ae52-4e24-aa2f-4559526ae99c",
+  "provider": "ModelArts",
+  "completed": true,
+  "graph_count": 1,
+  "graph_sha256": "f75d03e564ae87ebcdc8b61830152a6df1044b81890d19ec7f89bc32eae7a0f1",
+  "output_sha256": "e5e343262c6544778d194df58c6545b2328b4219d029adbbceb6179455ff5944",
+  "graph_execution_seconds": 15.978,
+  "elapsed_seconds_including_queue_and_transfer": 16.315,
+  "preflight": {
+    "physical_devices": [
+      6,
+      7
+    ],
+    "physical_free_bytes": [
+      60078161920,
+      64470646784
+    ],
+    "minimum_free_bytes_per_device": 59055800320,
+    "api_free_bytes": [
+      61001377280,
+      64473713152
+    ],
+    "queue_running": 0,
+    "queue_pending": 0,
+    "service_process_identity_verified": true
+  },
+  "production_processes_unchanged": true,
+  "reference_png_sha256": "e5e343262c6544778d194df58c6545b2328b4219d029adbbceb6179455ff5944",
+  "local_transfer_wall_seconds": 18.24,
+  "source_kind": "original H3 Ref2VA image-conditioned video-model frame",
+  "new_reference_model_calls": 1,
+  "isolated_weights_modified": false
+}
