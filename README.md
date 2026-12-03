@@ -15,7 +15,7 @@
 | 天气 | 100 条远景雾，覆盖不同出现和消散方式，保留原车、道路和原声。[远景雾 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/far-fog-grid-20261203/automotive-far-fog-100.zip) |
 | 光照 | 100 条车身补光，保留原影与原声。[车身补光 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/body-light-grid-20261203/automotive-body-light-100.zip) |
 | 车型 | 原 H3 双门跑车改为四门轿车、四门旅行车，两条同母版研究样片已实际出片。不同角度和百条另行验收。[同秒实片](research/replacement-model-multiview/station_delivery_evidence/actual-wagon-and-sedan.jpg) |
-| 人物 | 固定机位副驾 100 条修后实际出片，全部通过时钟、原声与保护检查。[修前修后实片](research/replacement-cabin-transfer/synthetic_pilot_evidence/actual-repaired-portraits.jpg) · [百条回执](research/replacement-cabin-transfer/synthetic_pilot_evidence/final-portrait-cohort.json) |
+| 人物 | 固定机位副驾 100 条修后实际出片，全部通过时钟、原声与保护检查。[修前修后实片](research/replacement-cabin-transfer/synthetic_pilot_evidence/actual-repaired-portraits.jpg) · [百条回执](research/replacement-cabin-transfer/synthetic_pilot_evidence/final-portrait-cohort.json) · [副驾 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/portrait-grid-20261203/portrait-review.zip) |
 
 派生继续沿用原 H3 VAE、ModelArts 研究工位、隔离权重和 Hypit。业务目标是每天 5 条母版、800 个合格派生订单，六秒的研究样片逐类记录。[模型和完整时间成本口径](research/cost-audit/README.md)
 
