@@ -1,0 +1,239 @@
+{
+  "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+  "reference_sha256": "c3749ae60f112bee10a9d092c1f55bd19ec8711c72e07ede51bbaed8eeac1dfa",
+  "reference_receipt_sha256": "521a949f8f35c98175204703b97dbb42c8cec3302e69b0c77e3efc9f39def379",
+  "reference_anchor_sha256": "b5c76159fbae11a7ed6b1bc445e28ab5e9ccf7781453c8af35a5d19f6fa29e6b",
+  "reference_capture_seconds": 20.062,
+  "reference_patch_luma_8bit": [
+    73.0,
+    165.39480590820312
+  ],
+  "door_linear_calibration_delta": 0.3116307854652405,
+  "original_track_sha256": "5d5a176fc376df07debc7de184ac4fd089104d60bf2c9da94c8edc03e2298025",
+  "wheel_pose_sha256": "02e7ce75d8293c359800b7eb4e3fa528af05041a194ac224b2330d0f4940af0e",
+  "door_normal_receipt_sha256": "2e25456a573ef243e8304345d638e9d6daeeb62e4fff1ba78b1412a96818cfb3",
+  "door_curve_parameters_from_original": [
+    0.36,
+    0.39,
+    0.088
+  ],
+  "stage": "CPU guide only",
+  "guide_count": 4,
+  "full_guide_frames_per_order": 144,
+  "reference_h3_calls_this_trial": 0,
+  "vae_hypit_outputs_this_trial": 0,
+  "catalog": {
+    "candidate_parameter_combinations": 448,
+    "single_order_visible": 436,
+    "separated_greedy_cohort": 122,
+    "sampled_master_frames": [
+      16,
+      36,
+      64,
+      84,
+      104,
+      118,
+      134,
+      143
+    ],
+    "candidate_gate": "At least 13% of tracked sample pixels increase 6/255 or more in five of eight frames",
+    "pair_gate": "At least 10% of tracked sample pixels differ by 5/255 or more in five of eight frames",
+    "stage": "sparse guide visibility only, no actual encoded variants"
+  },
+  "earlier_door_geometry_fit_holdout_frame_indices": [
+    64,
+    104,
+    134
+  ],
+  "same_time_readings": {
+    "tail-soft": [
+      {
+        "frame": 64,
+        "paint_changed_pixels": 5426,
+        "car_panel_luma_delta_p50": {
+          "door": 0.0,
+          "shoulder": 13.932,
+          "hood": 0.0
+        },
+        "car_panel_luma_delta_p90": {
+          "door": 3.964,
+          "shoulder": 33.238,
+          "hood": 0.0
+        },
+        "existing_highlight_max_8bit_change": 0.0
+      },
+      {
+        "frame": 104,
+        "paint_changed_pixels": 9089,
+        "car_panel_luma_delta_p50": {
+          "door": 0.0,
+          "shoulder": 14.919,
+          "hood": 0.0
+        },
+        "car_panel_luma_delta_p90": {
+          "door": 5.072,
+          "shoulder": 31.425,
+          "hood": 0.0
+        },
+        "existing_highlight_max_8bit_change": 0.0
+      },
+      {
+        "frame": 134,
+        "paint_changed_pixels": 7980,
+        "car_panel_luma_delta_p50": {
+          "door": 0.0,
+          "shoulder": 16.932,
+          "hood": 0.0
+        },
+        "car_panel_luma_delta_p90": {
+          "door": 3.213,
+          "shoulder": 32.507,
+          "hood": 0.0
+        },
+        "existing_highlight_max_8bit_change": 0.0
+      }
+    ],
+    "side-soft": [
+      {
+        "frame": 64,
+        "paint_changed_pixels": 11618,
+        "car_panel_luma_delta_p50": {
+          "door": 17.353,
+          "shoulder": 15.697,
+          "hood": 0.0
+        },
+        "car_panel_luma_delta_p90": {
+          "door": 26.753,
+          "shoulder": 31.425,
+          "hood": 0.0
+        },
+        "existing_highlight_max_8bit_change": 1.0
+      },
+      {
+        "frame": 104,
+        "paint_changed_pixels": 18074,
+        "car_panel_luma_delta_p50": {
+          "door": 17.213,
+          "shoulder": 16.928,
+          "hood": 0.0
+        },
+        "car_panel_luma_delta_p90": {
+          "door": 28.78,
+          "shoulder": 30.0,
+          "hood": 0.0
+        },
+        "existing_highlight_max_8bit_change": 1.0
+      },
+      {
+        "frame": 134,
+        "paint_changed_pixels": 15361,
+        "car_panel_luma_delta_p50": {
+          "door": 17.353,
+          "shoulder": 19.072,
+          "hood": 0.0
+        },
+        "car_panel_luma_delta_p90": {
+          "door": 26.779,
+          "shoulder": 32.0,
+          "hood": 0.0
+        },
+        "existing_highlight_max_8bit_change": 1.0
+      }
+    ],
+    "hood-focus": [
+      {
+        "frame": 64,
+        "paint_changed_pixels": 13038,
+        "car_panel_luma_delta_p50": {
+          "door": 0.0,
+          "shoulder": 24.932,
+          "hood": 0.0
+        },
+        "car_panel_luma_delta_p90": {
+          "door": 2.464,
+          "shoulder": 52.49,
+          "hood": 1.0
+        },
+        "existing_highlight_max_8bit_change": 10.86
+      },
+      {
+        "frame": 104,
+        "paint_changed_pixels": 17111,
+        "car_panel_luma_delta_p50": {
+          "door": 0.0,
+          "shoulder": 21.932,
+          "hood": 0.0
+        },
+        "car_panel_luma_delta_p90": {
+          "door": 3.0,
+          "shoulder": 45.864,
+          "hood": 12.808
+        },
+        "existing_highlight_max_8bit_change": 9.932
+      },
+      {
+        "frame": 134,
+        "paint_changed_pixels": 14543,
+        "car_panel_luma_delta_p50": {
+          "door": 0.0,
+          "shoulder": 23.072,
+          "hood": 0.0
+        },
+        "car_panel_luma_delta_p90": {
+          "door": 2.0,
+          "shoulder": 47.14,
+          "hood": 3.0
+        },
+        "existing_highlight_max_8bit_change": 9.932
+      }
+    ],
+    "top-soft": [
+      {
+        "frame": 64,
+        "paint_changed_pixels": 13160,
+        "car_panel_luma_delta_p50": {
+          "door": 0.0,
+          "shoulder": 23.651,
+          "hood": 0.0
+        },
+        "car_panel_luma_delta_p90": {
+          "door": 4.928,
+          "shoulder": 34.213,
+          "hood": 1.0
+        },
+        "existing_highlight_max_8bit_change": 4.072
+      },
+      {
+        "frame": 104,
+        "paint_changed_pixels": 17458,
+        "car_panel_luma_delta_p50": {
+          "door": 0.0,
+          "shoulder": 23.05,
+          "hood": 0.0
+        },
+        "car_panel_luma_delta_p90": {
+          "door": 6.0,
+          "shoulder": 33.144,
+          "hood": 5.213
+        },
+        "existing_highlight_max_8bit_change": 4.0
+      },
+      {
+        "frame": 134,
+        "paint_changed_pixels": 15099,
+        "car_panel_luma_delta_p50": {
+          "door": 0.0,
+          "shoulder": 24.719,
+          "hood": 0.0
+        },
+        "car_panel_luma_delta_p90": {
+          "door": 4.213,
+          "shoulder": 35.0,
+          "hood": 1.0
+        },
+        "existing_highlight_max_8bit_change": 4.0
+      }
+    ]
+  }
+}

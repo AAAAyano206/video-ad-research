@@ -1,0 +1,734 @@
+{
+  "status": "distinct_cpu_guides",
+  "frame_ids": [
+    0,
+    24,
+    48,
+    72,
+    96,
+    120,
+    143
+  ],
+  "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+  "initial_recipes": 300,
+  "minimum_pairwise_area": 0.052222222089767456,
+  "minimum_area_fraction_required": 0.05,
+  "minimum_rgb_diff_to_count": 4,
+  "selected": [
+    {
+      "id": "mist-012",
+      "profile": "horizon",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-025",
+      "profile": "surface",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.32,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-049",
+      "profile": "lifted",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.32,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-072",
+      "profile": "rolling",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-096",
+      "profile": "broken",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-052-clearing",
+      "profile": "lifted",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-056-approaching",
+      "profile": "lifted",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.79,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-066",
+      "profile": "rolling",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.47,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-007-approaching",
+      "profile": "horizon",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.62,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-048",
+      "profile": "lifted",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-076-clearing",
+      "profile": "rolling",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-087-clearing",
+      "profile": "broken",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.62,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-088-approaching",
+      "profile": "broken",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.79,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-076-approaching",
+      "profile": "rolling",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.79,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-088-clearing",
+      "profile": "broken",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-004-clearing",
+      "profile": "horizon",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-094-clearing",
+      "profile": "broken",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.47,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-051-clearing",
+      "profile": "lifted",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.62,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-032-clearing",
+      "profile": "surface",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-079",
+      "profile": "rolling",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.62,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-072-clearing",
+      "profile": "rolling",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-068",
+      "profile": "rolling",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-036-approaching",
+      "profile": "surface",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.79,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-044-approaching",
+      "profile": "lifted",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.79,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-071",
+      "profile": "rolling",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.62,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-050-approaching",
+      "profile": "lifted",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.47,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-087",
+      "profile": "broken",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.62,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-078-approaching",
+      "profile": "rolling",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.47,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-100-approaching",
+      "profile": "broken",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.79,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-068-clearing",
+      "profile": "rolling",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-075-clearing",
+      "profile": "rolling",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.62,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-100-clearing",
+      "profile": "broken",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-002",
+      "profile": "horizon",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.47,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-023",
+      "profile": "surface",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.62,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-071-clearing",
+      "profile": "rolling",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.62,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-044-clearing",
+      "profile": "lifted",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-067-approaching",
+      "profile": "rolling",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.62,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-043-clearing",
+      "profile": "lifted",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.62,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-043",
+      "profile": "lifted",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.62,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-060",
+      "profile": "lifted",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-080",
+      "profile": "rolling",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-003-clearing",
+      "profile": "horizon",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.62,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-028",
+      "profile": "surface",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-075-approaching",
+      "profile": "rolling",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.62,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-082-clearing",
+      "profile": "broken",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.47,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-084",
+      "profile": "broken",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-090-approaching",
+      "profile": "broken",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.47,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-027-clearing",
+      "profile": "surface",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.62,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-092",
+      "profile": "broken",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-035-approaching",
+      "profile": "surface",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.62,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-064",
+      "profile": "rolling",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-003",
+      "profile": "horizon",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.62,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-001-clearing",
+      "profile": "horizon",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.32,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-022-approaching",
+      "profile": "surface",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.47,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-069",
+      "profile": "rolling",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.32,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-083-approaching",
+      "profile": "broken",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.62,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-027-approaching",
+      "profile": "surface",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.62,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-035-clearing",
+      "profile": "surface",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.62,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-020",
+      "profile": "horizon",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-042",
+      "profile": "lifted",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.47,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-064-clearing",
+      "profile": "rolling",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-091-approaching",
+      "profile": "broken",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.62,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-040-clearing",
+      "profile": "surface",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-020-clearing",
+      "profile": "horizon",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-082-approaching",
+      "profile": "broken",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.47,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-004-approaching",
+      "profile": "horizon",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.79,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-070",
+      "profile": "rolling",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.47,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-070-clearing",
+      "profile": "rolling",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.47,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-026-clearing",
+      "profile": "surface",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.47,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-095",
+      "profile": "broken",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.62,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-039",
+      "profile": "surface",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.62,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-014-approaching",
+      "profile": "horizon",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.47,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-040",
+      "profile": "surface",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-051-approaching",
+      "profile": "lifted",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.62,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-057-clearing",
+      "profile": "lifted",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.32,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-063-clearing",
+      "profile": "rolling",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.62,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-077-clearing",
+      "profile": "rolling",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.32,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-081-approaching",
+      "profile": "broken",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.32,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-012-clearing",
+      "profile": "horizon",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-016-approaching",
+      "profile": "horizon",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.79,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-019",
+      "profile": "horizon",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.62,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-052",
+      "profile": "lifted",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-011",
+      "profile": "horizon",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.62,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-084-clearing",
+      "profile": "broken",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-099-approaching",
+      "profile": "broken",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.62,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-015-clearing",
+      "profile": "horizon",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.62,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-028-approaching",
+      "profile": "surface",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.79,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-033",
+      "profile": "surface",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.32,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-038-approaching",
+      "profile": "surface",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.47,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-088",
+      "profile": "broken",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.79,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-092-clearing",
+      "profile": "broken",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.79,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-069-clearing",
+      "profile": "rolling",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.32,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-072-approaching",
+      "profile": "rolling",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.79,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-091",
+      "profile": "broken",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.62,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-092-approaching",
+      "profile": "broken",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.79,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-068-approaching",
+      "profile": "rolling",
+      "center_x_normalized": 0.28,
+      "peak_weight": 0.79,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-013-approaching",
+      "profile": "horizon",
+      "center_x_normalized": 0.72,
+      "peak_weight": 0.32,
+      "temporal_profile": "approaching"
+    },
+    {
+      "id": "mist-018-clearing",
+      "profile": "horizon",
+      "center_x_normalized": 0.95,
+      "peak_weight": 0.47,
+      "temporal_profile": "clearing"
+    },
+    {
+      "id": "mist-031",
+      "profile": "surface",
+      "center_x_normalized": 0.5,
+      "peak_weight": 0.62,
+      "temporal_profile": "steady"
+    },
+    {
+      "id": "mist-064-approaching",
+      "profile": "rolling",
+      "center_x_normalized": 0.05,
+      "peak_weight": 0.79,
+      "temporal_profile": "approaching"
+    }
+  ],
+  "scope": "coastal fog only, coverage in space and time. Numeric guide-level screen, ModelArts output may not stay distinct.",
+  "guide_selection_seconds": 49.066914250011905,
+  "one_full_timeline_replacement": {
+    "removed": "mist-041-approaching",
+    "added": "mist-064-approaching",
+    "original_guides_audit_sha256": "f30d0fc015248e27252442212069215de3880a2fbd5afe5f9480199953f07f68",
+    "min_new_pairwise_area_full_timeline": 0.0533333346247673,
+    "min_new_pairwise_area_seven_frames": 0.052222222089767456,
+    "preceding_failed_pair": [
+      0.04805555555555556,
+      "mist-049",
+      "mist-041-approaching"
+    ],
+    "seconds": 56.598780375003116
+  }
+}

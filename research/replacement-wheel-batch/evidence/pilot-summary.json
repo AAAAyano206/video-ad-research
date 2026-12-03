@@ -1,0 +1,690 @@
+{
+  "source": {
+    "frozen_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "sized_master_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+    "poses_sha256": "02e7ce75d8293c359800b7eb4e3fa528af05041a194ac224b2330d0f4940af0e",
+    "mattes_sha256": "09fa6951c384de353c137cc3765648d1ae80ebe438c207ffac320678ed597c5b",
+    "motion_sha256": "9ed5cb8109cbfdf3dee1dbe1ad8692c4e5bfa48b95a9f7e244e79fc69fe3fd03"
+  },
+  "media": {
+    "width": 576,
+    "height": 384,
+    "fps": 24,
+    "frames": 144,
+    "duration_s": 6
+  },
+  "export_and_audit_summary": {
+    "frame_count": 144,
+    "duration_s": 6,
+    "exported_checked": 4,
+    "unique_decoded_pictures": 4,
+    "motion_and_protection_all_checks_pass": 4,
+    "candidate_minimum_same_frame_canonical_rgb_mae": 14.525989532470703,
+    "nearest_pair": [
+      "wheel-027",
+      "wheel-012"
+    ],
+    "same_frame_rgb_visible_separation_threshold": 2.0,
+    "orders_above_separation_screen": 4,
+    "motion_method": "Observable angular harmonic on full visible rings, period depends on design. No absolute RPM.",
+    "visual_review": "Full-length human approval is a separate requirement."
+  },
+  "wall_and_model": {
+    "source": {
+      "frozen_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "sized_master_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+      "poses_sha256": "02e7ce75d8293c359800b7eb4e3fa528af05041a194ac224b2330d0f4940af0e",
+      "mattes_sha256": "09fa6951c384de353c137cc3765648d1ae80ebe438c207ffac320678ed597c5b",
+      "motion_sha256": "9ed5cb8109cbfdf3dee1dbe1ad8692c4e5bfa48b95a9f7e244e79fc69fe3fd03"
+    },
+    "outputs": 4,
+    "workers": [
+      4
+    ],
+    "duration_s": 6,
+    "frames": 144,
+    "actual_vae_calls_in_this_run": {
+      "encode": {
+        "fresh": 4,
+        "reused": 1
+      },
+      "decode": {
+        "fresh": 4,
+        "reused": 1
+      }
+    },
+    "previously_finished_outputs_revalidated": 0,
+    "resident_processes_unchanged": true,
+    "hypit_provider_requests": 0,
+    "text_to_video_calls": 0,
+    "encode_seconds_sum_including_reused": 28.192,
+    "decode_seconds_sum_including_reused": 32.202999999999996,
+    "wall_seconds": 121.617,
+    "receipts": [
+      "wheel-012.json",
+      "wheel-027.json",
+      "wheel-046.json",
+      "wheel-073.json"
+    ]
+  },
+  "hypit": {
+    "name": "wheel-c7559f3876e11b",
+    "build_id": "bld_20261203T030046107Z_40FDF22D6B",
+    "targets": [
+      "wheel-012",
+      "wheel-027",
+      "wheel-046",
+      "wheel-073"
+    ],
+    "local_operations": 12,
+    "external_provider_requests": 0,
+    "build_wall_s": 5.778,
+    "capabilities": [
+      "inspect-media",
+      "normalize-media",
+      "transform-media"
+    ]
+  },
+  "orders": {
+    "wheel-012": {
+      "structure": "05-star",
+      "finish": "graphite",
+      "guard_metrics": {
+        "outside": {
+          "frames": 144,
+          "median_rgb_mae": 0.7002348303794861,
+          "p95_rgb_mae": 0.7609133332967758
+        },
+        "front_rim": {
+          "frames": 144,
+          "median_rgb_mae": 34.254722595214844,
+          "p95_rgb_mae": 41.58670215606689
+        },
+        "front_contact": {
+          "frames": 144,
+          "median_rgb_mae": 1.0713196396827698,
+          "p95_rgb_mae": 1.3159349143505097
+        },
+        "rear_rim": {
+          "frames": 144,
+          "median_rgb_mae": 30.91101360321045,
+          "p95_rgb_mae": 33.99685077667236
+        },
+        "rear_contact": {
+          "frames": 144,
+          "median_rgb_mae": 1.1220238208770752,
+          "p95_rgb_mae": 1.4755953311920165
+        },
+        "front_arch": {
+          "frames": 135,
+          "median_rgb_mae": 1.1857924461364746,
+          "p95_rgb_mae": 1.486153793334961
+        },
+        "rear_arch": {
+          "frames": 121,
+          "median_rgb_mae": 1.2252873182296753,
+          "p95_rgb_mae": 1.6253968477249146
+        }
+      },
+      "phase_vs_rendered_guide": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 55,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.6948715489782131,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.4016471087045788,
+          "rest_drift_p95_degrees": 0.46872405989469035,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        },
+        "rear": {
+          "guide_clear_frames": 123,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 34,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.4426469331018552,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.42905883232462,
+          "rest_drift_p95_degrees": 0.525919384706444,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        }
+      },
+      "screen": {
+        "outside_continuity": true,
+        "wheel_arch_continuity": true,
+        "tire_to_road_continuity": true,
+        "detected_rim_change": true,
+        "front_rolling_phase": true,
+        "rear_rolling_phase": true,
+        "front_settled_phase": true,
+        "rear_settled_phase": true
+      },
+      "guide_phase_vs_registered_rolling_model": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 57,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.10477796818342,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.03555568929557751,
+          "rest_drift_p95_degrees": 0.02506958840663175,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        },
+        "rear": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 36,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.11269198874999731,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.053261333023471025,
+          "rest_drift_p95_degrees": 0.03109685127298008,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        }
+      },
+      "hypit_file": "wheel-012.mp4",
+      "hypit_file_sha256": "ff0668150eecb14f9afc76bf0bacfb5738d9fad6c61e4cffccc6e5a2f4c78973",
+      "decoded_rgb_frames_sha256": "0c0c93da18ef0a778e635bda61ef908ef01118306b44afa9ba51ce85b42820a1",
+      "nearest_other_output": {
+        "id": "wheel-027",
+        "rgb_mae": 14.525989532470703,
+        "visible_separation_screen": true
+      },
+      "appearance": {
+        "structure": null,
+        "finish": null
+      },
+      "weight_guard": {
+        "projection": "post_quant_conv",
+        "rank": 3,
+        "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+        "production_weight_written": false,
+        "heldout_activation_rmse_before": 0.012105277841821685,
+        "heldout_activation_rmse_after": 0.011924605422224196,
+        "heldout_cells": 332,
+        "training_cells": 969,
+        "equivalent_forward_max_abs_error": 1.7486250419862515e-08,
+        "relative_weight_frobenius_change": 0.03400000000000001
+      },
+      "delivery": {
+        "file_sha256": "ff0668150eecb14f9afc76bf0bacfb5738d9fad6c61e4cffccc6e5a2f4c78973",
+        "hypit_picture_archive_sha256": "20167eab6ebb31b1b1db87de8fbfcb91be0f859f193aeeb99f2d3ff9ab697b57",
+        "decoded_rgb_frames_sha256": "0c0c93da18ef0a778e635bda61ef908ef01118306b44afa9ba51ce85b42820a1",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "wheel-012",
+        "file": "wheel-012.mp4",
+        "source_sha256": "79279f719c7378d36e5c08cfada5cb7f099c7b8c718bae3b65bad0acce34b9ef",
+        "original_input_sha256": "79279f719c7378d36e5c08cfada5cb7f099c7b8c718bae3b65bad0acce34b9ef",
+        "hypit_build_id": "bld_20261203T030046107Z_40FDF22D6B",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "VAE": {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "fresh_encode_seconds": 7.049,
+        "fresh_decode_seconds": 8.04,
+        "encode_prompt_id": "57737ed0-04fe-4df6-ae91-5567d950e323",
+        "decode_prompt_id": "21601e11-1084-49e7-aa11-0aadf3579c15",
+        "guide_sha256": "7bc7ae8cb68480d6238e7fe4550b5b67592e2e6ea35abc6e97e6ebe7a2fdee92",
+        "isolated_latent_sha256": "2729933fd995bfb042be76082c5c6d9fff988421e80439b40c39988bd000a9bd"
+      }
+    },
+    "wheel-027": {
+      "structure": "05-fork",
+      "finish": "titanium-blue",
+      "guard_metrics": {
+        "outside": {
+          "frames": 144,
+          "median_rgb_mae": 0.6990783512592316,
+          "p95_rgb_mae": 0.7621445804834366
+        },
+        "front_rim": {
+          "frames": 144,
+          "median_rgb_mae": 33.403358459472656,
+          "p95_rgb_mae": 40.555922508239746
+        },
+        "front_contact": {
+          "frames": 144,
+          "median_rgb_mae": 1.0701401829719543,
+          "p95_rgb_mae": 1.323758488893509
+        },
+        "rear_rim": {
+          "frames": 144,
+          "median_rgb_mae": 30.08333110809326,
+          "p95_rgb_mae": 33.492807960510255
+        },
+        "rear_contact": {
+          "frames": 144,
+          "median_rgb_mae": 1.0833333134651184,
+          "p95_rgb_mae": 1.3850268244743347
+        },
+        "front_arch": {
+          "frames": 135,
+          "median_rgb_mae": 1.1578947305679321,
+          "p95_rgb_mae": 1.4871793985366821
+        },
+        "rear_arch": {
+          "frames": 121,
+          "median_rgb_mae": 1.2864583730697632,
+          "p95_rgb_mae": 1.7555553913116455
+        }
+      },
+      "phase_vs_rendered_guide": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 55,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.7081369338193042,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.5020326128835507,
+          "rest_drift_p95_degrees": 0.4932115196949288,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        },
+        "rear": {
+          "guide_clear_frames": 123,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 33,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.5129695150591687,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.40132125727799217,
+          "rest_drift_p95_degrees": 0.5444134841341525,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        }
+      },
+      "screen": {
+        "outside_continuity": true,
+        "wheel_arch_continuity": true,
+        "tire_to_road_continuity": true,
+        "detected_rim_change": true,
+        "front_rolling_phase": true,
+        "rear_rolling_phase": true,
+        "front_settled_phase": true,
+        "rear_settled_phase": true
+      },
+      "guide_phase_vs_registered_rolling_model": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 57,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.14683469502331548,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.044729758696613,
+          "rest_drift_p95_degrees": 0.032353938434584964,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        },
+        "rear": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 36,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.1150086317940513,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.04384902381377743,
+          "rest_drift_p95_degrees": 0.035726293355037346,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        }
+      },
+      "hypit_file": "wheel-027.mp4",
+      "hypit_file_sha256": "2995980dc7d6beb4c01f142a69d86ef32ec2c8bc4130c383055cd6bb00578873",
+      "decoded_rgb_frames_sha256": "4a02fbeee764177d6a99af4410176a24105d622fc17e5a79bb1f2089c421c833",
+      "nearest_other_output": {
+        "id": "wheel-012",
+        "rgb_mae": 14.525989532470703,
+        "visible_separation_screen": true
+      },
+      "appearance": {
+        "structure": null,
+        "finish": null
+      },
+      "weight_guard": {
+        "projection": "post_quant_conv",
+        "rank": 3,
+        "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+        "production_weight_written": false,
+        "heldout_activation_rmse_before": 0.011534117273552294,
+        "heldout_activation_rmse_after": 0.011333904937996006,
+        "heldout_cells": 332,
+        "training_cells": 969,
+        "equivalent_forward_max_abs_error": 1.5605282950828156e-08,
+        "relative_weight_frobenius_change": 0.034
+      },
+      "delivery": {
+        "file_sha256": "2995980dc7d6beb4c01f142a69d86ef32ec2c8bc4130c383055cd6bb00578873",
+        "hypit_picture_archive_sha256": "d9e537af5f0fafbaa4ee5127f3a939977bd2e2d2af5648c986ee880ddd0a23b3",
+        "decoded_rgb_frames_sha256": "4a02fbeee764177d6a99af4410176a24105d622fc17e5a79bb1f2089c421c833",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "wheel-027",
+        "file": "wheel-027.mp4",
+        "source_sha256": "c0216deac7d5f98d0befd3f4392d301ee536424a33ee7a915218736eac803893",
+        "original_input_sha256": "c0216deac7d5f98d0befd3f4392d301ee536424a33ee7a915218736eac803893",
+        "hypit_build_id": "bld_20261203T030046107Z_40FDF22D6B",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "VAE": {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "fresh_encode_seconds": 7.044,
+        "fresh_decode_seconds": 8.036,
+        "encode_prompt_id": "dc198347-6569-4553-ae41-fa650ee8b9df",
+        "decode_prompt_id": "bf9a7134-4263-4747-bf9e-55a34ea37f51",
+        "guide_sha256": "06674a7aa25c65469a3551d69a20c86ab6fee3881095242a9889cbce00b8a08a",
+        "isolated_latent_sha256": "5114812e3ff9bc5f51eee37c3b40a40b7898fedcdab8133efaab7584030ebec7"
+      }
+    },
+    "wheel-046": {
+      "structure": "06-blade",
+      "finish": "champagne",
+      "guard_metrics": {
+        "outside": {
+          "frames": 144,
+          "median_rgb_mae": 0.7061469256877899,
+          "p95_rgb_mae": 0.7649074912071228
+        },
+        "front_rim": {
+          "frames": 144,
+          "median_rgb_mae": 49.83964538574219,
+          "p95_rgb_mae": 55.017435455322264
+        },
+        "front_contact": {
+          "frames": 144,
+          "median_rgb_mae": 1.0858928561210632,
+          "p95_rgb_mae": 1.3753728866577148
+        },
+        "rear_rim": {
+          "frames": 144,
+          "median_rgb_mae": 48.93640899658203,
+          "p95_rgb_mae": 52.14333209991455
+        },
+        "rear_contact": {
+          "frames": 144,
+          "median_rgb_mae": 1.0905934572219849,
+          "p95_rgb_mae": 1.4457291424274443
+        },
+        "front_arch": {
+          "frames": 135,
+          "median_rgb_mae": 1.1970443725585938,
+          "p95_rgb_mae": 1.5937730193138122
+        },
+        "rear_arch": {
+          "frames": 121,
+          "median_rgb_mae": 1.283950686454773,
+          "p95_rgb_mae": 1.580952525138855
+        }
+      },
+      "phase_vs_rendered_guide": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 57,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.6370132051791586,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.3249013178432563,
+          "rest_drift_p95_degrees": 0.2607230755715989,
+          "moving_harmonic": 6,
+          "rest_harmonic": 6
+        },
+        "rear": {
+          "guide_clear_frames": 123,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 36,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.3510800517963979,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.24357020874622037,
+          "rest_drift_p95_degrees": 0.24647619924815284,
+          "moving_harmonic": 6,
+          "rest_harmonic": 6
+        }
+      },
+      "screen": {
+        "outside_continuity": true,
+        "wheel_arch_continuity": true,
+        "tire_to_road_continuity": true,
+        "detected_rim_change": true,
+        "front_rolling_phase": true,
+        "rear_rolling_phase": true,
+        "front_settled_phase": true,
+        "rear_settled_phase": true
+      },
+      "guide_phase_vs_registered_rolling_model": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 57,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.04229657742541093,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.026584848658312427,
+          "rest_drift_p95_degrees": 0.03153627685499034,
+          "moving_harmonic": 6,
+          "rest_harmonic": 6
+        },
+        "rear": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 36,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.05116291703055964,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.027138651636944646,
+          "rest_drift_p95_degrees": 0.03930411848438098,
+          "moving_harmonic": 6,
+          "rest_harmonic": 6
+        }
+      },
+      "hypit_file": "wheel-046.mp4",
+      "hypit_file_sha256": "547b45f7d17aa1ca15e2595bb7f4fbebf197bb3aa66996df935c296ac89c8bba",
+      "decoded_rgb_frames_sha256": "e1c5925709e89df7b8fb33e2bba7761250a1c13a4c5578cda35b830734040b40",
+      "nearest_other_output": {
+        "id": "wheel-012",
+        "rgb_mae": 41.829219818115234,
+        "visible_separation_screen": true
+      },
+      "appearance": {
+        "structure": null,
+        "finish": null
+      },
+      "weight_guard": {
+        "projection": "post_quant_conv",
+        "rank": 3,
+        "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+        "production_weight_written": false,
+        "heldout_activation_rmse_before": 0.015630177816291474,
+        "heldout_activation_rmse_after": 0.015262871634672012,
+        "heldout_cells": 332,
+        "training_cells": 969,
+        "equivalent_forward_max_abs_error": 2.2550966635725977e-08,
+        "relative_weight_frobenius_change": 0.034
+      },
+      "delivery": {
+        "file_sha256": "547b45f7d17aa1ca15e2595bb7f4fbebf197bb3aa66996df935c296ac89c8bba",
+        "hypit_picture_archive_sha256": "c7120f0030d19311a55a5cf69f19bba0d2b22247a71ba92f4c2bbc0c78b44953",
+        "decoded_rgb_frames_sha256": "e1c5925709e89df7b8fb33e2bba7761250a1c13a4c5578cda35b830734040b40",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "wheel-046",
+        "file": "wheel-046.mp4",
+        "source_sha256": "23b12ee657532319c88e740fae1bc009094d702116da3328f807b7163e6bdf38",
+        "original_input_sha256": "23b12ee657532319c88e740fae1bc009094d702116da3328f807b7163e6bdf38",
+        "hypit_build_id": "bld_20261203T030046107Z_40FDF22D6B",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "VAE": {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "fresh_encode_seconds": 7.047,
+        "fresh_decode_seconds": 8.04,
+        "encode_prompt_id": "eb43bfc3-f0ab-4d05-8b63-da93242d5381",
+        "decode_prompt_id": "ddbd4dea-586b-43fa-8c88-5c6de53a485f",
+        "guide_sha256": "eeabddb06ae40a06f952a1abe22b31c2e18e176a4f508598be1616678abc0316",
+        "isolated_latent_sha256": "e22b5dc9fef4b7a38224322f43127c9395074b93473853188ebd3ce1efdcd06e"
+      }
+    },
+    "wheel-073": {
+      "structure": "08-taper",
+      "finish": "black-gloss",
+      "guard_metrics": {
+        "outside": {
+          "frames": 144,
+          "median_rgb_mae": 0.7140078246593475,
+          "p95_rgb_mae": 0.7596184998750687
+        },
+        "front_rim": {
+          "frames": 144,
+          "median_rgb_mae": 20.17146396636963,
+          "p95_rgb_mae": 28.821473026275633
+        },
+        "front_contact": {
+          "frames": 144,
+          "median_rgb_mae": 1.059520184993744,
+          "p95_rgb_mae": 1.3203297555446625
+        },
+        "rear_rim": {
+          "frames": 144,
+          "median_rgb_mae": 19.521099090576172,
+          "p95_rgb_mae": 25.0494026184082
+        },
+        "rear_contact": {
+          "frames": 144,
+          "median_rgb_mae": 1.073529303073883,
+          "p95_rgb_mae": 1.3791665792465209
+        },
+        "front_arch": {
+          "frames": 135,
+          "median_rgb_mae": 1.1532976627349854,
+          "p95_rgb_mae": 1.4307693004608155
+        },
+        "rear_arch": {
+          "frames": 121,
+          "median_rgb_mae": 1.1724138259887695,
+          "p95_rgb_mae": 1.5396822690963745
+        }
+      },
+      "phase_vs_rendered_guide": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 56,
+          "direction_agreement": 0.9642857142857143,
+          "median_step_error_degrees": 1.2030621056003792,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 1.3065643677413452,
+          "rest_drift_p95_degrees": 1.2311898613410515,
+          "moving_harmonic": 8,
+          "rest_harmonic": 8
+        },
+        "rear": {
+          "guide_clear_frames": 123,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 30,
+          "direction_agreement": 0.9333333333333333,
+          "median_step_error_degrees": 0.8119146053004762,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 1.1370610855083716,
+          "rest_drift_p95_degrees": 1.124929980809415,
+          "moving_harmonic": 8,
+          "rest_harmonic": 8
+        }
+      },
+      "screen": {
+        "outside_continuity": true,
+        "wheel_arch_continuity": true,
+        "tire_to_road_continuity": true,
+        "detected_rim_change": true,
+        "front_rolling_phase": true,
+        "rear_rolling_phase": true,
+        "front_settled_phase": true,
+        "rear_settled_phase": true
+      },
+      "guide_phase_vs_registered_rolling_model": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 57,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.17182681142799439,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.03813184610553152,
+          "rest_drift_p95_degrees": 0.030498048680385637,
+          "moving_harmonic": 8,
+          "rest_harmonic": 8
+        },
+        "rear": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 36,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.17762252203112894,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.17936026416384934,
+          "rest_drift_p95_degrees": 0.1180196880401809,
+          "moving_harmonic": 8,
+          "rest_harmonic": 8
+        }
+      },
+      "hypit_file": "wheel-073.mp4",
+      "hypit_file_sha256": "81e7c273b57676d24f29554c1975b91fa956387c6cd6d5cb222ea3a55e2bb5ff",
+      "decoded_rgb_frames_sha256": "7c4b9797949644afaf082f94090dba84d65b86d8f8dc91c698b3469b05bdb75c",
+      "nearest_other_output": {
+        "id": "wheel-027",
+        "rgb_mae": 24.93711280822754,
+        "visible_separation_screen": true
+      },
+      "appearance": {
+        "structure": null,
+        "finish": null
+      },
+      "weight_guard": {
+        "projection": "post_quant_conv",
+        "rank": 3,
+        "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+        "production_weight_written": false,
+        "heldout_activation_rmse_before": 0.009230560377913423,
+        "heldout_activation_rmse_after": 0.009103206502902111,
+        "heldout_cells": 332,
+        "training_cells": 969,
+        "equivalent_forward_max_abs_error": 1.305871677546172e-08,
+        "relative_weight_frobenius_change": 0.034
+      },
+      "delivery": {
+        "file_sha256": "81e7c273b57676d24f29554c1975b91fa956387c6cd6d5cb222ea3a55e2bb5ff",
+        "hypit_picture_archive_sha256": "ca921abb08c2e531d7fdcb8c3ace61e4d63387bdc42f437ee78ac0543dd72669",
+        "decoded_rgb_frames_sha256": "7c4b9797949644afaf082f94090dba84d65b86d8f8dc91c698b3469b05bdb75c",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "wheel-073",
+        "file": "wheel-073.mp4",
+        "source_sha256": "7f26d74261bf851ae6b018686294cf0b4475c5600ddfe3676e522a3d65d21994",
+        "original_input_sha256": "7f26d74261bf851ae6b018686294cf0b4475c5600ddfe3676e522a3d65d21994",
+        "hypit_build_id": "bld_20261203T030046107Z_40FDF22D6B",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "VAE": {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "fresh_encode_seconds": 7.052,
+        "fresh_decode_seconds": 8.087,
+        "encode_prompt_id": "fedcee55-f385-41ca-b3e6-68a9640c687d",
+        "decode_prompt_id": "62ec9b07-df39-4929-976d-9c282103b48e",
+        "guide_sha256": "4edba78b746bb87910713414c69eb8f822df2511c66c8cb04ebc8679432da243",
+        "isolated_latent_sha256": "603a894c89ac29c15558762fb35c51a4b609d5ac78b1781c0708aa4d5d92f3e2"
+      }
+    }
+  }
+}

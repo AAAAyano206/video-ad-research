@@ -10,6 +10,8 @@
 
 **换漆演示默认展示同一光色下的十种车漆。** 下载 ZIP 并解压，打开 `index.html` 即可播放。离线包还包括百条成片同秒总览、逐条解码时长和 Hypit 交付明细。轮毂试样与 H3 参考设计可从补充入口查看。[直接下载 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/paint-showcase-20261203/automotive-paint-showcase.zip) · [换漆离线演示说明](research/paint-showcase-demo/README.md) · [实测耗时与成本口径](research/cost-audit/README.md)
 
+**盾形车标 1 条母版加 100 条变体已实际导出。** 十种珐琅底色与十款原创银纹，固定同一外框、运镜和原声，自动技术筛查 100/100。ZIP 内包括全部 101 条视频、同秒总览和逐条文件回执。[下载车标百条 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/badge-grid-20261203/automotive-badge-100.zip) · [车标复现与验收](research/replacement-badge-batch/README.md)
+
 **同母版换轮毂已完成一条实片验证。** 前后轮都改为五组分叉轮辐，使用原 H3 潜变量、隔离权重和 Hypit 交付。实际成片通过八项检查，保留轮拱、接地区域和原声。滚动参考含图像估计与减速曲线的假设。
 
 [原片、换轮毂成片和同秒图](research/replacement-wheel/README.md)

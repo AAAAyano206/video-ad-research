@@ -1,0 +1,1618 @@
+{
+  "status": "guides_only",
+  "candidate_recipes": 100,
+  "full_motion_guides": [
+    "mist-012",
+    "mist-025",
+    "mist-049",
+    "mist-072",
+    "mist-096"
+  ],
+  "npu_calls": 0,
+  "hypit_deliveries": 0,
+  "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "original_h3_fog_reference": {
+    "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+    "controls_sha256": "d0e1a1ba1cd6b91d0b25ddf803e3de2334327675bd19b15c826a1e099470def1",
+    "barrier_geometry_sha256": "ba406517d485ead80fb0731c06e4087b553a32da86dfe57d27d9d8b93d96eb4d",
+    "reference_sha256": "e5e343262c6544778d194df58c6545b2328b4219d029adbbceb6179455ff5944",
+    "reference_receipt_sha256": "9f92a507c9c122f4c7482db890f7d5f0e99699bd5867131bf411650e0eeeadac",
+    "reference_model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "reference_wall_s": 18.24,
+    "reference_roi_clear_luma_detail_std": 4.201462268829346,
+    "reference_roi_fog_luma_detail_std": 1.4123674631118774,
+    "ambient_rgb": [
+      243.0,
+      220.0,
+      190.0
+    ],
+    "peak_atmosphere_weight": 0.66,
+    "scope": "Thin coastal fog behind the original road barrier; vehicle, near asphalt, original geometry and sound locked."
+  },
+  "wet_road_donor_audit": [
+    {
+      "seed": 12107,
+      "frame": 134,
+      "road_roi_xyxy": [
+        271,
+        198,
+        380,
+        249
+      ],
+      "member": "lienyu-h3-ad-workbench/r2/results/runs/rainy-layby-12107--base/video.mp4",
+      "video_sha256": "65a410629303391288404568b47586b5bd5f949624f9193c3b273d2cd4408321",
+      "receipt_sha256": "79d17200ef55f1c5a29e1f52a48a275f0a4ac588c6bfa4e443991742528020ec",
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "road_rgb_median": [
+        93.0,
+        112.0,
+        118.0
+      ],
+      "road_highpass_luminance_std": 0.8572497963905334,
+      "scope": "different camera, car, surface and illumination; wet-road appearance reference only"
+    },
+    {
+      "seed": 12108,
+      "frame": 134,
+      "road_roi_xyxy": [
+        293,
+        204,
+        381,
+        244
+      ],
+      "member": "lienyu-h3-ad-workbench/r2/results/runs/rainy-layby-12108--base/video.mp4",
+      "video_sha256": "275a1ea5419c20f0472c0c3446b96af53f3a1404739d5e342ac5e621f5b5d75d",
+      "receipt_sha256": "13767e76e52897c7ed80a2ba0d3b97498e9f65ca822a82b00983ae8c8b8bb658",
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "road_rgb_median": [
+        112.0,
+        133.0,
+        136.0
+      ],
+      "road_highpass_luminance_std": 1.0616313219070435,
+      "scope": "different camera, car, surface and illumination; wet-road appearance reference only"
+    },
+    {
+      "seed": 12109,
+      "frame": 134,
+      "road_roi_xyxy": [
+        320,
+        206,
+        380,
+        250
+      ],
+      "member": "lienyu-h3-ad-workbench/r2/results/runs/rainy-layby-12109--base/video.mp4",
+      "video_sha256": "a91fa64e1500b93ee70ef9a8db616878dee29648b66853c678c14642a4446718",
+      "receipt_sha256": "5d74aacf4f4bcf25b872932f98d0c9156adf8d83e4f5c41fccffc2d6e5eb0bfa",
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "road_rgb_median": [
+        172.0,
+        179.0,
+        183.0
+      ],
+      "road_highpass_luminance_std": 1.8073643445968628,
+      "scope": "different camera, car, surface and illumination; wet-road appearance reference only"
+    }
+  ],
+  "distinctness": {
+    "frames": [
+      0,
+      24,
+      48,
+      72,
+      96,
+      120,
+      143
+    ],
+    "compared_pairs": 4950,
+    "pairs_passing": 4760,
+    "absolute_rgb_difference_min": 4,
+    "minimum_area_fraction": 0.05,
+    "worst_pairs": [
+      [
+        0.0,
+        "mist-005",
+        "mist-009"
+      ],
+      [
+        0.0,
+        "mist-009",
+        "mist-013"
+      ],
+      [
+        0.0005555555555555556,
+        "mist-073",
+        "mist-093"
+      ],
+      [
+        0.0016666666666666668,
+        "mist-077",
+        "mist-097"
+      ],
+      [
+        0.0022222222222222222,
+        "mist-061",
+        "mist-081"
+      ],
+      [
+        0.0044444444444444444,
+        "mist-069",
+        "mist-089"
+      ],
+      [
+        0.005,
+        "mist-078",
+        "mist-098"
+      ],
+      [
+        0.005555555555555556,
+        "mist-010",
+        "mist-014"
+      ],
+      [
+        0.005555555555555556,
+        "mist-037",
+        "mist-097"
+      ],
+      [
+        0.006111111111111111,
+        "mist-065",
+        "mist-085"
+      ],
+      [
+        0.006666666666666667,
+        "mist-001",
+        "mist-005"
+      ],
+      [
+        0.006666666666666667,
+        "mist-049",
+        "mist-053"
+      ],
+      [
+        0.006666666666666667,
+        "mist-074",
+        "mist-094"
+      ],
+      [
+        0.007222222222222222,
+        "mist-013",
+        "mist-017"
+      ],
+      [
+        0.008333333333333333,
+        "mist-011",
+        "mist-015"
+      ],
+      [
+        0.008333333333333333,
+        "mist-041",
+        "mist-045"
+      ],
+      [
+        0.008888888888888889,
+        "mist-012",
+        "mist-016"
+      ],
+      [
+        0.009444444444444445,
+        "mist-053",
+        "mist-057"
+      ],
+      [
+        0.010555555555555556,
+        "mist-045",
+        "mist-049"
+      ],
+      [
+        0.011111111111111112,
+        "mist-037",
+        "mist-077"
+      ],
+      [
+        0.011666666666666667,
+        "mist-006",
+        "mist-010"
+      ],
+      [
+        0.012222222222222223,
+        "mist-079",
+        "mist-099"
+      ],
+      [
+        0.012777777777777779,
+        "mist-021",
+        "mist-025"
+      ],
+      [
+        0.017222222222222222,
+        "mist-073",
+        "mist-097"
+      ],
+      [
+        0.018333333333333333,
+        "mist-089",
+        "mist-093"
+      ],
+      [
+        0.019444444444444445,
+        "mist-025",
+        "mist-029"
+      ],
+      [
+        0.019444444444444445,
+        "mist-062",
+        "mist-082"
+      ],
+      [
+        0.02,
+        "mist-022",
+        "mist-026"
+      ],
+      [
+        0.02,
+        "mist-033",
+        "mist-093"
+      ],
+      [
+        0.020555555555555556,
+        "mist-014",
+        "mist-018"
+      ],
+      [
+        0.020555555555555556,
+        "mist-075",
+        "mist-095"
+      ],
+      [
+        0.021111111111111112,
+        "mist-053",
+        "mist-058"
+      ],
+      [
+        0.021666666666666667,
+        "mist-029",
+        "mist-033"
+      ],
+      [
+        0.021666666666666667,
+        "mist-054",
+        "mist-059"
+      ],
+      [
+        0.022222222222222223,
+        "mist-005",
+        "mist-085"
+      ],
+      [
+        0.022222222222222223,
+        "mist-007",
+        "mist-011"
+      ],
+      [
+        0.022222222222222223,
+        "mist-008",
+        "mist-012"
+      ],
+      [
+        0.022222222222222223,
+        "mist-009",
+        "mist-089"
+      ],
+      [
+        0.022222222222222223,
+        "mist-022",
+        "mist-033"
+      ],
+      [
+        0.02277777777777778,
+        "mist-005",
+        "mist-013"
+      ]
+    ]
+  },
+  "orders": {
+    "mist-001": {
+      "recipe": {
+        "id": "mist-001",
+        "profile": "horizon",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 25182,
+      "pixels_at_10_percent_veil_min": 17759,
+      "minimum_pairwise_area_fraction": 0.006666666666666667
+    },
+    "mist-002": {
+      "recipe": {
+        "id": "mist-002",
+        "profile": "horizon",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 27091,
+      "pixels_at_10_percent_veil_min": 21137,
+      "minimum_pairwise_area_fraction": 0.03
+    },
+    "mist-003": {
+      "recipe": {
+        "id": "mist-003",
+        "profile": "horizon",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 28625,
+      "pixels_at_10_percent_veil_min": 23212,
+      "minimum_pairwise_area_fraction": 0.03222222222222222
+    },
+    "mist-004": {
+      "recipe": {
+        "id": "mist-004",
+        "profile": "horizon",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 30330,
+      "pixels_at_10_percent_veil_min": 25241,
+      "minimum_pairwise_area_fraction": 0.035
+    },
+    "mist-005": {
+      "recipe": {
+        "id": "mist-005",
+        "profile": "horizon",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 25556,
+      "pixels_at_10_percent_veil_min": 18911,
+      "minimum_pairwise_area_fraction": 0.0
+    },
+    "mist-006": {
+      "recipe": {
+        "id": "mist-006",
+        "profile": "horizon",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 27492,
+      "pixels_at_10_percent_veil_min": 21907,
+      "minimum_pairwise_area_fraction": 0.011666666666666667
+    },
+    "mist-007": {
+      "recipe": {
+        "id": "mist-007",
+        "profile": "horizon",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 28933,
+      "pixels_at_10_percent_veil_min": 23848,
+      "minimum_pairwise_area_fraction": 0.022222222222222223
+    },
+    "mist-008": {
+      "recipe": {
+        "id": "mist-008",
+        "profile": "horizon",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 30547,
+      "pixels_at_10_percent_veil_min": 25839,
+      "minimum_pairwise_area_fraction": 0.022222222222222223
+    },
+    "mist-009": {
+      "recipe": {
+        "id": "mist-009",
+        "profile": "horizon",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 26402,
+      "pixels_at_10_percent_veil_min": 20126,
+      "minimum_pairwise_area_fraction": 0.0
+    },
+    "mist-010": {
+      "recipe": {
+        "id": "mist-010",
+        "profile": "horizon",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 28329,
+      "pixels_at_10_percent_veil_min": 22760,
+      "minimum_pairwise_area_fraction": 0.005555555555555556
+    },
+    "mist-011": {
+      "recipe": {
+        "id": "mist-011",
+        "profile": "horizon",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 29908,
+      "pixels_at_10_percent_veil_min": 24724,
+      "minimum_pairwise_area_fraction": 0.008333333333333333
+    },
+    "mist-012": {
+      "recipe": {
+        "id": "mist-012",
+        "profile": "horizon",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 31344,
+      "pixels_at_10_percent_veil_min": 26696,
+      "minimum_pairwise_area_fraction": 0.008888888888888889
+    },
+    "mist-013": {
+      "recipe": {
+        "id": "mist-013",
+        "profile": "horizon",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 27149,
+      "pixels_at_10_percent_veil_min": 20582,
+      "minimum_pairwise_area_fraction": 0.0
+    },
+    "mist-014": {
+      "recipe": {
+        "id": "mist-014",
+        "profile": "horizon",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 29209,
+      "pixels_at_10_percent_veil_min": 23243,
+      "minimum_pairwise_area_fraction": 0.005555555555555556
+    },
+    "mist-015": {
+      "recipe": {
+        "id": "mist-015",
+        "profile": "horizon",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 30557,
+      "pixels_at_10_percent_veil_min": 25250,
+      "minimum_pairwise_area_fraction": 0.008333333333333333
+    },
+    "mist-016": {
+      "recipe": {
+        "id": "mist-016",
+        "profile": "horizon",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 32147,
+      "pixels_at_10_percent_veil_min": 27235,
+      "minimum_pairwise_area_fraction": 0.008888888888888889
+    },
+    "mist-017": {
+      "recipe": {
+        "id": "mist-017",
+        "profile": "horizon",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 27319,
+      "pixels_at_10_percent_veil_min": 20126,
+      "minimum_pairwise_area_fraction": 0.007222222222222222
+    },
+    "mist-018": {
+      "recipe": {
+        "id": "mist-018",
+        "profile": "horizon",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 29169,
+      "pixels_at_10_percent_veil_min": 22903,
+      "minimum_pairwise_area_fraction": 0.020555555555555556
+    },
+    "mist-019": {
+      "recipe": {
+        "id": "mist-019",
+        "profile": "horizon",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 30749,
+      "pixels_at_10_percent_veil_min": 24968,
+      "minimum_pairwise_area_fraction": 0.024444444444444446
+    },
+    "mist-020": {
+      "recipe": {
+        "id": "mist-020",
+        "profile": "horizon",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 32375,
+      "pixels_at_10_percent_veil_min": 26994,
+      "minimum_pairwise_area_fraction": 0.030555555555555555
+    },
+    "mist-021": {
+      "recipe": {
+        "id": "mist-021",
+        "profile": "surface",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 14127,
+      "pixels_at_10_percent_veil_min": 8996,
+      "minimum_pairwise_area_fraction": 0.012777777777777779
+    },
+    "mist-022": {
+      "recipe": {
+        "id": "mist-022",
+        "profile": "surface",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 15852,
+      "pixels_at_10_percent_veil_min": 11289,
+      "minimum_pairwise_area_fraction": 0.02
+    },
+    "mist-023": {
+      "recipe": {
+        "id": "mist-023",
+        "profile": "surface",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 17092,
+      "pixels_at_10_percent_veil_min": 12958,
+      "minimum_pairwise_area_fraction": 0.02277777777777778
+    },
+    "mist-024": {
+      "recipe": {
+        "id": "mist-024",
+        "profile": "surface",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 18464,
+      "pixels_at_10_percent_veil_min": 14626,
+      "minimum_pairwise_area_fraction": 0.028333333333333332
+    },
+    "mist-025": {
+      "recipe": {
+        "id": "mist-025",
+        "profile": "surface",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 14601,
+      "pixels_at_10_percent_veil_min": 9609,
+      "minimum_pairwise_area_fraction": 0.012777777777777779
+    },
+    "mist-026": {
+      "recipe": {
+        "id": "mist-026",
+        "profile": "surface",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 16324,
+      "pixels_at_10_percent_veil_min": 11785,
+      "minimum_pairwise_area_fraction": 0.02
+    },
+    "mist-027": {
+      "recipe": {
+        "id": "mist-027",
+        "profile": "surface",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 17583,
+      "pixels_at_10_percent_veil_min": 13423,
+      "minimum_pairwise_area_fraction": 0.02277777777777778
+    },
+    "mist-028": {
+      "recipe": {
+        "id": "mist-028",
+        "profile": "surface",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 18893,
+      "pixels_at_10_percent_veil_min": 15056,
+      "minimum_pairwise_area_fraction": 0.028333333333333332
+    },
+    "mist-029": {
+      "recipe": {
+        "id": "mist-029",
+        "profile": "surface",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 14843,
+      "pixels_at_10_percent_veil_min": 9616,
+      "minimum_pairwise_area_fraction": 0.019444444444444445
+    },
+    "mist-030": {
+      "recipe": {
+        "id": "mist-030",
+        "profile": "surface",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 16384,
+      "pixels_at_10_percent_veil_min": 11713,
+      "minimum_pairwise_area_fraction": 0.03611111111111111
+    },
+    "mist-031": {
+      "recipe": {
+        "id": "mist-031",
+        "profile": "surface",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 17704,
+      "pixels_at_10_percent_veil_min": 13340,
+      "minimum_pairwise_area_fraction": 0.041666666666666664
+    },
+    "mist-032": {
+      "recipe": {
+        "id": "mist-032",
+        "profile": "surface",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 18969,
+      "pixels_at_10_percent_veil_min": 14954,
+      "minimum_pairwise_area_fraction": 0.04055555555555555
+    },
+    "mist-033": {
+      "recipe": {
+        "id": "mist-033",
+        "profile": "surface",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 14641,
+      "pixels_at_10_percent_veil_min": 9384,
+      "minimum_pairwise_area_fraction": 0.02
+    },
+    "mist-034": {
+      "recipe": {
+        "id": "mist-034",
+        "profile": "surface",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 16232,
+      "pixels_at_10_percent_veil_min": 11366,
+      "minimum_pairwise_area_fraction": 0.029444444444444443
+    },
+    "mist-035": {
+      "recipe": {
+        "id": "mist-035",
+        "profile": "surface",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 17456,
+      "pixels_at_10_percent_veil_min": 13010,
+      "minimum_pairwise_area_fraction": 0.03833333333333333
+    },
+    "mist-036": {
+      "recipe": {
+        "id": "mist-036",
+        "profile": "surface",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 18814,
+      "pixels_at_10_percent_veil_min": 14638,
+      "minimum_pairwise_area_fraction": 0.04055555555555555
+    },
+    "mist-037": {
+      "recipe": {
+        "id": "mist-037",
+        "profile": "surface",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 14488,
+      "pixels_at_10_percent_veil_min": 8871,
+      "minimum_pairwise_area_fraction": 0.005555555555555556
+    },
+    "mist-038": {
+      "recipe": {
+        "id": "mist-038",
+        "profile": "surface",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 16099,
+      "pixels_at_10_percent_veil_min": 11178,
+      "minimum_pairwise_area_fraction": 0.03833333333333333
+    },
+    "mist-039": {
+      "recipe": {
+        "id": "mist-039",
+        "profile": "surface",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 17348,
+      "pixels_at_10_percent_veil_min": 12872,
+      "minimum_pairwise_area_fraction": 0.04388888888888889
+    },
+    "mist-040": {
+      "recipe": {
+        "id": "mist-040",
+        "profile": "surface",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 18650,
+      "pixels_at_10_percent_veil_min": 14530,
+      "minimum_pairwise_area_fraction": 0.041666666666666664
+    },
+    "mist-041": {
+      "recipe": {
+        "id": "mist-041",
+        "profile": "lifted",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 46882,
+      "pixels_at_10_percent_veil_min": 30189,
+      "minimum_pairwise_area_fraction": 0.008333333333333333
+    },
+    "mist-042": {
+      "recipe": {
+        "id": "mist-042",
+        "profile": "lifted",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 50115,
+      "pixels_at_10_percent_veil_min": 36965,
+      "minimum_pairwise_area_fraction": 0.025555555555555557
+    },
+    "mist-043": {
+      "recipe": {
+        "id": "mist-043",
+        "profile": "lifted",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 52326,
+      "pixels_at_10_percent_veil_min": 41368,
+      "minimum_pairwise_area_fraction": 0.043333333333333335
+    },
+    "mist-044": {
+      "recipe": {
+        "id": "mist-044",
+        "profile": "lifted",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 54559,
+      "pixels_at_10_percent_veil_min": 45474,
+      "minimum_pairwise_area_fraction": 0.056666666666666664
+    },
+    "mist-045": {
+      "recipe": {
+        "id": "mist-045",
+        "profile": "lifted",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 47779,
+      "pixels_at_10_percent_veil_min": 33268,
+      "minimum_pairwise_area_fraction": 0.008333333333333333
+    },
+    "mist-046": {
+      "recipe": {
+        "id": "mist-046",
+        "profile": "lifted",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 50837,
+      "pixels_at_10_percent_veil_min": 39359,
+      "minimum_pairwise_area_fraction": 0.025555555555555557
+    },
+    "mist-047": {
+      "recipe": {
+        "id": "mist-047",
+        "profile": "lifted",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 53003,
+      "pixels_at_10_percent_veil_min": 43297,
+      "minimum_pairwise_area_fraction": 0.043333333333333335
+    },
+    "mist-048": {
+      "recipe": {
+        "id": "mist-048",
+        "profile": "lifted",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 55240,
+      "pixels_at_10_percent_veil_min": 46861,
+      "minimum_pairwise_area_fraction": 0.05722222222222222
+    },
+    "mist-049": {
+      "recipe": {
+        "id": "mist-049",
+        "profile": "lifted",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 49375,
+      "pixels_at_10_percent_veil_min": 36086,
+      "minimum_pairwise_area_fraction": 0.006666666666666667
+    },
+    "mist-050": {
+      "recipe": {
+        "id": "mist-050",
+        "profile": "lifted",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 52306,
+      "pixels_at_10_percent_veil_min": 41748,
+      "minimum_pairwise_area_fraction": 0.02277777777777778
+    },
+    "mist-051": {
+      "recipe": {
+        "id": "mist-051",
+        "profile": "lifted",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 54413,
+      "pixels_at_10_percent_veil_min": 45229,
+      "minimum_pairwise_area_fraction": 0.03277777777777778
+    },
+    "mist-052": {
+      "recipe": {
+        "id": "mist-052",
+        "profile": "lifted",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 56688,
+      "pixels_at_10_percent_veil_min": 48381,
+      "minimum_pairwise_area_fraction": 0.043333333333333335
+    },
+    "mist-053": {
+      "recipe": {
+        "id": "mist-053",
+        "profile": "lifted",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 50876,
+      "pixels_at_10_percent_veil_min": 36697,
+      "minimum_pairwise_area_fraction": 0.006666666666666667
+    },
+    "mist-054": {
+      "recipe": {
+        "id": "mist-054",
+        "profile": "lifted",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 53574,
+      "pixels_at_10_percent_veil_min": 42745,
+      "minimum_pairwise_area_fraction": 0.021666666666666667
+    },
+    "mist-055": {
+      "recipe": {
+        "id": "mist-055",
+        "profile": "lifted",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 55566,
+      "pixels_at_10_percent_veil_min": 45919,
+      "minimum_pairwise_area_fraction": 0.03277777777777778
+    },
+    "mist-056": {
+      "recipe": {
+        "id": "mist-056",
+        "profile": "lifted",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 58030,
+      "pixels_at_10_percent_veil_min": 49126,
+      "minimum_pairwise_area_fraction": 0.043333333333333335
+    },
+    "mist-057": {
+      "recipe": {
+        "id": "mist-057",
+        "profile": "lifted",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 50654,
+      "pixels_at_10_percent_veil_min": 33412,
+      "minimum_pairwise_area_fraction": 0.009444444444444445
+    },
+    "mist-058": {
+      "recipe": {
+        "id": "mist-058",
+        "profile": "lifted",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 53500,
+      "pixels_at_10_percent_veil_min": 40745,
+      "minimum_pairwise_area_fraction": 0.021111111111111112
+    },
+    "mist-059": {
+      "recipe": {
+        "id": "mist-059",
+        "profile": "lifted",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 55831,
+      "pixels_at_10_percent_veil_min": 45013,
+      "minimum_pairwise_area_fraction": 0.021666666666666667
+    },
+    "mist-060": {
+      "recipe": {
+        "id": "mist-060",
+        "profile": "lifted",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 58292,
+      "pixels_at_10_percent_veil_min": 48355,
+      "minimum_pairwise_area_fraction": 0.042222222222222223
+    },
+    "mist-061": {
+      "recipe": {
+        "id": "mist-061",
+        "profile": "rolling",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 53584,
+      "pixels_at_10_percent_veil_min": 33146,
+      "minimum_pairwise_area_fraction": 0.0022222222222222222
+    },
+    "mist-062": {
+      "recipe": {
+        "id": "mist-062",
+        "profile": "rolling",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 59076,
+      "pixels_at_10_percent_veil_min": 41963,
+      "minimum_pairwise_area_fraction": 0.019444444444444445
+    },
+    "mist-063": {
+      "recipe": {
+        "id": "mist-063",
+        "profile": "rolling",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 63724,
+      "pixels_at_10_percent_veil_min": 47320,
+      "minimum_pairwise_area_fraction": 0.04666666666666667
+    },
+    "mist-064": {
+      "recipe": {
+        "id": "mist-064",
+        "profile": "rolling",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 68865,
+      "pixels_at_10_percent_veil_min": 52550,
+      "minimum_pairwise_area_fraction": 0.06222222222222222
+    },
+    "mist-065": {
+      "recipe": {
+        "id": "mist-065",
+        "profile": "rolling",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 56762,
+      "pixels_at_10_percent_veil_min": 37837,
+      "minimum_pairwise_area_fraction": 0.006111111111111111
+    },
+    "mist-066": {
+      "recipe": {
+        "id": "mist-066",
+        "profile": "rolling",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 62338,
+      "pixels_at_10_percent_veil_min": 45522,
+      "minimum_pairwise_area_fraction": 0.042222222222222223
+    },
+    "mist-067": {
+      "recipe": {
+        "id": "mist-067",
+        "profile": "rolling",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 67194,
+      "pixels_at_10_percent_veil_min": 50478,
+      "minimum_pairwise_area_fraction": 0.05444444444444444
+    },
+    "mist-068": {
+      "recipe": {
+        "id": "mist-068",
+        "profile": "rolling",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 71629,
+      "pixels_at_10_percent_veil_min": 55396,
+      "minimum_pairwise_area_fraction": 0.07055555555555555
+    },
+    "mist-069": {
+      "recipe": {
+        "id": "mist-069",
+        "profile": "rolling",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 58008,
+      "pixels_at_10_percent_veil_min": 39624,
+      "minimum_pairwise_area_fraction": 0.0044444444444444444
+    },
+    "mist-070": {
+      "recipe": {
+        "id": "mist-070",
+        "profile": "rolling",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 63487,
+      "pixels_at_10_percent_veil_min": 46175,
+      "minimum_pairwise_area_fraction": 0.030555555555555555
+    },
+    "mist-071": {
+      "recipe": {
+        "id": "mist-071",
+        "profile": "rolling",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 68086,
+      "pixels_at_10_percent_veil_min": 50914,
+      "minimum_pairwise_area_fraction": 0.06888888888888889
+    },
+    "mist-072": {
+      "recipe": {
+        "id": "mist-072",
+        "profile": "rolling",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 72178,
+      "pixels_at_10_percent_veil_min": 55688,
+      "minimum_pairwise_area_fraction": 0.09833333333333333
+    },
+    "mist-073": {
+      "recipe": {
+        "id": "mist-073",
+        "profile": "rolling",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 57277,
+      "pixels_at_10_percent_veil_min": 37481,
+      "minimum_pairwise_area_fraction": 0.0005555555555555556
+    },
+    "mist-074": {
+      "recipe": {
+        "id": "mist-074",
+        "profile": "rolling",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 62610,
+      "pixels_at_10_percent_veil_min": 44479,
+      "minimum_pairwise_area_fraction": 0.006666666666666667
+    },
+    "mist-075": {
+      "recipe": {
+        "id": "mist-075",
+        "profile": "rolling",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 66985,
+      "pixels_at_10_percent_veil_min": 49396,
+      "minimum_pairwise_area_fraction": 0.020555555555555556
+    },
+    "mist-076": {
+      "recipe": {
+        "id": "mist-076",
+        "profile": "rolling",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 71475,
+      "pixels_at_10_percent_veil_min": 54305,
+      "minimum_pairwise_area_fraction": 0.08222222222222222
+    },
+    "mist-077": {
+      "recipe": {
+        "id": "mist-077",
+        "profile": "rolling",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 57405,
+      "pixels_at_10_percent_veil_min": 34270,
+      "minimum_pairwise_area_fraction": 0.0016666666666666668
+    },
+    "mist-078": {
+      "recipe": {
+        "id": "mist-078",
+        "profile": "rolling",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 62205,
+      "pixels_at_10_percent_veil_min": 42209,
+      "minimum_pairwise_area_fraction": 0.005
+    },
+    "mist-079": {
+      "recipe": {
+        "id": "mist-079",
+        "profile": "rolling",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 65404,
+      "pixels_at_10_percent_veil_min": 47547,
+      "minimum_pairwise_area_fraction": 0.012222222222222223
+    },
+    "mist-080": {
+      "recipe": {
+        "id": "mist-080",
+        "profile": "rolling",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 69522,
+      "pixels_at_10_percent_veil_min": 52751,
+      "minimum_pairwise_area_fraction": 0.03388888888888889
+    },
+    "mist-081": {
+      "recipe": {
+        "id": "mist-081",
+        "profile": "broken",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 39635,
+      "pixels_at_10_percent_veil_min": 25761,
+      "minimum_pairwise_area_fraction": 0.0022222222222222222
+    },
+    "mist-082": {
+      "recipe": {
+        "id": "mist-082",
+        "profile": "broken",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 43702,
+      "pixels_at_10_percent_veil_min": 31483,
+      "minimum_pairwise_area_fraction": 0.019444444444444445
+    },
+    "mist-083": {
+      "recipe": {
+        "id": "mist-083",
+        "profile": "broken",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 46462,
+      "pixels_at_10_percent_veil_min": 35329,
+      "minimum_pairwise_area_fraction": 0.043333333333333335
+    },
+    "mist-084": {
+      "recipe": {
+        "id": "mist-084",
+        "profile": "broken",
+        "center_x_normalized": 0.05,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 49579,
+      "pixels_at_10_percent_veil_min": 39178,
+      "minimum_pairwise_area_fraction": 0.059444444444444446
+    },
+    "mist-085": {
+      "recipe": {
+        "id": "mist-085",
+        "profile": "broken",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 41690,
+      "pixels_at_10_percent_veil_min": 28051,
+      "minimum_pairwise_area_fraction": 0.006111111111111111
+    },
+    "mist-086": {
+      "recipe": {
+        "id": "mist-086",
+        "profile": "broken",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 45139,
+      "pixels_at_10_percent_veil_min": 33601,
+      "minimum_pairwise_area_fraction": 0.03388888888888889
+    },
+    "mist-087": {
+      "recipe": {
+        "id": "mist-087",
+        "profile": "broken",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 48069,
+      "pixels_at_10_percent_veil_min": 37236,
+      "minimum_pairwise_area_fraction": 0.043333333333333335
+    },
+    "mist-088": {
+      "recipe": {
+        "id": "mist-088",
+        "profile": "broken",
+        "center_x_normalized": 0.28,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 50838,
+      "pixels_at_10_percent_veil_min": 40919,
+      "minimum_pairwise_area_fraction": 0.05722222222222222
+    },
+    "mist-089": {
+      "recipe": {
+        "id": "mist-089",
+        "profile": "broken",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 42424,
+      "pixels_at_10_percent_veil_min": 29263,
+      "minimum_pairwise_area_fraction": 0.0044444444444444444
+    },
+    "mist-090": {
+      "recipe": {
+        "id": "mist-090",
+        "profile": "broken",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 46032,
+      "pixels_at_10_percent_veil_min": 34107,
+      "minimum_pairwise_area_fraction": 0.030555555555555555
+    },
+    "mist-091": {
+      "recipe": {
+        "id": "mist-091",
+        "profile": "broken",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 48605,
+      "pixels_at_10_percent_veil_min": 37597,
+      "minimum_pairwise_area_fraction": 0.05388888888888889
+    },
+    "mist-092": {
+      "recipe": {
+        "id": "mist-092",
+        "profile": "broken",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 51426,
+      "pixels_at_10_percent_veil_min": 41142,
+      "minimum_pairwise_area_fraction": 0.05722222222222222
+    },
+    "mist-093": {
+      "recipe": {
+        "id": "mist-093",
+        "profile": "broken",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 42264,
+      "pixels_at_10_percent_veil_min": 27546,
+      "minimum_pairwise_area_fraction": 0.0005555555555555556
+    },
+    "mist-094": {
+      "recipe": {
+        "id": "mist-094",
+        "profile": "broken",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 45402,
+      "pixels_at_10_percent_veil_min": 32682,
+      "minimum_pairwise_area_fraction": 0.006666666666666667
+    },
+    "mist-095": {
+      "recipe": {
+        "id": "mist-095",
+        "profile": "broken",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 47951,
+      "pixels_at_10_percent_veil_min": 36332,
+      "minimum_pairwise_area_fraction": 0.020555555555555556
+    },
+    "mist-096": {
+      "recipe": {
+        "id": "mist-096",
+        "profile": "broken",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 50859,
+      "pixels_at_10_percent_veil_min": 40000,
+      "minimum_pairwise_area_fraction": 0.06722222222222222
+    },
+    "mist-097": {
+      "recipe": {
+        "id": "mist-097",
+        "profile": "broken",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.32
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 41151,
+      "pixels_at_10_percent_veil_min": 25934,
+      "minimum_pairwise_area_fraction": 0.0016666666666666668
+    },
+    "mist-098": {
+      "recipe": {
+        "id": "mist-098",
+        "profile": "broken",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.47
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 45028,
+      "pixels_at_10_percent_veil_min": 31523,
+      "minimum_pairwise_area_fraction": 0.005
+    },
+    "mist-099": {
+      "recipe": {
+        "id": "mist-099",
+        "profile": "broken",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.62
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 47536,
+      "pixels_at_10_percent_veil_min": 35388,
+      "minimum_pairwise_area_fraction": 0.012222222222222223
+    },
+    "mist-100": {
+      "recipe": {
+        "id": "mist-100",
+        "profile": "broken",
+        "center_x_normalized": 0.95,
+        "peak_weight": 0.79
+      },
+      "guides_only": true,
+      "sample_frames": 7,
+      "changed_pixels_min": 50233,
+      "pixels_at_10_percent_veil_min": 39223,
+      "minimum_pairwise_area_fraction": 0.03388888888888889
+    }
+  },
+  "seconds": 50.69398799999908
+}

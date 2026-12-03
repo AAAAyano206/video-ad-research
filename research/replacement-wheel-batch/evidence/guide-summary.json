@@ -1,0 +1,43 @@
+{
+  "kind": "CPU-registered wheel guide measurement before ModelArts edit; not final delivery",
+  "source": {
+    "frozen_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "sized_master_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+    "poses_sha256": "02e7ce75d8293c359800b7eb4e3fa528af05041a194ac224b2330d0f4940af0e",
+    "mattes_sha256": "09fa6951c384de353c137cc3765648d1ae80ebe438c207ffac320678ed597c5b",
+    "motion_sha256": "9ed5cb8109cbfdf3dee1dbe1ad8692c4e5bfa48b95a9f7e244e79fc69fe3fd03"
+  },
+  "guide_inputs": 100,
+  "effective_frames_per_guide": 144,
+  "effective_seconds_per_guide": 6,
+  "native_tail_padding_frames_per_guide": 14,
+  "min_same_frame_rectified_rgb_mae": 2.477825403213501,
+  "closest_guide_orders": [
+    "wheel-034",
+    "wheel-032"
+  ],
+  "max_outside_guard_rgb_mae_p95": 0.6626468598842621,
+  "protected_pixels_unchanged_before_encoding_all_guides": true,
+  "median_prepare_seconds_including_input_codec": 11.24,
+  "audit_sha256": "5f722116aa53ed9d5d7caeff4c138e9c91ba978e4ed6b045fce940fa129dbe0e",
+  "measurements": {
+    "front": {
+      "minimum_moving_intervals": 45,
+      "minimum_direction_agreement": 0.9777777777777777,
+      "maximum_median_step_error_degrees": 0.6536887249642263,
+      "maximum_rest_step_p95_degrees": 0.2259772397293702,
+      "maximum_rest_drift_p95_degrees": 0.15336665850003328,
+      "orders_with_alternative_rest_harmonic": [
+        "wheel-033"
+      ]
+    },
+    "rear": {
+      "minimum_moving_intervals": 25,
+      "minimum_direction_agreement": 0.96,
+      "maximum_median_step_error_degrees": 0.6714743047396041,
+      "maximum_rest_step_p95_degrees": 0.46327482804095593,
+      "maximum_rest_drift_p95_degrees": 0.40528556254478193,
+      "orders_with_alternative_rest_harmonic": []
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+  "controls_sha256": "ea5347bafa83b518666f8a6b208c89d584e2920a21b47f638a018e6d6c376d4c",
+  "barrier_geometry_sha256": "ba406517d485ead80fb0731c06e4087b553a32da86dfe57d27d9d8b93d96eb4d",
+  "contact_track_sha256": "02e7ce75d8293c359800b7eb4e3fa528af05041a194ac224b2330d0f4940af0e",
+  "wet_road_donors": [
+    {
+      "seed": 12107,
+      "frame": 134,
+      "road_roi_xyxy": [
+        271,
+        198,
+        380,
+        249
+      ],
+      "member": "lienyu-h3-ad-workbench/r2/results/runs/rainy-layby-12107--base/video.mp4",
+      "video_sha256": "65a410629303391288404568b47586b5bd5f949624f9193c3b273d2cd4408321",
+      "receipt_sha256": "79d17200ef55f1c5a29e1f52a48a275f0a4ac588c6bfa4e443991742528020ec",
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "road_rgb_median": [
+        93.0,
+        112.0,
+        118.0
+      ],
+      "road_highpass_luminance_std": 0.8572497963905334,
+      "scope": "different camera, car, surface and illumination; wet-road appearance reference only"
+    },
+    {
+      "seed": 12108,
+      "frame": 134,
+      "road_roi_xyxy": [
+        293,
+        204,
+        381,
+        244
+      ],
+      "member": "lienyu-h3-ad-workbench/r2/results/runs/rainy-layby-12108--base/video.mp4",
+      "video_sha256": "275a1ea5419c20f0472c0c3446b96af53f3a1404739d5e342ac5e621f5b5d75d",
+      "receipt_sha256": "13767e76e52897c7ed80a2ba0d3b97498e9f65ca822a82b00983ae8c8b8bb658",
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "road_rgb_median": [
+        112.0,
+        133.0,
+        136.0
+      ],
+      "road_highpass_luminance_std": 1.0616313219070435,
+      "scope": "different camera, car, surface and illumination; wet-road appearance reference only"
+    },
+    {
+      "seed": 12109,
+      "frame": 134,
+      "road_roi_xyxy": [
+        320,
+        206,
+        380,
+        250
+      ],
+      "member": "lienyu-h3-ad-workbench/r2/results/runs/rainy-layby-12109--base/video.mp4",
+      "video_sha256": "a91fa64e1500b93ee70ef9a8db616878dee29648b66853c678c14642a4446718",
+      "receipt_sha256": "5d74aacf4f4bcf25b872932f98d0c9156adf8d83e4f5c41fccffc2d6e5eb0bfa",
+      "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "road_rgb_median": [
+        172.0,
+        179.0,
+        183.0
+      ],
+      "road_highpass_luminance_std": 1.8073643445968628,
+      "scope": "different camera, car, surface and illumination; wet-road appearance reference only"
+    }
+  ],
+  "target_light_linear_rgb": [
+    0.16202940046787262,
+    0.23455065488815308,
+    0.24620139598846436
+  ],
+  "frames": 144,
+  "directional_source_sky_probe": true,
+  "changed_pixels_min": 59170,
+  "reflected_foreground_support_min": 11479,
+  "scope": "after-rain sheen in conservative asphalt region only; no falling rain, puddle dynamics, tire spray, or wet body claims"
+}

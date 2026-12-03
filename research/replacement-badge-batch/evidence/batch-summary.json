@@ -1,0 +1,490 @@
+{
+  "scope": "same tracked H3 shield, bespoke enamel palette and ten original interior silver motifs",
+  "master": {
+    "file_sha256": "51889e2ca3ac6f8aedcc2dc3400eca2c6399636191c5819f1c05b58ecf5da136",
+    "hypit_picture_archive_sha256": "5eedd8dc7044391e76680ebeb1e02a6ca3b68982a2b939f90bb19cff46a99921",
+    "decoded_rgb_frames_sha256": "b915cc2509e0a8d8a4f028f909b4285a19129f20268bc101c9fc857773ecca26",
+    "decoded_pcm_sha256": "0d436a625cc00fd9d7cac280daf7c505ee54dcd16503ab12e4439e016d61034c",
+    "decoded_frames": 144,
+    "id": "master",
+    "file": "master.mp4",
+    "source_sha256": "92c9905b664343a029c603f6803933bd9802bbab0aeff5a5d9c9a5aa4f947e85",
+    "original_input_sha256": "3fd0f59d9d5a3128f427206f535b49510694e6d7a38057f577926c60ab735d2a",
+    "hypit_build_id": "bld_20261203T022957927Z_D0C5B2148E",
+    "delivery_crf": 1
+  },
+  "video": {
+    "width": 576,
+    "height": 384,
+    "fps": 24,
+    "frames": 144,
+    "duration_s": 6.0
+  },
+  "audio": {
+    "source_decoded_pcm_sha256": "0d436a625cc00fd9d7cac280daf7c505ee54dcd16503ab12e4439e016d61034c",
+    "delivery_decoded_pcm_sha256": "0d436a625cc00fd9d7cac280daf7c505ee54dcd16503ab12e4439e016d61034c",
+    "pcm_identical_to_source": true,
+    "source_samples_per_channel": 288000,
+    "delivery_decode_samples_per_channel": 288000,
+    "timeline_samples_per_channel": 288000,
+    "verification_pcm_sample_rate": 48000,
+    "delivery_aac_sample_rate": 32000,
+    "audio_mode": "copy original AAC packets"
+  },
+  "source": {
+    "source_sha256": "3fd0f59d9d5a3128f427206f535b49510694e6d7a38057f577926c60ab735d2a",
+    "sized_source_sha256": "92c9905b664343a029c603f6803933bd9802bbab0aeff5a5d9c9a5aa4f947e85",
+    "source_capture_receipt_sha256": "c0a1db210a523fb3956111b0edb19ff2fe560ffe35f72ac25da363aee1a8c6bd",
+    "target_capture_receipt_sha256": "9ad749cda82570060eaf02bd5fc7f60b369fac4686b48019d87bcdb7763968fe",
+    "target_png_sha256": "b5f4e691462f42cfb5abfd00c8b56d7c7b4009959c43689b2aa09d1cd254b303",
+    "target_anchor_sha256": "27527bba9bf39841025fff629570b41b5e691d2e3033f56e70bc098b7cf7aea1",
+    "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "source_h3_prompt_id": "3fd68fa9-8f33-459f-9f6b-a4c7991211ce",
+    "target_h3_prompt_id": "26c894a8-1657-4d96-95ca-5a843a05f5ce",
+    "hypit_sizing_receipt_sha256": "6964c13ee73fbca2405fc4d71ab063bd2d9e58ab1d539a6bc3f3eac6e583f95e",
+    "tracked_controls_sha256": "9d83e8b06aaf517eb2ead2e2f973f8098c0e69c1aeb522e5378f0b919f16b0de",
+    "h3_actual_enamel_laba_b_median": [
+      -10.9453125,
+      -9.546875
+    ]
+  },
+  "reference_basis_sha256": "8ade40cf1d37091a12d397fc522aa6a4a69a36c2d9094759f45acf9335936c78",
+  "orders_sha256": "9bfa3c759fcd1515c9bde8874774ac286e1760481b731061f17334a022576c01",
+  "variant_count": 100,
+  "unique_final_decoded_picture_sha256": 100,
+  "unique_edited_latent_sha256": 100,
+  "automatic_technical_qualified": 100,
+  "full_human_content_review_complete": false,
+  "gates": {
+    "ext_inside_change_min_rgb": 4.0,
+    "minimum_guide_gap_improvement": 0.13,
+    "minimum_improved_frame_fraction": 0.9,
+    "chrome_p95_rgb_mae": 2.8,
+    "hood_or_seam_p95_rgb_mae": 1.6,
+    "minimum_source_specular_correlation": 0.87,
+    "minimum_motif_score": 0.32
+  },
+  "failures_by_gate": {
+    "all_144_visible_frames": 0,
+    "visible_change_inside": 0,
+    "guide_gap_improvement": 0,
+    "improvement_across_time": 0,
+    "requested_enamel_tone": 0,
+    "requested_tracked_silver_geometry": 0,
+    "preserve_chrome_hood_and_seam": 0,
+    "source_highlight_timing": 0,
+    "exact_pcm_and_clock": 0
+  },
+  "timing": {
+    "this_run_wall_s": 1351.173,
+    "basis_encode_count_including_reuse": 21,
+    "basis_h3_vae_encode_stage_total_s": 133.328,
+    "basis_h3_vae_encode_stage_median_s": 6.268,
+    "paired_neutral_h3_vae_decode_stage_s": 8.035,
+    "variant_h3_vae_decode_stage_count_including_reuse": 100,
+    "variant_h3_vae_decode_stage_median_s": 8.034,
+    "variant_h3_vae_decode_stage_total_s": 803.9,
+    "variant_hypit_build_wall_total_s": 130.275,
+    "variant_frame_quality_wall_total_s": 60.375,
+    "variant_text_to_video_calls": 0,
+    "variant_full_h3_denoising_steps": 0,
+    "no_invoice_or_token_telemetry": true
+  },
+  "hypit_builds": [
+    {
+      "name": "mother",
+      "build_id": "bld_20261203T022957927Z_D0C5B2148E",
+      "targets": [
+        "master"
+      ],
+      "local_operations": 3,
+      "external_provider_requests": 0,
+      "build_wall_s": 3.065,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    },
+    {
+      "name": "batch-01",
+      "build_id": "bld_20261203T023909999Z_73C89B46B9",
+      "targets": [
+        "variant-001",
+        "variant-002",
+        "variant-003",
+        "variant-004",
+        "variant-005",
+        "variant-006",
+        "variant-007",
+        "variant-008",
+        "variant-009",
+        "variant-010"
+      ],
+      "local_operations": 30,
+      "external_provider_requests": 0,
+      "build_wall_s": 14.032,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ],
+      "frame_qa_wall_s": 8.276
+    },
+    {
+      "name": "batch-02",
+      "build_id": "bld_20261203T024244859Z_240399B702",
+      "targets": [
+        "variant-011",
+        "variant-012",
+        "variant-013",
+        "variant-014",
+        "variant-015",
+        "variant-016",
+        "variant-017",
+        "variant-018",
+        "variant-019",
+        "variant-020"
+      ],
+      "local_operations": 30,
+      "external_provider_requests": 0,
+      "build_wall_s": 22.978,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ],
+      "frame_qa_wall_s": 12.109
+    },
+    {
+      "name": "batch-03",
+      "build_id": "bld_20261203T024609260Z_3ED0EB7CB1",
+      "targets": [
+        "variant-021",
+        "variant-022",
+        "variant-023",
+        "variant-024",
+        "variant-025",
+        "variant-026",
+        "variant-027",
+        "variant-028",
+        "variant-029",
+        "variant-030"
+      ],
+      "local_operations": 30,
+      "external_provider_requests": 0,
+      "build_wall_s": 21.161,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ],
+      "frame_qa_wall_s": 7.375
+    },
+    {
+      "name": "batch-04",
+      "build_id": "bld_20261203T024733267Z_3D5FE6FF13",
+      "targets": [
+        "variant-031",
+        "variant-032",
+        "variant-033",
+        "variant-034",
+        "variant-035",
+        "variant-036",
+        "variant-037",
+        "variant-038",
+        "variant-039",
+        "variant-040"
+      ],
+      "local_operations": 30,
+      "external_provider_requests": 0,
+      "build_wall_s": 13.873,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ],
+      "frame_qa_wall_s": 6.729
+    },
+    {
+      "name": "batch-05",
+      "build_id": "bld_20261203T024947605Z_8C51DD206C",
+      "targets": [
+        "variant-041",
+        "variant-042",
+        "variant-043",
+        "variant-044",
+        "variant-045",
+        "variant-046",
+        "variant-047",
+        "variant-048",
+        "variant-049",
+        "variant-050"
+      ],
+      "local_operations": 30,
+      "external_provider_requests": 0,
+      "build_wall_s": 15.702,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ],
+      "frame_qa_wall_s": 7.348
+    },
+    {
+      "name": "batch-06",
+      "build_id": "bld_20261203T025120624Z_BAA08EA8C5",
+      "targets": [
+        "variant-051",
+        "variant-052",
+        "variant-053",
+        "variant-054",
+        "variant-055",
+        "variant-056",
+        "variant-057",
+        "variant-058",
+        "variant-059",
+        "variant-060"
+      ],
+      "local_operations": 30,
+      "external_provider_requests": 0,
+      "build_wall_s": 10.595,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ],
+      "frame_qa_wall_s": 4.332
+    },
+    {
+      "name": "batch-07",
+      "build_id": "bld_20261203T025305634Z_BE2EB94C97",
+      "targets": [
+        "variant-061",
+        "variant-062",
+        "variant-063",
+        "variant-064",
+        "variant-065",
+        "variant-066",
+        "variant-067",
+        "variant-068",
+        "variant-069",
+        "variant-070"
+      ],
+      "local_operations": 30,
+      "external_provider_requests": 0,
+      "build_wall_s": 7.928,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ],
+      "frame_qa_wall_s": 3.501
+    },
+    {
+      "name": "batch-08",
+      "build_id": "bld_20261203T025505641Z_0FFEC9110F",
+      "targets": [
+        "variant-071",
+        "variant-072",
+        "variant-073",
+        "variant-074",
+        "variant-075",
+        "variant-076",
+        "variant-077",
+        "variant-078",
+        "variant-079",
+        "variant-080"
+      ],
+      "local_operations": 30,
+      "external_provider_requests": 0,
+      "build_wall_s": 7.806,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ],
+      "frame_qa_wall_s": 3.438
+    },
+    {
+      "name": "batch-09",
+      "build_id": "bld_20261203T025705342Z_85EFFDCBFF",
+      "targets": [
+        "variant-081",
+        "variant-082",
+        "variant-083",
+        "variant-084",
+        "variant-085",
+        "variant-086",
+        "variant-087",
+        "variant-088",
+        "variant-089",
+        "variant-090"
+      ],
+      "local_operations": 30,
+      "external_provider_requests": 0,
+      "build_wall_s": 8.376,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ],
+      "frame_qa_wall_s": 3.815
+    },
+    {
+      "name": "batch-10",
+      "build_id": "bld_20261203T025848182Z_6077E70787",
+      "targets": [
+        "variant-091",
+        "variant-092",
+        "variant-093",
+        "variant-094",
+        "variant-095",
+        "variant-096",
+        "variant-097",
+        "variant-098",
+        "variant-099",
+        "variant-100"
+      ],
+      "local_operations": 30,
+      "external_provider_requests": 0,
+      "build_wall_s": 7.824,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ],
+      "frame_qa_wall_s": 3.452
+    }
+  ],
+  "hypit_local_operations": 303,
+  "hypit_external_provider_requests": 0,
+  "resident_h3_process_ids_unchanged": true,
+  "manifest_sha256": "b195dc1bce949b1492fc08083977b663c9054f8cc0f36ef0c127491318eba7ef",
+  "same_original_audio_files": 101,
+  "h3_decode_job_ids_verified": 100,
+  "guide_gap_improvement_min_median_max": [
+    0.6372439453232142,
+    0.7519120354947808,
+    0.8490957521840159
+  ],
+  "source_glint_luma_temporal_correlation_min_median_max": [
+    0.9724591686881106,
+    0.9902671795896655,
+    0.9986178901494231
+  ],
+  "min_guide_improved_frames": 144,
+  "worst_protected_p95_rgb_mae": {
+    "chrome": 1.4244179909338743,
+    "hood": 0.46276654993868604,
+    "seam": 0.6172601971573239
+  },
+  "edited_latent_experiment_fit_relative_improvement_min_median_max": [
+    0.015644653390100682,
+    0.044325936118022546,
+    0.06842898273002973
+  ],
+  "variant_mp4_bytes": 359154469,
+  "orders": [
+    "variant-001",
+    "variant-002",
+    "variant-003",
+    "variant-004",
+    "variant-005",
+    "variant-006",
+    "variant-007",
+    "variant-008",
+    "variant-009",
+    "variant-010",
+    "variant-011",
+    "variant-012",
+    "variant-013",
+    "variant-014",
+    "variant-015",
+    "variant-016",
+    "variant-017",
+    "variant-018",
+    "variant-019",
+    "variant-020",
+    "variant-021",
+    "variant-022",
+    "variant-023",
+    "variant-024",
+    "variant-025",
+    "variant-026",
+    "variant-027",
+    "variant-028",
+    "variant-029",
+    "variant-030",
+    "variant-031",
+    "variant-032",
+    "variant-033",
+    "variant-034",
+    "variant-035",
+    "variant-036",
+    "variant-037",
+    "variant-038",
+    "variant-039",
+    "variant-040",
+    "variant-041",
+    "variant-042",
+    "variant-043",
+    "variant-044",
+    "variant-045",
+    "variant-046",
+    "variant-047",
+    "variant-048",
+    "variant-049",
+    "variant-050",
+    "variant-051",
+    "variant-052",
+    "variant-053",
+    "variant-054",
+    "variant-055",
+    "variant-056",
+    "variant-057",
+    "variant-058",
+    "variant-059",
+    "variant-060",
+    "variant-061",
+    "variant-062",
+    "variant-063",
+    "variant-064",
+    "variant-065",
+    "variant-066",
+    "variant-067",
+    "variant-068",
+    "variant-069",
+    "variant-070",
+    "variant-071",
+    "variant-072",
+    "variant-073",
+    "variant-074",
+    "variant-075",
+    "variant-076",
+    "variant-077",
+    "variant-078",
+    "variant-079",
+    "variant-080",
+    "variant-081",
+    "variant-082",
+    "variant-083",
+    "variant-084",
+    "variant-085",
+    "variant-086",
+    "variant-087",
+    "variant-088",
+    "variant-089",
+    "variant-090",
+    "variant-091",
+    "variant-092",
+    "variant-093",
+    "variant-094",
+    "variant-095",
+    "variant-096",
+    "variant-097",
+    "variant-098",
+    "variant-099",
+    "variant-100"
+  ]
+}
