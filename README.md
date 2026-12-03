@@ -4,7 +4,7 @@
 
 ## 当前样片和离线包
 
-**同母版变体已经按方向完成六类百条实际导出。** 每次研究输出和验收按六秒镜头统计。技术检查、独立全段审片及商业签收分别登记。可以下载各方向的离线包，解压后在浏览器打开。首页流程图、目录和技术边界在 10 页报告中。[Word 报告](automotive-ad-research-report.docx) · [最新进展与图证](PROJECT_PROGRESS.md)
+**同母版变体已经按方向完成七类百条实际导出。** 每次研究输出和验收按六秒镜头统计。技术检查、独立全段审片及商业签收分别登记。可以下载各方向的离线包，解压后在浏览器打开。首页流程图、目录和技术边界在 10 页报告中。[Word 报告](automotive-ad-research-report.docx) · [最新进展与图证](PROJECT_PROGRESS.md)
 
 | 方向 | 已实测范围与离线入口 |
 | --- | --- |
@@ -14,8 +14,8 @@
 | 环境 | 108 个真实地点候选已出片，选 100 条，远景 4,950 对达到差异门槛。[实景远景 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/environment-grid-20261203/environment-review.zip) |
 | 天气 | 100 条远景雾，覆盖不同出现和消散方式，保留原车、道路和原声。[远景雾 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/far-fog-grid-20261203/automotive-far-fog-100.zip) |
 | 光照 | 100 条车身补光，保留原影与原声。[车身补光 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/body-light-grid-20261203/automotive-body-light-100.zip) |
-| 车型 | 原 H3 双门跑车改为四门轿车已实际交付研究样片。不同视角和批量样片另行验收。[同秒实片](research/replacement-model-multiview/station_delivery_evidence/actual-whole-car.jpg) |
-| 人物 | 固定机位副驾已实际验证，批次正在检查脸部、领口及驾驶员保护。[人物实片与保护对照](research/replacement-cabin-transfer/synthetic_pilot_evidence/actual-identities.jpg) |
+| 车型 | 原 H3 双门跑车改为四门轿车、四门旅行车，两条同母版研究样片已实际出片。不同角度和百条另行验收。[同秒实片](research/replacement-model-multiview/station_delivery_evidence/actual-wagon-and-sedan.jpg) |
+| 人物 | 固定机位副驾 100 条修后实际出片，全部通过时钟、原声与保护检查。[修前修后实片](research/replacement-cabin-transfer/synthetic_pilot_evidence/actual-repaired-portraits.jpg) · [百条回执](research/replacement-cabin-transfer/synthetic_pilot_evidence/final-portrait-cohort.json) |
 
 派生继续沿用原 H3 VAE、ModelArts 研究工位、隔离权重和 Hypit。业务目标是每天 5 条母版、800 个合格派生订单，六秒的研究样片逐类记录。[模型和完整时间成本口径](research/cost-audit/README.md)
 
