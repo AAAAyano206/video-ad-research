@@ -1,0 +1,95 @@
+{
+  "key": "badge-crest-relief",
+  "hypit": {
+    "build": {
+      "name": "badge-crest-relief-89c78cde6d7b",
+      "build_id": "bld_20261203T124452705Z_A802BB8215",
+      "targets": [
+        "badge-crest-relief"
+      ],
+      "local_operations": 3,
+      "external_provider_requests": 0,
+      "build_wall_s": 3.601,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    },
+    "output": {
+      "file_sha256": "8c83e3eacccd8415259c616c050adc1d9d3bb222a40b3b0d0c8df6850513cfb6",
+      "hypit_picture_archive_sha256": "c2826c69dba7a11ebe9b1df9a0e23f3dbcc7375b42e3d08ce2c564c06ba1b0e3",
+      "decoded_rgb_frames_sha256": "7a2d061ccfdcb18b9b7a6fd357365dffc8c945b554b6a4b6d256324eada8a917",
+      "decoded_pcm_sha256": "0d436a625cc00fd9d7cac280daf7c505ee54dcd16503ab12e4439e016d61034c",
+      "decoded_frames": 144,
+      "id": "badge-crest-relief",
+      "file": "badge-crest-relief.mp4",
+      "source_sha256": "89c78cde6d7b79e28e1905182ffc54c2e7aae07f6a6f4198fd9fa6c0a456debe",
+      "original_input_sha256": "89c78cde6d7b79e28e1905182ffc54c2e7aae07f6a6f4198fd9fa6c0a456debe",
+      "hypit_build_id": "bld_20261203T124452705Z_A802BB8215",
+      "delivery_crf": 1,
+      "changed_frames_vs_master": 144
+    },
+    "original_audio_pcm_verified": true
+  },
+  "A_final_sha256": "9534a47ce9484134b277daafae1e80e2f8cf102ea9c7e85a81ccc2d80d97019e",
+  "reused_h3_isolated_latent_sha256": "64d36efc3393cf7ca42d09ee99d11e9d4bc1483f14e85846009ee48044bfe51a",
+  "reused_h3_isolated_decode_sha256": "e1feb5be6feab0c68a3a38b7af5c6dba8563b317af1d9407282a7184524f80d9",
+  "new_modelarts_calls": 0,
+  "measurement": {
+    "A": {
+      "reference_mae_improvement_pct": 79.1873574256897,
+      "reference_mae_median": 2.835257053375244,
+      "fraction_toward_reference": 1.0,
+      "change_from_original_mae": 15.082618713378906,
+      "protected_region_p95_rgb_mae": {
+        "chrome": 1.3761787414550781,
+        "hood": 0.46174123883247375,
+        "seam": 0.6116141080856323,
+        "outside": 0.48416614532470703
+      },
+      "relief": {
+        "frames": 144,
+        "silver_line_to_adjacent_enamel_p10_luma_gap": 37.44601135253906,
+        "silver_line_to_adjacent_enamel_median_luma_gap": 44.31370162963867,
+        "frames_with_positive_luma_gap": 144,
+        "source_peak_luma_correlation": 0.9996038656955529,
+        "contrast_step_p95_luma": 5.130970764160158
+      },
+      "technical": {
+        "target_appearance_changed": true,
+        "guide_improvement": true,
+        "preserve_chrome_hood_and_seam": true,
+        "preserve_specular_timeline": true
+      }
+    },
+    "B": {
+      "reference_mae_improvement_pct": 76.72610282897949,
+      "reference_mae_median": 3.1705479621887207,
+      "fraction_toward_reference": 1.0,
+      "change_from_original_mae": 15.651857376098633,
+      "protected_region_p95_rgb_mae": {
+        "chrome": 1.439068078994751,
+        "hood": 0.5718191862106323,
+        "seam": 0.6805805563926697,
+        "outside": 0.5929281115531921
+      },
+      "relief": {
+        "frames": 144,
+        "silver_line_to_adjacent_enamel_p10_luma_gap": 42.297463989257814,
+        "silver_line_to_adjacent_enamel_median_luma_gap": 49.634307861328125,
+        "frames_with_positive_luma_gap": 144,
+        "source_peak_luma_correlation": 0.9995637052428648,
+        "contrast_step_p95_luma": 5.913433074951176
+      },
+      "technical": {
+        "target_appearance_changed": true,
+        "guide_improvement": true,
+        "preserve_chrome_hood_and_seam": true,
+        "preserve_specular_timeline": true
+      }
+    }
+  },
+  "technical_candidate_pass": true,
+  "relief_gate": true
+}

@@ -1,0 +1,381 @@
+{
+  "directions": [
+    {
+      "id": "person",
+      "title": "副驾人物",
+      "scope": "同一空座母版用原 H3 全上身供体重做，两种身份通过 8 项技术门槛。此处展示 B。",
+      "master": "automotive-ad-offline-demo/media/passengers/master.mp4",
+      "video": "research/quality-round/person/evidence/whole-b.mp4",
+      "illustration": "research/quality-round/person/evidence/whole-b-compare.jpg",
+      "receipt": "research/quality-round/person/evidence/whole-b.json",
+      "video_sha_field": [
+        "hypit_output_sha256"
+      ],
+      "strict_fields": [
+        [
+          "strict_technical_pass"
+        ]
+      ]
+    },
+    {
+      "id": "paint",
+      "title": "车漆",
+      "scope": "同一 6 秒母版百条全部通过冻结的严格技术指标。代表样片 075 保住门板反光与时序。",
+      "master": "automotive-ad-offline-demo/media/paint/master.mp4",
+      "video": "research/quality-round/body-paint/videos/paint-075-refined.mp4",
+      "illustration": "research/quality-round/body-paint/paint-075-late.jpg",
+      "receipt": "research/quality-round/body-paint/representative-receipts.json",
+      "video_sha_field": [
+        "representatives",
+        1,
+        "after_video_sha256"
+      ],
+      "strict_fields": [
+        [
+          "representatives",
+          1,
+          "checks",
+          "picture_cfr_576x384_144_at_24_fps_6s"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "original_pcm_48000_stereo_sample_exact"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "door_requested_color_coverage"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "door_reflection_luminance_span_retained"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "door_paint_not_flat_clipped"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "door_color_flash_temporal"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "door_luma_flash_temporal"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "door_reflection_flash_temporal"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "hood_requested_color_coverage"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "hood_reflection_luminance_span_retained"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "hood_paint_not_flat_clipped"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "hood_color_flash_temporal"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "hood_luma_flash_temporal"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "hood_reflection_flash_temporal"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "glass_shape_and_color_preserved_after_grade"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "wheel_shape_and_color_preserved_after_grade"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "fixed_background_camera_path"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "distinct_decoded_picture_from_mother"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "not_reusing_frozen_red_comparison"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "hypit_receipt_matches_decoded_variant_and_vae_input"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "scene_light_matches_declared_h3_reference"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "glass_keeps_expected_color_and_details_through_grade"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "wheel_keeps_expected_color_and_details_through_grade"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "unique_actual_file_and_decoded_picture"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "master_picture_and_audio_verified"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "shared_input_and_method_delivery_receipt"
+        ],
+        [
+          "representatives",
+          1,
+          "checks",
+          "separable_from_measured_siblings"
+        ]
+      ]
+    },
+    {
+      "id": "wheel",
+      "title": "轮毂",
+      "scope": "同机位更换轮毂材质，前后轮运动、接地、轮拱遮挡和反光代理条件通过。",
+      "master": "automotive-ad-offline-demo/media/wheels/master.mp4",
+      "video": "research/quality-round/wheel-badge/evidence/wheel-027.mp4",
+      "illustration": "research/quality-round/wheel-badge/evidence/wheel-027-compare.jpg",
+      "receipt": "research/quality-round/wheel-badge/evidence/wheel-027-summary.json",
+      "video_sha_field": [
+        "hypit",
+        "output",
+        "file_sha256"
+      ],
+      "strict_fields": [
+        [
+          "technical_candidate_pass"
+        ],
+        [
+          "reflection_proxy_improves_by_at_least_12pct_both_sides"
+        ]
+      ]
+    },
+    {
+      "id": "badge",
+      "title": "车标",
+      "scope": "同一盾形车标的内部纹理和浮雕经三条样片复验。外框与授权品牌另列。",
+      "master": "automotive-ad-offline-demo/media/badges/master.mp4",
+      "video": "research/quality-round/wheel-badge/evidence/badge-crest-relief.mp4",
+      "illustration": "research/quality-round/wheel-badge/evidence/badge-crest-compare.jpg",
+      "receipt": "research/quality-round/wheel-badge/evidence/badge-crest-summary.json",
+      "video_sha_field": [
+        "hypit",
+        "output",
+        "file_sha256"
+      ],
+      "strict_fields": [
+        [
+          "technical_candidate_pass"
+        ],
+        [
+          "relief_gate"
+        ]
+      ]
+    },
+    {
+      "id": "vehicle",
+      "title": "车型",
+      "scope": "果园固定侧视母版从双门跑车换成旅行车，按轮心及胎底配准后保住接地和背景纹理。",
+      "master": "automotive-ad-offline-demo/media/vehicle-models/master.mp4",
+      "video": "research/quality-round/body-paint/videos/wagon-refined.mp4",
+      "illustration": "research/quality-round/body-paint/wagon-backdrop-crops.jpg",
+      "receipt": "research/quality-round/body-paint/representative-receipts.json",
+      "video_sha_field": [
+        "representatives",
+        0,
+        "after_video_sha256"
+      ],
+      "strict_fields": [
+        [
+          "representatives",
+          0,
+          "checks",
+          "outside_cpu_support_exact"
+        ],
+        [
+          "representatives",
+          0,
+          "checks",
+          "ground_and_wheels_exact_before_encoding"
+        ],
+        [
+          "representatives",
+          0,
+          "checks",
+          "real_delivery_has_all_frames"
+        ],
+        [
+          "representatives",
+          0,
+          "checks",
+          "released_body_and_road_rgb_mean_drift_le_1"
+        ],
+        [
+          "representatives",
+          0,
+          "checks",
+          "released_core_luma_correlation_min_ge_0_995"
+        ],
+        [
+          "representatives",
+          0,
+          "checks",
+          "native_background_detail_quality_improves_ge_20pct"
+        ],
+        [
+          "representatives",
+          0,
+          "checks",
+          "encoded_background_detail_quality_improves_ge_20pct"
+        ]
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "环境",
+      "scope": "保住护栏、车轮与道路，在替换海岸远景时同步调整车窗和肩线的倒影。",
+      "master": "automotive-ad-offline-demo/media/environments/master.mp4",
+      "video": "research/quality-round/scene-weather/evidence/environment-refined.mp4",
+      "illustration": "research/quality-round/scene-weather/evidence/environment-close-frames.jpg",
+      "receipt": "research/quality-round/scene-weather/evidence/environment-metrics.json",
+      "video_sha_field": [
+        "new_video_sha256"
+      ],
+      "strict_fields": [
+        [
+          "strict_technical_and_local_objective_pass"
+        ]
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "天气",
+      "scope": "雨后浅湿道路与天空联动，控制白线、轮胎接地和车体反光。",
+      "master": "automotive-ad-offline-demo/media/weather/master.mp4",
+      "video": "research/quality-round/scene-weather/evidence/weather-refined.mp4",
+      "illustration": "research/quality-round/scene-weather/evidence/weather-close-frames.jpg",
+      "receipt": "research/quality-round/scene-weather/evidence/weather-metrics.json",
+      "video_sha_field": [
+        "new_video_sha256"
+      ],
+      "strict_fields": [
+        [
+          "strict_technical_and_local_objective_pass"
+        ]
+      ]
+    },
+    {
+      "id": "lighting",
+      "title": "光照",
+      "scope": "黄昏全景替换中同步改天空、车窗、车漆和有方向的路面阴影，保住原路面纹理。",
+      "master": "research/quality-round/light-lamp/evidence/twilight/master.mp4",
+      "video": "research/quality-round/light-lamp/evidence/twilight/improved.mp4",
+      "illustration": "research/quality-round/light-lamp/evidence/twilight/details.jpg",
+      "receipt": "research/quality-round/light-lamp/evidence/twilight/summary.json",
+      "video_sha_field": [
+        "manifest",
+        "outputs",
+        "improved",
+        "file_sha256"
+      ],
+      "strict_fields": [
+        [
+          "numeric_scope_pass"
+        ],
+        [
+          "valid_original_h3_latent_hypit_lineage"
+        ]
+      ]
+    },
+    {
+      "id": "taillamp",
+      "title": "车灯",
+      "scope": "原 H3 VAE 编解码白天尾灯局部，按隔离权重改灯芯、车漆溢光和湿地倒影。",
+      "master": "research/quality-round/light-lamp/evidence/taillamp/master.mp4",
+      "video": "research/quality-round/light-lamp/evidence/taillamp/improved.mp4",
+      "illustration": "research/quality-round/light-lamp/evidence/taillamp/details.jpg",
+      "receipt": "research/quality-round/light-lamp/evidence/taillamp/summary.json",
+      "video_sha_field": [
+        "manifest",
+        "outputs",
+        "improved",
+        "file_sha256"
+      ],
+      "strict_fields": [
+        [
+          "numeric_scope_pass"
+        ],
+        [
+          "valid_original_h3_latent_hypit_lineage"
+        ]
+      ]
+    }
+  ]
+}

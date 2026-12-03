@@ -1,0 +1,217 @@
+{
+  "key": "wheel-046",
+  "hypit": {
+    "build": {
+      "name": "wheel-046-e54c06786c2a",
+      "build_id": "bld_20261203T124526951Z_7C1A1C3765",
+      "targets": [
+        "wheel-046"
+      ],
+      "local_operations": 3,
+      "external_provider_requests": 0,
+      "build_wall_s": 4.278,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    },
+    "output": {
+      "file_sha256": "7ec99242ff33acadced75453f85cbbd3d2b902465053dce8117bd98d86421ed3",
+      "hypit_picture_archive_sha256": "a2f337bdab67627381feb33a0b12b29d987ff3328cecf5a3deb25f148874f3a3",
+      "decoded_rgb_frames_sha256": "9f90c88c4d0c0199226cf29f669463e5657528202dd98fef9b4210814215f6a3",
+      "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "decoded_frames": 144,
+      "id": "wheel-046",
+      "file": "wheel-046.mp4",
+      "source_sha256": "e54c06786c2abdf4c1fa961d65bc49b32e2c72feaf107d2cfb803f418657aef8",
+      "original_input_sha256": "e54c06786c2abdf4c1fa961d65bc49b32e2c72feaf107d2cfb803f418657aef8",
+      "hypit_build_id": "bld_20261203T124526951Z_7C1A1C3765",
+      "delivery_crf": 1,
+      "changed_frames_vs_master": 144
+    },
+    "original_audio_pcm_verified": true
+  },
+  "technical_candidate_pass": true,
+  "reflection_proxy_improves_by_at_least_12pct_both_sides": true,
+  "A_final_sha256": "547b45f7d17aa1ca15e2595bb7f4fbebf197bb3aa66996df935c296ac89c8bba",
+  "reused_h3_isolated_latent_sha256": "e22b5dc9fef4b7a38224322f43127c9395074b93473853188ebd3ce1efdcd06e",
+  "reused_h3_isolated_decode_sha256": "9fbf263ae05f712beab912d63736e7d5590e8dad6423f8bc39314444c0ab7586",
+  "new_modelarts_calls": 0,
+  "measurement": {
+    "A": {
+      "screen": {
+        "outside_continuity": true,
+        "wheel_arch_continuity": true,
+        "tire_to_road_continuity": true,
+        "detected_rim_change": true,
+        "front_rolling_phase": true,
+        "rear_rolling_phase": true,
+        "front_settled_phase": true,
+        "rear_settled_phase": true
+      },
+      "phase": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 57,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.6370132051791586,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.3249013178432563,
+          "rest_drift_p95_degrees": 0.2607230755715989,
+          "moving_harmonic": 6,
+          "rest_harmonic": 6
+        },
+        "rear": {
+          "guide_clear_frames": 123,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 36,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.3510800517963979,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.24357020874622037,
+          "rest_drift_p95_degrees": 0.24647619924815284,
+          "moving_harmonic": 6,
+          "rest_harmonic": 6
+        }
+      },
+      "guard": {
+        "outside": {
+          "frames": 144,
+          "median_rgb_mae": 0.7061469256877899,
+          "p95_rgb_mae": 0.7649074912071228
+        },
+        "front_rim": {
+          "frames": 144,
+          "median_rgb_mae": 49.83964538574219,
+          "p95_rgb_mae": 55.017435455322264
+        },
+        "front_contact": {
+          "frames": 144,
+          "median_rgb_mae": 1.0858928561210632,
+          "p95_rgb_mae": 1.3753728866577148
+        },
+        "rear_rim": {
+          "frames": 144,
+          "median_rgb_mae": 48.93640899658203,
+          "p95_rgb_mae": 52.14333209991455
+        },
+        "rear_contact": {
+          "frames": 144,
+          "median_rgb_mae": 1.0905934572219849,
+          "p95_rgb_mae": 1.4457291424274443
+        },
+        "front_arch": {
+          "frames": 135,
+          "median_rgb_mae": 1.1970443725585938,
+          "p95_rgb_mae": 1.5937730193138122
+        },
+        "rear_arch": {
+          "frames": 121,
+          "median_rgb_mae": 1.283950686454773,
+          "p95_rgb_mae": 1.580952525138855
+        }
+      },
+      "reflection": {
+        "front": {
+          "frames": 144,
+          "median_angular_low_order_luma_rmse": 8.733129024505615,
+          "p95_angular_low_order_luma_rmse": 14.727199649810785
+        },
+        "rear": {
+          "frames": 144,
+          "median_angular_low_order_luma_rmse": 12.599729061126709,
+          "p95_angular_low_order_luma_rmse": 18.8576301574707
+        }
+      }
+    },
+    "B": {
+      "screen": {
+        "outside_continuity": true,
+        "wheel_arch_continuity": true,
+        "tire_to_road_continuity": true,
+        "detected_rim_change": true,
+        "front_rolling_phase": true,
+        "rear_rolling_phase": true,
+        "front_settled_phase": true,
+        "rear_settled_phase": true
+      },
+      "phase": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 57,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.6741431587602875,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.3018359294421338,
+          "rest_drift_p95_degrees": 0.24837345604195707,
+          "moving_harmonic": 6,
+          "rest_harmonic": 6
+        },
+        "rear": {
+          "guide_clear_frames": 123,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 36,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.3186551471963668,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.23115203097823808,
+          "rest_drift_p95_degrees": 0.2611863300186337,
+          "moving_harmonic": 6,
+          "rest_harmonic": 6
+        }
+      },
+      "guard": {
+        "outside": {
+          "frames": 144,
+          "median_rgb_mae": 0.7720786035060883,
+          "p95_rgb_mae": 0.8323369830846786
+        },
+        "front_rim": {
+          "frames": 144,
+          "median_rgb_mae": 49.6629695892334,
+          "p95_rgb_mae": 54.85692310333252
+        },
+        "front_contact": {
+          "frames": 144,
+          "median_rgb_mae": 1.1366341710090637,
+          "p95_rgb_mae": 1.4381284058094024
+        },
+        "rear_rim": {
+          "frames": 144,
+          "median_rgb_mae": 48.478546142578125,
+          "p95_rgb_mae": 51.29977626800537
+        },
+        "rear_contact": {
+          "frames": 144,
+          "median_rgb_mae": 1.1587122082710266,
+          "p95_rgb_mae": 1.4788825452327727
+        },
+        "front_arch": {
+          "frames": 135,
+          "median_rgb_mae": 1.25,
+          "p95_rgb_mae": 1.4999774932861327
+        },
+        "rear_arch": {
+          "frames": 121,
+          "median_rgb_mae": 1.3032257556915283,
+          "p95_rgb_mae": 1.5972222089767456
+        }
+      },
+      "reflection": {
+        "front": {
+          "frames": 144,
+          "median_angular_low_order_luma_rmse": 4.688314914703369,
+          "p95_angular_low_order_luma_rmse": 9.102126407623288
+        },
+        "rear": {
+          "frames": 144,
+          "median_angular_low_order_luma_rmse": 7.221847295761108,
+          "p95_angular_low_order_luma_rmse": 12.54834790229797
+        }
+      }
+    }
+  }
+}

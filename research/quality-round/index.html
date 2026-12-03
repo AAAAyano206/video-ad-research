@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>汽车广告变体质量复验</title>
+<style>
+:root{font:16px/1.6 system-ui,sans-serif;color:#182f3a;background:#edf3f4}
+body{margin:0}
+main{max-width:1100px;margin:auto;padding:3rem 1.2rem}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.15;margin:0 0 1rem}
+nav{display:flex;flex-wrap:wrap;gap:.65rem 1rem;margin-block:1.6rem}
+a{color:#11605e;text-underline-offset:.23em}
+.test{margin:1.2rem 0;background:white;padding:1.3rem 1.5rem;border-radius:1rem;border:1px solid #d3e1e1}
+.test h2{margin:0} .test p{margin:.6rem 0}
+.videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}
+video{display:block;width:100%;aspect-ratio:3/2;background:#0c1b22;border-radius:.55rem}
+button{font:inherit;background:#145f5a;color:white;border:none;border-radius:.55rem;padding:.34rem .8rem;cursor:pointer}
+.transport{display:flex;flex-wrap:wrap;gap:.5rem}
+[data-time]{background:#e5f0ee;color:#145f5a}
+summary{color:#11605e;cursor:pointer}
+details img{display:block;max-width:100%;max-height:750px;margin:1rem auto}
+@media(max-width:550px){main{padding:2rem .75rem}.test{padding:.85rem}.videos{grid-template-columns:1fr}}
+</style></head>
+<body><main><h1>汽车广告变体质量复验</h1>
+<p>九个方向的代表样片。车漆本批 100/100，其他方向以本页标注范围的成片为准。</p>
+<p><a href="../../automotive-ad-offline-demo/index.html">打开百条离线工作台</a> ·
+<a href="../../automotive-ad-variant-quality-round.docx">Word 研究记录</a></p>
+<nav aria-label="方向"><a href="#person">副驾人物</a> <a href="#paint">车漆</a> <a href="#wheel">轮毂</a> <a href="#badge">车标</a> <a href="#vehicle">车型</a> <a href="#environment">环境</a> <a href="#weather">天气</a> <a href="#lighting">光照</a> <a href="#taillamp">车灯</a></nav>
+
+<article class="test" id="person">
+<h2>副驾人物</h2><p>同一空座母版用原 H3 全上身供体重做，两种身份通过 8 项技术门槛。此处展示 B。</p>
+<div class="videos">
+  <div><p>母版</p><video controls playsinline preload="metadata" src="../../automotive-ad-offline-demo/media/passengers/master.mp4"></video></div>
+  <div><p>本轮派生</p><video controls playsinline preload="metadata" src="person/evidence/whole-b.mp4"></video></div>
+</div>
+<p class="transport"><button data-sync>同步播放</button>
+<button data-time="0.5">0.50 秒</button><button data-time="3">3.00 秒</button>
+<button data-time="5.58">5.58 秒</button></p>
+<p><a href="person/evidence/whole-b.json">严格校验回执</a></p>
+<details><summary>展开同秒对照图</summary>
+  <a href="person/evidence/whole-b-compare.jpg"><img loading="lazy" src="person/evidence/whole-b-compare.jpg" alt="副驾人物的同秒画面对照"></a>
+</details>
+</article>
+
+<article class="test" id="paint">
+<h2>车漆</h2><p>同一 6 秒母版百条全部通过冻结的严格技术指标。代表样片 075 保住门板反光与时序。</p>
+<div class="videos">
+  <div><p>母版</p><video controls playsinline preload="metadata" src="../../automotive-ad-offline-demo/media/paint/master.mp4"></video></div>
+  <div><p>本轮派生</p><video controls playsinline preload="metadata" src="body-paint/videos/paint-075-refined.mp4"></video></div>
+</div>
+<p class="transport"><button data-sync>同步播放</button>
+<button data-time="0.5">0.50 秒</button><button data-time="3">3.00 秒</button>
+<button data-time="5.58">5.58 秒</button></p>
+<p><a href="body-paint/representative-receipts.json">严格校验回执</a></p>
+<details><summary>展开同秒对照图</summary>
+  <a href="body-paint/paint-075-late.jpg"><img loading="lazy" src="body-paint/paint-075-late.jpg" alt="车漆的同秒画面对照"></a>
+</details>
+</article>
+
+<article class="test" id="wheel">
+<h2>轮毂</h2><p>同机位更换轮毂材质，前后轮运动、接地、轮拱遮挡和反光代理条件通过。</p>
+<div class="videos">
+  <div><p>母版</p><video controls playsinline preload="metadata" src="../../automotive-ad-offline-demo/media/wheels/master.mp4"></video></div>
+  <div><p>本轮派生</p><video controls playsinline preload="metadata" src="wheel-badge/evidence/wheel-027.mp4"></video></div>
+</div>
+<p class="transport"><button data-sync>同步播放</button>
+<button data-time="0.5">0.50 秒</button><button data-time="3">3.00 秒</button>
+<button data-time="5.58">5.58 秒</button></p>
+<p><a href="wheel-badge/evidence/wheel-027-summary.json">严格校验回执</a></p>
+<details><summary>展开同秒对照图</summary>
+  <a href="wheel-badge/evidence/wheel-027-compare.jpg"><img loading="lazy" src="wheel-badge/evidence/wheel-027-compare.jpg" alt="轮毂的同秒画面对照"></a>
+</details>
+</article>
+
+<article class="test" id="badge">
+<h2>车标</h2><p>同一盾形车标的内部纹理和浮雕经三条样片复验。外框与授权品牌另列。</p>
+<div class="videos">
+  <div><p>母版</p><video controls playsinline preload="metadata" src="../../automotive-ad-offline-demo/media/badges/master.mp4"></video></div>
+  <div><p>本轮派生</p><video controls playsinline preload="metadata" src="wheel-badge/evidence/badge-crest-relief.mp4"></video></div>
+</div>
+<p class="transport"><button data-sync>同步播放</button>
+<button data-time="0.5">0.50 秒</button><button data-time="3">3.00 秒</button>
+<button data-time="5.58">5.58 秒</button></p>
+<p><a href="wheel-badge/evidence/badge-crest-summary.json">严格校验回执</a></p>
+<details><summary>展开同秒对照图</summary>
+  <a href="wheel-badge/evidence/badge-crest-compare.jpg"><img loading="lazy" src="wheel-badge/evidence/badge-crest-compare.jpg" alt="车标的同秒画面对照"></a>
+</details>
+</article>
+
+<article class="test" id="vehicle">
+<h2>车型</h2><p>果园固定侧视母版从双门跑车换成旅行车，按轮心及胎底配准后保住接地和背景纹理。</p>
+<div class="videos">
+  <div><p>母版</p><video controls playsinline preload="metadata" src="../../automotive-ad-offline-demo/media/vehicle-models/master.mp4"></video></div>
+  <div><p>本轮派生</p><video controls playsinline preload="metadata" src="body-paint/videos/wagon-refined.mp4"></video></div>
+</div>
+<p class="transport"><button data-sync>同步播放</button>
+<button data-time="0.5">0.50 秒</button><button data-time="3">3.00 秒</button>
+<button data-time="5.58">5.58 秒</button></p>
+<p><a href="body-paint/representative-receipts.json">严格校验回执</a></p>
+<details><summary>展开同秒对照图</summary>
+  <a href="body-paint/wagon-backdrop-crops.jpg"><img loading="lazy" src="body-paint/wagon-backdrop-crops.jpg" alt="车型的同秒画面对照"></a>
+</details>
+</article>
+
+<article class="test" id="environment">
+<h2>环境</h2><p>保住护栏、车轮与道路，在替换海岸远景时同步调整车窗和肩线的倒影。</p>
+<div class="videos">
+  <div><p>母版</p><video controls playsinline preload="metadata" src="../../automotive-ad-offline-demo/media/environments/master.mp4"></video></div>
+  <div><p>本轮派生</p><video controls playsinline preload="metadata" src="scene-weather/evidence/environment-refined.mp4"></video></div>
+</div>
+<p class="transport"><button data-sync>同步播放</button>
+<button data-time="0.5">0.50 秒</button><button data-time="3">3.00 秒</button>
+<button data-time="5.58">5.58 秒</button></p>
+<p><a href="scene-weather/evidence/environment-metrics.json">严格校验回执</a></p>
+<details><summary>展开同秒对照图</summary>
+  <a href="scene-weather/evidence/environment-close-frames.jpg"><img loading="lazy" src="scene-weather/evidence/environment-close-frames.jpg" alt="环境的同秒画面对照"></a>
+</details>
+</article>
+
+<article class="test" id="weather">
+<h2>天气</h2><p>雨后浅湿道路与天空联动，控制白线、轮胎接地和车体反光。</p>
+<div class="videos">
+  <div><p>母版</p><video controls playsinline preload="metadata" src="../../automotive-ad-offline-demo/media/weather/master.mp4"></video></div>
+  <div><p>本轮派生</p><video controls playsinline preload="metadata" src="scene-weather/evidence/weather-refined.mp4"></video></div>
+</div>
+<p class="transport"><button data-sync>同步播放</button>
+<button data-time="0.5">0.50 秒</button><button data-time="3">3.00 秒</button>
+<button data-time="5.58">5.58 秒</button></p>
+<p><a href="scene-weather/evidence/weather-metrics.json">严格校验回执</a></p>
+<details><summary>展开同秒对照图</summary>
+  <a href="scene-weather/evidence/weather-close-frames.jpg"><img loading="lazy" src="scene-weather/evidence/weather-close-frames.jpg" alt="天气的同秒画面对照"></a>
+</details>
+</article>
+
+<article class="test" id="lighting">
+<h2>光照</h2><p>黄昏全景替换中同步改天空、车窗、车漆和有方向的路面阴影，保住原路面纹理。</p>
+<div class="videos">
+  <div><p>母版</p><video controls playsinline preload="metadata" src="light-lamp/evidence/twilight/master.mp4"></video></div>
+  <div><p>本轮派生</p><video controls playsinline preload="metadata" src="light-lamp/evidence/twilight/improved.mp4"></video></div>
+</div>
+<p class="transport"><button data-sync>同步播放</button>
+<button data-time="0.5">0.50 秒</button><button data-time="3">3.00 秒</button>
+<button data-time="5.58">5.58 秒</button></p>
+<p><a href="light-lamp/evidence/twilight/summary.json">严格校验回执</a></p>
+<details><summary>展开同秒对照图</summary>
+  <a href="light-lamp/evidence/twilight/details.jpg"><img loading="lazy" src="light-lamp/evidence/twilight/details.jpg" alt="光照的同秒画面对照"></a>
+</details>
+</article>
+
+<article class="test" id="taillamp">
+<h2>车灯</h2><p>原 H3 VAE 编解码白天尾灯局部，按隔离权重改灯芯、车漆溢光和湿地倒影。</p>
+<div class="videos">
+  <div><p>母版</p><video controls playsinline preload="metadata" src="light-lamp/evidence/taillamp/master.mp4"></video></div>
+  <div><p>本轮派生</p><video controls playsinline preload="metadata" src="light-lamp/evidence/taillamp/improved.mp4"></video></div>
+</div>
+<p class="transport"><button data-sync>同步播放</button>
+<button data-time="0.5">0.50 秒</button><button data-time="3">3.00 秒</button>
+<button data-time="5.58">5.58 秒</button></p>
+<p><a href="light-lamp/evidence/taillamp/summary.json">严格校验回执</a></p>
+<details><summary>展开同秒对照图</summary>
+  <a href="light-lamp/evidence/taillamp/details.jpg"><img loading="lazy" src="light-lamp/evidence/taillamp/details.jpg" alt="车灯的同秒画面对照"></a>
+</details>
+</article></main>
+<script>
+document.querySelectorAll('article').forEach(article => {
+  const [master, variant] = article.querySelectorAll('video');
+  const clips = [master, variant];
+  const button = article.querySelector('[data-sync]');
+  variant.muted = true;
+  article.querySelectorAll('[data-time]').forEach(jump => {
+    jump.addEventListener('click', () => {
+      clips.forEach(clip => { clip.pause(); clip.currentTime = Number(jump.dataset.time); });
+    });
+  });
+  button.addEventListener('click', async () => {
+    if (master.ended) master.currentTime = 0;
+    variant.currentTime = master.currentTime;
+    try { await Promise.all(clips.map(clip => clip.play())); }
+    catch { clips.forEach(clip => clip.pause()); }
+  });
+});
+</script></body></html>

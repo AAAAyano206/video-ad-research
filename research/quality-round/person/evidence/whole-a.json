@@ -1,0 +1,77 @@
+{
+  "direction": "person",
+  "arm": "a",
+  "scope": "6s fixed cabin, one full native H3 donor upper body and head; scene/driver frozen",
+  "donor_sha256": "30bc5dd7abe342cf78e7ebaee53a003eb47e4db934224818abd0346e50f2f593",
+  "original_h3_master_sha256": "1e07c15725dfc4a958a086fc33025a678b4f9b68ac15bc92cfa6bc4409ea3f13",
+  "old_output_sha256": "3e9b67915da20c82429cfa7e0b53bfe066057aeaee9402ac8ff3624543d24bf7",
+  "source_control_sha256": "06a7389c27cb16b86123592c971c59a767a0b6f3891140ea0e053a1b7f641012",
+  "decoded_input_latent_sha256": "c5c121ca1b9762eb699a80ae35f4928b7bc9689728fe56ab4f44c5205b7b86f5",
+  "rank3_decode_sha256": "8648c76c02a41e3f91446922a94e773e4e3e2a186ea5b336db3b674cfadce32d",
+  "neutral_original_h3_decode_sha256": "4267cd35d5f9a476ea9dbfe11cc326eeb046413d04c3bc0eb3e324a566d3c788",
+  "hypit_output_sha256": "2bb46c09e14d4a3b560110bac52c8b7feba46c8630980f606c584b16960ed517",
+  "hypit_id": "bld_20261203T133615136Z_9F360EEEAC",
+  "same_pcm_sha256": "4266e9e5247510cbb1af197d7423af1e1fc46d4d24f2d3f22fc20d125757c419",
+  "new_h3_video_or_vae_calls": 0,
+  "maximum_protected_frame_average_rgb_mae_p95": {
+    "primary_driver": 0.8597251157407406,
+    "glass": 0.8916837459692846,
+    "door_trim": 0.8766371065901581,
+    "dashboard": 0.6185621813538931,
+    "outside": 0.8095489444980447
+  },
+  "opaque_pixels_range": [
+    40957,
+    44046
+  ],
+  "face": {
+    "guide": {
+      "one_valid_face_frames": 144,
+      "valid_same_time_guide_pairs": 144,
+      "eye_center_to_guide_p95_px": 0.0,
+      "lip_aspect_to_guide_mae": 0.0,
+      "detected_lip_aspect_interdecile_range": 0.11751598172281363,
+      "detected_lip_aspect_adjacent_acceleration_p95": 0.08437409983907171
+    },
+    "previous": {
+      "one_valid_face_frames": 144,
+      "valid_same_time_guide_pairs": 144,
+      "eye_center_to_guide_p95_px": 2.65173917384816,
+      "lip_aspect_to_guide_mae": 0.06064032197042272,
+      "detected_lip_aspect_interdecile_range": 0.11689011171200897,
+      "detected_lip_aspect_adjacent_acceleration_p95": 0.11537662918770727
+    },
+    "whole": {
+      "one_valid_face_frames": 144,
+      "valid_same_time_guide_pairs": 144,
+      "eye_center_to_guide_p95_px": 2.2067569812402628,
+      "lip_aspect_to_guide_mae": 0.03474479790034766,
+      "detected_lip_aspect_interdecile_range": 0.07615940083593309,
+      "detected_lip_aspect_adjacent_acceleration_p95": 0.0808370878630421
+    }
+  },
+  "before_face": {
+    "seat_texture_projection": 0.674620658159256,
+    "guide_rgb_rms": 9.847967846489759,
+    "visible_delta_rgb_rms": 18.61812400817871
+  },
+  "after_face": {
+    "seat_texture_projection": 0.06514344736933708,
+    "guide_rgb_rms": 7.9284224055794486,
+    "visible_delta_rgb_rms": 18.936325073242188
+  },
+  "temporal_residual_strategy": "guide-residual-0.35",
+  "pre_encode_outside_edit_changed_pixels": 0,
+  "gates": {
+    "full_144_frame_6_second_hypit": true,
+    "source_pcm_preserved": true,
+    "isolated_rank3_on_verified_archived_decode": true,
+    "maximum_protected_frame_average_rgb_error_p95_at_most_2_5": true,
+    "one_robust_face_all_frames": true,
+    "tracked_eye_error_at_most_6px_p95": true,
+    "lip_contour_distance_at_most_0_12": true,
+    "person_opaque_core_at_least_10000_pixels_all_frames": true
+  },
+  "strict_technical_pass": true,
+  "user_or_commercial_review": "pending; scope excludes arbitrary identity and cross-shot mouth synchronization"
+}

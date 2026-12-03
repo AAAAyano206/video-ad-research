@@ -1,0 +1,146 @@
+{
+  "category": "environment",
+  "route": "original_H3_cached_isolated_VAE_reconstruction_with_new_registered_CPU_optics",
+  "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "baseline_order": "pano-flower-road",
+  "baseline_publication_sha256": "e5ab44b532ed0cd87f67b3b728ac0bda90d693fff13804f2ba05484eb2b900ac",
+  "new_video_sha256": "f66a23ef1e496fc48d4462b3efe46f44adc00aae4259cd94d11274a816cd8b9c",
+  "source_isolated_latent_sha256": "269e64c6f16a2ceb32af6521575d80c95ab966bb8597d409a743da496b05442f",
+  "cached_original_h3_decode_sha256": "07036b62b7eccbc9c2325bd7fb156c499edf35f630873b8bb1fd0b4488a32656",
+  "cached_original_h3_checkpoint": "minimax_h3_video_vae_int8_convrot.safetensors",
+  "cached_isolated_weight_rank": 3,
+  "cached_original_h3_spent_task_seconds": 8.025,
+  "production_checkpoint_written": false,
+  "new_modelarts_calls": 0,
+  "new_text_to_video_calls": 0,
+  "new_hypit_build": {
+    "name": "environment-quality",
+    "build_id": "bld_20261203T125303962Z_81B72213D8",
+    "targets": [
+      "environment"
+    ],
+    "local_operations": 3,
+    "external_provider_requests": 0,
+    "build_wall_s": 12.308,
+    "capabilities": [
+      "inspect-media",
+      "normalize-media",
+      "transform-media"
+    ],
+    "decoded_rgb_frames_sha256": "7467d94dca3fe3ecf66c02746fe4ffd2a84b1c9cf6f0f64bfe6ef7d465525a39",
+    "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd"
+  },
+  "media": {
+    "decoded_frames": 144,
+    "fps": 24,
+    "seconds": 6,
+    "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd"
+  },
+  "controls_sha256": "487c006010ef778f1d3847f2d548494d94f44bbb9567f23f1b8aa1f17a49ad58",
+  "input_binding": {
+    "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+    "donor": {
+      "asset_id": "flower_road",
+      "asset_url": "https://polyhaven.com/a/flower_road",
+      "license_id": "CC0-1.0",
+      "license_url": "https://polyhaven.com/license",
+      "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/flower_road_2k.hdr",
+      "official_md5": "6cbe4aedcd7ebcd9f233829a4e6a8b6c",
+      "raw_sha256": "aa36ad9b4a9832097798de2a59a9009069c99f6cca1538722bd65e5c4af38c27",
+      "raw_bytes": 5153699
+    },
+    "stage": "new CPU control for true original H3 VAE if available",
+    "original_far_control_sha256": "32c7e0404e6e0330d065d43131a46bd9e23c39553067f031494c24f6332eb87b",
+    "field_radiance_samples_frame_8_72_134": [
+      [
+        0.48631519079208374,
+        0.4413464069366455,
+        0.31025221943855286
+      ],
+      [
+        0.48628848791122437,
+        0.4413544833660126,
+        0.3100513815879822
+      ],
+      [
+        0.48628365993499756,
+        0.44135621190071106,
+        0.3108122944831848
+      ]
+    ],
+    "scope": "Same road and camera; flower panorama and low-frequency glass, paint and asphalt response. Car shapes, contact shadows, original barriers and audio remain.",
+    "controls_sha256": "487c006010ef778f1d3847f2d548494d94f44bbb9567f23f1b8aa1f17a49ad58",
+    "components_sha256": "f3374cb655302ba872e6889fbf883ec44dd3c3c0aa3586f1835d76a9b6caa7a2"
+  },
+  "full_clip_technical": {
+    "scope": "frozen quantitative comparison of finished media; no independent visual or business sign-off",
+    "frames_measured": 144,
+    "original_rgb_mae_vs_reference": 60.097459508374214,
+    "actual_rgb_mae_vs_reference": 4.471688358582461,
+    "actual_edit_rgb_mae": 61.74397059818335,
+    "protected_rgb_mae_p95": {
+      "guard_vehicle_hard": 1.3543976982181953,
+      "guard_rail": 1.1176265280097655,
+      "guard_outside": 1.1264202577157767
+    },
+    "p95_target_color_residual_second_difference": 0.8939418627826167,
+    "technical_checks": {
+      "target_area_in_every_frame": true,
+      "real_change_in_target": true,
+      "matches_guide_better_than_mother": true,
+      "protected_vehicle_and_shot": true,
+      "residual_no_abrupt_brightness_jump": true
+    },
+    "technical_pass": true
+  },
+  "local_component_ab": {
+    "glass": {
+      "minimum_affected_pixels": 106,
+      "affected_frames": 144,
+      "median_rgb_mae_to_reference_a_b": [
+        5.034003973007202,
+        1.4996036887168884
+      ],
+      "p95_signed_residual_second_difference_rgb8": 0.34731003344058975,
+      "checks": {
+        "visible_for_full_clip": true,
+        "improves_local_reference": true,
+        "no_local_brightness_jump": true
+      },
+      "passed": true
+    },
+    "coat": {
+      "minimum_affected_pixels": 169,
+      "affected_frames": 144,
+      "median_rgb_mae_to_reference_a_b": [
+        4.819641590118408,
+        1.340453326702118
+      ],
+      "p95_signed_residual_second_difference_rgb8": 0.32588478252291675,
+      "checks": {
+        "visible_for_full_clip": true,
+        "improves_local_reference": true,
+        "no_local_brightness_jump": true
+      },
+      "passed": true
+    },
+    "road": {
+      "minimum_affected_pixels": 22123,
+      "affected_frames": 144,
+      "median_rgb_mae_to_reference_a_b": [
+        4.658382892608643,
+        0.7091205418109894
+      ],
+      "p95_signed_residual_second_difference_rgb8": 0.07446490004658697,
+      "checks": {
+        "visible_for_full_clip": true,
+        "improves_local_reference": true,
+        "no_local_brightness_jump": true
+      },
+      "passed": true
+    }
+  },
+  "strict_technical_and_local_objective_pass": true,
+  "visual_scope": "One frozen six-second master and one trial variant. Relative-to-registered-guide checks require separate visual scrutiny."
+}

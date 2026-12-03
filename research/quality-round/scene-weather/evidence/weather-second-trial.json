@@ -1,0 +1,171 @@
+{
+  "category": "weather",
+  "route": "original_H3_cached_isolated_VAE_reconstruction_with_new_registered_CPU_optics",
+  "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "baseline_order": "wet-001",
+  "baseline_publication_sha256": "b6da89e5f62a97a98b04659aa0a1eee6d49e056c1aa0766a9270fabc0e03609d",
+  "new_video_sha256": "f3bf4b808ca1eca9ebd76074fa16958b38a3c4f75c7c67ae724815dd2a5b6380",
+  "source_isolated_latent_sha256": "f033cd9b01a61e98469fea16735379e6636b1eebb505be6c388295fc5b8b9bd8",
+  "cached_original_h3_decode_sha256": "f9423c5fe2b19ea8840c1d64459fb2dfa9a35660715c7175d8b8ee0624bf1647",
+  "cached_original_h3_checkpoint": "minimax_h3_video_vae_int8_convrot.safetensors",
+  "cached_isolated_weight_rank": 3,
+  "cached_original_h3_spent_task_seconds": 8.041,
+  "production_checkpoint_written": false,
+  "new_modelarts_calls": 0,
+  "new_text_to_video_calls": 0,
+  "new_hypit_build": {
+    "name": "weather-quality",
+    "build_id": "bld_20261203T125354076Z_CA3FC93B07",
+    "targets": [
+      "weather"
+    ],
+    "local_operations": 3,
+    "external_provider_requests": 0,
+    "build_wall_s": 11.9,
+    "capabilities": [
+      "inspect-media",
+      "normalize-media",
+      "transform-media"
+    ],
+    "decoded_rgb_frames_sha256": "72fa297a1b68642d1db4a3ce4216533e27149d1dd899bb70d9473e83e64fb497",
+    "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd"
+  },
+  "media": {
+    "decoded_frames": 144,
+    "fps": 24,
+    "seconds": 6,
+    "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd"
+  },
+  "controls_sha256": "82607ff50402233964a54c534b630e6cb4bb7c1abfc3733e732f265287d7af2a",
+  "input_binding": {
+    "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+    "wet_road_donors": [
+      {
+        "seed": 12107,
+        "frame": 134,
+        "road_roi_xyxy": [
+          271,
+          198,
+          380,
+          249
+        ],
+        "member": "lienyu-h3-ad-workbench/r2/results/runs/rainy-layby-12107--base/video.mp4",
+        "video_sha256": "65a410629303391288404568b47586b5bd5f949624f9193c3b273d2cd4408321",
+        "receipt_sha256": "79d17200ef55f1c5a29e1f52a48a275f0a4ac588c6bfa4e443991742528020ec",
+        "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "road_rgb_median": [
+          93.0,
+          112.0,
+          118.0
+        ],
+        "road_highpass_luminance_std": 0.8572497963905334,
+        "scope": "different camera, car, surface and illumination; wet-road appearance reference only"
+      },
+      {
+        "seed": 12108,
+        "frame": 134,
+        "road_roi_xyxy": [
+          293,
+          204,
+          381,
+          244
+        ],
+        "member": "lienyu-h3-ad-workbench/r2/results/runs/rainy-layby-12108--base/video.mp4",
+        "video_sha256": "275a1ea5419c20f0472c0c3446b96af53f3a1404739d5e342ac5e621f5b5d75d",
+        "receipt_sha256": "13767e76e52897c7ed80a2ba0d3b97498e9f65ca822a82b00983ae8c8b8bb658",
+        "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "road_rgb_median": [
+          112.0,
+          133.0,
+          136.0
+        ],
+        "road_highpass_luminance_std": 1.0616313219070435,
+        "scope": "different camera, car, surface and illumination; wet-road appearance reference only"
+      },
+      {
+        "seed": 12109,
+        "frame": 134,
+        "road_roi_xyxy": [
+          320,
+          206,
+          380,
+          250
+        ],
+        "member": "lienyu-h3-ad-workbench/r2/results/runs/rainy-layby-12109--base/video.mp4",
+        "video_sha256": "a91fa64e1500b93ee70ef9a8db616878dee29648b66853c678c14642a4446718",
+        "receipt_sha256": "5d74aacf4f4bcf25b872932f98d0c9156adf8d83e4f5c41fccffc2d6e5eb0bfa",
+        "model": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "road_rgb_median": [
+          172.0,
+          179.0,
+          183.0
+        ],
+        "road_highpass_luminance_std": 1.8073643445968628,
+        "scope": "different camera, car, surface and illumination; wet-road appearance reference only"
+      }
+    ],
+    "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+    "original_wet_control_sha256": "421173a1c44ac1255dfc61f750a9fde46f7868cf74c9f2db9c25dbaac2b7ee9a",
+    "scope": "After-rain asphalt optics, source-cloud gradient and blurred directional vehicle reflection; not active rain or glass droplets.",
+    "controls_sha256": "82607ff50402233964a54c534b630e6cb4bb7c1abfc3733e732f265287d7af2a",
+    "components_sha256": "50bde8adbe3deb9bec05c3ab744040be5e9ccbf607468d327abfe19fc37863cf"
+  },
+  "full_clip_technical": {
+    "scope": "frozen quantitative comparison of finished media; no independent visual or business sign-off",
+    "frames_measured": 144,
+    "original_rgb_mae_vs_reference": 29.31700650422627,
+    "actual_rgb_mae_vs_reference": 1.7496595661534544,
+    "actual_edit_rgb_mae": 29.385892896640478,
+    "protected_rgb_mae_p95": {
+      "guard_vehicle": 1.3137068482847893,
+      "guard_contact": 1.1721413708094366,
+      "guard_lane_markings": 1.7087240567194857,
+      "guard_walls_and_sky": 0.7984690258276098,
+      "guard_outside": 0.8553898386455501
+    },
+    "p95_target_color_residual_second_difference": 0.5495636969970299,
+    "technical_checks": {
+      "target_area_in_every_frame": true,
+      "real_change_in_target": true,
+      "matches_guide_better_than_mother": true,
+      "protected_vehicle_and_shot": true,
+      "residual_no_abrupt_brightness_jump": true
+    },
+    "technical_pass": true
+  },
+  "local_component_ab": {
+    "reflected_vehicle": {
+      "minimum_affected_pixels": 8916,
+      "affected_frames": 144,
+      "median_rgb_mae_to_reference_a_b": [
+        14.108763694763184,
+        1.5838343501091003
+      ],
+      "p95_signed_residual_second_difference_rgb8": 0.5799447808414695,
+      "checks": {
+        "visible_for_full_clip": true,
+        "improves_local_reference": true,
+        "no_local_brightness_jump": true
+      },
+      "passed": true
+    },
+    "directional_sky": {
+      "minimum_affected_pixels": 31554,
+      "affected_frames": 144,
+      "median_rgb_mae_to_reference_a_b": [
+        22.508687019348145,
+        1.867158055305481
+      ],
+      "p95_signed_residual_second_difference_rgb8": 0.5336914589628576,
+      "checks": {
+        "visible_for_full_clip": true,
+        "improves_local_reference": true,
+        "no_local_brightness_jump": true
+      },
+      "passed": true
+    }
+  },
+  "strict_technical_and_local_objective_pass": true,
+  "visual_scope": "One frozen six-second master and one trial variant. Relative-to-registered-guide checks require separate visual scrutiny."
+}

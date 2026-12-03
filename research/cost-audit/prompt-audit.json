@@ -1,0 +1,37 @@
+{
+  "tokenizer": "Qwen2Tokenizer",
+  "transformers_version": "4.53.1",
+  "verification": "Read-only local-files-only offline tokenization on original deployed ModelArts environment; no model inference.",
+  "tokenizer_artifact_sha256": {
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "tokenizer_config.json": "49292bd4a58a43382bf01311bc3ed7a151a7f16fe07d155e900ea1af281555db"
+  },
+  "scope": "Prompt text only; no chat template, video sequence, model execution or billing units counted.",
+  "observed": {
+    "master": {
+      "source_receipt": "research/fresh100/inputs/master-receipt.json",
+      "source_receipt_sha256": "e27bd8a03edec7dd6a3bb5e3299b00851d54f89d883d8d23adb412a283c1c864",
+      "add_special_tokens_false": 179,
+      "tokenizer_default": 179
+    },
+    "direct-red": {
+      "source_receipt": "research/fresh100/inputs/direct-red-receipt.json",
+      "source_receipt_sha256": "bbb6f0f070039f9acaf9ddf5e6af3f335ddb834d3062ebd8a2df345b9911529b",
+      "add_special_tokens_false": 180,
+      "tokenizer_default": 180
+    },
+    "direct-blue": {
+      "source_receipt": "research/fresh100/inputs/direct-blue-receipt.json",
+      "source_receipt_sha256": "7077b752a989f466ba28f790c2264ea38a6869b05e695d48055bc6193fce8cd1",
+      "add_special_tokens_false": 180,
+      "tokenizer_default": 180
+    },
+    "direct-green": {
+      "source_receipt": "research/fresh100/inputs/direct-green-receipt.json",
+      "source_receipt_sha256": "cdae76752f8950e016ce32f16d651dffc9e47f1e7eb7f2bc63f3108b56e1e9ec",
+      "add_special_tokens_false": 180,
+      "tokenizer_default": 180
+    }
+  }
+}

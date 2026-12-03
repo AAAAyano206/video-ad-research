@@ -1,0 +1,776 @@
+{
+  "scope": "Newest 83/100 strict-reviewed paint publication and its frozen master, three actual direct controls, 20 shared encodes, one shared neutral decode, and all 100 selected output decodes.",
+  "sources_sha256": {
+    ".runtime/paint-grid-format/mixed/basis.json": "c88af9857e7e95f1651c4e77835981761ee13bdfa86abe3c6ea760c79af46df9",
+    ".runtime/paint-grid-format/mixed/decoded/receipts.json": "f85cf7b1f934b4fb759761d6622ee0bdc33974082ff41672865cb6d273360ee8",
+    ".runtime/paint-grid-format/mixed/delivery/delivery.json": "b71a7509c10fb0913108dc0541495c112f6dac3d74ad8a404740378d967d9989",
+    ".runtime/paint-grid-format/mixed/quality-color-stress.json": "1eaf7adfc34f7eea67486aac018b8ece57ad59c34019eebe1fdf26d79a305dcc",
+    "research/paint-grid-format/evidence/mixed-summary.json": "60395b6a67033d971e4dc865e86ef109a06a36e1dd4bd8892aa7857759dceac4",
+    "research/fresh100/inputs/master-receipt.json": "e27bd8a03edec7dd6a3bb5e3299b00851d54f89d883d8d23adb412a283c1c864",
+    "research/fresh100/inputs/direct-red-receipt.json": "bbb6f0f070039f9acaf9ddf5e6af3f335ddb834d3062ebd8a2df345b9911529b",
+    "research/fresh100/inputs/direct-blue-receipt.json": "7077b752a989f466ba28f790c2264ea38a6869b05e695d48055bc6193fce8cd1",
+    "research/fresh100/inputs/direct-green-receipt.json": "cdae76752f8950e016ce32f16d651dffc9e47f1e7eb7f2bc63f3108b56e1e9ec"
+  },
+  "join_and_interval": "For each archived prompt ID read the already-authorized local service history via SSH. Assert completed status, and match a single execution_start/execution_success pair explicitly to that ID. Subtract event timestamps, with no new model jobs. Upstream VAE decode receipts match the chosen Hypit publication 100/100. IDs and resource locations are omitted.",
+  "interpretation": "Seconds describe model workflow execution jobs summed across possibly parallel workers, not wall-clock duration, card utilization, chargeable instance hours, currency or a cloud invoice. The three 6 s direct controls were 384\u00d7256 vs 576\u00d7384 for the VAE path. A 100-direct counterfactual assumes one success-independent attempt per variant using the mean observed graph time, excludes retries/review, and does not establish visual equivalence.",
+  "summaries": {
+    "master": {
+      "scope": "master",
+      "matching_graph_count": 1,
+      "execution_sum_ms": 19504
+    },
+    "direct_control": {
+      "scope": "direct_control",
+      "matching_graph_count": 3,
+      "execution_sum_ms": 51257
+    },
+    "shared_encode": {
+      "scope": "shared_encode",
+      "matching_graph_count": 20,
+      "execution_sum_ms": 128658
+    },
+    "shared_neutral_decode": {
+      "scope": "shared_neutral_decode",
+      "matching_graph_count": 1,
+      "execution_sum_ms": 10515
+    },
+    "paint_variant_decode": {
+      "scope": "paint_variant_decode",
+      "matching_graph_count": 100,
+      "execution_sum_ms": 919634
+    }
+  },
+  "technical_output": {
+    "exported": 100,
+    "strict_passed": 83,
+    "strict_failed": 17,
+    "cost_all_100_should_be_allocated_across_strict_passes": true
+  },
+  "rows": [
+    {
+      "level": "master",
+      "related_item": "master",
+      "execution_duration_ms": 19504
+    },
+    {
+      "level": "direct_control",
+      "related_item": "direct-red",
+      "execution_duration_ms": 17058
+    },
+    {
+      "level": "direct_control",
+      "related_item": "direct-blue",
+      "execution_duration_ms": 17058
+    },
+    {
+      "level": "direct_control",
+      "related_item": "direct-green",
+      "execution_duration_ms": 17141
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "bronze",
+      "execution_duration_ms": 6428
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "cobalt",
+      "execution_duration_ms": 6438
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "ivory",
+      "execution_duration_ms": 6423
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "jade",
+      "execution_duration_ms": 6437
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "light-amber",
+      "execution_duration_ms": 6418
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "light-bright",
+      "execution_duration_ms": 6435
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "light-clear",
+      "execution_duration_ms": 6457
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "light-cool",
+      "execution_duration_ms": 6432
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "light-late",
+      "execution_duration_ms": 6374
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "light-marine",
+      "execution_duration_ms": 6381
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "light-soft",
+      "execution_duration_ms": 6385
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "light-violet",
+      "execution_duration_ms": 6375
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "light-warm",
+      "execution_duration_ms": 6432
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "neutral",
+      "execution_duration_ms": 6642
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "orange",
+      "execution_duration_ms": 6431
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "plum",
+      "execution_duration_ms": 6429
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "rose",
+      "execution_duration_ms": 6432
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "ruby",
+      "execution_duration_ms": 6449
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "slate",
+      "execution_duration_ms": 6421
+    },
+    {
+      "level": "shared_encode",
+      "related_item": "teal",
+      "execution_duration_ms": 6439
+    },
+    {
+      "level": "shared_neutral_decode",
+      "related_item": "neutral",
+      "execution_duration_ms": 10515
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-001",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10428
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-002",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7801
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-003",
+      "strict_output_pass": false,
+      "execution_duration_ms": 10757
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-004",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7784
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-005",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10517
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-006",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7794
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-007",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10561
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-008",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7787
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-009",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10536
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-010",
+      "strict_output_pass": false,
+      "execution_duration_ms": 7796
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-011",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10450
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-012",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7792
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-013",
+      "strict_output_pass": false,
+      "execution_duration_ms": 10593
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-014",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7787
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-015",
+      "strict_output_pass": false,
+      "execution_duration_ms": 10592
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-016",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7795
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-017",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10616
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-018",
+      "strict_output_pass": false,
+      "execution_duration_ms": 7795
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-019",
+      "strict_output_pass": false,
+      "execution_duration_ms": 10662
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-020",
+      "strict_output_pass": false,
+      "execution_duration_ms": 10583
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-021",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10594
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-022",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7801
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-023",
+      "strict_output_pass": false,
+      "execution_duration_ms": 7795
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-024",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10483
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-025",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10612
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-026",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7791
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-027",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10581
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-028",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7789
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-029",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10545
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-030",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7808
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-031",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10484
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-032",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7802
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-033",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10578
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-034",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7784
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-035",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10417
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-036",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7796
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-037",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10489
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-038",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7792
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-039",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10566
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-040",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7802
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-041",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10494
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-042",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7795
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-043",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10508
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-044",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7789
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-045",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10655
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-046",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7794
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-047",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10582
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-048",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7796
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-049",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10510
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-050",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7804
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-051",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10524
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-052",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7801
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-053",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10545
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-054",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7792
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-055",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7796
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-056",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7797
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-057",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10303
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-058",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7794
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-059",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10557
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-060",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7808
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-061",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10502
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-062",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7791
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-063",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10526
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-064",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10413
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-065",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10480
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-066",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7791
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-067",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10459
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-068",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7795
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-069",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10466
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-070",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7800
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-071",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10580
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-072",
+      "strict_output_pass": false,
+      "execution_duration_ms": 7797
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-073",
+      "strict_output_pass": false,
+      "execution_duration_ms": 10451
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-074",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7786
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-075",
+      "strict_output_pass": false,
+      "execution_duration_ms": 10547
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-076",
+      "strict_output_pass": false,
+      "execution_duration_ms": 7791
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-077",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10666
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-078",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7788
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-079",
+      "strict_output_pass": false,
+      "execution_duration_ms": 10560
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-080",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7801
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-081",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10586
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-082",
+      "strict_output_pass": false,
+      "execution_duration_ms": 7803
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-083",
+      "strict_output_pass": false,
+      "execution_duration_ms": 10632
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-084",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7785
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-085",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10546
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-086",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7797
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-087",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10553
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-088",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7799
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-089",
+      "strict_output_pass": false,
+      "execution_duration_ms": 10588
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-090",
+      "strict_output_pass": false,
+      "execution_duration_ms": 7807
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-091",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10501
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-092",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7799
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-093",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10599
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-094",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7782
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-095",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10485
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-096",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7796
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-097",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10645
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-098",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7791
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-099",
+      "strict_output_pass": true,
+      "execution_duration_ms": 10576
+    },
+    {
+      "level": "paint_variant_decode",
+      "related_item": "variant-100",
+      "strict_output_pass": true,
+      "execution_duration_ms": 7795
+    }
+  ]
+}

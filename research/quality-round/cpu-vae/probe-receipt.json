@@ -1,0 +1,63 @@
+{
+  "torch": "2.7.1+cpu",
+  "device": "cpu",
+  "compute_dtype": "float32",
+  "threads": 8,
+  "cpu_affinity_count": 8,
+  "matrix_mode": "dequant",
+  "input_size": [
+    64,
+    64
+  ],
+  "requested_frames": 22,
+  "quantized_linears_in_source": 144,
+  "load_seconds": 2.738,
+  "encode_seconds": 3.688,
+  "latent_shape": [
+    1,
+    24,
+    7,
+    4,
+    4
+  ],
+  "decode_seconds": 1.363,
+  "decoded_shape": [
+    22,
+    64,
+    64,
+    3
+  ],
+  "pixels_std": 0.20533,
+  "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+  "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+  "checkpoint_disk_identity_unchanged": true,
+  "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+  "resident_processes_unchanged": true,
+  "production_weight_written": false,
+  "worker_queue_submissions": 0,
+  "provider": "ModelArts isolated CPU",
+  "input_sha256": "9750d3f0f037b57b5ea082eaccfa74a081d50e820cbe38501cca20e151025cc2",
+  "output_sha256": "ee213005fcfbfd5471d2210ea4e5db4cb196fb4c57d2b5e029e872029bb1b5e4",
+  "headroom_before_gib": 329.826,
+  "max_sampled_gib_rss": 14.272,
+  "rss_guard_gib": 32,
+  "nice": 15,
+  "seconds": 13.643,
+  "cache_hit": false,
+  "fixture_provenance": "first 22 registered frames of archive 25202-occupied, crop 80x80 at (78,37), scaled to 64x64",
+  "source_probe": {
+    "codec_name": "h264",
+    "width": 64,
+    "height": 64,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "22"
+  },
+  "actual_video_probe": {
+    "codec_name": "h264",
+    "width": 64,
+    "height": 64,
+    "r_frame_rate": "24/1",
+    "nb_read_frames": "22"
+  },
+  "new_text_or_main_model_calls": 0
+}

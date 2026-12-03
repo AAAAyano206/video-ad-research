@@ -1,0 +1,85 @@
+{
+  "key": "wheel-transfer-finish",
+  "hypit": {
+    "build": {
+      "name": "wheel-transfer-finish-9bbf3f88d1c9",
+      "build_id": "bld_20261203T124805825Z_3C82BD98A3",
+      "targets": [
+        "wheel-transfer-finish"
+      ],
+      "local_operations": 3,
+      "external_provider_requests": 0,
+      "build_wall_s": 8.235,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    },
+    "output": {
+      "file_sha256": "0d20f3d4c377e2bb13c20bce07c781af8e7bb1e4a3ddfe0e6620a9d75a44443a",
+      "hypit_picture_archive_sha256": "166754ee08f216c8957088e008b11e13ef6ca42e8a5ac433446fa3b8e16a3786",
+      "decoded_rgb_frames_sha256": "b342c9da7033b8c8e95fd7cd1a7290a941e6e34d0fd14628d4c881556740d7b1",
+      "decoded_pcm_sha256": "89dd246c519527a8a2a8c38c6bbc5e3ec7670a48d6f882c570c5ea29648f5979",
+      "decoded_frames": 144,
+      "id": "wheel-transfer-finish",
+      "file": "wheel-transfer-finish.mp4",
+      "source_sha256": "9bbf3f88d1c9388284095e6b8a3e81ee90e7875b2eaec9fa1f63510b84235a07",
+      "original_input_sha256": "9bbf3f88d1c9388284095e6b8a3e81ee90e7875b2eaec9fa1f63510b84235a07",
+      "hypit_build_id": "bld_20261203T124805825Z_3C82BD98A3",
+      "delivery_crf": 1,
+      "changed_frames_vs_master": 144
+    },
+    "original_audio_pcm_verified": true
+  },
+  "A_final_sha256": "4e0d5828c07b2c45bf42ab13c04b29f73bd09b148b908c26fee4909098107057",
+  "reused_h3_isolated_latent_sha256": "5cbb127d76b681f23b92daf9f954ef216ad1cd60c4ea490b2e0dfa7af2d5590c",
+  "reused_h3_isolated_decode_sha256": "d8966a9658f26299c5a9ea472fdb0a584d4522d1c33b9cca35ac6a4752c3b5f6",
+  "new_modelarts_calls": 0,
+  "measurement": {
+    "A": {
+      "guard_p95": {
+        "arch": 1.2179462909698486,
+        "tire": 1.1563297510147095,
+        "road_contact": 0.44900649785995483,
+        "front_held": 1.2289539575576782,
+        "outside": 0.9155715107917786
+      },
+      "center_median_rgb_change": 66.41014099121094,
+      "clear_phase_frames": 144,
+      "p95_still_phase_error": 0.7256025025743014
+    },
+    "B": {
+      "guard_p95": {
+        "arch": 1.284850835800171,
+        "tire": 1.2122790813446045,
+        "road_contact": 0.4998176395893097,
+        "front_held": 1.3000965118408203,
+        "outside": 0.9696086645126343
+      },
+      "center_median_rgb_change": 65.41096496582031,
+      "clear_phase_frames": 144,
+      "p95_still_phase_error": 0.7115701270450986
+    }
+  },
+  "source_rolling_phase_not_observable": true,
+  "reflection": {
+    "A": {
+      "frames": 144,
+      "median_angular_low_order_luma_rmse": 22.636296272277832,
+      "p95_angular_low_order_luma_rmse": 25.647494888305665
+    },
+    "B": {
+      "frames": 144,
+      "median_angular_low_order_luma_rmse": 17.02791690826416,
+      "p95_angular_low_order_luma_rmse": 19.899704074859617
+    }
+  },
+  "gates": {
+    "contact_and_arch": true,
+    "held_front_and_outside": true,
+    "visible_rear_replacement": true,
+    "reference_stationary_phase": true
+  },
+  "technical_candidate_pass": true
+}

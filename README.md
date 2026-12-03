@@ -6,13 +6,17 @@
 
 完整目录在 [automotive-ad-offline-demo](automotive-ad-offline-demo/)。包含 8 条分类母版和 702 条实际变体，目录约 3.7 GB。车漆、轮毂、车标、环境、人物、天气和光照各有 100 条，车型有 2 条。
 
-也可单独下载 `codex/offline-demo` 分支，将完整演示带到另一台电脑。
+从 `main` 下载完整演示。
 
 ```sh
-git clone --depth 1 --single-branch --branch codex/offline-demo https://github.com/AAAAyano206/video-ad-research.git video-ad-research-offline
+git clone --depth 1 --single-branch --branch main https://github.com/AAAAyano206/video-ad-research.git video-ad-research-offline
 ```
 
 进入 `automotive-ad-offline-demo` 文件夹，用 Chrome、Edge 或 Safari 双击 `index.html`。HTML、视频和海报都随文件夹一起复制，播放不需要网络、Python 或本地服务器。
+
+## 九个方向的质量复验
+
+**九项各有整段样片通过对应的严格技术校验。** 车漆同一母版 **100/100**，17 条返工后重新通过、原 83 条文件未变。人物改用一个原 H3 供体的整段头、颈和上身，两个身份实际过筛。全量技术结论以车漆固定批为范围。 [可播放母版与派生](research/quality-round/index.html) · [Word 实验记录](automotive-ad-variant-quality-round.docx) · [校验和适用场景](research/quality-round/README.md)
 
 ## 当前样片和离线包
 

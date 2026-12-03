@@ -1,0 +1,61 @@
+{
+  "scope": "actual all-order Hypit release candidate; 900 sibling comparisons, frozen initial gates",
+  "initial_strict_pass_count": 83,
+  "actual_strict_pass_count": 97,
+  "newly_passed": [
+    "variant-003",
+    "variant-013",
+    "variant-015",
+    "variant-018",
+    "variant-019",
+    "variant-020",
+    "variant-023",
+    "variant-072",
+    "variant-073",
+    "variant-075",
+    "variant-076",
+    "variant-079",
+    "variant-089",
+    "variant-090"
+  ],
+  "regressions": [],
+  "still_flagged": {
+    "variant-010": [
+      "door_color_flash_temporal",
+      "hood_color_flash_temporal"
+    ],
+    "variant-082": [
+      "door_color_flash_temporal"
+    ],
+    "variant-083": [
+      "door_color_flash_temporal",
+      "hood_color_flash_temporal"
+    ]
+  },
+  "new_output_orders": {
+    "variant-003": "paint-delta3-crf1-holdouts",
+    "variant-075": "paint-balanced3-crf1-panel-luma",
+    "variant-013": "paint-delta3-crf1-holdouts",
+    "variant-015": "paint-delta3-crf1-holdouts",
+    "variant-018": "paint-delta3-crf1-holdouts",
+    "variant-019": "paint-delta3-crf1-holdouts",
+    "variant-023": "paint-delta3-crf1-holdouts",
+    "variant-072": "paint-delta3-crf1-holdouts",
+    "variant-073": "paint-delta3-crf1-holdouts",
+    "variant-076": "paint-delta3-crf1-holdouts",
+    "variant-079": "paint-delta3-crf1-holdouts",
+    "variant-089": "paint-delta3-crf1-holdouts",
+    "variant-090": "paint-delta3-crf1-holdouts",
+    "variant-020": "paint-balanced3-crf1-panel-luma"
+  },
+  "unchanged_previous_video_count": 86,
+  "separation_pairs": 900,
+  "failed_pairs": {
+    "within_paint_across_lights": 0,
+    "within_light_across_paints": 0
+  },
+  "delivery_sha256": "7019608c01e0bd6d8d9456685017a86f7e9a435f7315e7e09c817f86da866649",
+  "quality_sha256": "d3a6036cb0b0190eece0c64bf9e7bdfd22dc8fc0d16c867d32d89632bc4aa38b",
+  "actual_output_root": ".runtime/quality-round/body-paint/paint-all-quality-wide",
+  "new_h3_or_vae_calls": 0
+}

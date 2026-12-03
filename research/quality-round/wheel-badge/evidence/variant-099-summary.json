@@ -1,0 +1,171 @@
+{
+  "key": "variant-099",
+  "motif": "ring",
+  "enamel": "graphite",
+  "hypit": {
+    "build": {
+      "name": "variant-099-9c772f3eba33",
+      "build_id": "bld_20261203T124710063Z_6ACB8B95F4",
+      "targets": [
+        "variant-099"
+      ],
+      "local_operations": 3,
+      "external_provider_requests": 0,
+      "build_wall_s": 4.681,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    },
+    "output": {
+      "file_sha256": "260a2cc0df4ba5e71517e1ec823cca56483207ed48133c7c384271ee0ecae253",
+      "hypit_picture_archive_sha256": "ea11cf2add45fae83b9f1ff0760b714a162842c2f61defbafb2168ff267ef88f",
+      "decoded_rgb_frames_sha256": "e43d7f28a6552037f97e77b2a0e4dcb3d4c7434614a3f89c0e66611fcb1fa36b",
+      "decoded_pcm_sha256": "0d436a625cc00fd9d7cac280daf7c505ee54dcd16503ab12e4439e016d61034c",
+      "decoded_frames": 144,
+      "id": "variant-099",
+      "file": "variant-099.mp4",
+      "source_sha256": "9c772f3eba33a7c712e8399e617d753b1dcec12033cca4f540d7039d07840f82",
+      "original_input_sha256": "9c772f3eba33a7c712e8399e617d753b1dcec12033cca4f540d7039d07840f82",
+      "hypit_build_id": "bld_20261203T124710063Z_6ACB8B95F4",
+      "delivery_crf": 1,
+      "changed_frames_vs_master": 144
+    },
+    "original_audio_pcm_verified": true
+  },
+  "A_final_sha256": "31571b9004c0d279c38e5ae7a489fb518bcd355c72326da4abe0753eccbaf85d",
+  "reused_h3_isolated_latent_sha256": "318591fa9e562853fe1d4ffb7f552f6631c56a2770adb5d62268a6cef23a677a",
+  "reused_h3_isolated_decode_sha256": "90a55ec48fc46f47515fe17badc7025f927275d14b244891bd054accd744c743",
+  "new_modelarts_calls": 0,
+  "measurement": {
+    "A": {
+      "gates": {
+        "all_144_visible_frames": true,
+        "visible_change_inside": true,
+        "guide_gap_improvement": true,
+        "improvement_across_time": true,
+        "requested_enamel_tone": true,
+        "requested_tracked_silver_geometry": true,
+        "preserve_chrome_hood_and_seam": true,
+        "source_highlight_timing": true
+      },
+      "observed": {
+        "source_to_guide_mae_median": 20.365696488710824,
+        "result_to_guide_mae_median": 3.350205975505323,
+        "guide_gap_improvement_fraction": 0.8354975987508004,
+        "guide_improved_frames": 144,
+        "interior_change_median_rgb_mae": 22.57821559906006,
+        "source_glint_luma_temporal_correlation": 0.9927119825209397,
+        "protected_p95_rgb_mae": {
+          "chrome": 1.3849527971919606,
+          "hood": 0.45913601209900673,
+          "seam": 0.6136871371493183
+        }
+      },
+      "drawing": {
+        "expected_color": "graphite",
+        "nearest_color": "graphite",
+        "color_distance_lab": {
+          "wine": 34.309,
+          "copper": 38.6448,
+          "amber": 41.3214,
+          "emerald": 29.1535,
+          "teal": 16.497,
+          "cobalt": 37.8199,
+          "indigo": 38.237,
+          "plum": 38.0543,
+          "pearl": 12.5651,
+          "graphite": 2.0679
+        },
+        "expected_motif": "ring",
+        "nearest_motif": "ring",
+        "motif_registration_correlation": {
+          "bar": 0.002,
+          "slash": 0.0011,
+          "split": -0.0367,
+          "chevron": -0.1271,
+          "peak": -0.1488,
+          "pillars": 0.083,
+          "diamond": 0.1973,
+          "cross": -0.0094,
+          "ring": 0.9728,
+          "wing": 0.1171
+        }
+      },
+      "relief": {
+        "frames": 144,
+        "silver_line_to_adjacent_enamel_p10_luma_gap": 37.94866027832031,
+        "silver_line_to_adjacent_enamel_median_luma_gap": 64.3021469116211,
+        "frames_with_positive_luma_gap": 144,
+        "source_peak_luma_correlation": 0.9911454643253055,
+        "contrast_step_p95_luma": 4.6008117675781275
+      }
+    },
+    "B": {
+      "gates": {
+        "all_144_visible_frames": true,
+        "visible_change_inside": true,
+        "guide_gap_improvement": true,
+        "improvement_across_time": true,
+        "requested_enamel_tone": true,
+        "requested_tracked_silver_geometry": true,
+        "preserve_chrome_hood_and_seam": true,
+        "source_highlight_timing": true
+      },
+      "observed": {
+        "source_to_guide_mae_median": 20.365696488710824,
+        "result_to_guide_mae_median": 4.17045424611794,
+        "guide_gap_improvement_fraction": 0.7952216243412191,
+        "guide_improved_frames": 144,
+        "interior_change_median_rgb_mae": 23.67799949645996,
+        "source_glint_luma_temporal_correlation": 0.9907986486582232,
+        "protected_p95_rgb_mae": {
+          "chrome": 1.4490723673557981,
+          "hood": 0.5708961014344034,
+          "seam": 0.6843722268429854
+        }
+      },
+      "drawing": {
+        "expected_color": "graphite",
+        "nearest_color": "graphite",
+        "color_distance_lab": {
+          "wine": 34.3218,
+          "copper": 38.6452,
+          "amber": 41.3064,
+          "emerald": 29.1506,
+          "teal": 16.5006,
+          "cobalt": 37.719,
+          "indigo": 38.1699,
+          "plum": 38.0385,
+          "pearl": 12.671,
+          "graphite": 2.1034
+        },
+        "expected_motif": "ring",
+        "nearest_motif": "ring",
+        "motif_registration_correlation": {
+          "bar": 0.0025,
+          "slash": 0.0018,
+          "split": -0.036,
+          "chevron": -0.124,
+          "peak": -0.152,
+          "pillars": 0.0794,
+          "diamond": 0.1897,
+          "cross": -0.0095,
+          "ring": 0.9747,
+          "wing": 0.1193
+        }
+      },
+      "relief": {
+        "frames": 144,
+        "silver_line_to_adjacent_enamel_p10_luma_gap": 42.93880157470703,
+        "silver_line_to_adjacent_enamel_median_luma_gap": 71.32019805908203,
+        "frames_with_positive_luma_gap": 144,
+        "source_peak_luma_correlation": 0.9892171530662468,
+        "contrast_step_p95_luma": 4.359872436523439
+      }
+    }
+  },
+  "technical_candidate_pass": true,
+  "relief_gate": true
+}
