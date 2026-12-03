@@ -1,0 +1,682 @@
+{
+  "dataset": "50 matched original H3 automotive exterior archives, plus C and D detector controls",
+  "verified_source_inventory": "research/replacement-environment-library/evidence/inventory.json",
+  "inventory_sha256": "6923b14f4d9f6937cecbfe2df644ede96eac62ce393f095bd20b46877038b213",
+  "source_videos": 50,
+  "sample_times_in_frames": [
+    12,
+    48,
+    84,
+    120
+  ],
+  "criterion": "Apple Vision face rectangle min width/height 35 working pixels, confidence >=.72; detector has no identity logic",
+  "source_candidates_with_2_or_more_qualified_frames": 0,
+  "positive_controls": {
+    "cabin-c": [
+      {
+        "sample_frame": 12,
+        "confidence": 0.8753,
+        "box_work_px": [
+          372.76,
+          89.64,
+          80.05,
+          80.05
+        ],
+        "yaw_deg": 5.63
+      },
+      {
+        "sample_frame": 48,
+        "confidence": 0.8406,
+        "box_work_px": [
+          375.99,
+          85.72,
+          77.43,
+          77.43
+        ],
+        "yaw_deg": 16.52
+      },
+      {
+        "sample_frame": 84,
+        "confidence": 0.8728,
+        "box_work_px": [
+          363.57,
+          79.79,
+          77.45,
+          77.45
+        ],
+        "yaw_deg": 11.07
+      },
+      {
+        "sample_frame": 84,
+        "confidence": 0.8589,
+        "box_work_px": [
+          122.0,
+          76.35,
+          79.41,
+          79.41
+        ],
+        "yaw_deg": -8.75
+      },
+      {
+        "sample_frame": 120,
+        "confidence": 0.8976,
+        "box_work_px": [
+          138.79,
+          83.11,
+          77.09,
+          77.09
+        ],
+        "yaw_deg": -3.08
+      },
+      {
+        "sample_frame": 120,
+        "confidence": 0.8772,
+        "box_work_px": [
+          369.24,
+          83.93,
+          70.56,
+          70.56
+        ],
+        "yaw_deg": 6.33
+      }
+    ],
+    "story-d": [
+      {
+        "sample_frame": 12,
+        "confidence": 0.804,
+        "box_work_px": [
+          168.62,
+          118.28,
+          63.98,
+          63.98
+        ],
+        "yaw_deg": 58.89
+      },
+      {
+        "sample_frame": 48,
+        "confidence": 0.7909,
+        "box_work_px": [
+          153.28,
+          112.44,
+          73.91,
+          73.91
+        ],
+        "yaw_deg": 61.52
+      },
+      {
+        "sample_frame": 84,
+        "confidence": 0.7912,
+        "box_work_px": [
+          144.49,
+          107.96,
+          73.58,
+          73.58
+        ],
+        "yaw_deg": 66.09
+      },
+      {
+        "sample_frame": 120,
+        "confidence": 0.7992,
+        "box_work_px": [
+          137.89,
+          106.24,
+          85.18,
+          85.18
+        ],
+        "yaw_deg": 65.21
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "brick-paddock-11107--base",
+      "source_sha256": "63ac25b8a5371de9c1aeabcc1f1d86f13b784e381973642e93604f31a3d94dc4",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "brick-paddock-11108--base",
+      "source_sha256": "d99d01029017fc72078a7e102eb1086885d9c85c48cebe5b7ff3090352e80467",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "brick-paddock-11109--base",
+      "source_sha256": "635a88d335c5b0f5a9494534a1adc3ac7e61ff526dadaacec3c31244ba95764a",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "causeway--base",
+      "source_sha256": "c515e7ee0e763435002c9724c0f8b89648510fe0dd0d7daf9441355b5675c50b",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "causeway-continuation--base",
+      "source_sha256": "9539fca857224c3c503cee68d2ad8150aff952a7a7b82eb81df9c522be137bd0",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "ferry-ramp-11101--base",
+      "source_sha256": "14247de89cc4487df4e1d3c8938fb18c300c768e9ad6dcbbabfef15d50b43d4f",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "ferry-ramp-11102--base",
+      "source_sha256": "dedcc1763213b013ccf38d09b783e802f3c9fc80782967bf6fc0e43dcc039a1d",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "ferry-ramp-11103--base",
+      "source_sha256": "6bc29ff364b63e494f89a5933bc30b85652a67f393eaa95995a04f35e76ae229",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "river-insert--base",
+      "source_sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "service-tunnel-11104--base",
+      "source_sha256": "cb88773504f42d72f433706f0ac01ca77c2e831589ab78254dd90d6de209e7b8",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "service-tunnel-11105--base",
+      "source_sha256": "3fc5986ee3337482deb30a692bcef42428a7b8f3cd47b0789d1edc7ef65179e8",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "service-tunnel-11106--base",
+      "source_sha256": "318c5082276044253d90dc070ba3fd1d3050316a0108ca2ed98922e7a8128a92",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "concrete-studio-12101--base",
+      "source_sha256": "8c6c5554a91f2c8746b0b6be8485b2ce5c6caa9fb5c600deb86b620e5a87a929",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "concrete-studio-12102--base",
+      "source_sha256": "5d8d7856d054017e8be3b824b818330f84fe79f80b642294ab65dda25ac84f79",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "concrete-studio-12103--base",
+      "source_sha256": "b0bc27ecd3ed1c91757e9087c1fe1d6c1a507bfa7ca3babb7d6c6b9f32e497af",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "dusk-service-bay-12104--base",
+      "source_sha256": "856c28efe6018b5155e1c290461103c047dabf48d1216b3425110dd8c8d53b35",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "dusk-service-bay-12105--base",
+      "source_sha256": "02c20025c3c73ca639cd88087625528fdeaba0daa1ea3c2ab3b7fed1bd8d3a83",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "dusk-service-bay-12106--base",
+      "source_sha256": "6c7b35f54c2c31d8e42e0eba8b09bda787a3d6d2f1c6356ab400e344e0c8fd4d",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "rainy-layby-12107--base",
+      "source_sha256": "65a410629303391288404568b47586b5bd5f949624f9193c3b273d2cd4408321",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "rainy-layby-12108--base",
+      "source_sha256": "275a1ea5419c20f0472c0c3446b96af53f3a1404739d5e342ac5e621f5b5d75d",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "rainy-layby-12109--base",
+      "source_sha256": "a91fa64e1500b93ee70ef9a8db616878dee29648b66853c678c14642a4446718",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "slope-continuation--base",
+      "source_sha256": "a4b987feb57f43eb575bf10e0de7c49b833b0b3e08fba912484fe1aa5c5309df",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "slope-opening--base",
+      "source_sha256": "170683d0d5962fb7f8b3d841ee6bd26d90156208e05630a91583ad79d4a3e148",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "covered-ferry-exit-23107--base",
+      "source_sha256": "f2aea9cef4a4f3ca3c2f6eede79da7db526de521f6b85ee8ce8242de4072ebcf",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "covered-ferry-exit-23108--base",
+      "source_sha256": "de37d48addfd9169b9e38a22afc2755f7cb80a38c7bacc83ebc89b5f3e2584f9",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "covered-ferry-exit-23109--base",
+      "source_sha256": "96a7693deedf69ca6c2d72bce5648b4f4b4909d8ead3dfcb170b24b856a773cd",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "overcast-tram-depot-23101--base",
+      "source_sha256": "b745cbe2f9051159fd8ac7c5234a49e6b2d59a5e379848d6eee4c55b25d0ef48",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "overcast-tram-depot-23102--base",
+      "source_sha256": "d0176ccf9cc98775b4403e2e429114b22776369b5b248c407b965c7bad7bb3a1",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "overcast-tram-depot-23103--base",
+      "source_sha256": "eec8b1dd35d045b9e4286dbeae1571891f6665939b21f193b1c6e660be93a405",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "sunlit-glass-arcade-23104--base",
+      "source_sha256": "ccd104a89385e91e69589798dfbc471ae30bcd264f23716c28c3a77ce52f8be9",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "sunlit-glass-arcade-23105--base",
+      "source_sha256": "c5c126be698a4c780e78d79eefe273ef042b4978e5f2de25b4beec38e9946230",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "sunlit-glass-arcade-23106--base",
+      "source_sha256": "9442d76b9c62ee03f959860bb14bd4f26d80378acbb27a8a059597667ff0228a",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.body_class--city-viaduct--seed-9227--T0",
+      "source_sha256": "55fe22de7f1032f910061229739caf624885a4c38ee4509c824a34de00179c95",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.body_class--city-viaduct--seed-9228--T0",
+      "source_sha256": "37b382fbfde0aa7111aaa49291051dce450d467e21c1fc91de09e21345a1fd95",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.body_class--city-viaduct--seed-9229--T0",
+      "source_sha256": "bef641ab03a4b4c758daab3a09bb3f7b419dcdc4b55e74bb99ef21eff24d4d22",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.body_class--modern-museum--seed-9224--T0",
+      "source_sha256": "563c2de303dae0c022b3f1cb513f812a09c5850b9fc8a3eca4d8028006aaac22",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.body_class--modern-museum--seed-9225--T0",
+      "source_sha256": "97c0795f2da81e8ccd22c9aa484255d9097b1fc708c17af4fa93dec143b9b99d",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.body_class--modern-museum--seed-9226--T0",
+      "source_sha256": "ca96cc493550531c470f43334054035799daf93ce6cee5488638d61acb52e3b8",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.body_class--orchard-lane--seed-9221--T0",
+      "source_sha256": "32b4938e4238b0055382ef6fcf58ce9e66c7e66050504ad99029484ae765c4df",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.body_class--orchard-lane--seed-9222--T0",
+      "source_sha256": "4c0bc369614ab8047d0a0c2841f3595e69002999d3acba82073342f943009463",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.body_class--orchard-lane--seed-9223--T0",
+      "source_sha256": "846b41c89f88a8fce0b8ed07ed7b939e551b4cf65406b67e8995da06ee6b1820",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.paint_color--desert-switchback--seed-9201--T0",
+      "source_sha256": "2a4493e596c66274b9f4eb37394913a865a05e817b852b49c8409f8d49469a65",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.paint_color--desert-switchback--seed-9202--T0",
+      "source_sha256": "a96b6b7171cb973ab14078e46b7d4355edbea55a014aaf2da47fd29703b94286",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.paint_color--desert-switchback--seed-9203--T0",
+      "source_sha256": "7a6c96e463340d2ab80c01404343664ac27c5a34404313c4ca769c0b3262468d",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.paint_color--forest-arrival--seed-9207--T0",
+      "source_sha256": "26baa1e294d6fc2e72f27667a0bec58ace26831fd14773b825d5cd94d2804741",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.paint_color--forest-arrival--seed-9208--T0",
+      "source_sha256": "54930e366ec0ced6a65b2211f8c5fd3ffa603e040cd984fc085f28f8ed1c570f",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.paint_color--forest-arrival--seed-9209--T0",
+      "source_sha256": "98c723e18de56faefa28c76247397020481bfe150ff9f921e3cf941d9bb7b856",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.paint_color--industrial-night--seed-9204--T0",
+      "source_sha256": "f0050f4d7ff0153d9d3d78865967008ca1c8e2182fe19b04901a2c6b447d0df2",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.paint_color--industrial-night--seed-9205--T0",
+      "source_sha256": "27fba16538eca4eb4e8ec5a900f41da636ae7fefb291d784fc8cf9946fa1734e",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    },
+    {
+      "id": "holdout--vehicle.paint_color--industrial-night--seed-9206--T0",
+      "source_sha256": "f6f9fe6d7d0bcbb70b69d820851cdeeb9d487ecb93cd703d9dd77ff74d5525c1",
+      "frames": [
+        12,
+        48,
+        84,
+        120
+      ],
+      "viable_face_detections": []
+    }
+  ]
+}

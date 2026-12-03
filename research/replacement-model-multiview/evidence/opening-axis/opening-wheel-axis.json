@@ -1,0 +1,811 @@
+{
+  "scope": "CPU-only geometry correction on the frozen same target sedan and one real original H3 master",
+  "baseline_continuous_white_sha256": "ba79fc4195dda4c317efa5a2152e4d24e1f560388d39372e827334cad00d747a",
+  "calibration_uses_original_wheels_frames": [
+    0,
+    4,
+    12,
+    16
+  ],
+  "locked_reference_frames": [
+    8,
+    31,
+    54,
+    134
+  ],
+  "pose_adjustment_last_affected_frame": 23,
+  "median_rotation_update_is_global_with_early_taper": true,
+  "axis_error_is_an_input_at_the_four_fit_frames": true,
+  "original_trajectory_uses_the_same_source_wheel_trace": true,
+  "thresholds_unchanged": {
+    "contact_px": 3.0,
+    "axle_angle_deg": 4.0,
+    "visible_shell_margin_px": 2.0
+  },
+  "baseline_geometry": {
+    "frames_scored": 144,
+    "existing_geometry_screen_pass_frames": 134,
+    "contact_le_3_pixels_frames": 144,
+    "axle_le_4_degrees_frames": 134,
+    "clear_frame_margin_ge_2_pixels_frames": 144,
+    "maximum_contact_displacement_px": 0.3289,
+    "contact_displacement_p95_px": 0.1129,
+    "maximum_axis_angle_difference_deg": 4.9721,
+    "axis_angle_difference_p95_deg": 4.3308,
+    "minimum_shell_frame_margin_px": 23.0692,
+    "temporal": {
+      "rotation_step_p95_deg": 0.6091,
+      "rotation_step_max_deg": 0.9318,
+      "rotation_step_change_p95_deg_per_frame_squared": 0.1673,
+      "rotate_step_change_max_deg_per_frame_squared": 0.2681,
+      "camera_translation_per_frame_p95_m": 0.1669
+    }
+  },
+  "new_sparse_axis_result": {
+    "frames_scored": 144,
+    "existing_geometry_screen_pass_frames": 144,
+    "contact_le_3_pixels_frames": 144,
+    "axle_le_4_degrees_frames": 144,
+    "clear_frame_margin_ge_2_pixels_frames": 144,
+    "maximum_contact_displacement_px": 0.8367,
+    "contact_displacement_p95_px": 0.6566,
+    "maximum_axis_angle_difference_deg": 3.9055,
+    "axis_angle_difference_p95_deg": 3.0262,
+    "minimum_shell_frame_margin_px": 23.0692,
+    "temporal": {
+      "rotation_step_p95_deg": 0.6425,
+      "rotation_step_max_deg": 0.9318,
+      "rotation_step_change_p95_deg_per_frame_squared": 0.1955,
+      "rotate_step_change_max_deg_per_frame_squared": 0.2704,
+      "camera_translation_per_frame_p95_m": 0.1767
+    }
+  },
+  "view_geometry_after_sparse_correction": {
+    "scope": "Estimated geometric compatibility only; assumes complete accepted late and extra-angle H3 reference stills",
+    "rotation_threshold_degrees": 5.0,
+    "minimum_reference_raster_area_relative_to_target": 0.5,
+    "reference_ordered_coverage": [
+      {
+        "reference_frame": 31,
+        "actual_complete_photo_available_for_pipeline_audit": true,
+        "solo_geometry_spans_inclusive": [
+          [
+            24,
+            48
+          ]
+        ],
+        "cumulative_only_if_actual_reference_accepted": 25
+      },
+      {
+        "reference_frame": 134,
+        "actual_complete_photo_available_for_pipeline_audit": false,
+        "solo_geometry_spans_inclusive": [
+          [
+            81,
+            143
+          ]
+        ],
+        "cumulative_only_if_actual_reference_accepted": 88
+      },
+      {
+        "reference_frame": 54,
+        "actual_complete_photo_available_for_pipeline_audit": false,
+        "solo_geometry_spans_inclusive": [
+          [
+            38,
+            80
+          ]
+        ],
+        "cumulative_only_if_actual_reference_accepted": 120
+      },
+      {
+        "reference_frame": 8,
+        "actual_complete_photo_available_for_pipeline_audit": false,
+        "solo_geometry_spans_inclusive": [
+          [
+            0,
+            23
+          ]
+        ],
+        "cumulative_only_if_actual_reference_accepted": 144
+      }
+    ],
+    "remaining_geometry_gaps_if_all_three_pending_references_pass": []
+  },
+  "within_shot_holdout": {
+    "unfitted_evaluation_frames": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "note": "Reference pose already inherits the same H3 scene's wheel tracking. Independent of the new axle correction fit only.",
+    "previous_axis_fail_withheld_frames": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      10,
+      11
+    ],
+    "previous_axis_fail_withheld_now_pass_count": 7,
+    "all_unfitted_opening_pass_count_before": 12,
+    "all_unfitted_opening_pass_count_after": 19,
+    "number_of_unfitted_opening_frames": 19
+  },
+  "max_rotation_change_from_existing_white_track_deg": 1.0802,
+  "cohort_max_rotation_change_deg_per_frame_squared_before_after": [
+    0.2681,
+    0.2704
+  ],
+  "no_new_H3_VAE_Hypit_calls": true,
+  "result_is_candidate_geometry_only_and_previous_input_boards_stay_exact": true,
+  "opening_frame_metrics": [
+    {
+      "frame": 0,
+      "baseline_angle_deg": 4.8217,
+      "after_angle_deg": 2.4954,
+      "after_contact_error_px_rear_then_front": [
+        0.648,
+        0.688
+      ],
+      "passes_after": true,
+      "pose": [
+        0.09055979,
+        1.08189384,
+        -0.04091632,
+        -2.06585972,
+        1.15601774,
+        12.09050127
+      ],
+      "addition_from_base_pose": [
+        0.01966584,
+        0.00156799,
+        0.00096037,
+        -0.01704852,
+        -0.00895064,
+        0.05897676
+      ]
+    },
+    {
+      "frame": 1,
+      "baseline_angle_deg": 4.8083,
+      "after_angle_deg": 2.5452,
+      "after_contact_error_px_rear_then_front": [
+        0.6596,
+        0.7233
+      ],
+      "passes_after": true,
+      "pose": [
+        0.09643923,
+        1.07184698,
+        -0.04275383,
+        -2.0626807,
+        1.1373477,
+        11.84670735
+      ],
+      "addition_from_base_pose": [
+        0.01966584,
+        0.00156799,
+        0.00096037,
+        -0.01704852,
+        -0.00895064,
+        0.05897676
+      ]
+    },
+    {
+      "frame": 2,
+      "baseline_angle_deg": 4.9398,
+      "after_angle_deg": 2.7314,
+      "after_contact_error_px_rear_then_front": [
+        0.6709,
+        0.7091
+      ],
+      "passes_after": true,
+      "pose": [
+        0.10132878,
+        1.06236115,
+        -0.04440865,
+        -2.05847925,
+        1.1192502,
+        11.60855668
+      ],
+      "addition_from_base_pose": [
+        0.01966584,
+        0.00156799,
+        0.00096037,
+        -0.01704852,
+        -0.00895064,
+        0.05897676
+      ]
+    },
+    {
+      "frame": 3,
+      "baseline_angle_deg": 4.9721,
+      "after_angle_deg": 2.8887,
+      "after_contact_error_px_rear_then_front": [
+        0.6589,
+        0.6654
+      ],
+      "passes_after": true,
+      "pose": [
+        0.10425753,
+        1.05315193,
+        -0.04585548,
+        -2.05558563,
+        1.10312249,
+        11.38514207
+      ],
+      "addition_from_base_pose": [
+        0.01896782,
+        0.00151234,
+        0.00092628,
+        -0.0164434,
+        -0.00863295,
+        0.05688345
+      ]
+    },
+    {
+      "frame": 4,
+      "baseline_angle_deg": 4.7195,
+      "after_angle_deg": 3.048,
+      "after_contact_error_px_rear_then_front": [
+        0.5607,
+        0.529
+      ],
+      "passes_after": true,
+      "pose": [
+        0.10270273,
+        1.04370339,
+        -0.04707813,
+        -2.05651551,
+        1.09145762,
+        11.18724873
+      ],
+      "addition_from_base_pose": [
+        0.01553844,
+        0.00123891,
+        0.00075881,
+        -0.01347044,
+        -0.00707211,
+        0.04659892
+      ]
+    },
+    {
+      "frame": 5,
+      "baseline_angle_deg": 4.3607,
+      "after_angle_deg": 3.3246,
+      "after_contact_error_px_rear_then_front": [
+        0.3666,
+        0.3458
+      ],
+      "passes_after": true,
+      "pose": [
+        0.09709066,
+        1.03391682,
+        -0.04805773,
+        -2.0634515,
+        1.08465711,
+        11.0222764
+      ],
+      "addition_from_base_pose": [
+        0.00983292,
+        0.000784,
+        0.00048018,
+        -0.00852426,
+        -0.00447532,
+        0.02948838
+      ]
+    },
+    {
+      "frame": 6,
+      "baseline_angle_deg": 4.1612,
+      "after_angle_deg": 3.7356,
+      "after_contact_error_px_rear_then_front": [
+        0.1605,
+        0.1422
+      ],
+      "passes_after": true,
+      "pose": [
+        0.09057562,
+        1.02393027,
+        -0.04896827,
+        -2.07611424,
+        1.08057757,
+        10.88794281
+      ],
+      "addition_from_base_pose": [
+        0.0041274,
+        0.00032908,
+        0.00020156,
+        -0.00357808,
+        -0.00187853,
+        0.01237784
+      ]
+    },
+    {
+      "frame": 7,
+      "baseline_angle_deg": 3.9761,
+      "after_angle_deg": 3.9055,
+      "after_contact_error_px_rear_then_front": [
+        0.0324,
+        0.0387
+      ],
+      "passes_after": true,
+      "pose": [
+        0.08616702,
+        1.01491638,
+        -0.04985309,
+        -2.09179701,
+        1.07686613,
+        10.76812458
+      ],
+      "addition_from_base_pose": [
+        0.00069802,
+        5.565e-05,
+        3.409e-05,
+        -0.00060512,
+        -0.00031769,
+        0.00209331
+      ]
+    },
+    {
+      "frame": 8,
+      "baseline_angle_deg": 3.6316,
+      "after_angle_deg": 3.6316,
+      "after_contact_error_px_rear_then_front": [
+        0.0315,
+        0.1901
+      ],
+      "passes_after": true,
+      "pose": [
+        0.08427673,
+        1.00852581,
+        -0.05044831,
+        -2.1075658,
+        1.07343219,
+        10.64278448
+      ],
+      "addition_from_base_pose": [
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        -0.0,
+        0.0
+      ]
+    },
+    {
+      "frame": 9,
+      "baseline_angle_deg": 3.5965,
+      "after_angle_deg": 3.5265,
+      "after_contact_error_px_rear_then_front": [
+        0.0193,
+        0.2481
+      ],
+      "passes_after": true,
+      "pose": [
+        0.08328806,
+        1.00523464,
+        -0.05045408,
+        -2.12192314,
+        1.07205502,
+        10.5035916
+      ],
+      "addition_from_base_pose": [
+        0.00069802,
+        5.565e-05,
+        3.409e-05,
+        -0.00060512,
+        -0.00031769,
+        0.00209331
+      ]
+    },
+    {
+      "frame": 10,
+      "baseline_angle_deg": 4.0226,
+      "after_angle_deg": 3.6068,
+      "after_contact_error_px_rear_then_front": [
+        0.1796,
+        0.1435
+      ],
+      "passes_after": true,
+      "pose": [
+        0.0847719,
+        1.00335664,
+        -0.04952844,
+        -2.13679386,
+        1.07276125,
+        10.36762479
+      ],
+      "addition_from_base_pose": [
+        0.0041274,
+        0.00032908,
+        0.00020156,
+        -0.00357808,
+        -0.00187853,
+        0.01237784
+      ]
+    },
+    {
+      "frame": 11,
+      "baseline_angle_deg": 4.443,
+      "after_angle_deg": 3.457,
+      "after_contact_error_px_rear_then_front": [
+        0.4388,
+        0.3542
+      ],
+      "passes_after": true,
+      "pose": [
+        0.08905636,
+        0.99998845,
+        -0.04815465,
+        -2.15051381,
+        1.07491038,
+        10.24809065
+      ],
+      "addition_from_base_pose": [
+        0.00983292,
+        0.000784,
+        0.00048018,
+        -0.00852426,
+        -0.00447532,
+        0.02948838
+      ]
+    },
+    {
+      "frame": 12,
+      "baseline_angle_deg": 4.43,
+      "after_angle_deg": 2.9023,
+      "after_contact_error_px_rear_then_front": [
+        0.607,
+        0.5198
+      ],
+      "passes_after": true,
+      "pose": [
+        0.09487791,
+        0.99331653,
+        -0.04761578,
+        -2.15737924,
+        1.07710615,
+        10.13983998
+      ],
+      "addition_from_base_pose": [
+        0.01553844,
+        0.00123891,
+        0.00075881,
+        -0.01347044,
+        -0.00707211,
+        0.04659892
+      ]
+    },
+    {
+      "frame": 13,
+      "baseline_angle_deg": 3.9857,
+      "after_angle_deg": 2.1878,
+      "after_contact_error_px_rear_then_front": [
+        0.7017,
+        0.7691
+      ],
+      "passes_after": true,
+      "pose": [
+        0.10039576,
+        0.98363741,
+        -0.04876855,
+        -2.15281275,
+        1.07813227,
+        10.02797569
+      ],
+      "addition_from_base_pose": [
+        0.01887132,
+        0.00150464,
+        0.00092157,
+        -0.01635974,
+        -0.00858903,
+        0.05659404
+      ]
+    },
+    {
+      "frame": 14,
+      "baseline_angle_deg": 3.4637,
+      "after_angle_deg": 1.7192,
+      "after_contact_error_px_rear_then_front": [
+        0.7925,
+        0.7291
+      ],
+      "passes_after": true,
+      "pose": [
+        0.10446591,
+        0.972739,
+        -0.05090919,
+        -2.13857812,
+        1.07741461,
+        9.90586994
+      ],
+      "addition_from_base_pose": [
+        0.01896782,
+        0.00151234,
+        0.00092628,
+        -0.0164434,
+        -0.00863295,
+        0.05688345
+      ]
+    },
+    {
+      "frame": 15,
+      "baseline_angle_deg": 2.9103,
+      "after_angle_deg": 1.3396,
+      "after_contact_error_px_rear_then_front": [
+        0.8367,
+        0.6258
+      ],
+      "passes_after": true,
+      "pose": [
+        0.10771049,
+        0.96277532,
+        -0.05237222,
+        -2.12062353,
+        1.07382831,
+        9.77733723
+      ],
+      "addition_from_base_pose": [
+        0.01763012,
+        0.00140568,
+        0.00086095,
+        -0.01528373,
+        -0.00802411,
+        0.05287174
+      ]
+    },
+    {
+      "frame": 16,
+      "baseline_angle_deg": 2.5164,
+      "after_angle_deg": 1.1668,
+      "after_contact_error_px_rear_then_front": [
+        0.7,
+        0.552
+      ],
+      "passes_after": true,
+      "pose": [
+        0.10933957,
+        0.95462385,
+        -0.05203205,
+        -2.101611,
+        1.06702599,
+        9.64284604
+      ],
+      "addition_from_base_pose": [
+        0.01553844,
+        0.00123891,
+        0.00075881,
+        -0.01347044,
+        -0.00707211,
+        0.04659892
+      ]
+    },
+    {
+      "frame": 17,
+      "baseline_angle_deg": 2.2804,
+      "after_angle_deg": 1.1854,
+      "after_contact_error_px_rear_then_front": [
+        0.5039,
+        0.4686
+      ],
+      "passes_after": true,
+      "pose": [
+        0.10871773,
+        0.94821523,
+        -0.04996972,
+        -2.08085411,
+        1.05709504,
+        9.4995915
+      ],
+      "addition_from_base_pose": [
+        0.01284928,
+        0.0010245,
+        0.00062749,
+        -0.01113917,
+        -0.00584818,
+        0.03853427
+      ]
+    },
+    {
+      "frame": 18,
+      "baseline_angle_deg": 2.0102,
+      "after_angle_deg": 1.1824,
+      "after_contact_error_px_rear_then_front": [
+        0.4357,
+        0.3582
+      ],
+      "passes_after": true,
+      "pose": [
+        0.1064934,
+        0.94353223,
+        -0.04708638,
+        -2.05663178,
+        1.04412004,
+        9.34297409
+      ],
+      "addition_from_base_pose": [
+        0.00983292,
+        0.000784,
+        0.00048018,
+        -0.00852426,
+        -0.00447532,
+        0.02948838
+      ]
+    },
+    {
+      "frame": 19,
+      "baseline_angle_deg": 1.7578,
+      "after_angle_deg": 1.1877,
+      "after_contact_error_px_rear_then_front": [
+        0.3592,
+        0.2615
+      ],
+      "passes_after": true,
+      "pose": [
+        0.10375193,
+        0.94021619,
+        -0.0446232,
+        -2.02689162,
+        1.02892974,
+        9.16819182
+      ],
+      "addition_from_base_pose": [
+        0.00681656,
+        0.0005435,
+        0.00033288,
+        -0.00590935,
+        -0.00310247,
+        0.02044249
+      ]
+    },
+    {
+      "frame": 20,
+      "baseline_angle_deg": 1.5624,
+      "after_angle_deg": 1.2181,
+      "after_contact_error_px_rear_then_front": [
+        0.1149,
+        0.2074
+      ],
+      "passes_after": true,
+      "pose": [
+        0.10110735,
+        0.93759121,
+        -0.04336336,
+        -1.99216791,
+        1.01370964,
+        8.97742743
+      ],
+      "addition_from_base_pose": [
+        0.0041274,
+        0.00032908,
+        0.00020156,
+        -0.00357808,
+        -0.00187853,
+        0.01237784
+      ]
+    },
+    {
+      "frame": 21,
+      "baseline_angle_deg": 1.4389,
+      "after_angle_deg": 1.2693,
+      "after_contact_error_px_rear_then_front": [
+        0.0584,
+        0.1332
+      ],
+      "passes_after": true,
+      "pose": [
+        0.09867116,
+        0.9348962,
+        -0.0434257,
+        -1.95619954,
+        1.00105614,
+        8.78246747
+      ],
+      "addition_from_base_pose": [
+        0.00203572,
+        0.00016231,
+        9.941e-05,
+        -0.00176479,
+        -0.00092653,
+        0.00610502
+      ]
+    },
+    {
+      "frame": 22,
+      "baseline_angle_deg": 1.4291,
+      "after_angle_deg": 1.3711,
+      "after_contact_error_px_rear_then_front": [
+        0.045,
+        0.013
+      ],
+      "passes_after": true,
+      "pose": [
+        0.09649765,
+        0.9313392,
+        -0.04452212,
+        -1.92465179,
+        0.99308825,
+        8.60318303
+      ],
+      "addition_from_base_pose": [
+        0.00069802,
+        5.565e-05,
+        3.409e-05,
+        -0.00060512,
+        -0.00031769,
+        0.00209331
+      ]
+    },
+    {
+      "frame": 23,
+      "baseline_angle_deg": 1.4932,
+      "after_angle_deg": 1.485,
+      "after_contact_error_px_rear_then_front": [
+        0.1216,
+        0.0825
+      ],
+      "passes_after": true,
+      "pose": [
+        0.09516363,
+        0.92556466,
+        -0.04562689,
+        -1.90694208,
+        0.991467,
+        8.47107685
+      ],
+      "addition_from_base_pose": [
+        0.00010006,
+        7.98e-06,
+        4.89e-06,
+        -8.674e-05,
+        -4.554e-05,
+        0.00030006
+      ]
+    },
+    {
+      "frame": 24,
+      "baseline_angle_deg": 1.5267,
+      "after_angle_deg": 1.5267,
+      "after_contact_error_px_rear_then_front": [
+        0.0824,
+        0.043
+      ],
+      "passes_after": true,
+      "pose": [
+        0.09571997,
+        0.91621899,
+        -0.04557162,
+        -1.91148855,
+        0.99653155,
+        8.4126592
+      ],
+      "addition_from_base_pose": [
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        -0.0,
+        0.0
+      ]
+    }
+  ]
+}

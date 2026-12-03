@@ -30,14 +30,14 @@ ROUTES = {
 }
 
 DELIVERY = {
+    11213: ('research/replacement-environment-library/evidence/river-bridge-actual.json',),
+    9224: ('research/replacement-environment-library/evidence/museum-actual.json',),
     23101: ('research/replacement-environment/evidence/summary.json',),
     23108: ('research/replacement-environment-batch/evidence/actual-delivery.json',
             'research/replacement-environment-batch/evidence/surface-actual.json'),
 }
 
 ISSUES = {
-    11213: ('cpu_ready_for_native_review', '视觉上可接到水岸镜头。已开始测试玻璃与漆面的颜色响应，新远景和反射仍需整段验收。'),
-    9224: ('cpu_geometry_or_optics_rework', '水线残留、车窗蓝反光与新建筑不一致。'),
     12212: ('cpu_geometry_or_optics_rework', '树冠时间插值出现重影，供体视差超过可补偿范围。'),
     9208: ('cpu_geometry_or_optics_rework', '近屋尺度过大，门楣有伪文字，需独立近景层或匹配母版。'),
     23104: ('archived_background_only', '有园区玻璃结构，原片有彩色伪影，需要重验可用窗口和反光。'),
@@ -126,11 +126,25 @@ def assess(order_path, evidence):
             'median_frame_mean_rgb_change': proof['median_frame_mean_rgb_change_in_changed_reflection_pixels'],
             'protected_pixels_changed': proof['changed_driver_lamp_road_outside_vehicle_pixels'],
         }
+    repair_path = evidence / 'river-bridge-sky-repair.json'
+    playable = evidence / 'river-bridge-actual.mp4'
+    repair = load(repair_path)
+    before = load(evidence / 'river-bridge-actual.json')['hypit']
+    selected = repair['new_delivery']
+    if (repair['actual_video_sha256_before'] != before['variant']['file_sha256']
+            or selected['native_receipt_sha256'] != before['native_receipt_sha256']
+            or selected['original_master_sha256'] != before['original_master_sha256']
+            or selected['variant']['file_sha256'] != digest(playable)
+            or not selected['audio']['pcm_identical_to_source'] or repair['new_modelarts_calls'] != 0):
+        raise ValueError('The selected river bridge clip does not match its original H3 and repair receipts.')
+    river['selected_hypit_variant'] = {'evidence': repair_path.name, 'evidence_sha256': digest(repair_path),
+                                       'file': playable.name, 'sha256': digest(playable)}
     write_json(evidence / 'environment-order-assessment.json', {
-        'scope': '100 distinct visual requests with verifiable available inputs; request queue only',
+        'scope': '100 distinct visual requests and currently verified technical pilots',
         'same_frozen_coastal_mother_sha256': first[0]['source_sha256'],
         'request_count': len(matched),
         'stage_counts': stage_counts,
+        'unique_technical_hypit_environment_pilots': stage_counts['historical_hypit_pilot'],
         'unique_published_business_approved_environment_orders': 0,
         'new_h3_or_hypit_runs': 0,
         'routes': dict(Counter(row['route'] for row in matched)),

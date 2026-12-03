@@ -50,7 +50,7 @@ def picture_measurement(original, edited, guide, support, guards):
             "candidate_to_source_in_protected": {name: summarize(delta, mask) for name, mask in guards.items()}}
 
 
-def run(work, controls, name, frames, crop, strength, detail, master=FROZEN_MASTER):
+def run(work, controls, name, frames, crop, strength, detail, master=FROZEN_MASTER, worker=None):
     cv2.setNumThreads(2)
     work.mkdir(parents=True, exist_ok=True)
     meta = json.loads(controls.with_name("control.json").read_text())
@@ -69,7 +69,8 @@ def run(work, controls, name, frames, crop, strength, detail, master=FROZEN_MAST
         raise ValueError("An edit overlaps its protected geometry.")
     if not (matte > .6).any() or not np.array_equal(guide[matte == 0], original[matte == 0]):
         raise ValueError("Registered guide changes must stay inside the editable geometry.")
-    native = native_part(work, original, {name: guide}, matte, strength=strength, master_sha=master[1])
+    native = native_part(work, original, {name: guide}, matte, strength=strength, master_sha=master[1],
+                         preferred_worker=worker)
     native_key = f"{name}-isolated"
     pure = part_picture(original, matte, native[f"{name}-latent-only"])
     isolated = part_picture(original, matte, native[native_key])
@@ -108,6 +109,7 @@ if __name__ == "__main__":
     parser.add_argument("--name")
     parser.add_argument("--master", type=Path)
     parser.add_argument("--master-receipt", type=Path)
+    parser.add_argument("--worker", type=int, choices=(2, 4), help="Use only this eligible research worker.")
     parser.add_argument("--frames", nargs="+", type=int, default=[24, 83, 134])
     parser.add_argument("--crop", nargs=4, type=int, default=(0, 0, 576, 384))
     parser.add_argument("--strength", type=float, default=1.10)
@@ -128,4 +130,5 @@ if __name__ == "__main__":
         raise SystemExit(0)
     if not 0 < args.strength <= 1.5 or not 0 <= args.detail <= 1 or not all(0 <= i < SIZE[0] for i in args.frames):
         parser.error("Edit strength, detail share or comparison frames are out of range.")
-    run(args.work.resolve(), args.controls.resolve(), args.name, args.frames, args.crop, args.strength, args.detail, master)
+    run(args.work.resolve(), args.controls.resolve(), args.name, args.frames, args.crop, args.strength, args.detail,
+        master, args.worker)

@@ -1,0 +1,3592 @@
+{
+  "original_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "controls_sha256": "23b6fa0c70ca62745637e04acd2e301c115bfb4102d846e0f6c4d6bce0233870",
+  "controls": {
+    "stage": "144-frame RGB repair and reflection guide before H3 VAE and Hypit",
+    "frames": 144,
+    "fps": 24,
+    "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+    "structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+    "controls_sha256": "23b6fa0c70ca62745637e04acd2e301c115bfb4102d846e0f6c4d6bce0233870",
+    "before_controls_sha256": "cbac733bbb4a2e20e305bbf07cef9093eaa906361225756a2cb9ce0b63687aab",
+    "donor": {
+      "key": "angular-museum",
+      "label": "折板博物馆",
+      "seed": 9224,
+      "first": 6,
+      "last": 72,
+      "crop": [
+        0,
+        0,
+        384,
+        122
+      ],
+      "coastal_trial": true,
+      "use": "日照与母版的晴天方向相近，建筑保留为远处立面；重点看补景后楼体尺度和玻璃反射。",
+      "source": {
+        "archive": "t0",
+        "scene": "modern-museum",
+        "job_id": "holdout--vehicle.body_class--modern-museum--seed-9224--T0",
+        "seed": 9224,
+        "model_checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "video_vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "stock_turbo": "minimax_h3_fl2v_turbo_4step_v1.1_768p_comfyui_bf16.safetensors",
+        "h3_prompt_id": "9ef88f10-1a16-403a-a717-8da647e838a8",
+        "remote_output_filename": "holdout--vehicle.body_class--modern-museum--seed-9224--T0_00001_.mp4",
+        "lineage": "T0: unedited original condition/noise replay, confirmed video and audio fingerprint",
+        "frames": 144,
+        "frame_rate": "24/1",
+        "source_size": [
+          384,
+          256
+        ],
+        "source_path": "lienyu-h3-localized-edit/results/runs/holdout--vehicle.body_class--modern-museum--seed-9224--T0/video.mp4",
+        "source_sha256": "563c2de303dae0c022b3f1cb513f812a09c5850b9fc8a3eca4d8028006aaac22",
+        "receipt_sha256": "79091313f425a7597259b5880014def2b47a6ca3c66cd6d2fe03fd45df521882",
+        "history_sha256": "cd64733d56f99aae7578a477f04f09d3ae019edf817f4dce7368d6421737e1cf",
+        "request_sha256": "dc41a8001eecbf3a9861d1c5561e58e41a2570872e1671ea3b7819b56e6110cc",
+        "submission_sha256": "d5913ab5aeaabf51d2042eeeaf288a40264d4802ff23c0b13906770ba8f4d8b2"
+      },
+      "trace": {
+        "basis": "A0 archive vehicle segmentation, exact T0 RGB24 and PCM replay verified independently",
+        "archive_path": "lienyu-h3-localized-edit/results/constraints-and-trajectories.tar.gz",
+        "archive_member": "masks-segmented/holdout--vehicle.body_class--modern-museum--seed-9224",
+        "a0_source_path": "h3-hypit-vehicle-edit-lab/results/runs/holdout--vehicle.body_class--modern-museum--seed-9224--A0/video.mp4",
+        "a0_encoded_sha256": "74faa71dc0e0f7863c219f0fe9043ae05d1d0d9346fa14d3e4caa783383de69d",
+        "a0_receipt_sha256": "6e135ad2739aa7b28692585073fc7c8311a49503fc2261319c6b35c94e914ab2",
+        "a0_history_sha256": "5fe6fb87e819e2844c42e24b2afc94ce21e6fe0629107ab5dfcb3688dd4bbbf5",
+        "a0_t0_decoded_rgb24_sha256": "b919001e72b178e1f11e2caaced9acaa5232710b9433eaa46cab778b0c06a078",
+        "a0_t0_decoded_pcm_sha256": "c171686cd013518af83386dfa9613cff7b59e246bf73a32338b9258d0f117cd4",
+        "archived_source_segmentation_sha256": "9f6817ea8b7efffbf1b29cae7d7e3e88dd04451651f07b7664cb58302d1d4193",
+        "archive_direct_detection_frames_full_shot": 122,
+        "tested_frames_with_nonempty_vehicle_mask": 59,
+        "tested_frames_without_vehicle_mask": 8,
+        "empty_vehicle_mask_frame_indices": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "minimum_clearance_px_to_archived_vehicle_mask": 9.0,
+        "archive_sha256": "f24ccbb8860a1c8a5d1e21c5967f22ae6e1099e78b51aab5c7eb08e4d9c12c06"
+      },
+      "plate_kind": "identifiable_background"
+    },
+    "unchanged_protected_pixels": {
+      "guard_road_barrier": 12221916,
+      "guard_vehicle": 5460447,
+      "guard_driver": 504408,
+      "guard_lamps": 438706,
+      "guard_outside": 17682365
+    },
+    "changed_protected_pixels": {
+      "guard_road_barrier": 0,
+      "guard_vehicle": 0,
+      "guard_driver": 0,
+      "guard_lamps": 0,
+      "guard_outside": 0
+    },
+    "exact_pcm_in_both_previews": true,
+    "background_repair": {
+      "source_coast_pixels_measured": 211756,
+      "blue_excess_over_reference_gt12_pixels_original_guide": 152617,
+      "blue_excess_over_reference_gt12_pixels_revised_guide": 39250,
+      "blue_excess_mean_per_pixel_before": 32.3867,
+      "blue_excess_mean_per_pixel_after": 5.4916,
+      "early_48_frames_blue_excess_px_before": 128142,
+      "early_48_frames_blue_excess_px_after": 20034,
+      "frame_rows": [
+        {
+          "frame": 0,
+          "confident_rail_columns": 277,
+          "source_coast_pixels_measured": 2220,
+          "blue_excess_pixels_before": 1821,
+          "blue_excess_pixels_after": 382,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2204
+        },
+        {
+          "frame": 1,
+          "confident_rail_columns": 279,
+          "source_coast_pixels_measured": 2334,
+          "blue_excess_pixels_before": 1878,
+          "blue_excess_pixels_after": 391,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2271
+        },
+        {
+          "frame": 2,
+          "confident_rail_columns": 280,
+          "source_coast_pixels_measured": 2448,
+          "blue_excess_pixels_before": 2006,
+          "blue_excess_pixels_after": 385,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2407
+        },
+        {
+          "frame": 3,
+          "confident_rail_columns": 295,
+          "source_coast_pixels_measured": 2580,
+          "blue_excess_pixels_before": 2076,
+          "blue_excess_pixels_after": 393,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2546
+        },
+        {
+          "frame": 4,
+          "confident_rail_columns": 297,
+          "source_coast_pixels_measured": 2659,
+          "blue_excess_pixels_before": 2160,
+          "blue_excess_pixels_after": 405,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2608
+        },
+        {
+          "frame": 5,
+          "confident_rail_columns": 297,
+          "source_coast_pixels_measured": 2767,
+          "blue_excess_pixels_before": 2223,
+          "blue_excess_pixels_after": 367,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2739
+        },
+        {
+          "frame": 6,
+          "confident_rail_columns": 298,
+          "source_coast_pixels_measured": 2899,
+          "blue_excess_pixels_before": 2342,
+          "blue_excess_pixels_after": 385,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2841
+        },
+        {
+          "frame": 7,
+          "confident_rail_columns": 298,
+          "source_coast_pixels_measured": 2929,
+          "blue_excess_pixels_before": 2364,
+          "blue_excess_pixels_after": 367,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2895
+        },
+        {
+          "frame": 8,
+          "confident_rail_columns": 295,
+          "source_coast_pixels_measured": 2994,
+          "blue_excess_pixels_before": 2440,
+          "blue_excess_pixels_after": 385,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2941
+        },
+        {
+          "frame": 9,
+          "confident_rail_columns": 295,
+          "source_coast_pixels_measured": 3080,
+          "blue_excess_pixels_before": 2507,
+          "blue_excess_pixels_after": 395,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3007
+        },
+        {
+          "frame": 10,
+          "confident_rail_columns": 295,
+          "source_coast_pixels_measured": 3175,
+          "blue_excess_pixels_before": 2641,
+          "blue_excess_pixels_after": 395,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3107
+        },
+        {
+          "frame": 11,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 3225,
+          "blue_excess_pixels_before": 2674,
+          "blue_excess_pixels_after": 382,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3163
+        },
+        {
+          "frame": 12,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 3282,
+          "blue_excess_pixels_before": 2773,
+          "blue_excess_pixels_after": 397,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3216
+        },
+        {
+          "frame": 13,
+          "confident_rail_columns": 297,
+          "source_coast_pixels_measured": 3458,
+          "blue_excess_pixels_before": 2890,
+          "blue_excess_pixels_after": 382,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3412
+        },
+        {
+          "frame": 14,
+          "confident_rail_columns": 289,
+          "source_coast_pixels_measured": 3521,
+          "blue_excess_pixels_before": 2984,
+          "blue_excess_pixels_after": 410,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3450
+        },
+        {
+          "frame": 15,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 3693,
+          "blue_excess_pixels_before": 3127,
+          "blue_excess_pixels_after": 406,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3625
+        },
+        {
+          "frame": 16,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 3808,
+          "blue_excess_pixels_before": 3263,
+          "blue_excess_pixels_after": 395,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3745
+        },
+        {
+          "frame": 17,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 3863,
+          "blue_excess_pixels_before": 3354,
+          "blue_excess_pixels_after": 415,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3793
+        },
+        {
+          "frame": 18,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 3961,
+          "blue_excess_pixels_before": 3433,
+          "blue_excess_pixels_after": 423,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3880
+        },
+        {
+          "frame": 19,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 4039,
+          "blue_excess_pixels_before": 3487,
+          "blue_excess_pixels_after": 418,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3974
+        },
+        {
+          "frame": 20,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 4153,
+          "blue_excess_pixels_before": 3602,
+          "blue_excess_pixels_after": 419,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 4076
+        },
+        {
+          "frame": 21,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 4250,
+          "blue_excess_pixels_before": 3676,
+          "blue_excess_pixels_after": 418,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 4164
+        },
+        {
+          "frame": 22,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 4356,
+          "blue_excess_pixels_before": 3830,
+          "blue_excess_pixels_after": 421,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 4282
+        },
+        {
+          "frame": 23,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 4431,
+          "blue_excess_pixels_before": 3893,
+          "blue_excess_pixels_after": 429,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 4352
+        },
+        {
+          "frame": 24,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 4522,
+          "blue_excess_pixels_before": 3981,
+          "blue_excess_pixels_after": 441,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 4437
+        },
+        {
+          "frame": 25,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 4457,
+          "blue_excess_pixels_before": 3912,
+          "blue_excess_pixels_after": 430,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 4385
+        },
+        {
+          "frame": 26,
+          "confident_rail_columns": 289,
+          "source_coast_pixels_measured": 4371,
+          "blue_excess_pixels_before": 3847,
+          "blue_excess_pixels_after": 433,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 4291
+        },
+        {
+          "frame": 27,
+          "confident_rail_columns": 289,
+          "source_coast_pixels_measured": 4281,
+          "blue_excess_pixels_before": 3762,
+          "blue_excess_pixels_after": 428,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 4203
+        },
+        {
+          "frame": 28,
+          "confident_rail_columns": 288,
+          "source_coast_pixels_measured": 4173,
+          "blue_excess_pixels_before": 3679,
+          "blue_excess_pixels_after": 445,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 4091
+        },
+        {
+          "frame": 29,
+          "confident_rail_columns": 288,
+          "source_coast_pixels_measured": 4055,
+          "blue_excess_pixels_before": 3543,
+          "blue_excess_pixels_after": 443,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3976
+        },
+        {
+          "frame": 30,
+          "confident_rail_columns": 286,
+          "source_coast_pixels_measured": 3882,
+          "blue_excess_pixels_before": 3409,
+          "blue_excess_pixels_after": 434,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3814
+        },
+        {
+          "frame": 31,
+          "confident_rail_columns": 286,
+          "source_coast_pixels_measured": 3739,
+          "blue_excess_pixels_before": 3245,
+          "blue_excess_pixels_after": 441,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3665
+        },
+        {
+          "frame": 32,
+          "confident_rail_columns": 286,
+          "source_coast_pixels_measured": 3601,
+          "blue_excess_pixels_before": 3135,
+          "blue_excess_pixels_after": 444,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3523
+        },
+        {
+          "frame": 33,
+          "confident_rail_columns": 286,
+          "source_coast_pixels_measured": 3419,
+          "blue_excess_pixels_before": 2940,
+          "blue_excess_pixels_after": 449,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3341
+        },
+        {
+          "frame": 34,
+          "confident_rail_columns": 285,
+          "source_coast_pixels_measured": 3228,
+          "blue_excess_pixels_before": 2759,
+          "blue_excess_pixels_after": 441,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 3144
+        },
+        {
+          "frame": 35,
+          "confident_rail_columns": 283,
+          "source_coast_pixels_measured": 3061,
+          "blue_excess_pixels_before": 2603,
+          "blue_excess_pixels_after": 446,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2982
+        },
+        {
+          "frame": 36,
+          "confident_rail_columns": 282,
+          "source_coast_pixels_measured": 2896,
+          "blue_excess_pixels_before": 2439,
+          "blue_excess_pixels_after": 443,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2813
+        },
+        {
+          "frame": 37,
+          "confident_rail_columns": 280,
+          "source_coast_pixels_measured": 2720,
+          "blue_excess_pixels_before": 2273,
+          "blue_excess_pixels_after": 447,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2642
+        },
+        {
+          "frame": 38,
+          "confident_rail_columns": 279,
+          "source_coast_pixels_measured": 2574,
+          "blue_excess_pixels_before": 2146,
+          "blue_excess_pixels_after": 450,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2490
+        },
+        {
+          "frame": 39,
+          "confident_rail_columns": 277,
+          "source_coast_pixels_measured": 2412,
+          "blue_excess_pixels_before": 1976,
+          "blue_excess_pixels_after": 417,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2353
+        },
+        {
+          "frame": 40,
+          "confident_rail_columns": 277,
+          "source_coast_pixels_measured": 2240,
+          "blue_excess_pixels_before": 1813,
+          "blue_excess_pixels_after": 441,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2174
+        },
+        {
+          "frame": 41,
+          "confident_rail_columns": 286,
+          "source_coast_pixels_measured": 2074,
+          "blue_excess_pixels_before": 1633,
+          "blue_excess_pixels_after": 421,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 2072
+        },
+        {
+          "frame": 42,
+          "confident_rail_columns": 290,
+          "source_coast_pixels_measured": 1959,
+          "blue_excess_pixels_before": 1539,
+          "blue_excess_pixels_after": 414,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 1959
+        },
+        {
+          "frame": 43,
+          "confident_rail_columns": 307,
+          "source_coast_pixels_measured": 1864,
+          "blue_excess_pixels_before": 1446,
+          "blue_excess_pixels_after": 429,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 1890
+        },
+        {
+          "frame": 44,
+          "confident_rail_columns": 310,
+          "source_coast_pixels_measured": 1717,
+          "blue_excess_pixels_before": 1321,
+          "blue_excess_pixels_after": 433,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 1764
+        },
+        {
+          "frame": 45,
+          "confident_rail_columns": 310,
+          "source_coast_pixels_measured": 1602,
+          "blue_excess_pixels_before": 1197,
+          "blue_excess_pixels_after": 429,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 1647
+        },
+        {
+          "frame": 46,
+          "confident_rail_columns": 315,
+          "source_coast_pixels_measured": 1558,
+          "blue_excess_pixels_before": 1115,
+          "blue_excess_pixels_after": 429,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 1585
+        },
+        {
+          "frame": 47,
+          "confident_rail_columns": 310,
+          "source_coast_pixels_measured": 1444,
+          "blue_excess_pixels_before": 985,
+          "blue_excess_pixels_after": 441,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 1413
+        },
+        {
+          "frame": 48,
+          "confident_rail_columns": 322,
+          "source_coast_pixels_measured": 1418,
+          "blue_excess_pixels_before": 948,
+          "blue_excess_pixels_after": 492,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 1367
+        },
+        {
+          "frame": 49,
+          "confident_rail_columns": 308,
+          "source_coast_pixels_measured": 1266,
+          "blue_excess_pixels_before": 783,
+          "blue_excess_pixels_after": 422,
+          "neutral_concrete_safeguard_restored_pixels": 0,
+          "background_seam_pixels_changed": 1237
+        },
+        {
+          "frame": 50,
+          "confident_rail_columns": 312,
+          "source_coast_pixels_measured": 1188,
+          "blue_excess_pixels_before": 726,
+          "blue_excess_pixels_after": 423,
+          "neutral_concrete_safeguard_restored_pixels": 10,
+          "background_seam_pixels_changed": 1149
+        },
+        {
+          "frame": 51,
+          "confident_rail_columns": 299,
+          "source_coast_pixels_measured": 1077,
+          "blue_excess_pixels_before": 629,
+          "blue_excess_pixels_after": 427,
+          "neutral_concrete_safeguard_restored_pixels": 7,
+          "background_seam_pixels_changed": 980
+        },
+        {
+          "frame": 52,
+          "confident_rail_columns": 303,
+          "source_coast_pixels_measured": 893,
+          "blue_excess_pixels_before": 439,
+          "blue_excess_pixels_after": 363,
+          "neutral_concrete_safeguard_restored_pixels": 114,
+          "background_seam_pixels_changed": 731
+        },
+        {
+          "frame": 53,
+          "confident_rail_columns": 301,
+          "source_coast_pixels_measured": 940,
+          "blue_excess_pixels_before": 450,
+          "blue_excess_pixels_after": 372,
+          "neutral_concrete_safeguard_restored_pixels": 110,
+          "background_seam_pixels_changed": 737
+        },
+        {
+          "frame": 54,
+          "confident_rail_columns": 301,
+          "source_coast_pixels_measured": 925,
+          "blue_excess_pixels_before": 444,
+          "blue_excess_pixels_after": 375,
+          "neutral_concrete_safeguard_restored_pixels": 107,
+          "background_seam_pixels_changed": 690
+        },
+        {
+          "frame": 55,
+          "confident_rail_columns": 326,
+          "source_coast_pixels_measured": 954,
+          "blue_excess_pixels_before": 433,
+          "blue_excess_pixels_after": 374,
+          "neutral_concrete_safeguard_restored_pixels": 143,
+          "background_seam_pixels_changed": 730
+        },
+        {
+          "frame": 56,
+          "confident_rail_columns": 327,
+          "source_coast_pixels_measured": 1031,
+          "blue_excess_pixels_before": 504,
+          "blue_excess_pixels_after": 392,
+          "neutral_concrete_safeguard_restored_pixels": 77,
+          "background_seam_pixels_changed": 827
+        },
+        {
+          "frame": 57,
+          "confident_rail_columns": 328,
+          "source_coast_pixels_measured": 1023,
+          "blue_excess_pixels_before": 480,
+          "blue_excess_pixels_after": 385,
+          "neutral_concrete_safeguard_restored_pixels": 106,
+          "background_seam_pixels_changed": 806
+        },
+        {
+          "frame": 58,
+          "confident_rail_columns": 321,
+          "source_coast_pixels_measured": 914,
+          "blue_excess_pixels_before": 413,
+          "blue_excess_pixels_after": 352,
+          "neutral_concrete_safeguard_restored_pixels": 130,
+          "background_seam_pixels_changed": 706
+        },
+        {
+          "frame": 59,
+          "confident_rail_columns": 336,
+          "source_coast_pixels_measured": 942,
+          "blue_excess_pixels_before": 386,
+          "blue_excess_pixels_after": 330,
+          "neutral_concrete_safeguard_restored_pixels": 146,
+          "background_seam_pixels_changed": 730
+        },
+        {
+          "frame": 60,
+          "confident_rail_columns": 322,
+          "source_coast_pixels_measured": 952,
+          "blue_excess_pixels_before": 428,
+          "blue_excess_pixels_after": 344,
+          "neutral_concrete_safeguard_restored_pixels": 116,
+          "background_seam_pixels_changed": 760
+        },
+        {
+          "frame": 61,
+          "confident_rail_columns": 315,
+          "source_coast_pixels_measured": 825,
+          "blue_excess_pixels_before": 340,
+          "blue_excess_pixels_after": 273,
+          "neutral_concrete_safeguard_restored_pixels": 132,
+          "background_seam_pixels_changed": 702
+        },
+        {
+          "frame": 62,
+          "confident_rail_columns": 317,
+          "source_coast_pixels_measured": 835,
+          "blue_excess_pixels_before": 346,
+          "blue_excess_pixels_after": 296,
+          "neutral_concrete_safeguard_restored_pixels": 128,
+          "background_seam_pixels_changed": 661
+        },
+        {
+          "frame": 63,
+          "confident_rail_columns": 310,
+          "source_coast_pixels_measured": 746,
+          "blue_excess_pixels_before": 286,
+          "blue_excess_pixels_after": 244,
+          "neutral_concrete_safeguard_restored_pixels": 113,
+          "background_seam_pixels_changed": 609
+        },
+        {
+          "frame": 64,
+          "confident_rail_columns": 322,
+          "source_coast_pixels_measured": 835,
+          "blue_excess_pixels_before": 332,
+          "blue_excess_pixels_after": 280,
+          "neutral_concrete_safeguard_restored_pixels": 123,
+          "background_seam_pixels_changed": 662
+        },
+        {
+          "frame": 65,
+          "confident_rail_columns": 320,
+          "source_coast_pixels_measured": 774,
+          "blue_excess_pixels_before": 292,
+          "blue_excess_pixels_after": 240,
+          "neutral_concrete_safeguard_restored_pixels": 154,
+          "background_seam_pixels_changed": 650
+        },
+        {
+          "frame": 66,
+          "confident_rail_columns": 295,
+          "source_coast_pixels_measured": 760,
+          "blue_excess_pixels_before": 285,
+          "blue_excess_pixels_after": 252,
+          "neutral_concrete_safeguard_restored_pixels": 151,
+          "background_seam_pixels_changed": 584
+        },
+        {
+          "frame": 67,
+          "confident_rail_columns": 292,
+          "source_coast_pixels_measured": 693,
+          "blue_excess_pixels_before": 243,
+          "blue_excess_pixels_after": 211,
+          "neutral_concrete_safeguard_restored_pixels": 149,
+          "background_seam_pixels_changed": 556
+        },
+        {
+          "frame": 68,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 703,
+          "blue_excess_pixels_before": 242,
+          "blue_excess_pixels_after": 223,
+          "neutral_concrete_safeguard_restored_pixels": 157,
+          "background_seam_pixels_changed": 573
+        },
+        {
+          "frame": 69,
+          "confident_rail_columns": 291,
+          "source_coast_pixels_measured": 623,
+          "blue_excess_pixels_before": 189,
+          "blue_excess_pixels_after": 172,
+          "neutral_concrete_safeguard_restored_pixels": 189,
+          "background_seam_pixels_changed": 568
+        },
+        {
+          "frame": 70,
+          "confident_rail_columns": 283,
+          "source_coast_pixels_measured": 653,
+          "blue_excess_pixels_before": 241,
+          "blue_excess_pixels_after": 208,
+          "neutral_concrete_safeguard_restored_pixels": 152,
+          "background_seam_pixels_changed": 561
+        },
+        {
+          "frame": 71,
+          "confident_rail_columns": 265,
+          "source_coast_pixels_measured": 699,
+          "blue_excess_pixels_before": 250,
+          "blue_excess_pixels_after": 211,
+          "neutral_concrete_safeguard_restored_pixels": 137,
+          "background_seam_pixels_changed": 558
+        },
+        {
+          "frame": 72,
+          "confident_rail_columns": 268,
+          "source_coast_pixels_measured": 689,
+          "blue_excess_pixels_before": 236,
+          "blue_excess_pixels_after": 207,
+          "neutral_concrete_safeguard_restored_pixels": 192,
+          "background_seam_pixels_changed": 554
+        },
+        {
+          "frame": 73,
+          "confident_rail_columns": 257,
+          "source_coast_pixels_measured": 653,
+          "blue_excess_pixels_before": 219,
+          "blue_excess_pixels_after": 180,
+          "neutral_concrete_safeguard_restored_pixels": 145,
+          "background_seam_pixels_changed": 536
+        },
+        {
+          "frame": 74,
+          "confident_rail_columns": 273,
+          "source_coast_pixels_measured": 620,
+          "blue_excess_pixels_before": 212,
+          "blue_excess_pixels_after": 183,
+          "neutral_concrete_safeguard_restored_pixels": 200,
+          "background_seam_pixels_changed": 521
+        },
+        {
+          "frame": 75,
+          "confident_rail_columns": 274,
+          "source_coast_pixels_measured": 635,
+          "blue_excess_pixels_before": 215,
+          "blue_excess_pixels_after": 187,
+          "neutral_concrete_safeguard_restored_pixels": 183,
+          "background_seam_pixels_changed": 543
+        },
+        {
+          "frame": 76,
+          "confident_rail_columns": 253,
+          "source_coast_pixels_measured": 577,
+          "blue_excess_pixels_before": 168,
+          "blue_excess_pixels_after": 145,
+          "neutral_concrete_safeguard_restored_pixels": 182,
+          "background_seam_pixels_changed": 483
+        },
+        {
+          "frame": 77,
+          "confident_rail_columns": 236,
+          "source_coast_pixels_measured": 582,
+          "blue_excess_pixels_before": 171,
+          "blue_excess_pixels_after": 153,
+          "neutral_concrete_safeguard_restored_pixels": 185,
+          "background_seam_pixels_changed": 457
+        },
+        {
+          "frame": 78,
+          "confident_rail_columns": 215,
+          "source_coast_pixels_measured": 562,
+          "blue_excess_pixels_before": 169,
+          "blue_excess_pixels_after": 150,
+          "neutral_concrete_safeguard_restored_pixels": 168,
+          "background_seam_pixels_changed": 445
+        },
+        {
+          "frame": 79,
+          "confident_rail_columns": 220,
+          "source_coast_pixels_measured": 545,
+          "blue_excess_pixels_before": 157,
+          "blue_excess_pixels_after": 134,
+          "neutral_concrete_safeguard_restored_pixels": 159,
+          "background_seam_pixels_changed": 433
+        },
+        {
+          "frame": 80,
+          "confident_rail_columns": 226,
+          "source_coast_pixels_measured": 564,
+          "blue_excess_pixels_before": 164,
+          "blue_excess_pixels_after": 134,
+          "neutral_concrete_safeguard_restored_pixels": 137,
+          "background_seam_pixels_changed": 454
+        },
+        {
+          "frame": 81,
+          "confident_rail_columns": 218,
+          "source_coast_pixels_measured": 553,
+          "blue_excess_pixels_before": 157,
+          "blue_excess_pixels_after": 135,
+          "neutral_concrete_safeguard_restored_pixels": 122,
+          "background_seam_pixels_changed": 409
+        },
+        {
+          "frame": 82,
+          "confident_rail_columns": 198,
+          "source_coast_pixels_measured": 556,
+          "blue_excess_pixels_before": 165,
+          "blue_excess_pixels_after": 147,
+          "neutral_concrete_safeguard_restored_pixels": 110,
+          "background_seam_pixels_changed": 390
+        },
+        {
+          "frame": 83,
+          "confident_rail_columns": 202,
+          "source_coast_pixels_measured": 571,
+          "blue_excess_pixels_before": 170,
+          "blue_excess_pixels_after": 153,
+          "neutral_concrete_safeguard_restored_pixels": 103,
+          "background_seam_pixels_changed": 395
+        },
+        {
+          "frame": 84,
+          "confident_rail_columns": 232,
+          "source_coast_pixels_measured": 616,
+          "blue_excess_pixels_before": 198,
+          "blue_excess_pixels_after": 172,
+          "neutral_concrete_safeguard_restored_pixels": 137,
+          "background_seam_pixels_changed": 476
+        },
+        {
+          "frame": 85,
+          "confident_rail_columns": 224,
+          "source_coast_pixels_measured": 563,
+          "blue_excess_pixels_before": 178,
+          "blue_excess_pixels_after": 151,
+          "neutral_concrete_safeguard_restored_pixels": 144,
+          "background_seam_pixels_changed": 436
+        },
+        {
+          "frame": 86,
+          "confident_rail_columns": 216,
+          "source_coast_pixels_measured": 565,
+          "blue_excess_pixels_before": 176,
+          "blue_excess_pixels_after": 150,
+          "neutral_concrete_safeguard_restored_pixels": 130,
+          "background_seam_pixels_changed": 439
+        },
+        {
+          "frame": 87,
+          "confident_rail_columns": 217,
+          "source_coast_pixels_measured": 548,
+          "blue_excess_pixels_before": 165,
+          "blue_excess_pixels_after": 141,
+          "neutral_concrete_safeguard_restored_pixels": 130,
+          "background_seam_pixels_changed": 436
+        },
+        {
+          "frame": 88,
+          "confident_rail_columns": 217,
+          "source_coast_pixels_measured": 551,
+          "blue_excess_pixels_before": 156,
+          "blue_excess_pixels_after": 141,
+          "neutral_concrete_safeguard_restored_pixels": 133,
+          "background_seam_pixels_changed": 437
+        },
+        {
+          "frame": 89,
+          "confident_rail_columns": 214,
+          "source_coast_pixels_measured": 552,
+          "blue_excess_pixels_before": 149,
+          "blue_excess_pixels_after": 128,
+          "neutral_concrete_safeguard_restored_pixels": 114,
+          "background_seam_pixels_changed": 452
+        },
+        {
+          "frame": 90,
+          "confident_rail_columns": 218,
+          "source_coast_pixels_measured": 543,
+          "blue_excess_pixels_before": 145,
+          "blue_excess_pixels_after": 128,
+          "neutral_concrete_safeguard_restored_pixels": 164,
+          "background_seam_pixels_changed": 411
+        },
+        {
+          "frame": 91,
+          "confident_rail_columns": 217,
+          "source_coast_pixels_measured": 556,
+          "blue_excess_pixels_before": 162,
+          "blue_excess_pixels_after": 136,
+          "neutral_concrete_safeguard_restored_pixels": 134,
+          "background_seam_pixels_changed": 429
+        },
+        {
+          "frame": 92,
+          "confident_rail_columns": 225,
+          "source_coast_pixels_measured": 575,
+          "blue_excess_pixels_before": 174,
+          "blue_excess_pixels_after": 141,
+          "neutral_concrete_safeguard_restored_pixels": 134,
+          "background_seam_pixels_changed": 461
+        },
+        {
+          "frame": 93,
+          "confident_rail_columns": 194,
+          "source_coast_pixels_measured": 514,
+          "blue_excess_pixels_before": 156,
+          "blue_excess_pixels_after": 120,
+          "neutral_concrete_safeguard_restored_pixels": 95,
+          "background_seam_pixels_changed": 412
+        },
+        {
+          "frame": 94,
+          "confident_rail_columns": 208,
+          "source_coast_pixels_measured": 530,
+          "blue_excess_pixels_before": 164,
+          "blue_excess_pixels_after": 125,
+          "neutral_concrete_safeguard_restored_pixels": 111,
+          "background_seam_pixels_changed": 428
+        },
+        {
+          "frame": 95,
+          "confident_rail_columns": 216,
+          "source_coast_pixels_measured": 545,
+          "blue_excess_pixels_before": 173,
+          "blue_excess_pixels_after": 132,
+          "neutral_concrete_safeguard_restored_pixels": 110,
+          "background_seam_pixels_changed": 442
+        },
+        {
+          "frame": 96,
+          "confident_rail_columns": 209,
+          "source_coast_pixels_measured": 550,
+          "blue_excess_pixels_before": 179,
+          "blue_excess_pixels_after": 136,
+          "neutral_concrete_safeguard_restored_pixels": 107,
+          "background_seam_pixels_changed": 441
+        },
+        {
+          "frame": 97,
+          "confident_rail_columns": 205,
+          "source_coast_pixels_measured": 518,
+          "blue_excess_pixels_before": 163,
+          "blue_excess_pixels_after": 124,
+          "neutral_concrete_safeguard_restored_pixels": 99,
+          "background_seam_pixels_changed": 420
+        },
+        {
+          "frame": 98,
+          "confident_rail_columns": 186,
+          "source_coast_pixels_measured": 509,
+          "blue_excess_pixels_before": 167,
+          "blue_excess_pixels_after": 133,
+          "neutral_concrete_safeguard_restored_pixels": 78,
+          "background_seam_pixels_changed": 379
+        },
+        {
+          "frame": 99,
+          "confident_rail_columns": 184,
+          "source_coast_pixels_measured": 505,
+          "blue_excess_pixels_before": 156,
+          "blue_excess_pixels_after": 129,
+          "neutral_concrete_safeguard_restored_pixels": 84,
+          "background_seam_pixels_changed": 379
+        },
+        {
+          "frame": 100,
+          "confident_rail_columns": 190,
+          "source_coast_pixels_measured": 532,
+          "blue_excess_pixels_before": 178,
+          "blue_excess_pixels_after": 149,
+          "neutral_concrete_safeguard_restored_pixels": 97,
+          "background_seam_pixels_changed": 407
+        },
+        {
+          "frame": 101,
+          "confident_rail_columns": 182,
+          "source_coast_pixels_measured": 505,
+          "blue_excess_pixels_before": 167,
+          "blue_excess_pixels_after": 142,
+          "neutral_concrete_safeguard_restored_pixels": 85,
+          "background_seam_pixels_changed": 365
+        },
+        {
+          "frame": 102,
+          "confident_rail_columns": 196,
+          "source_coast_pixels_measured": 515,
+          "blue_excess_pixels_before": 173,
+          "blue_excess_pixels_after": 149,
+          "neutral_concrete_safeguard_restored_pixels": 113,
+          "background_seam_pixels_changed": 383
+        },
+        {
+          "frame": 103,
+          "confident_rail_columns": 201,
+          "source_coast_pixels_measured": 514,
+          "blue_excess_pixels_before": 178,
+          "blue_excess_pixels_after": 146,
+          "neutral_concrete_safeguard_restored_pixels": 92,
+          "background_seam_pixels_changed": 393
+        },
+        {
+          "frame": 104,
+          "confident_rail_columns": 202,
+          "source_coast_pixels_measured": 511,
+          "blue_excess_pixels_before": 182,
+          "blue_excess_pixels_after": 145,
+          "neutral_concrete_safeguard_restored_pixels": 94,
+          "background_seam_pixels_changed": 393
+        },
+        {
+          "frame": 105,
+          "confident_rail_columns": 202,
+          "source_coast_pixels_measured": 497,
+          "blue_excess_pixels_before": 193,
+          "blue_excess_pixels_after": 146,
+          "neutral_concrete_safeguard_restored_pixels": 83,
+          "background_seam_pixels_changed": 414
+        },
+        {
+          "frame": 106,
+          "confident_rail_columns": 206,
+          "source_coast_pixels_measured": 517,
+          "blue_excess_pixels_before": 213,
+          "blue_excess_pixels_after": 157,
+          "neutral_concrete_safeguard_restored_pixels": 88,
+          "background_seam_pixels_changed": 456
+        },
+        {
+          "frame": 107,
+          "confident_rail_columns": 203,
+          "source_coast_pixels_measured": 487,
+          "blue_excess_pixels_before": 198,
+          "blue_excess_pixels_after": 150,
+          "neutral_concrete_safeguard_restored_pixels": 93,
+          "background_seam_pixels_changed": 432
+        },
+        {
+          "frame": 108,
+          "confident_rail_columns": 207,
+          "source_coast_pixels_measured": 505,
+          "blue_excess_pixels_before": 224,
+          "blue_excess_pixels_after": 166,
+          "neutral_concrete_safeguard_restored_pixels": 106,
+          "background_seam_pixels_changed": 468
+        },
+        {
+          "frame": 109,
+          "confident_rail_columns": 193,
+          "source_coast_pixels_measured": 497,
+          "blue_excess_pixels_before": 229,
+          "blue_excess_pixels_after": 167,
+          "neutral_concrete_safeguard_restored_pixels": 92,
+          "background_seam_pixels_changed": 477
+        },
+        {
+          "frame": 110,
+          "confident_rail_columns": 185,
+          "source_coast_pixels_measured": 481,
+          "blue_excess_pixels_before": 222,
+          "blue_excess_pixels_after": 178,
+          "neutral_concrete_safeguard_restored_pixels": 83,
+          "background_seam_pixels_changed": 417
+        },
+        {
+          "frame": 111,
+          "confident_rail_columns": 186,
+          "source_coast_pixels_measured": 470,
+          "blue_excess_pixels_before": 224,
+          "blue_excess_pixels_after": 163,
+          "neutral_concrete_safeguard_restored_pixels": 82,
+          "background_seam_pixels_changed": 396
+        },
+        {
+          "frame": 112,
+          "confident_rail_columns": 185,
+          "source_coast_pixels_measured": 523,
+          "blue_excess_pixels_before": 251,
+          "blue_excess_pixels_after": 178,
+          "neutral_concrete_safeguard_restored_pixels": 65,
+          "background_seam_pixels_changed": 434
+        },
+        {
+          "frame": 113,
+          "confident_rail_columns": 178,
+          "source_coast_pixels_measured": 477,
+          "blue_excess_pixels_before": 214,
+          "blue_excess_pixels_after": 146,
+          "neutral_concrete_safeguard_restored_pixels": 79,
+          "background_seam_pixels_changed": 411
+        },
+        {
+          "frame": 114,
+          "confident_rail_columns": 171,
+          "source_coast_pixels_measured": 473,
+          "blue_excess_pixels_before": 217,
+          "blue_excess_pixels_after": 156,
+          "neutral_concrete_safeguard_restored_pixels": 71,
+          "background_seam_pixels_changed": 372
+        },
+        {
+          "frame": 115,
+          "confident_rail_columns": 195,
+          "source_coast_pixels_measured": 484,
+          "blue_excess_pixels_before": 199,
+          "blue_excess_pixels_after": 148,
+          "neutral_concrete_safeguard_restored_pixels": 82,
+          "background_seam_pixels_changed": 402
+        },
+        {
+          "frame": 116,
+          "confident_rail_columns": 196,
+          "source_coast_pixels_measured": 479,
+          "blue_excess_pixels_before": 195,
+          "blue_excess_pixels_after": 148,
+          "neutral_concrete_safeguard_restored_pixels": 75,
+          "background_seam_pixels_changed": 392
+        },
+        {
+          "frame": 117,
+          "confident_rail_columns": 191,
+          "source_coast_pixels_measured": 473,
+          "blue_excess_pixels_before": 190,
+          "blue_excess_pixels_after": 160,
+          "neutral_concrete_safeguard_restored_pixels": 91,
+          "background_seam_pixels_changed": 397
+        },
+        {
+          "frame": 118,
+          "confident_rail_columns": 184,
+          "source_coast_pixels_measured": 483,
+          "blue_excess_pixels_before": 204,
+          "blue_excess_pixels_after": 166,
+          "neutral_concrete_safeguard_restored_pixels": 83,
+          "background_seam_pixels_changed": 380
+        },
+        {
+          "frame": 119,
+          "confident_rail_columns": 187,
+          "source_coast_pixels_measured": 454,
+          "blue_excess_pixels_before": 176,
+          "blue_excess_pixels_after": 146,
+          "neutral_concrete_safeguard_restored_pixels": 137,
+          "background_seam_pixels_changed": 334
+        },
+        {
+          "frame": 120,
+          "confident_rail_columns": 187,
+          "source_coast_pixels_measured": 470,
+          "blue_excess_pixels_before": 198,
+          "blue_excess_pixels_after": 157,
+          "neutral_concrete_safeguard_restored_pixels": 132,
+          "background_seam_pixels_changed": 372
+        },
+        {
+          "frame": 121,
+          "confident_rail_columns": 191,
+          "source_coast_pixels_measured": 438,
+          "blue_excess_pixels_before": 198,
+          "blue_excess_pixels_after": 168,
+          "neutral_concrete_safeguard_restored_pixels": 146,
+          "background_seam_pixels_changed": 389
+        },
+        {
+          "frame": 122,
+          "confident_rail_columns": 197,
+          "source_coast_pixels_measured": 473,
+          "blue_excess_pixels_before": 219,
+          "blue_excess_pixels_after": 178,
+          "neutral_concrete_safeguard_restored_pixels": 145,
+          "background_seam_pixels_changed": 417
+        },
+        {
+          "frame": 123,
+          "confident_rail_columns": 184,
+          "source_coast_pixels_measured": 446,
+          "blue_excess_pixels_before": 196,
+          "blue_excess_pixels_after": 168,
+          "neutral_concrete_safeguard_restored_pixels": 174,
+          "background_seam_pixels_changed": 396
+        },
+        {
+          "frame": 124,
+          "confident_rail_columns": 192,
+          "source_coast_pixels_measured": 492,
+          "blue_excess_pixels_before": 205,
+          "blue_excess_pixels_after": 183,
+          "neutral_concrete_safeguard_restored_pixels": 205,
+          "background_seam_pixels_changed": 411
+        },
+        {
+          "frame": 125,
+          "confident_rail_columns": 187,
+          "source_coast_pixels_measured": 510,
+          "blue_excess_pixels_before": 213,
+          "blue_excess_pixels_after": 175,
+          "neutral_concrete_safeguard_restored_pixels": 173,
+          "background_seam_pixels_changed": 417
+        },
+        {
+          "frame": 126,
+          "confident_rail_columns": 191,
+          "source_coast_pixels_measured": 524,
+          "blue_excess_pixels_before": 215,
+          "blue_excess_pixels_after": 175,
+          "neutral_concrete_safeguard_restored_pixels": 183,
+          "background_seam_pixels_changed": 412
+        },
+        {
+          "frame": 127,
+          "confident_rail_columns": 191,
+          "source_coast_pixels_measured": 518,
+          "blue_excess_pixels_before": 209,
+          "blue_excess_pixels_after": 167,
+          "neutral_concrete_safeguard_restored_pixels": 179,
+          "background_seam_pixels_changed": 406
+        },
+        {
+          "frame": 128,
+          "confident_rail_columns": 180,
+          "source_coast_pixels_measured": 469,
+          "blue_excess_pixels_before": 193,
+          "blue_excess_pixels_after": 145,
+          "neutral_concrete_safeguard_restored_pixels": 170,
+          "background_seam_pixels_changed": 404
+        },
+        {
+          "frame": 129,
+          "confident_rail_columns": 187,
+          "source_coast_pixels_measured": 459,
+          "blue_excess_pixels_before": 188,
+          "blue_excess_pixels_after": 143,
+          "neutral_concrete_safeguard_restored_pixels": 202,
+          "background_seam_pixels_changed": 426
+        },
+        {
+          "frame": 130,
+          "confident_rail_columns": 189,
+          "source_coast_pixels_measured": 474,
+          "blue_excess_pixels_before": 196,
+          "blue_excess_pixels_after": 156,
+          "neutral_concrete_safeguard_restored_pixels": 206,
+          "background_seam_pixels_changed": 427
+        },
+        {
+          "frame": 131,
+          "confident_rail_columns": 189,
+          "source_coast_pixels_measured": 459,
+          "blue_excess_pixels_before": 197,
+          "blue_excess_pixels_after": 149,
+          "neutral_concrete_safeguard_restored_pixels": 219,
+          "background_seam_pixels_changed": 439
+        },
+        {
+          "frame": 132,
+          "confident_rail_columns": 191,
+          "source_coast_pixels_measured": 477,
+          "blue_excess_pixels_before": 203,
+          "blue_excess_pixels_after": 157,
+          "neutral_concrete_safeguard_restored_pixels": 217,
+          "background_seam_pixels_changed": 441
+        },
+        {
+          "frame": 133,
+          "confident_rail_columns": 194,
+          "source_coast_pixels_measured": 515,
+          "blue_excess_pixels_before": 224,
+          "blue_excess_pixels_after": 181,
+          "neutral_concrete_safeguard_restored_pixels": 177,
+          "background_seam_pixels_changed": 456
+        },
+        {
+          "frame": 134,
+          "confident_rail_columns": 194,
+          "source_coast_pixels_measured": 511,
+          "blue_excess_pixels_before": 229,
+          "blue_excess_pixels_after": 190,
+          "neutral_concrete_safeguard_restored_pixels": 196,
+          "background_seam_pixels_changed": 460
+        },
+        {
+          "frame": 135,
+          "confident_rail_columns": 193,
+          "source_coast_pixels_measured": 498,
+          "blue_excess_pixels_before": 220,
+          "blue_excess_pixels_after": 186,
+          "neutral_concrete_safeguard_restored_pixels": 198,
+          "background_seam_pixels_changed": 439
+        },
+        {
+          "frame": 136,
+          "confident_rail_columns": 193,
+          "source_coast_pixels_measured": 482,
+          "blue_excess_pixels_before": 205,
+          "blue_excess_pixels_after": 181,
+          "neutral_concrete_safeguard_restored_pixels": 197,
+          "background_seam_pixels_changed": 397
+        },
+        {
+          "frame": 137,
+          "confident_rail_columns": 196,
+          "source_coast_pixels_measured": 486,
+          "blue_excess_pixels_before": 206,
+          "blue_excess_pixels_after": 170,
+          "neutral_concrete_safeguard_restored_pixels": 187,
+          "background_seam_pixels_changed": 397
+        },
+        {
+          "frame": 138,
+          "confident_rail_columns": 197,
+          "source_coast_pixels_measured": 580,
+          "blue_excess_pixels_before": 272,
+          "blue_excess_pixels_after": 198,
+          "neutral_concrete_safeguard_restored_pixels": 127,
+          "background_seam_pixels_changed": 475
+        },
+        {
+          "frame": 139,
+          "confident_rail_columns": 195,
+          "source_coast_pixels_measured": 567,
+          "blue_excess_pixels_before": 249,
+          "blue_excess_pixels_after": 193,
+          "neutral_concrete_safeguard_restored_pixels": 107,
+          "background_seam_pixels_changed": 425
+        },
+        {
+          "frame": 140,
+          "confident_rail_columns": 197,
+          "source_coast_pixels_measured": 600,
+          "blue_excess_pixels_before": 281,
+          "blue_excess_pixels_after": 206,
+          "neutral_concrete_safeguard_restored_pixels": 95,
+          "background_seam_pixels_changed": 431
+        },
+        {
+          "frame": 141,
+          "confident_rail_columns": 205,
+          "source_coast_pixels_measured": 632,
+          "blue_excess_pixels_before": 301,
+          "blue_excess_pixels_after": 228,
+          "neutral_concrete_safeguard_restored_pixels": 99,
+          "background_seam_pixels_changed": 482
+        },
+        {
+          "frame": 142,
+          "confident_rail_columns": 209,
+          "source_coast_pixels_measured": 650,
+          "blue_excess_pixels_before": 312,
+          "blue_excess_pixels_after": 248,
+          "neutral_concrete_safeguard_restored_pixels": 112,
+          "background_seam_pixels_changed": 500
+        },
+        {
+          "frame": 143,
+          "confident_rail_columns": 198,
+          "source_coast_pixels_measured": 659,
+          "blue_excess_pixels_before": 346,
+          "blue_excess_pixels_after": 252,
+          "neutral_concrete_safeguard_restored_pixels": 68,
+          "background_seam_pixels_changed": 527
+        }
+      ]
+    },
+    "median_reflection_pixels": 5004.0,
+    "median_frame_reflection_mean_abs_rgb_change": 2.6220499999999998,
+    "reflectance_frame_rows": [
+      {
+        "frame": 0,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          2.5327999591827393,
+          -1.9749000072479248
+        ],
+        "glass_paint_reflection_pixels_changed": 227,
+        "mean_rgb_change_in_pixels_changed": 0.5228
+      },
+      {
+        "frame": 1,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          2.5171000957489014,
+          -1.9807000160217285
+        ],
+        "glass_paint_reflection_pixels_changed": 229,
+        "mean_rgb_change_in_pixels_changed": 0.5779
+      },
+      {
+        "frame": 2,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          2.468100070953369,
+          -1.9941999912261963
+        ],
+        "glass_paint_reflection_pixels_changed": 247,
+        "mean_rgb_change_in_pixels_changed": 0.5722
+      },
+      {
+        "frame": 3,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          2.3826000690460205,
+          -2.0055999755859375
+        ],
+        "glass_paint_reflection_pixels_changed": 265,
+        "mean_rgb_change_in_pixels_changed": 0.5421
+      },
+      {
+        "frame": 4,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          2.262500047683716,
+          -2.0048999786376953
+        ],
+        "glass_paint_reflection_pixels_changed": 261,
+        "mean_rgb_change_in_pixels_changed": 0.5453
+      },
+      {
+        "frame": 5,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          2.1178998947143555,
+          -1.9873000383377075
+        ],
+        "glass_paint_reflection_pixels_changed": 307,
+        "mean_rgb_change_in_pixels_changed": 0.506
+      },
+      {
+        "frame": 6,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.9671000242233276,
+          -1.955899953842163
+        ],
+        "glass_paint_reflection_pixels_changed": 309,
+        "mean_rgb_change_in_pixels_changed": 0.5307
+      },
+      {
+        "frame": 7,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.830399990081787,
+          -1.920199990272522
+        ],
+        "glass_paint_reflection_pixels_changed": 289,
+        "mean_rgb_change_in_pixels_changed": 0.474
+      },
+      {
+        "frame": 8,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.7236000299453735,
+          -1.8913999795913696
+        ],
+        "glass_paint_reflection_pixels_changed": 301,
+        "mean_rgb_change_in_pixels_changed": 0.4529
+      },
+      {
+        "frame": 9,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.6552000045776367,
+          -1.8794000148773193
+        ],
+        "glass_paint_reflection_pixels_changed": 327,
+        "mean_rgb_change_in_pixels_changed": 0.4506
+      },
+      {
+        "frame": 10,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.6266000270843506,
+          -1.8911000490188599
+        ],
+        "glass_paint_reflection_pixels_changed": 366,
+        "mean_rgb_change_in_pixels_changed": 0.429
+      },
+      {
+        "frame": 11,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.6344000101089478,
+          -1.93149995803833
+        ],
+        "glass_paint_reflection_pixels_changed": 402,
+        "mean_rgb_change_in_pixels_changed": 0.461
+      },
+      {
+        "frame": 12,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.6717000007629395,
+          -2.004199981689453
+        ],
+        "glass_paint_reflection_pixels_changed": 450,
+        "mean_rgb_change_in_pixels_changed": 0.4726
+      },
+      {
+        "frame": 13,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.7285000085830688,
+          -2.109999895095825
+        ],
+        "glass_paint_reflection_pixels_changed": 478,
+        "mean_rgb_change_in_pixels_changed": 0.4812
+      },
+      {
+        "frame": 14,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.791599988937378,
+          -2.2441000938415527
+        ],
+        "glass_paint_reflection_pixels_changed": 592,
+        "mean_rgb_change_in_pixels_changed": 0.5135
+      },
+      {
+        "frame": 15,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.8461999893188477,
+          -2.395400047302246
+        ],
+        "glass_paint_reflection_pixels_changed": 600,
+        "mean_rgb_change_in_pixels_changed": 0.4728
+      },
+      {
+        "frame": 16,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.8796000480651855,
+          -2.5490000247955322
+        ],
+        "glass_paint_reflection_pixels_changed": 661,
+        "mean_rgb_change_in_pixels_changed": 0.4816
+      },
+      {
+        "frame": 17,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.8840999603271484,
+          -2.6910998821258545
+        ],
+        "glass_paint_reflection_pixels_changed": 696,
+        "mean_rgb_change_in_pixels_changed": 0.4751
+      },
+      {
+        "frame": 18,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.8589999675750732,
+          -2.812999963760376
+        ],
+        "glass_paint_reflection_pixels_changed": 767,
+        "mean_rgb_change_in_pixels_changed": 0.5037
+      },
+      {
+        "frame": 19,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.8101999759674072,
+          -2.911600112915039
+        ],
+        "glass_paint_reflection_pixels_changed": 798,
+        "mean_rgb_change_in_pixels_changed": 0.5326
+      },
+      {
+        "frame": 20,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.7476999759674072,
+          -2.9874000549316406
+        ],
+        "glass_paint_reflection_pixels_changed": 796,
+        "mean_rgb_change_in_pixels_changed": 0.5314
+      },
+      {
+        "frame": 21,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.6822999715805054,
+          -3.0409998893737793
+        ],
+        "glass_paint_reflection_pixels_changed": 855,
+        "mean_rgb_change_in_pixels_changed": 0.5485
+      },
+      {
+        "frame": 22,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.6217999458312988,
+          -3.07069993019104
+        ],
+        "glass_paint_reflection_pixels_changed": 879,
+        "mean_rgb_change_in_pixels_changed": 0.6496
+      },
+      {
+        "frame": 23,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.5688999891281128,
+          -3.0731000900268555
+        ],
+        "glass_paint_reflection_pixels_changed": 949,
+        "mean_rgb_change_in_pixels_changed": 0.7106
+      },
+      {
+        "frame": 24,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.5223000049591064,
+          -3.043800115585327
+        ],
+        "glass_paint_reflection_pixels_changed": 967,
+        "mean_rgb_change_in_pixels_changed": 0.717
+      },
+      {
+        "frame": 25,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.4788000583648682,
+          -2.9783999919891357
+        ],
+        "glass_paint_reflection_pixels_changed": 1016,
+        "mean_rgb_change_in_pixels_changed": 0.7083
+      },
+      {
+        "frame": 26,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.4362000226974487,
+          -2.8705999851226807
+        ],
+        "glass_paint_reflection_pixels_changed": 1095,
+        "mean_rgb_change_in_pixels_changed": 0.7041
+      },
+      {
+        "frame": 27,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.3945000171661377,
+          -2.7116000652313232
+        ],
+        "glass_paint_reflection_pixels_changed": 1064,
+        "mean_rgb_change_in_pixels_changed": 0.6441
+      },
+      {
+        "frame": 28,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.3550000190734863,
+          -2.489300012588501
+        ],
+        "glass_paint_reflection_pixels_changed": 1085,
+        "mean_rgb_change_in_pixels_changed": 0.5435
+      },
+      {
+        "frame": 29,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.3193999528884888,
+          -2.190000057220459
+        ],
+        "glass_paint_reflection_pixels_changed": 1029,
+        "mean_rgb_change_in_pixels_changed": 0.4726
+      },
+      {
+        "frame": 30,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.2896000146865845,
+          -1.802299976348877
+        ],
+        "glass_paint_reflection_pixels_changed": 1029,
+        "mean_rgb_change_in_pixels_changed": 0.438
+      },
+      {
+        "frame": 31,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.2698999643325806,
+          -1.3198000192642212
+        ],
+        "glass_paint_reflection_pixels_changed": 1027,
+        "mean_rgb_change_in_pixels_changed": 0.4314
+      },
+      {
+        "frame": 32,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.269700050354004,
+          -0.7439000010490417
+        ],
+        "glass_paint_reflection_pixels_changed": 1140,
+        "mean_rgb_change_in_pixels_changed": 0.4503
+      },
+      {
+        "frame": 33,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.3047000169754028,
+          -0.08389999717473984
+        ],
+        "glass_paint_reflection_pixels_changed": 1473,
+        "mean_rgb_change_in_pixels_changed": 0.4682
+      },
+      {
+        "frame": 34,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.3969000577926636,
+          0.6452000141143799
+        ],
+        "glass_paint_reflection_pixels_changed": 1665,
+        "mean_rgb_change_in_pixels_changed": 0.8314
+      },
+      {
+        "frame": 35,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.5707000494003296,
+          1.4271999597549438
+        ],
+        "glass_paint_reflection_pixels_changed": 1850,
+        "mean_rgb_change_in_pixels_changed": 1.0454
+      },
+      {
+        "frame": 36,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          1.848099946975708,
+          2.2497000694274902
+        ],
+        "glass_paint_reflection_pixels_changed": 2035,
+        "mean_rgb_change_in_pixels_changed": 1.4244
+      },
+      {
+        "frame": 37,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          2.2421000003814697,
+          3.1043999195098877
+        ],
+        "glass_paint_reflection_pixels_changed": 2190,
+        "mean_rgb_change_in_pixels_changed": 1.7231
+      },
+      {
+        "frame": 38,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          2.752500057220459,
+          3.984299898147583
+        ],
+        "glass_paint_reflection_pixels_changed": 2354,
+        "mean_rgb_change_in_pixels_changed": 2.1103
+      },
+      {
+        "frame": 39,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          3.3629000186920166,
+          4.877799987792969
+        ],
+        "glass_paint_reflection_pixels_changed": 2524,
+        "mean_rgb_change_in_pixels_changed": 2.4913
+      },
+      {
+        "frame": 40,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          4.041200160980225,
+          5.765200138092041
+        ],
+        "glass_paint_reflection_pixels_changed": 2600,
+        "mean_rgb_change_in_pixels_changed": 2.8356
+      },
+      {
+        "frame": 41,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          4.74459981918335,
+          6.6194000244140625
+        ],
+        "glass_paint_reflection_pixels_changed": 2732,
+        "mean_rgb_change_in_pixels_changed": 3.2465
+      },
+      {
+        "frame": 42,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.428699970245361,
+          7.410600185394287
+        ],
+        "glass_paint_reflection_pixels_changed": 2790,
+        "mean_rgb_change_in_pixels_changed": 3.6393
+      },
+      {
+        "frame": 43,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.058000087738037,
+          8.110600471496582
+        ],
+        "glass_paint_reflection_pixels_changed": 2828,
+        "mean_rgb_change_in_pixels_changed": 3.9776
+      },
+      {
+        "frame": 44,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.6143999099731445,
+          8.697500228881836
+        ],
+        "glass_paint_reflection_pixels_changed": 2823,
+        "mean_rgb_change_in_pixels_changed": 4.2934
+      },
+      {
+        "frame": 45,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.09660005569458,
+          9.159000396728516
+        ],
+        "glass_paint_reflection_pixels_changed": 2861,
+        "mean_rgb_change_in_pixels_changed": 4.5804
+      },
+      {
+        "frame": 46,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.513899803161621,
+          9.495800018310547
+        ],
+        "glass_paint_reflection_pixels_changed": 2907,
+        "mean_rgb_change_in_pixels_changed": 4.7724
+      },
+      {
+        "frame": 47,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.876800060272217,
+          9.721599578857422
+        ],
+        "glass_paint_reflection_pixels_changed": 3101,
+        "mean_rgb_change_in_pixels_changed": 4.9001
+      },
+      {
+        "frame": 48,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          8.192399978637695,
+          9.85949993133545
+        ],
+        "glass_paint_reflection_pixels_changed": 3050,
+        "mean_rgb_change_in_pixels_changed": 4.975
+      },
+      {
+        "frame": 49,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          8.464900016784668,
+          9.935600280761719
+        ],
+        "glass_paint_reflection_pixels_changed": 3172,
+        "mean_rgb_change_in_pixels_changed": 5.0765
+      },
+      {
+        "frame": 50,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          8.698399543762207,
+          9.973299980163574
+        ],
+        "glass_paint_reflection_pixels_changed": 3387,
+        "mean_rgb_change_in_pixels_changed": 5.1185
+      },
+      {
+        "frame": 51,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          8.898900032043457,
+          9.990099906921387
+        ],
+        "glass_paint_reflection_pixels_changed": 3472,
+        "mean_rgb_change_in_pixels_changed": 5.2315
+      },
+      {
+        "frame": 52,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.072400093078613,
+          9.996700286865234
+        ],
+        "glass_paint_reflection_pixels_changed": 3550,
+        "mean_rgb_change_in_pixels_changed": 5.2058
+      },
+      {
+        "frame": 53,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.222399711608887,
+          9.999099731445312
+        ],
+        "glass_paint_reflection_pixels_changed": 3796,
+        "mean_rgb_change_in_pixels_changed": 5.2976
+      },
+      {
+        "frame": 54,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.347800254821777,
+          9.999799728393555
+        ],
+        "glass_paint_reflection_pixels_changed": 3892,
+        "mean_rgb_change_in_pixels_changed": 5.3164
+      },
+      {
+        "frame": 55,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.445599555969238,
+          10.0
+        ],
+        "glass_paint_reflection_pixels_changed": 3967,
+        "mean_rgb_change_in_pixels_changed": 5.3919
+      },
+      {
+        "frame": 56,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.514699935913086,
+          10.0
+        ],
+        "glass_paint_reflection_pixels_changed": 4028,
+        "mean_rgb_change_in_pixels_changed": 5.5402
+      },
+      {
+        "frame": 57,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.559700012207031,
+          10.0
+        ],
+        "glass_paint_reflection_pixels_changed": 4075,
+        "mean_rgb_change_in_pixels_changed": 5.5193
+      },
+      {
+        "frame": 58,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.590700149536133,
+          10.0
+        ],
+        "glass_paint_reflection_pixels_changed": 4252,
+        "mean_rgb_change_in_pixels_changed": 5.5929
+      },
+      {
+        "frame": 59,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.61989974975586,
+          10.0
+        ],
+        "glass_paint_reflection_pixels_changed": 4354,
+        "mean_rgb_change_in_pixels_changed": 5.6046
+      },
+      {
+        "frame": 60,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.65530014038086,
+          10.0
+        ],
+        "glass_paint_reflection_pixels_changed": 4567,
+        "mean_rgb_change_in_pixels_changed": 5.5208
+      },
+      {
+        "frame": 61,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.698100090026855,
+          10.0
+        ],
+        "glass_paint_reflection_pixels_changed": 4754,
+        "mean_rgb_change_in_pixels_changed": 5.4907
+      },
+      {
+        "frame": 62,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.741800308227539,
+          10.0
+        ],
+        "glass_paint_reflection_pixels_changed": 4707,
+        "mean_rgb_change_in_pixels_changed": 5.4925
+      },
+      {
+        "frame": 63,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.7746000289917,
+          10.0
+        ],
+        "glass_paint_reflection_pixels_changed": 4974,
+        "mean_rgb_change_in_pixels_changed": 5.4441
+      },
+      {
+        "frame": 64,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.782500267028809,
+          10.0
+        ],
+        "glass_paint_reflection_pixels_changed": 5106,
+        "mean_rgb_change_in_pixels_changed": 5.3833
+      },
+      {
+        "frame": 65,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.752300262451172,
+          10.0
+        ],
+        "glass_paint_reflection_pixels_changed": 5291,
+        "mean_rgb_change_in_pixels_changed": 5.3345
+      },
+      {
+        "frame": 66,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.673500061035156,
+          9.999799728393555
+        ],
+        "glass_paint_reflection_pixels_changed": 5237,
+        "mean_rgb_change_in_pixels_changed": 5.3952
+      },
+      {
+        "frame": 67,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.541199684143066,
+          9.99940013885498
+        ],
+        "glass_paint_reflection_pixels_changed": 5365,
+        "mean_rgb_change_in_pixels_changed": 5.2628
+      },
+      {
+        "frame": 68,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.357600212097168,
+          9.998100280761719
+        ],
+        "glass_paint_reflection_pixels_changed": 5344,
+        "mean_rgb_change_in_pixels_changed": 5.2368
+      },
+      {
+        "frame": 69,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          9.133199691772461,
+          9.994600296020508
+        ],
+        "glass_paint_reflection_pixels_changed": 5481,
+        "mean_rgb_change_in_pixels_changed": 5.1348
+      },
+      {
+        "frame": 70,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          8.885100364685059,
+          9.986499786376953
+        ],
+        "glass_paint_reflection_pixels_changed": 5479,
+        "mean_rgb_change_in_pixels_changed": 5.0847
+      },
+      {
+        "frame": 71,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          8.634599685668945,
+          9.970000267028809
+        ],
+        "glass_paint_reflection_pixels_changed": 5613,
+        "mean_rgb_change_in_pixels_changed": 4.9194
+      },
+      {
+        "frame": 72,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          8.402199745178223,
+          9.9399995803833
+        ],
+        "glass_paint_reflection_pixels_changed": 5503,
+        "mean_rgb_change_in_pixels_changed": 4.9123
+      },
+      {
+        "frame": 73,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          8.202699661254883,
+          9.891200065612793
+        ],
+        "glass_paint_reflection_pixels_changed": 5583,
+        "mean_rgb_change_in_pixels_changed": 4.7581
+      },
+      {
+        "frame": 74,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          8.041000366210938,
+          9.820300102233887
+        ],
+        "glass_paint_reflection_pixels_changed": 5609,
+        "mean_rgb_change_in_pixels_changed": 4.6683
+      },
+      {
+        "frame": 75,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.912600040435791,
+          9.727100372314453
+        ],
+        "glass_paint_reflection_pixels_changed": 5760,
+        "mean_rgb_change_in_pixels_changed": 4.6059
+      },
+      {
+        "frame": 76,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.80649995803833,
+          9.615300178527832
+        ],
+        "glass_paint_reflection_pixels_changed": 5715,
+        "mean_rgb_change_in_pixels_changed": 4.4868
+      },
+      {
+        "frame": 77,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.711699962615967,
+          9.490699768066406
+        ],
+        "glass_paint_reflection_pixels_changed": 6120,
+        "mean_rgb_change_in_pixels_changed": 4.3036
+      },
+      {
+        "frame": 78,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.621799945831299,
+          9.358099937438965
+        ],
+        "glass_paint_reflection_pixels_changed": 6237,
+        "mean_rgb_change_in_pixels_changed": 4.1997
+      },
+      {
+        "frame": 79,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.535999774932861,
+          9.218700408935547
+        ],
+        "glass_paint_reflection_pixels_changed": 6432,
+        "mean_rgb_change_in_pixels_changed": 4.1024
+      },
+      {
+        "frame": 80,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.457399845123291,
+          9.068300247192383
+        ],
+        "glass_paint_reflection_pixels_changed": 6405,
+        "mean_rgb_change_in_pixels_changed": 4.0145
+      },
+      {
+        "frame": 81,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.388599872589111,
+          8.89900016784668
+        ],
+        "glass_paint_reflection_pixels_changed": 6483,
+        "mean_rgb_change_in_pixels_changed": 3.868
+      },
+      {
+        "frame": 82,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.329100131988525,
+          8.70359992980957
+        ],
+        "glass_paint_reflection_pixels_changed": 6492,
+        "mean_rgb_change_in_pixels_changed": 3.8013
+      },
+      {
+        "frame": 83,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.27400016784668,
+          8.4798002243042
+        ],
+        "glass_paint_reflection_pixels_changed": 6726,
+        "mean_rgb_change_in_pixels_changed": 3.7321
+      },
+      {
+        "frame": 84,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.2154998779296875,
+          8.233699798583984
+        ],
+        "glass_paint_reflection_pixels_changed": 6733,
+        "mean_rgb_change_in_pixels_changed": 3.6437
+      },
+      {
+        "frame": 85,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.146500110626221,
+          7.978499889373779
+        ],
+        "glass_paint_reflection_pixels_changed": 6693,
+        "mean_rgb_change_in_pixels_changed": 3.501
+      },
+      {
+        "frame": 86,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          7.063399791717529,
+          7.728600025177002
+        ],
+        "glass_paint_reflection_pixels_changed": 6611,
+        "mean_rgb_change_in_pixels_changed": 3.5263
+      },
+      {
+        "frame": 87,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.968800067901611,
+          7.492800235748291
+        ],
+        "glass_paint_reflection_pixels_changed": 6561,
+        "mean_rgb_change_in_pixels_changed": 3.4311
+      },
+      {
+        "frame": 88,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.870999813079834,
+          7.270500183105469
+        ],
+        "glass_paint_reflection_pixels_changed": 6508,
+        "mean_rgb_change_in_pixels_changed": 3.3806
+      },
+      {
+        "frame": 89,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.780600070953369,
+          7.053899765014648
+        ],
+        "glass_paint_reflection_pixels_changed": 6685,
+        "mean_rgb_change_in_pixels_changed": 3.2874
+      },
+      {
+        "frame": 90,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.706099987030029,
+          6.835400104522705
+        ],
+        "glass_paint_reflection_pixels_changed": 6516,
+        "mean_rgb_change_in_pixels_changed": 3.1617
+      },
+      {
+        "frame": 91,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.650000095367432,
+          6.613100051879883
+        ],
+        "glass_paint_reflection_pixels_changed": 6559,
+        "mean_rgb_change_in_pixels_changed": 3.0988
+      },
+      {
+        "frame": 92,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.607600212097168,
+          6.392600059509277
+        ],
+        "glass_paint_reflection_pixels_changed": 6342,
+        "mean_rgb_change_in_pixels_changed": 3.0889
+      },
+      {
+        "frame": 93,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.570199966430664,
+          6.1828999519348145
+        ],
+        "glass_paint_reflection_pixels_changed": 6340,
+        "mean_rgb_change_in_pixels_changed": 3.0239
+      },
+      {
+        "frame": 94,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.530399799346924,
+          5.990600109100342
+        ],
+        "glass_paint_reflection_pixels_changed": 6199,
+        "mean_rgb_change_in_pixels_changed": 3.0291
+      },
+      {
+        "frame": 95,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.484600067138672,
+          5.816299915313721
+        ],
+        "glass_paint_reflection_pixels_changed": 6203,
+        "mean_rgb_change_in_pixels_changed": 2.9889
+      },
+      {
+        "frame": 96,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.4344000816345215,
+          5.65500020980835
+        ],
+        "glass_paint_reflection_pixels_changed": 6112,
+        "mean_rgb_change_in_pixels_changed": 2.9653
+      },
+      {
+        "frame": 97,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.384300231933594,
+          5.499199867248535
+        ],
+        "glass_paint_reflection_pixels_changed": 6221,
+        "mean_rgb_change_in_pixels_changed": 2.8961
+      },
+      {
+        "frame": 98,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.339700222015381,
+          5.3429999351501465
+        ],
+        "glass_paint_reflection_pixels_changed": 6222,
+        "mean_rgb_change_in_pixels_changed": 2.8759
+      },
+      {
+        "frame": 99,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.304900169372559,
+          5.183499813079834
+        ],
+        "glass_paint_reflection_pixels_changed": 6364,
+        "mean_rgb_change_in_pixels_changed": 2.8122
+      },
+      {
+        "frame": 100,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.282400131225586,
+          5.020299911499023
+        ],
+        "glass_paint_reflection_pixels_changed": 6087,
+        "mean_rgb_change_in_pixels_changed": 2.8454
+      },
+      {
+        "frame": 101,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.2718000411987305,
+          4.854599952697754
+        ],
+        "glass_paint_reflection_pixels_changed": 6243,
+        "mean_rgb_change_in_pixels_changed": 2.6996
+      },
+      {
+        "frame": 102,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.268400192260742,
+          4.688899993896484
+        ],
+        "glass_paint_reflection_pixels_changed": 6105,
+        "mean_rgb_change_in_pixels_changed": 2.6842
+      },
+      {
+        "frame": 103,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.262599945068359,
+          4.526000022888184
+        ],
+        "glass_paint_reflection_pixels_changed": 6139,
+        "mean_rgb_change_in_pixels_changed": 2.6396
+      },
+      {
+        "frame": 104,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.242499828338623,
+          4.369200229644775
+        ],
+        "glass_paint_reflection_pixels_changed": 6116,
+        "mean_rgb_change_in_pixels_changed": 2.5718
+      },
+      {
+        "frame": 105,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.198299884796143,
+          4.22130012512207
+        ],
+        "glass_paint_reflection_pixels_changed": 6284,
+        "mean_rgb_change_in_pixels_changed": 2.5067
+      },
+      {
+        "frame": 106,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.126399993896484,
+          4.084400177001953
+        ],
+        "glass_paint_reflection_pixels_changed": 6177,
+        "mean_rgb_change_in_pixels_changed": 2.4542
+      },
+      {
+        "frame": 107,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          6.0320000648498535,
+          3.960200071334839
+        ],
+        "glass_paint_reflection_pixels_changed": 6434,
+        "mean_rgb_change_in_pixels_changed": 2.3711
+      },
+      {
+        "frame": 108,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.926799774169922,
+          3.850100040435791
+        ],
+        "glass_paint_reflection_pixels_changed": 6324,
+        "mean_rgb_change_in_pixels_changed": 2.3555
+      },
+      {
+        "frame": 109,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.825399875640869,
+          3.7534000873565674
+        ],
+        "glass_paint_reflection_pixels_changed": 6284,
+        "mean_rgb_change_in_pixels_changed": 2.3265
+      },
+      {
+        "frame": 110,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.7399001121521,
+          3.665800094604492
+        ],
+        "glass_paint_reflection_pixels_changed": 6154,
+        "mean_rgb_change_in_pixels_changed": 2.2709
+      },
+      {
+        "frame": 111,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.676499843597412,
+          3.5792999267578125
+        ],
+        "glass_paint_reflection_pixels_changed": 6055,
+        "mean_rgb_change_in_pixels_changed": 2.2644
+      },
+      {
+        "frame": 112,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.6346001625061035,
+          3.4853999614715576
+        ],
+        "glass_paint_reflection_pixels_changed": 5985,
+        "mean_rgb_change_in_pixels_changed": 2.2627
+      },
+      {
+        "frame": 113,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.608699798583984,
+          3.3796000480651855
+        ],
+        "glass_paint_reflection_pixels_changed": 6105,
+        "mean_rgb_change_in_pixels_changed": 2.1907
+      },
+      {
+        "frame": 114,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.59089994430542,
+          3.2655999660491943
+        ],
+        "glass_paint_reflection_pixels_changed": 5980,
+        "mean_rgb_change_in_pixels_changed": 2.2028
+      },
+      {
+        "frame": 115,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.57390022277832,
+          3.155900001525879
+        ],
+        "glass_paint_reflection_pixels_changed": 5904,
+        "mean_rgb_change_in_pixels_changed": 2.1783
+      },
+      {
+        "frame": 116,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.552499771118164,
+          3.068700075149536
+        ],
+        "glass_paint_reflection_pixels_changed": 5714,
+        "mean_rgb_change_in_pixels_changed": 2.2
+      },
+      {
+        "frame": 117,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.523600101470947,
+          3.0220999717712402
+        ],
+        "glass_paint_reflection_pixels_changed": 5775,
+        "mean_rgb_change_in_pixels_changed": 2.1631
+      },
+      {
+        "frame": 118,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.486499786376953,
+          3.02839994430542
+        ],
+        "glass_paint_reflection_pixels_changed": 5615,
+        "mean_rgb_change_in_pixels_changed": 2.2022
+      },
+      {
+        "frame": 119,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.442999839782715,
+          3.091200113296509
+        ],
+        "glass_paint_reflection_pixels_changed": 5324,
+        "mean_rgb_change_in_pixels_changed": 2.2513
+      },
+      {
+        "frame": 120,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.3968000411987305,
+          3.2039999961853027
+        ],
+        "glass_paint_reflection_pixels_changed": 5331,
+        "mean_rgb_change_in_pixels_changed": 2.3202
+      },
+      {
+        "frame": 121,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.353000164031982,
+          3.3519999980926514
+        ],
+        "glass_paint_reflection_pixels_changed": 5578,
+        "mean_rgb_change_in_pixels_changed": 2.3076
+      },
+      {
+        "frame": 122,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.315700054168701,
+          3.516400098800659
+        ],
+        "glass_paint_reflection_pixels_changed": 5438,
+        "mean_rgb_change_in_pixels_changed": 2.3854
+      },
+      {
+        "frame": 123,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.2866997718811035,
+          3.67930006980896
+        ],
+        "glass_paint_reflection_pixels_changed": 5620,
+        "mean_rgb_change_in_pixels_changed": 2.3425
+      },
+      {
+        "frame": 124,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.264100074768066,
+          3.8280999660491943
+        ],
+        "glass_paint_reflection_pixels_changed": 5399,
+        "mean_rgb_change_in_pixels_changed": 2.4337
+      },
+      {
+        "frame": 125,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.2444000244140625,
+          3.95770001411438
+        ],
+        "glass_paint_reflection_pixels_changed": 5429,
+        "mean_rgb_change_in_pixels_changed": 2.4567
+      },
+      {
+        "frame": 126,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.224100112915039,
+          4.0696001052856445
+        ],
+        "glass_paint_reflection_pixels_changed": 5372,
+        "mean_rgb_change_in_pixels_changed": 2.4767
+      },
+      {
+        "frame": 127,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.202600002288818,
+          4.168700218200684
+        ],
+        "glass_paint_reflection_pixels_changed": 5299,
+        "mean_rgb_change_in_pixels_changed": 2.5113
+      },
+      {
+        "frame": 128,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.181600093841553,
+          4.261499881744385
+        ],
+        "glass_paint_reflection_pixels_changed": 5129,
+        "mean_rgb_change_in_pixels_changed": 2.5666
+      },
+      {
+        "frame": 129,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.16379976272583,
+          4.35260009765625
+        ],
+        "glass_paint_reflection_pixels_changed": 5107,
+        "mean_rgb_change_in_pixels_changed": 2.5816
+      },
+      {
+        "frame": 130,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.151199817657471,
+          4.444399833679199
+        ],
+        "glass_paint_reflection_pixels_changed": 5055,
+        "mean_rgb_change_in_pixels_changed": 2.5997
+      },
+      {
+        "frame": 131,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.144400119781494,
+          4.535699844360352
+        ],
+        "glass_paint_reflection_pixels_changed": 5116,
+        "mean_rgb_change_in_pixels_changed": 2.5952
+      },
+      {
+        "frame": 132,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.142199993133545,
+          4.622700214385986
+        ],
+        "glass_paint_reflection_pixels_changed": 5101,
+        "mean_rgb_change_in_pixels_changed": 2.5912
+      },
+      {
+        "frame": 133,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.143099784851074,
+          4.700300216674805
+        ],
+        "glass_paint_reflection_pixels_changed": 5152,
+        "mean_rgb_change_in_pixels_changed": 2.5847
+      },
+      {
+        "frame": 134,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.1458001136779785,
+          4.763500213623047
+        ],
+        "glass_paint_reflection_pixels_changed": 5034,
+        "mean_rgb_change_in_pixels_changed": 2.6329
+      },
+      {
+        "frame": 135,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.14900016784668,
+          4.808800220489502
+        ],
+        "glass_paint_reflection_pixels_changed": 5115,
+        "mean_rgb_change_in_pixels_changed": 2.6158
+      },
+      {
+        "frame": 136,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.151700019836426,
+          4.8358001708984375
+        ],
+        "glass_paint_reflection_pixels_changed": 4971,
+        "mean_rgb_change_in_pixels_changed": 2.65
+      },
+      {
+        "frame": 137,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.1528000831604,
+          4.846799850463867
+        ],
+        "glass_paint_reflection_pixels_changed": 4838,
+        "mean_rgb_change_in_pixels_changed": 2.6401
+      },
+      {
+        "frame": 138,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.151599884033203,
+          4.8471999168396
+        ],
+        "glass_paint_reflection_pixels_changed": 4747,
+        "mean_rgb_change_in_pixels_changed": 2.6666
+      },
+      {
+        "frame": 139,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.1479997634887695,
+          4.843200206756592
+        ],
+        "glass_paint_reflection_pixels_changed": 4745,
+        "mean_rgb_change_in_pixels_changed": 2.6344
+      },
+      {
+        "frame": 140,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.142499923706055,
+          4.839900016784668
+        ],
+        "glass_paint_reflection_pixels_changed": 4597,
+        "mean_rgb_change_in_pixels_changed": 2.64
+      },
+      {
+        "frame": 141,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.136600017547607,
+          4.839200019836426
+        ],
+        "glass_paint_reflection_pixels_changed": 4602,
+        "mean_rgb_change_in_pixels_changed": 2.6255
+      },
+      {
+        "frame": 142,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.131999969482422,
+          4.840199947357178
+        ],
+        "glass_paint_reflection_pixels_changed": 4574,
+        "mean_rgb_change_in_pixels_changed": 2.6186
+      },
+      {
+        "frame": 143,
+        "sample": "matching lower background area",
+        "source_to_museum_reference_chroma_ab": [
+          5.130300045013428,
+          4.84089994430542
+        ],
+        "glass_paint_reflection_pixels_changed": 4528,
+        "mean_rgb_change_in_pixels_changed": 2.6379
+      }
+    ],
+    "preview_video_sha256": {
+      "geometry": "b5c133542c617ac2d12d81b25ee68f415fea8ef1faad0e2c8f1183f795692e0e",
+      "full": "513c8ea77f3e6fe65b1292f093ff3ef36d3588b714f514b937ecc775b4298c18"
+    },
+    "local_cpu_including_preview_save_s": 14.336,
+    "new_h3_calls": 0,
+    "new_hypit_calls": 0
+  },
+  "editable_core_frames": 144,
+  "pre_encode_ablation": {
+    "latent_only": {
+      "source_to_guide": {
+        "frames": 144,
+        "median_frame_rgb_mae": 46.56654665158776,
+        "p95_frame_rgb_mae": 47.531709101187865
+      },
+      "candidate_to_guide": {
+        "frames": 144,
+        "median_frame_rgb_mae": 4.147521592277535,
+        "p95_frame_rgb_mae": 4.336265380249505
+      },
+      "candidate_to_source_in_edit": {
+        "frames": 144,
+        "median_frame_rgb_mae": 49.65739884150853,
+        "p95_frame_rgb_mae": 50.7063897688502
+      },
+      "candidate_to_source_in_protected": {
+        "road_barrier": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "vehicle": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "driver": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "lamps": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "outside": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        }
+      }
+    },
+    "isolated": {
+      "source_to_guide": {
+        "frames": 144,
+        "median_frame_rgb_mae": 46.56654665158776,
+        "p95_frame_rgb_mae": 47.531709101187865
+      },
+      "candidate_to_guide": {
+        "frames": 144,
+        "median_frame_rgb_mae": 4.120769963658293,
+        "p95_frame_rgb_mae": 4.388607016984732
+      },
+      "candidate_to_source_in_edit": {
+        "frames": 144,
+        "median_frame_rgb_mae": 49.59202128056212,
+        "p95_frame_rgb_mae": 50.7146584178538
+      },
+      "candidate_to_source_in_protected": {
+        "road_barrier": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "vehicle": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "driver": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "lamps": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "outside": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        }
+      }
+    },
+    "isolated_with_guide_detail": {
+      "source_to_guide": {
+        "frames": 144,
+        "median_frame_rgb_mae": 46.56654665158776,
+        "p95_frame_rgb_mae": 47.531709101187865
+      },
+      "candidate_to_guide": {
+        "frames": 144,
+        "median_frame_rgb_mae": 3.8812606820491373,
+        "p95_frame_rgb_mae": 4.090025043887926
+      },
+      "candidate_to_source_in_edit": {
+        "frames": 144,
+        "median_frame_rgb_mae": 49.5725503525953,
+        "p95_frame_rgb_mae": 50.69031113485986
+      },
+      "candidate_to_source_in_protected": {
+        "road_barrier": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "vehicle": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "driver": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "lamps": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        },
+        "outside": {
+          "frames": 144,
+          "median_frame_rgb_mae": 0.0,
+          "p95_frame_rgb_mae": 0.0
+        }
+      }
+    }
+  },
+  "outside_edit_pixels_changed_before_encoding": 0,
+  "actual_hypit_delivery": {
+    "source_to_guide": {
+      "frames": 144,
+      "median_frame_rgb_mae": 46.58362818075287,
+      "p95_frame_rgb_mae": 47.54833916978749
+    },
+    "candidate_to_guide": {
+      "frames": 144,
+      "median_frame_rgb_mae": 4.027940188923438,
+      "p95_frame_rgb_mae": 4.26323890638429
+    },
+    "candidate_to_source_in_edit": {
+      "frames": 144,
+      "median_frame_rgb_mae": 49.71232980932233,
+      "p95_frame_rgb_mae": 50.88233844083361
+    },
+    "candidate_to_source_in_protected": {
+      "road_barrier": {
+        "frames": 144,
+        "median_frame_rgb_mae": 0.6313089827329321,
+        "p95_frame_rgb_mae": 0.6764469659614148
+      },
+      "vehicle": {
+        "frames": 144,
+        "median_frame_rgb_mae": 1.171200361359256,
+        "p95_frame_rgb_mae": 1.3106430223392473
+      },
+      "driver": {
+        "frames": 144,
+        "median_frame_rgb_mae": 1.143519032606143,
+        "p95_frame_rgb_mae": 1.2819767007489038
+      },
+      "lamps": {
+        "frames": 144,
+        "median_frame_rgb_mae": 1.3565030146425496,
+        "p95_frame_rgb_mae": 1.5653112349677498
+      },
+      "outside": {
+        "frames": 144,
+        "median_frame_rgb_mae": 0.7985685182351323,
+        "p95_frame_rgb_mae": 0.8819132400914721
+      }
+    }
+  },
+  "native": {
+    "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "original_h3_vae_native_shape": [
+      1,
+      24,
+      47,
+      24,
+      36
+    ],
+    "native_resolution": [
+      576,
+      384
+    ],
+    "variant_text_to_video_calls": 0,
+    "main_model_denoising_steps": 0,
+    "resident_processes_unchanged": true,
+    "strength": 1.07,
+    "weight_interventions": {
+      "angular-museum": {
+        "projection": "post_quant_conv",
+        "rank": 3,
+        "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+        "production_weight_written": false,
+        "heldout_activation_rmse_before": 0.015915885409076402,
+        "heldout_activation_rmse_after": 0.015170798098933668,
+        "heldout_cells": 1017,
+        "training_cells": 2944,
+        "equivalent_forward_max_abs_error": 3.216866343962177e-08,
+        "relative_weight_frobenius_change": 0.034
+      }
+    },
+    "encodes": {
+      "original": {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "operation": "encode",
+        "worker": 2,
+        "input_sha256": "6788571b084fc17545843ba9abe4d66845bb1fb01578fda4b7b3e480eeeca8d4",
+        "output_sha256": "444ddf69d7cccc1ffb4c421901f655caf04cac73390cad2707129c9eb19db318",
+        "prompt_id": "cf8a5789-b9cb-4561-a81d-3c96ecb1b789",
+        "graph": {
+          "1": {
+            "class_type": "VAELoader",
+            "inputs": {
+              "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+            }
+          },
+          "2": {
+            "class_type": "LoadVideo",
+            "inputs": {
+              "file": "latent-ad-encode-6788571b084fc17545843ba9abe4d66845bb1fb01578fda4b7b3e480eeeca8d4.mp4"
+            }
+          },
+          "3": {
+            "class_type": "GetVideoComponents",
+            "inputs": {
+              "video": [
+                "2",
+                0
+              ]
+            }
+          },
+          "4": {
+            "class_type": "VAEEncode",
+            "inputs": {
+              "vae": [
+                "1",
+                0
+              ],
+              "pixels": [
+                "3",
+                0
+              ]
+            }
+          },
+          "5": {
+            "class_type": "SaveLatent",
+            "inputs": {
+              "samples": [
+                "4",
+                0
+              ],
+              "filename_prefix": "lienyu-vae-latent-ad/latent-ad-encode-6788571b084fc17545843ba9abe4d66845bb1fb01578fda4b7b3e480eeeca8d4"
+            }
+          }
+        },
+        "seconds": 7.035,
+        "cache_hit": true,
+        "verified_vae_only_budget": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "weight_bytes": 2811065184,
+          "memory_estimator_sha256": "f4f7599f363655741466fe105c35e4112161060229ce119978889f3acf6d0b23",
+          "tile_implementation_sha256": "72b513c6df9386c9eb8eb18d9fff815e30680585dcd7709bff650894f180205b",
+          "encoder_tile_frames": 17,
+          "target_resolution": [
+            576,
+            384
+          ],
+          "max_input_frames": 158,
+          "reserve_bytes": 3221225472,
+          "weight_resident_upper_bytes": 11244260736,
+          "encode_activation_upper_bytes": 5503171410,
+          "decode_activation_upper_bytes": 2480228398,
+          "encode_required_free_bytes": 19968657618,
+          "decode_required_free_bytes": 16945714606
+        },
+        "free_bytes_before_operation": [
+          21302914560,
+          21611928064
+        ]
+      },
+      "angular-museum": {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "operation": "encode",
+        "worker": 2,
+        "input_sha256": "ab104541f935118d23cf79ca146413cac4fa261b7cc74b442381979032d6635a",
+        "output_sha256": "6263ef9520321d467ecff41439d64531856036f235d3c2be48e27dc4e50496ad",
+        "prompt_id": "4a442991-d1a6-4f12-8fbf-b83f7346c586",
+        "graph": {
+          "1": {
+            "class_type": "VAELoader",
+            "inputs": {
+              "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+            }
+          },
+          "2": {
+            "class_type": "LoadVideo",
+            "inputs": {
+              "file": "latent-ad-encode-ab104541f935118d23cf79ca146413cac4fa261b7cc74b442381979032d6635a.mp4"
+            }
+          },
+          "3": {
+            "class_type": "GetVideoComponents",
+            "inputs": {
+              "video": [
+                "2",
+                0
+              ]
+            }
+          },
+          "4": {
+            "class_type": "VAEEncode",
+            "inputs": {
+              "vae": [
+                "1",
+                0
+              ],
+              "pixels": [
+                "3",
+                0
+              ]
+            }
+          },
+          "5": {
+            "class_type": "SaveLatent",
+            "inputs": {
+              "samples": [
+                "4",
+                0
+              ],
+              "filename_prefix": "lienyu-vae-latent-ad/latent-ad-encode-ab104541f935118d23cf79ca146413cac4fa261b7cc74b442381979032d6635a"
+            }
+          }
+        },
+        "seconds": 7.049,
+        "cache_hit": false,
+        "verified_vae_only_budget": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "weight_bytes": 2811065184,
+          "memory_estimator_sha256": "f4f7599f363655741466fe105c35e4112161060229ce119978889f3acf6d0b23",
+          "tile_implementation_sha256": "72b513c6df9386c9eb8eb18d9fff815e30680585dcd7709bff650894f180205b",
+          "encoder_tile_frames": 17,
+          "target_resolution": [
+            576,
+            384
+          ],
+          "max_input_frames": 158,
+          "reserve_bytes": 3221225472,
+          "weight_resident_upper_bytes": 11244260736,
+          "encode_activation_upper_bytes": 5503171410,
+          "decode_activation_upper_bytes": 2480228398,
+          "encode_required_free_bytes": 19968657618,
+          "decode_required_free_bytes": 16945714606
+        },
+        "free_bytes_before_operation": [
+          21302914560,
+          21611928064
+        ]
+      }
+    },
+    "decodes": {
+      "original": {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "operation": "decode",
+        "worker": 2,
+        "input_sha256": "444ddf69d7cccc1ffb4c421901f655caf04cac73390cad2707129c9eb19db318",
+        "output_sha256": "b1e75da64a1d1c1a33b120d0d7feda5e6f835e545063c63cd07cd3ecde4516b4",
+        "prompt_id": "b324a74d-4c8e-4a65-99ee-d220e392b78b",
+        "graph": {
+          "1": {
+            "class_type": "VAELoader",
+            "inputs": {
+              "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+            }
+          },
+          "2": {
+            "class_type": "LoadLatent",
+            "inputs": {
+              "latent": "latent-ad-decode-444ddf69d7cccc1ffb4c421901f655caf04cac73390cad2707129c9eb19db318.latent"
+            }
+          },
+          "3": {
+            "class_type": "VAEDecode",
+            "inputs": {
+              "vae": [
+                "1",
+                0
+              ],
+              "samples": [
+                "2",
+                0
+              ]
+            }
+          },
+          "4": {
+            "class_type": "ImageFromBatch",
+            "inputs": {
+              "image": [
+                "3",
+                0
+              ],
+              "batch_index": 0,
+              "length": 144
+            }
+          },
+          "5": {
+            "class_type": "CreateVideo",
+            "inputs": {
+              "images": [
+                "4",
+                0
+              ],
+              "fps": 24.0
+            }
+          },
+          "6": {
+            "class_type": "SaveVideo",
+            "inputs": {
+              "video": [
+                "5",
+                0
+              ],
+              "filename_prefix": "lienyu-vae-latent-ad/latent-ad-decode-444ddf69d7cccc1ffb4c421901f655caf04cac73390cad2707129c9eb19db318",
+              "format": "mp4",
+              "codec": "h264"
+            }
+          }
+        },
+        "seconds": 11.029,
+        "cache_hit": true,
+        "verified_vae_only_budget": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "weight_bytes": 2811065184,
+          "memory_estimator_sha256": "f4f7599f363655741466fe105c35e4112161060229ce119978889f3acf6d0b23",
+          "tile_implementation_sha256": "72b513c6df9386c9eb8eb18d9fff815e30680585dcd7709bff650894f180205b",
+          "encoder_tile_frames": 17,
+          "target_resolution": [
+            576,
+            384
+          ],
+          "max_input_frames": 158,
+          "reserve_bytes": 3221225472,
+          "weight_resident_upper_bytes": 11244260736,
+          "encode_activation_upper_bytes": 5503171410,
+          "decode_activation_upper_bytes": 2480228398,
+          "encode_required_free_bytes": 19968657618,
+          "decode_required_free_bytes": 16945714606
+        },
+        "free_bytes_before_operation": [
+          60987809792,
+          64547432960
+        ]
+      },
+      "angular-museum-latent-only": {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "operation": "decode",
+        "worker": 2,
+        "input_sha256": "bd0bb310149b2892e32ebde703de948a30e834c088985fafb89d9d1084a240a2",
+        "output_sha256": "62c2440f62bafb63a0f9552d04b033df25abaff0421b66a4172e1ffe95bdb4a1",
+        "prompt_id": "c3105cae-9dfc-4c8e-8867-43142a17e4d5",
+        "graph": {
+          "1": {
+            "class_type": "VAELoader",
+            "inputs": {
+              "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+            }
+          },
+          "2": {
+            "class_type": "LoadLatent",
+            "inputs": {
+              "latent": "latent-ad-decode-bd0bb310149b2892e32ebde703de948a30e834c088985fafb89d9d1084a240a2.latent"
+            }
+          },
+          "3": {
+            "class_type": "VAEDecode",
+            "inputs": {
+              "vae": [
+                "1",
+                0
+              ],
+              "samples": [
+                "2",
+                0
+              ]
+            }
+          },
+          "4": {
+            "class_type": "ImageFromBatch",
+            "inputs": {
+              "image": [
+                "3",
+                0
+              ],
+              "batch_index": 0,
+              "length": 144
+            }
+          },
+          "5": {
+            "class_type": "CreateVideo",
+            "inputs": {
+              "images": [
+                "4",
+                0
+              ],
+              "fps": 24.0
+            }
+          },
+          "6": {
+            "class_type": "SaveVideo",
+            "inputs": {
+              "video": [
+                "5",
+                0
+              ],
+              "filename_prefix": "lienyu-vae-latent-ad/latent-ad-decode-bd0bb310149b2892e32ebde703de948a30e834c088985fafb89d9d1084a240a2",
+              "format": "mp4",
+              "codec": "h264"
+            }
+          }
+        },
+        "seconds": 11.03,
+        "cache_hit": false,
+        "verified_vae_only_budget": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "weight_bytes": 2811065184,
+          "memory_estimator_sha256": "f4f7599f363655741466fe105c35e4112161060229ce119978889f3acf6d0b23",
+          "tile_implementation_sha256": "72b513c6df9386c9eb8eb18d9fff815e30680585dcd7709bff650894f180205b",
+          "encoder_tile_frames": 17,
+          "target_resolution": [
+            576,
+            384
+          ],
+          "max_input_frames": 158,
+          "reserve_bytes": 3221225472,
+          "weight_resident_upper_bytes": 11244260736,
+          "encode_activation_upper_bytes": 5503171410,
+          "decode_activation_upper_bytes": 2480228398,
+          "encode_required_free_bytes": 19968657618,
+          "decode_required_free_bytes": 16945714606
+        },
+        "free_bytes_before_operation": [
+          60988067840,
+          64547432960
+        ]
+      },
+      "angular-museum-isolated": {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "operation": "decode",
+        "worker": 2,
+        "input_sha256": "9955eece162c7095b2a80f33996743d8a1e2c6fa8db3747752a94bdc67d8583a",
+        "output_sha256": "7e33d29fe826552b9f97c93e34ec0d1458f5ca662026775c958414bf32f530a8",
+        "prompt_id": "9c9ef922-4b14-458f-8659-a750d67a124f",
+        "graph": {
+          "1": {
+            "class_type": "VAELoader",
+            "inputs": {
+              "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+            }
+          },
+          "2": {
+            "class_type": "LoadLatent",
+            "inputs": {
+              "latent": "latent-ad-decode-9955eece162c7095b2a80f33996743d8a1e2c6fa8db3747752a94bdc67d8583a.latent"
+            }
+          },
+          "3": {
+            "class_type": "VAEDecode",
+            "inputs": {
+              "vae": [
+                "1",
+                0
+              ],
+              "samples": [
+                "2",
+                0
+              ]
+            }
+          },
+          "4": {
+            "class_type": "ImageFromBatch",
+            "inputs": {
+              "image": [
+                "3",
+                0
+              ],
+              "batch_index": 0,
+              "length": 144
+            }
+          },
+          "5": {
+            "class_type": "CreateVideo",
+            "inputs": {
+              "images": [
+                "4",
+                0
+              ],
+              "fps": 24.0
+            }
+          },
+          "6": {
+            "class_type": "SaveVideo",
+            "inputs": {
+              "video": [
+                "5",
+                0
+              ],
+              "filename_prefix": "lienyu-vae-latent-ad/latent-ad-decode-9955eece162c7095b2a80f33996743d8a1e2c6fa8db3747752a94bdc67d8583a",
+              "format": "mp4",
+              "codec": "h264"
+            }
+          }
+        },
+        "seconds": 11.028,
+        "cache_hit": false,
+        "verified_vae_only_budget": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "weight_bytes": 2811065184,
+          "memory_estimator_sha256": "f4f7599f363655741466fe105c35e4112161060229ce119978889f3acf6d0b23",
+          "tile_implementation_sha256": "72b513c6df9386c9eb8eb18d9fff815e30680585dcd7709bff650894f180205b",
+          "encoder_tile_frames": 17,
+          "target_resolution": [
+            576,
+            384
+          ],
+          "max_input_frames": 158,
+          "reserve_bytes": 3221225472,
+          "weight_resident_upper_bytes": 11244260736,
+          "encode_activation_upper_bytes": 5503171410,
+          "decode_activation_upper_bytes": 2480228398,
+          "encode_required_free_bytes": 19968657618,
+          "decode_required_free_bytes": 16945714606
+        },
+        "free_bytes_before_operation": [
+          60987809792,
+          64547432960
+        ]
+      }
+    },
+    "latent_changed_cells_outside_support": 0
+  },
+  "hypit": {
+    "scope": "one actual same-shot part replacement and its original Hypit comparison",
+    "original_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "master": {
+      "file_sha256": "d59a2ab436a5612512cd5f20715520f1c5bde4b73cc943531826ff83635c4738",
+      "hypit_picture_archive_sha256": "6485de12e1784856db79ba243e8a6a312a8f2750f7bf1884575a329a866e5030",
+      "decoded_rgb_frames_sha256": "b4faeb439ec80b969f6a875a9da8cbe069845307b1a6f63be8246a8cb264cbdf",
+      "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "decoded_frames": 144,
+      "id": "master",
+      "file": "master.mp4",
+      "source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+      "original_input_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "hypit_build_id": "bld_20261203T054448967Z_9E5109AD87",
+      "delivery_crf": 1
+    },
+    "variant": {
+      "file_sha256": "ee8f88fb4c45b917eda18b0cc6ff9a31f86ee087fbeb811edccd1fb09d3e88be",
+      "hypit_picture_archive_sha256": "c2a8e613035cdbdc49deba7d5c1dd7b98b3c06670a94bff895f257db005fb67e",
+      "decoded_rgb_frames_sha256": "f6dce1857784eb8cd25a8f70d9781369290e1f4bae09b151bffa6e60a8c1544a",
+      "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "decoded_frames": 144,
+      "id": "replacement",
+      "file": "replacement.mp4",
+      "source_sha256": "627d8d9a31b62ba72cdee84f8e94926ef2ded32cb9de0c09f09fb8142cb54a5c",
+      "original_input_sha256": "627d8d9a31b62ba72cdee84f8e94926ef2ded32cb9de0c09f09fb8142cb54a5c",
+      "hypit_build_id": "bld_20261203T054559317Z_2EF44195FE",
+      "delivery_crf": 1,
+      "changed_frames_vs_master": 144
+    },
+    "timeline": {
+      "width": 576,
+      "height": 384,
+      "fps": 24,
+      "frames": 144,
+      "duration_s": 6.0
+    },
+    "hypit_builds": [
+      {
+        "name": "mother",
+        "build_id": "bld_20261203T054448967Z_9E5109AD87",
+        "targets": [
+          "master"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 3.456,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      },
+      {
+        "name": "delivery",
+        "build_id": "bld_20261203T054559317Z_2EF44195FE",
+        "targets": [
+          "replacement"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 4.152,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      }
+    ],
+    "hypit_local_operations": 6,
+    "hypit_external_provider_requests": 0,
+    "audio": {
+      "source_decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "delivery_decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "pcm_identical_to_source": true,
+      "source_samples_per_channel": 288000,
+      "delivery_decode_samples_per_channel": 288000,
+      "timeline_samples_per_channel": 288000,
+      "verification_pcm_sample_rate": 48000,
+      "delivery_aac_sample_rate": 32000,
+      "audio_mode": "copy original AAC packets"
+    },
+    "native_receipt_sha256": "d03d254763179d04fd90a46d460117caa2af9570bc9817e6930a82ff4349a3f0",
+    "candidate": {
+      "sha256": "627d8d9a31b62ba72cdee84f8e94926ef2ded32cb9de0c09f09fb8142cb54a5c",
+      "native_decode": "angular-museum-isolated",
+      "highpass_guide_share": 0.3
+    }
+  }
+}

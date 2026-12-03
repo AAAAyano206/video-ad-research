@@ -23,7 +23,9 @@ from verify_guides import GATE, pairwise, weather_strip
 INSPECT = [0, 48, 96, 134]
 GROUP_DECODE = Path(__file__).resolve().parents[1] / "latent-transport/decode_group.py"
 TRANSIENT = ("could not reserve its isolated tiled memory budget", "not responding",
-             "Connection reset", "Broken pipe", "closed by remote host")
+             "Connection reset", "Broken pipe", "closed by remote host",
+             "does not meet the current isolated VAE decode preflight",
+             "is not eligible for the original H3 VAE decode")
 
 
 def control(path, original, source_sha):

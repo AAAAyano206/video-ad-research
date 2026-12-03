@@ -120,4 +120,4 @@ uv run --offline --python 3.12 --with numpy --with opencv-python-headless --with
 
 百条独立参考编码任务秒合计 **704.464 秒**，解码 **1,102.832 秒**。首批共 **15 次**变体 Hypit 构建、**300 项**本地操作，合计 **143.177 秒**。单工位正式批含图像取回、交付和核验用时 **59 分 06.514 秒**，此前三条先导另计 **1 分 54.311 秒**。在 **50 对实际独立编解码与输出**强弱片上补做亮度比例复算，**0/50** 达到模拟引导设定的 **2/255** 容差，最差 **4.361/255**，本次按实际独立调用计费，不列共享编码收益。[强弱光实片复算](evidence/actual-power-study.json)
 
-最终文件在 `.runtime/replacement-light-batch/visibility-repair/selected/`。用 `repair_visibility.py` 可从冻结的百条首批结果复跑这次共同规则。
+最终文件在 `.runtime/replacement-light-batch/visibility-repair/selected/`。离线包解压后打开 `index.html`，可以逐条切换母版和 100 条真实变体，并同步定位到 5.58 秒。用 `repair_visibility.py` 可从冻结的百条首批结果复跑这次共同规则。[离线样片 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/body-light-grid-20261203/automotive-body-light-100.zip)

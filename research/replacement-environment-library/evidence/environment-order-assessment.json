@@ -1,15 +1,15 @@
 {
-  "scope": "100 distinct visual requests with verifiable available inputs; request queue only",
+  "scope": "100 distinct visual requests and currently verified technical pilots",
   "same_frozen_coastal_mother_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
   "request_count": 100,
   "stage_counts": {
-    "cpu_ready_for_native_review": 1,
-    "historical_hypit_pilot": 2,
+    "historical_hypit_pilot": 4,
     "archived_background_only": 8,
     "missing_source": 84,
-    "cpu_geometry_or_optics_rework": 3,
+    "cpu_geometry_or_optics_rework": 2,
     "material_only": 2
   },
+  "unique_technical_hypit_environment_pilots": 4,
   "unique_published_business_approved_environment_orders": 0,
   "new_h3_or_hypit_runs": 0,
   "routes": {
@@ -67,14 +67,29 @@
         "request_sha256": "4c415e80e27b38441ca78362a76e9b73388c2db39734d3385fc47e28c05310b7",
         "submission_sha256": "5f5fffdc06a2e7bc5cb2c773b5ddc6bab8590b370e8aca997c21b894a15bac2f"
       },
-      "stage": "cpu_ready_for_native_review",
-      "gate": "视觉上可接到水岸镜头。已开始测试玻璃与漆面的颜色响应，新远景和反射仍需整段验收。",
+      "prior_hypit_technical_pilots": [
+        {
+          "evidence": "research/replacement-environment-library/evidence/river-bridge-actual.json",
+          "evidence_sha256": "ed6c16d3d44d31d68290be400946343271e4ea571cc78a1c3d4fbdbcb4e689a2",
+          "variant_sha256": "067455485ef40584273c1a4b6311747be023d16184216d3aec024ff568af85a7",
+          "audio_pcm_identical": true,
+          "local_actual_wall_s": null
+        }
+      ],
+      "stage": "historical_hypit_pilot",
+      "gate": "已有完整链路研究样片。同一地点的分支版本只算一个地点，仍需业务审核。",
       "reflection_cpu_trial": {
         "evidence_filename": "river-reflection-audit.json",
         "evidence_sha256": "58fdef78327f6f0560ff459f2f8305f8669c01f3302daaddc5ad77580235f4e7",
         "median_frame_changed_reflection_pixels": 4815.0,
         "median_frame_mean_rgb_change": 1.5695999999999999,
         "protected_pixels_changed": 0
+      },
+      "selected_hypit_variant": {
+        "evidence": "river-bridge-sky-repair.json",
+        "evidence_sha256": "ac0d373b65f38b21ebebfec0a57af628eb972c884851e257aa08ba6777e01c18",
+        "file": "river-bridge-actual.mp4",
+        "sha256": "347fa6e800badd9dfeb2465731a4946457d1ff32ce64cb4985b445c65dc4148f"
       }
     },
     {
@@ -594,8 +609,17 @@
         "request_sha256": "dc41a8001eecbf3a9861d1c5561e58e41a2570872e1671ea3b7819b56e6110cc",
         "submission_sha256": "d5913ab5aeaabf51d2042eeeaf288a40264d4802ff23c0b13906770ba8f4d8b2"
       },
-      "stage": "cpu_geometry_or_optics_rework",
-      "gate": "水线残留、车窗蓝反光与新建筑不一致。"
+      "prior_hypit_technical_pilots": [
+        {
+          "evidence": "research/replacement-environment-library/evidence/museum-actual.json",
+          "evidence_sha256": "17ed1334d92050458df39946db2bdc7af37d372074d9386c91e94138e571736e",
+          "variant_sha256": "ee8f88fb4c45b917eda18b0cc6ff9a31f86ee087fbeb811edccd1fb09d3e88be",
+          "audio_pcm_identical": true,
+          "local_actual_wall_s": null
+        }
+      ],
+      "stage": "historical_hypit_pilot",
+      "gate": "已有完整链路研究样片。同一地点的分支版本只算一个地点，仍需业务审核。"
     },
     {
       "order_id": "ENV-032",

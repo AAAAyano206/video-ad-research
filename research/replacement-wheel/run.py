@@ -79,8 +79,8 @@ def locked_projection(base, difference, scope, border, layer):
     }
 
 
-def selected_workers(budget):
-    observed = {worker: state(worker) for worker in (2, 4)}
+def selected_workers(budget, candidates=(2, 4)):
+    observed = {worker: state(worker) for worker in candidates}
     available = [key for key, value in observed.items() if not value["busy"] and len(value["free"]) == 2
                  and min(value["free"]) >= budget["encode_required_free_bytes"]]
     if not available:
@@ -91,11 +91,11 @@ def selected_workers(budget):
     return available, process_ids
 
 
-def native_part(work, original, references, matte, *, strength, master_sha=MASTER_SHA256):
+def native_part(work, original, references, matte, *, strength, master_sha=MASTER_SHA256, preferred_worker=None):
     if matte.shape != SIZE or not np.isfinite(matte).all() or matte.min() < 0 or matte.max() > 1:
         raise ValueError("The tracked part matte must align to the entire frozen original H3 shot.")
     budget = stock_budget()
-    workers, processes = selected_workers(budget)
+    workers, processes = selected_workers(budget, (preferred_worker,) if preferred_worker else (2, 4))
 
     def invoke(operation, path, folder, worker):
         return bounded_vae(operation, path, folder, worker, processes, budget)
