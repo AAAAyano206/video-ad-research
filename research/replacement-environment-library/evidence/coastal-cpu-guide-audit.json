@@ -1,0 +1,86 @@
+{
+  "reports": [
+    {
+      "key": "river-bridge",
+      "stage": "RGB control before H3 VAE, isolated weights and Hypit",
+      "control_sha256": "86e62e04d32e6df1894316afa082deffa4ebf6d8666bc1601408ae79fdb9cf3f",
+      "donor_video_sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22",
+      "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "frames": 144,
+      "rendered_reference_frames_used": 124,
+      "donor_motion_consensus_steps": 123,
+      "donor_motion_total_steps": 123,
+      "horizontal_compensation_limited_steps": 0,
+      "donor_vertical_motion_px_diagnostic": [
+        -0.15635772049427032,
+        0.11154837161302567
+      ],
+      "plate_retime_continuity": {
+        "nearest": {
+          "neighbor_pairs": 143,
+          "duplicate_neighbor_pairs": 20,
+          "raw_plate_rgb_mean_abs_step_p95": 0.72
+        },
+        "optical_flow": {
+          "neighbor_pairs": 143,
+          "duplicate_neighbor_pairs": 0,
+          "raw_plate_rgb_mean_abs_step_p95": 0.5997
+        }
+      },
+      "edited_frames": 144,
+      "editable_core_frame_median_rgb_mae": 32.1523,
+      "editable_core_frame_median_changed_pixels": 92033,
+      "changed_protected_pixels": {
+        "vehicle": 0,
+        "road_barrier": 0,
+        "outside": 0
+      },
+      "new_modelarts_h3_calls": 0,
+      "new_hypit_calls": 0,
+      "local_cpu_prepare_including_source_decode_and_control_save_s": 10.578,
+      "control_preview_sha256": "99493551d65f14697a9414f8d5b4bdcaeac5c32b423f3dd7a1d87fc6252f9974",
+      "control_preview_source_audio_pcm_identical": true
+    },
+    {
+      "key": "angular-museum",
+      "stage": "RGB control before H3 VAE, isolated weights and Hypit",
+      "control_sha256": "cbac733bbb4a2e20e305bbf07cef9093eaa906361225756a2cb9ce0b63687aab",
+      "donor_video_sha256": "563c2de303dae0c022b3f1cb513f812a09c5850b9fc8a3eca4d8028006aaac22",
+      "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "frames": 144,
+      "rendered_reference_frames_used": 67,
+      "donor_motion_consensus_steps": 66,
+      "donor_motion_total_steps": 66,
+      "horizontal_compensation_limited_steps": 0,
+      "donor_vertical_motion_px_diagnostic": [
+        -0.05058363825082779,
+        0.0765160545706749
+      ],
+      "plate_retime_continuity": {
+        "nearest": {
+          "neighbor_pairs": 143,
+          "duplicate_neighbor_pairs": 77,
+          "raw_plate_rgb_mean_abs_step_p95": 0.5483
+        },
+        "optical_flow": {
+          "neighbor_pairs": 143,
+          "duplicate_neighbor_pairs": 0,
+          "raw_plate_rgb_mean_abs_step_p95": 0.3209
+        }
+      },
+      "edited_frames": 144,
+      "editable_core_frame_median_rgb_mae": 47.6345,
+      "editable_core_frame_median_changed_pixels": 92038,
+      "changed_protected_pixels": {
+        "vehicle": 0,
+        "road_barrier": 0,
+        "outside": 0
+      },
+      "new_modelarts_h3_calls": 0,
+      "new_hypit_calls": 0,
+      "local_cpu_prepare_including_source_decode_and_control_save_s": 6.879,
+      "control_preview_sha256": "38a8cec1078a8e3111d39cf0092beabc7ff0ff134efee5139126fe9e6338b207",
+      "control_preview_source_audio_pcm_identical": true
+    }
+  ]
+}

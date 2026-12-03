@@ -1,0 +1,1357 @@
+{
+  "stage": "RGB control only; chroma response on tracked glass and paint; no physical reflected image synthesis",
+  "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+  "controls_sha256": "13934f3485f5275701b59c5e938ab9b1d78bb4eeb2f371d938ca2bed0d091be8",
+  "base_river_controls_sha256": "86e62e04d32e6df1894316afa082deffa4ebf6d8666bc1601408ae79fdb9cf3f",
+  "vehicle_trace_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+  "wheel_trace_sha256": "02e7ce75d8293c359800b7eb4e3fa528af05041a194ac224b2330d0f4940af0e",
+  "comparison_frame_count": 144,
+  "new_h3_calls": 0,
+  "new_hypit_calls": 0,
+  "changed_driver_lamp_road_outside_vehicle_pixels": 0,
+  "median_frame_changed_reflection_pixels": 4815.0,
+  "median_frame_mean_rgb_change_in_changed_reflection_pixels": 1.5695999999999999,
+  "donor": {
+    "key": "river-bridge",
+    "label": "雾河桥梁",
+    "seed": 11213,
+    "first": 12,
+    "last": 135,
+    "crop": [
+      0,
+      0,
+      384,
+      131
+    ],
+    "coastal_trial": true,
+    "use": "桥和河能放在海岸母版护栏外。水雾偏冷，先看它与车漆原反射是否相容。",
+    "source": {
+      "archive": "original",
+      "scene": "river-insert",
+      "job_id": "river-insert--base",
+      "seed": 11213,
+      "model_checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "video_vae": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "stock_turbo": "minimax_h3_fl2v_turbo_4step_v1.1_768p_comfyui_bf16.safetensors",
+      "h3_prompt_id": "178d860f-b230-4f88-95c2-e72fa75298f4",
+      "remote_output_filename": "h3_river-insert--base_00001_.mp4",
+      "lineage": "original H3 unedited baseline",
+      "frames": 144,
+      "frame_rate": "24/1",
+      "source_size": [
+        384,
+        256
+      ],
+      "source_path": "lienyu-h3-ad-workbench/results/runs/river-insert--base/video.mp4",
+      "source_sha256": "ef7d6efc846fa7331cc56ea57fa5aaab973dc1250c594610cf12dc0dc8157d22",
+      "receipt_sha256": "0f4a222b7970781c30e1426b1a5407259c2ee6611d7c9b8b53ee8729a05d5295",
+      "history_sha256": "fa80556b081bfb71f0c3fb859f9a62d42219b844d4a40253f5c671d883adefd1",
+      "request_sha256": "4c415e80e27b38441ca78362a76e9b73388c2db39734d3385fc47e28c05310b7",
+      "submission_sha256": "5f5fffdc06a2e7bc5cb2c773b5ddc6bab8590b370e8aca997c21b894a15bac2f"
+    },
+    "trace": {
+      "basis": "visually reviewed primary H3 source; no archived whole-car segmentation",
+      "visual_subject": "vehicle-free intercut"
+    },
+    "plate_kind": "identifiable_background"
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "measured_smoothed_environment_ab_shift": [
+        7.887899875640869,
+        -2.9398999214172363
+      ],
+      "vehicle_reflection_pixels_changed": 358,
+      "mean_rgb_change_active_reflection": 1.392
+    },
+    {
+      "frame": 1,
+      "measured_smoothed_environment_ab_shift": [
+        7.877299785614014,
+        -2.8949999809265137
+      ],
+      "vehicle_reflection_pixels_changed": 406,
+      "mean_rgb_change_active_reflection": 1.3892
+    },
+    {
+      "frame": 2,
+      "measured_smoothed_environment_ab_shift": [
+        7.848100185394287,
+        -2.7678000926971436
+      ],
+      "vehicle_reflection_pixels_changed": 402,
+      "mean_rgb_change_active_reflection": 1.4925
+    },
+    {
+      "frame": 3,
+      "measured_smoothed_environment_ab_shift": [
+        7.806600093841553,
+        -2.5785999298095703
+      ],
+      "vehicle_reflection_pixels_changed": 468,
+      "mean_rgb_change_active_reflection": 1.3853
+    },
+    {
+      "frame": 4,
+      "measured_smoothed_environment_ab_shift": [
+        7.760900020599365,
+        -2.3529999256134033
+      ],
+      "vehicle_reflection_pixels_changed": 476,
+      "mean_rgb_change_active_reflection": 1.4461
+    },
+    {
+      "frame": 5,
+      "measured_smoothed_environment_ab_shift": [
+        7.716700077056885,
+        -2.115600109100342
+      ],
+      "vehicle_reflection_pixels_changed": 557,
+      "mean_rgb_change_active_reflection": 1.4782
+    },
+    {
+      "frame": 6,
+      "measured_smoothed_environment_ab_shift": [
+        7.673600196838379,
+        -1.8865000009536743
+      ],
+      "vehicle_reflection_pixels_changed": 590,
+      "mean_rgb_change_active_reflection": 1.5435
+    },
+    {
+      "frame": 7,
+      "measured_smoothed_environment_ab_shift": [
+        7.623899936676025,
+        -1.680299997329712
+      ],
+      "vehicle_reflection_pixels_changed": 596,
+      "mean_rgb_change_active_reflection": 1.4603
+    },
+    {
+      "frame": 8,
+      "measured_smoothed_environment_ab_shift": [
+        7.554900169372559,
+        -1.5087000131607056
+      ],
+      "vehicle_reflection_pixels_changed": 626,
+      "mean_rgb_change_active_reflection": 1.5618
+    },
+    {
+      "frame": 9,
+      "measured_smoothed_environment_ab_shift": [
+        7.454500198364258,
+        -1.3811999559402466
+      ],
+      "vehicle_reflection_pixels_changed": 693,
+      "mean_rgb_change_active_reflection": 1.5339
+    },
+    {
+      "frame": 10,
+      "measured_smoothed_environment_ab_shift": [
+        7.315899848937988,
+        -1.3068000078201294
+      ],
+      "vehicle_reflection_pixels_changed": 777,
+      "mean_rgb_change_active_reflection": 1.5118
+    },
+    {
+      "frame": 11,
+      "measured_smoothed_environment_ab_shift": [
+        7.139100074768066,
+        -1.2925000190734863
+      ],
+      "vehicle_reflection_pixels_changed": 816,
+      "mean_rgb_change_active_reflection": 1.5
+    },
+    {
+      "frame": 12,
+      "measured_smoothed_environment_ab_shift": [
+        6.9303998947143555,
+        -1.340399980545044
+      ],
+      "vehicle_reflection_pixels_changed": 897,
+      "mean_rgb_change_active_reflection": 1.4931
+    },
+    {
+      "frame": 13,
+      "measured_smoothed_environment_ab_shift": [
+        6.6992998123168945,
+        -1.4452999830245972
+      ],
+      "vehicle_reflection_pixels_changed": 880,
+      "mean_rgb_change_active_reflection": 1.4807
+    },
+    {
+      "frame": 14,
+      "measured_smoothed_environment_ab_shift": [
+        6.455399990081787,
+        -1.5949000120162964
+      ],
+      "vehicle_reflection_pixels_changed": 967,
+      "mean_rgb_change_active_reflection": 1.5412
+    },
+    {
+      "frame": 15,
+      "measured_smoothed_environment_ab_shift": [
+        6.206999778747559,
+        -1.7736999988555908
+      ],
+      "vehicle_reflection_pixels_changed": 964,
+      "mean_rgb_change_active_reflection": 1.4647
+    },
+    {
+      "frame": 16,
+      "measured_smoothed_environment_ab_shift": [
+        5.959099769592285,
+        -1.9697999954223633
+      ],
+      "vehicle_reflection_pixels_changed": 1014,
+      "mean_rgb_change_active_reflection": 1.4573
+    },
+    {
+      "frame": 17,
+      "measured_smoothed_environment_ab_shift": [
+        5.714099884033203,
+        -2.178299903869629
+      ],
+      "vehicle_reflection_pixels_changed": 1079,
+      "mean_rgb_change_active_reflection": 1.3778
+    },
+    {
+      "frame": 18,
+      "measured_smoothed_environment_ab_shift": [
+        5.472700119018555,
+        -2.3984999656677246
+      ],
+      "vehicle_reflection_pixels_changed": 1116,
+      "mean_rgb_change_active_reflection": 1.3811
+    },
+    {
+      "frame": 19,
+      "measured_smoothed_environment_ab_shift": [
+        5.236499786376953,
+        -2.6268999576568604
+      ],
+      "vehicle_reflection_pixels_changed": 1134,
+      "mean_rgb_change_active_reflection": 1.388
+    },
+    {
+      "frame": 20,
+      "measured_smoothed_environment_ab_shift": [
+        5.0106000900268555,
+        -2.8501999378204346
+      ],
+      "vehicle_reflection_pixels_changed": 1114,
+      "mean_rgb_change_active_reflection": 1.3704
+    },
+    {
+      "frame": 21,
+      "measured_smoothed_environment_ab_shift": [
+        4.805799961090088,
+        -3.04229998588562
+      ],
+      "vehicle_reflection_pixels_changed": 1137,
+      "mean_rgb_change_active_reflection": 1.3629
+    },
+    {
+      "frame": 22,
+      "measured_smoothed_environment_ab_shift": [
+        4.638599872589111,
+        -3.168600082397461
+      ],
+      "vehicle_reflection_pixels_changed": 1195,
+      "mean_rgb_change_active_reflection": 1.3749
+    },
+    {
+      "frame": 23,
+      "measured_smoothed_environment_ab_shift": [
+        4.52869987487793,
+        -3.19569993019104
+      ],
+      "vehicle_reflection_pixels_changed": 1270,
+      "mean_rgb_change_active_reflection": 1.3701
+    },
+    {
+      "frame": 24,
+      "measured_smoothed_environment_ab_shift": [
+        4.493199825286865,
+        -3.0996999740600586
+      ],
+      "vehicle_reflection_pixels_changed": 1298,
+      "mean_rgb_change_active_reflection": 1.3636
+    },
+    {
+      "frame": 25,
+      "measured_smoothed_environment_ab_shift": [
+        4.542099952697754,
+        -2.8708999156951904
+      ],
+      "vehicle_reflection_pixels_changed": 1353,
+      "mean_rgb_change_active_reflection": 1.3747
+    },
+    {
+      "frame": 26,
+      "measured_smoothed_environment_ab_shift": [
+        4.674200057983398,
+        -2.5106000900268555
+      ],
+      "vehicle_reflection_pixels_changed": 1452,
+      "mean_rgb_change_active_reflection": 1.4552
+    },
+    {
+      "frame": 27,
+      "measured_smoothed_environment_ab_shift": [
+        4.876500129699707,
+        -2.0271999835968018
+      ],
+      "vehicle_reflection_pixels_changed": 1553,
+      "mean_rgb_change_active_reflection": 1.4143
+    },
+    {
+      "frame": 28,
+      "measured_smoothed_environment_ab_shift": [
+        5.126399993896484,
+        -1.4342999458312988
+      ],
+      "vehicle_reflection_pixels_changed": 1651,
+      "mean_rgb_change_active_reflection": 1.4805
+    },
+    {
+      "frame": 29,
+      "measured_smoothed_environment_ab_shift": [
+        5.397600173950195,
+        -0.7537000179290771
+      ],
+      "vehicle_reflection_pixels_changed": 1675,
+      "mean_rgb_change_active_reflection": 1.5188
+    },
+    {
+      "frame": 30,
+      "measured_smoothed_environment_ab_shift": [
+        5.666200160980225,
+        -0.019200000911951065
+      ],
+      "vehicle_reflection_pixels_changed": 1812,
+      "mean_rgb_change_active_reflection": 1.6301
+    },
+    {
+      "frame": 31,
+      "measured_smoothed_environment_ab_shift": [
+        5.915599822998047,
+        0.7249000072479248
+      ],
+      "vehicle_reflection_pixels_changed": 1897,
+      "mean_rgb_change_active_reflection": 2.0037
+    },
+    {
+      "frame": 32,
+      "measured_smoothed_environment_ab_shift": [
+        6.139500141143799,
+        1.4325000047683716
+      ],
+      "vehicle_reflection_pixels_changed": 2072,
+      "mean_rgb_change_active_reflection": 2.2119
+    },
+    {
+      "frame": 33,
+      "measured_smoothed_environment_ab_shift": [
+        6.3420000076293945,
+        2.0660998821258545
+      ],
+      "vehicle_reflection_pixels_changed": 2160,
+      "mean_rgb_change_active_reflection": 2.481
+    },
+    {
+      "frame": 34,
+      "measured_smoothed_environment_ab_shift": [
+        6.535200119018555,
+        2.6045000553131104
+      ],
+      "vehicle_reflection_pixels_changed": 2212,
+      "mean_rgb_change_active_reflection": 2.7211
+    },
+    {
+      "frame": 35,
+      "measured_smoothed_environment_ab_shift": [
+        6.7347002029418945,
+        3.0432000160217285
+      ],
+      "vehicle_reflection_pixels_changed": 2328,
+      "mean_rgb_change_active_reflection": 2.8867
+    },
+    {
+      "frame": 36,
+      "measured_smoothed_environment_ab_shift": [
+        6.955399990081787,
+        3.390399932861328
+      ],
+      "vehicle_reflection_pixels_changed": 2421,
+      "mean_rgb_change_active_reflection": 3.0157
+    },
+    {
+      "frame": 37,
+      "measured_smoothed_environment_ab_shift": [
+        7.2083001136779785,
+        3.661400079727173
+      ],
+      "vehicle_reflection_pixels_changed": 2511,
+      "mean_rgb_change_active_reflection": 3.1614
+    },
+    {
+      "frame": 38,
+      "measured_smoothed_environment_ab_shift": [
+        7.498700141906738,
+        3.8747000694274902
+      ],
+      "vehicle_reflection_pixels_changed": 2654,
+      "mean_rgb_change_active_reflection": 3.3257
+    },
+    {
+      "frame": 39,
+      "measured_smoothed_environment_ab_shift": [
+        7.82420015335083,
+        4.048999786376953
+      ],
+      "vehicle_reflection_pixels_changed": 2800,
+      "mean_rgb_change_active_reflection": 3.4521
+    },
+    {
+      "frame": 40,
+      "measured_smoothed_environment_ab_shift": [
+        8.174099922180176,
+        4.203199863433838
+      ],
+      "vehicle_reflection_pixels_changed": 2836,
+      "mean_rgb_change_active_reflection": 3.5882
+    },
+    {
+      "frame": 41,
+      "measured_smoothed_environment_ab_shift": [
+        8.529899597167969,
+        4.3566999435424805
+      ],
+      "vehicle_reflection_pixels_changed": 2923,
+      "mean_rgb_change_active_reflection": 3.807
+    },
+    {
+      "frame": 42,
+      "measured_smoothed_environment_ab_shift": [
+        8.868900299072266,
+        4.528800010681152
+      ],
+      "vehicle_reflection_pixels_changed": 2986,
+      "mean_rgb_change_active_reflection": 3.9572
+    },
+    {
+      "frame": 43,
+      "measured_smoothed_environment_ab_shift": [
+        9.170299530029297,
+        4.734099864959717
+      ],
+      "vehicle_reflection_pixels_changed": 3042,
+      "mean_rgb_change_active_reflection": 4.0354
+    },
+    {
+      "frame": 44,
+      "measured_smoothed_environment_ab_shift": [
+        9.42039966583252,
+        4.975500106811523
+      ],
+      "vehicle_reflection_pixels_changed": 3036,
+      "mean_rgb_change_active_reflection": 4.194
+    },
+    {
+      "frame": 45,
+      "measured_smoothed_environment_ab_shift": [
+        9.615099906921387,
+        5.239500045776367
+      ],
+      "vehicle_reflection_pixels_changed": 3090,
+      "mean_rgb_change_active_reflection": 4.3533
+    },
+    {
+      "frame": 46,
+      "measured_smoothed_environment_ab_shift": [
+        9.758899688720703,
+        5.498600006103516
+      ],
+      "vehicle_reflection_pixels_changed": 3136,
+      "mean_rgb_change_active_reflection": 4.4897
+    },
+    {
+      "frame": 47,
+      "measured_smoothed_environment_ab_shift": [
+        9.861100196838379,
+        5.721399784088135
+      ],
+      "vehicle_reflection_pixels_changed": 3369,
+      "mean_rgb_change_active_reflection": 4.5387
+    },
+    {
+      "frame": 48,
+      "measured_smoothed_environment_ab_shift": [
+        9.93239974975586,
+        5.8850998878479
+      ],
+      "vehicle_reflection_pixels_changed": 3336,
+      "mean_rgb_change_active_reflection": 4.5588
+    },
+    {
+      "frame": 49,
+      "measured_smoothed_environment_ab_shift": [
+        9.982600212097168,
+        5.984099864959717
+      ],
+      "vehicle_reflection_pixels_changed": 3509,
+      "mean_rgb_change_active_reflection": 4.564
+    },
+    {
+      "frame": 50,
+      "measured_smoothed_environment_ab_shift": [
+        10.019800186157227,
+        6.028500080108643
+      ],
+      "vehicle_reflection_pixels_changed": 3755,
+      "mean_rgb_change_active_reflection": 4.542
+    },
+    {
+      "frame": 51,
+      "measured_smoothed_environment_ab_shift": [
+        10.050999641418457,
+        6.035900115966797
+      ],
+      "vehicle_reflection_pixels_changed": 3878,
+      "mean_rgb_change_active_reflection": 4.5741
+    },
+    {
+      "frame": 52,
+      "measured_smoothed_environment_ab_shift": [
+        10.08080005645752,
+        6.021399974822998
+      ],
+      "vehicle_reflection_pixels_changed": 4040,
+      "mean_rgb_change_active_reflection": 4.4346
+    },
+    {
+      "frame": 53,
+      "measured_smoothed_environment_ab_shift": [
+        10.110099792480469,
+        5.992800235748291
+      ],
+      "vehicle_reflection_pixels_changed": 4292,
+      "mean_rgb_change_active_reflection": 4.4904
+    },
+    {
+      "frame": 54,
+      "measured_smoothed_environment_ab_shift": [
+        10.133500099182129,
+        5.952099800109863
+      ],
+      "vehicle_reflection_pixels_changed": 4406,
+      "mean_rgb_change_active_reflection": 4.4825
+    },
+    {
+      "frame": 55,
+      "measured_smoothed_environment_ab_shift": [
+        10.141200065612793,
+        5.899499893188477
+      ],
+      "vehicle_reflection_pixels_changed": 4518,
+      "mean_rgb_change_active_reflection": 4.4768
+    },
+    {
+      "frame": 56,
+      "measured_smoothed_environment_ab_shift": [
+        10.124199867248535,
+        5.8358001708984375
+      ],
+      "vehicle_reflection_pixels_changed": 4669,
+      "mean_rgb_change_active_reflection": 4.4919
+    },
+    {
+      "frame": 57,
+      "measured_smoothed_environment_ab_shift": [
+        10.079999923706055,
+        5.763599872589111
+      ],
+      "vehicle_reflection_pixels_changed": 4707,
+      "mean_rgb_change_active_reflection": 4.4505
+    },
+    {
+      "frame": 58,
+      "measured_smoothed_environment_ab_shift": [
+        10.017200469970703,
+        5.686399936676025
+      ],
+      "vehicle_reflection_pixels_changed": 4920,
+      "mean_rgb_change_active_reflection": 4.4609
+    },
+    {
+      "frame": 59,
+      "measured_smoothed_environment_ab_shift": [
+        9.95300006866455,
+        5.607600212097168
+      ],
+      "vehicle_reflection_pixels_changed": 5009,
+      "mean_rgb_change_active_reflection": 4.4453
+    },
+    {
+      "frame": 60,
+      "measured_smoothed_environment_ab_shift": [
+        9.906499862670898,
+        5.528800010681152
+      ],
+      "vehicle_reflection_pixels_changed": 5252,
+      "mean_rgb_change_active_reflection": 4.3462
+    },
+    {
+      "frame": 61,
+      "measured_smoothed_environment_ab_shift": [
+        9.890399932861328,
+        5.448500156402588
+      ],
+      "vehicle_reflection_pixels_changed": 5381,
+      "mean_rgb_change_active_reflection": 4.3469
+    },
+    {
+      "frame": 62,
+      "measured_smoothed_environment_ab_shift": [
+        9.905599594116211,
+        5.362500190734863
+      ],
+      "vehicle_reflection_pixels_changed": 5330,
+      "mean_rgb_change_active_reflection": 4.3174
+    },
+    {
+      "frame": 63,
+      "measured_smoothed_environment_ab_shift": [
+        9.941200256347656,
+        5.266900062561035
+      ],
+      "vehicle_reflection_pixels_changed": 5572,
+      "mean_rgb_change_active_reflection": 4.301
+    },
+    {
+      "frame": 64,
+      "measured_smoothed_environment_ab_shift": [
+        9.978500366210938,
+        5.161200046539307
+      ],
+      "vehicle_reflection_pixels_changed": 5687,
+      "mean_rgb_change_active_reflection": 4.2629
+    },
+    {
+      "frame": 65,
+      "measured_smoothed_environment_ab_shift": [
+        9.996800422668457,
+        5.0493998527526855
+      ],
+      "vehicle_reflection_pixels_changed": 5860,
+      "mean_rgb_change_active_reflection": 4.2347
+    },
+    {
+      "frame": 66,
+      "measured_smoothed_environment_ab_shift": [
+        9.977800369262695,
+        4.936500072479248
+      ],
+      "vehicle_reflection_pixels_changed": 5841,
+      "mean_rgb_change_active_reflection": 4.2398
+    },
+    {
+      "frame": 67,
+      "measured_smoothed_environment_ab_shift": [
+        9.90880012512207,
+        4.82390022277832
+      ],
+      "vehicle_reflection_pixels_changed": 5992,
+      "mean_rgb_change_active_reflection": 4.1226
+    },
+    {
+      "frame": 68,
+      "measured_smoothed_environment_ab_shift": [
+        9.785799980163574,
+        4.707699775695801
+      ],
+      "vehicle_reflection_pixels_changed": 6013,
+      "mean_rgb_change_active_reflection": 4.0597
+    },
+    {
+      "frame": 69,
+      "measured_smoothed_environment_ab_shift": [
+        9.614700317382812,
+        4.5808000564575195
+      ],
+      "vehicle_reflection_pixels_changed": 6122,
+      "mean_rgb_change_active_reflection": 3.9751
+    },
+    {
+      "frame": 70,
+      "measured_smoothed_environment_ab_shift": [
+        9.41100025177002,
+        4.437399864196777
+      ],
+      "vehicle_reflection_pixels_changed": 6127,
+      "mean_rgb_change_active_reflection": 3.8874
+    },
+    {
+      "frame": 71,
+      "measured_smoothed_environment_ab_shift": [
+        9.195899963378906,
+        4.275599956512451
+      ],
+      "vehicle_reflection_pixels_changed": 6318,
+      "mean_rgb_change_active_reflection": 3.6741
+    },
+    {
+      "frame": 72,
+      "measured_smoothed_environment_ab_shift": [
+        8.990099906921387,
+        4.098100185394287
+      ],
+      "vehicle_reflection_pixels_changed": 6221,
+      "mean_rgb_change_active_reflection": 3.6093
+    },
+    {
+      "frame": 73,
+      "measured_smoothed_environment_ab_shift": [
+        8.80840015411377,
+        3.9091999530792236
+      ],
+      "vehicle_reflection_pixels_changed": 6309,
+      "mean_rgb_change_active_reflection": 3.4581
+    },
+    {
+      "frame": 74,
+      "measured_smoothed_environment_ab_shift": [
+        8.656999588012695,
+        3.712100028991699
+      ],
+      "vehicle_reflection_pixels_changed": 6314,
+      "mean_rgb_change_active_reflection": 3.3647
+    },
+    {
+      "frame": 75,
+      "measured_smoothed_environment_ab_shift": [
+        8.534600257873535,
+        3.50570011138916
+      ],
+      "vehicle_reflection_pixels_changed": 6429,
+      "mean_rgb_change_active_reflection": 3.3037
+    },
+    {
+      "frame": 76,
+      "measured_smoothed_environment_ab_shift": [
+        8.435600280761719,
+        3.2839999198913574
+      ],
+      "vehicle_reflection_pixels_changed": 6317,
+      "mean_rgb_change_active_reflection": 3.1869
+    },
+    {
+      "frame": 77,
+      "measured_smoothed_environment_ab_shift": [
+        8.352999687194824,
+        3.03629994392395
+      ],
+      "vehicle_reflection_pixels_changed": 6627,
+      "mean_rgb_change_active_reflection": 3.0503
+    },
+    {
+      "frame": 78,
+      "measured_smoothed_environment_ab_shift": [
+        8.27929973602295,
+        2.75219988822937
+      ],
+      "vehicle_reflection_pixels_changed": 6679,
+      "mean_rgb_change_active_reflection": 2.9677
+    },
+    {
+      "frame": 79,
+      "measured_smoothed_environment_ab_shift": [
+        8.20740032196045,
+        2.4275999069213867
+      ],
+      "vehicle_reflection_pixels_changed": 6874,
+      "mean_rgb_change_active_reflection": 2.8468
+    },
+    {
+      "frame": 80,
+      "measured_smoothed_environment_ab_shift": [
+        8.131099700927734,
+        2.0692999362945557
+      ],
+      "vehicle_reflection_pixels_changed": 6838,
+      "mean_rgb_change_active_reflection": 2.7066
+    },
+    {
+      "frame": 81,
+      "measured_smoothed_environment_ab_shift": [
+        8.045900344848633,
+        1.69350004196167
+      ],
+      "vehicle_reflection_pixels_changed": 6863,
+      "mean_rgb_change_active_reflection": 2.5276
+    },
+    {
+      "frame": 82,
+      "measured_smoothed_environment_ab_shift": [
+        7.94950008392334,
+        1.320199966430664
+      ],
+      "vehicle_reflection_pixels_changed": 6836,
+      "mean_rgb_change_active_reflection": 2.4348
+    },
+    {
+      "frame": 83,
+      "measured_smoothed_environment_ab_shift": [
+        7.84089994430542,
+        0.9649999737739563
+      ],
+      "vehicle_reflection_pixels_changed": 7038,
+      "mean_rgb_change_active_reflection": 2.3298
+    },
+    {
+      "frame": 84,
+      "measured_smoothed_environment_ab_shift": [
+        7.720600128173828,
+        0.6348000168800354
+      ],
+      "vehicle_reflection_pixels_changed": 7004,
+      "mean_rgb_change_active_reflection": 2.1757
+    },
+    {
+      "frame": 85,
+      "measured_smoothed_environment_ab_shift": [
+        7.590000152587891,
+        0.3287000060081482
+      ],
+      "vehicle_reflection_pixels_changed": 6983,
+      "mean_rgb_change_active_reflection": 2.0144
+    },
+    {
+      "frame": 86,
+      "measured_smoothed_environment_ab_shift": [
+        7.452199935913086,
+        0.042399998754262924
+      ],
+      "vehicle_reflection_pixels_changed": 6879,
+      "mean_rgb_change_active_reflection": 1.956
+    },
+    {
+      "frame": 87,
+      "measured_smoothed_environment_ab_shift": [
+        7.3130998611450195,
+        -0.22769999504089355
+      ],
+      "vehicle_reflection_pixels_changed": 6788,
+      "mean_rgb_change_active_reflection": 1.8843
+    },
+    {
+      "frame": 88,
+      "measured_smoothed_environment_ab_shift": [
+        7.180300235748291,
+        -0.48240000009536743
+      ],
+      "vehicle_reflection_pixels_changed": 6685,
+      "mean_rgb_change_active_reflection": 1.8359
+    },
+    {
+      "frame": 89,
+      "measured_smoothed_environment_ab_shift": [
+        7.060699939727783,
+        -0.7210999727249146
+      ],
+      "vehicle_reflection_pixels_changed": 6761,
+      "mean_rgb_change_active_reflection": 1.8188
+    },
+    {
+      "frame": 90,
+      "measured_smoothed_environment_ab_shift": [
+        6.957399845123291,
+        -0.9429000020027161
+      ],
+      "vehicle_reflection_pixels_changed": 6534,
+      "mean_rgb_change_active_reflection": 1.7574
+    },
+    {
+      "frame": 91,
+      "measured_smoothed_environment_ab_shift": [
+        6.867400169372559,
+        -1.148900032043457
+      ],
+      "vehicle_reflection_pixels_changed": 6558,
+      "mean_rgb_change_active_reflection": 1.7279
+    },
+    {
+      "frame": 92,
+      "measured_smoothed_environment_ab_shift": [
+        6.783400058746338,
+        -1.3415000438690186
+      ],
+      "vehicle_reflection_pixels_changed": 6289,
+      "mean_rgb_change_active_reflection": 1.7325
+    },
+    {
+      "frame": 93,
+      "measured_smoothed_environment_ab_shift": [
+        6.69789981842041,
+        -1.5247999429702759
+      ],
+      "vehicle_reflection_pixels_changed": 6298,
+      "mean_rgb_change_active_reflection": 1.6925
+    },
+    {
+      "frame": 94,
+      "measured_smoothed_environment_ab_shift": [
+        6.60699987411499,
+        -1.7029000520706177
+      ],
+      "vehicle_reflection_pixels_changed": 6151,
+      "mean_rgb_change_active_reflection": 1.6912
+    },
+    {
+      "frame": 95,
+      "measured_smoothed_environment_ab_shift": [
+        6.51170015335083,
+        -1.8803999423980713
+      ],
+      "vehicle_reflection_pixels_changed": 6160,
+      "mean_rgb_change_active_reflection": 1.6708
+    },
+    {
+      "frame": 96,
+      "measured_smoothed_environment_ab_shift": [
+        6.416299819946289,
+        -2.061300039291382
+      ],
+      "vehicle_reflection_pixels_changed": 6056,
+      "mean_rgb_change_active_reflection": 1.6637
+    },
+    {
+      "frame": 97,
+      "measured_smoothed_environment_ab_shift": [
+        6.325099945068359,
+        -2.248199939727783
+      ],
+      "vehicle_reflection_pixels_changed": 6104,
+      "mean_rgb_change_active_reflection": 1.635
+    },
+    {
+      "frame": 98,
+      "measured_smoothed_environment_ab_shift": [
+        6.241000175476074,
+        -2.4402999877929688
+      ],
+      "vehicle_reflection_pixels_changed": 6037,
+      "mean_rgb_change_active_reflection": 1.6393
+    },
+    {
+      "frame": 99,
+      "measured_smoothed_environment_ab_shift": [
+        6.165800094604492,
+        -2.6333000659942627
+      ],
+      "vehicle_reflection_pixels_changed": 6128,
+      "mean_rgb_change_active_reflection": 1.6109
+    },
+    {
+      "frame": 100,
+      "measured_smoothed_environment_ab_shift": [
+        6.10129976272583,
+        -2.8208999633789062
+      ],
+      "vehicle_reflection_pixels_changed": 5906,
+      "mean_rgb_change_active_reflection": 1.6088
+    },
+    {
+      "frame": 101,
+      "measured_smoothed_environment_ab_shift": [
+        6.049099922180176,
+        -2.998500108718872
+      ],
+      "vehicle_reflection_pixels_changed": 5977,
+      "mean_rgb_change_active_reflection": 1.5529
+    },
+    {
+      "frame": 102,
+      "measured_smoothed_environment_ab_shift": [
+        6.007999897003174,
+        -3.1659998893737793
+      ],
+      "vehicle_reflection_pixels_changed": 5830,
+      "mean_rgb_change_active_reflection": 1.5734
+    },
+    {
+      "frame": 103,
+      "measured_smoothed_environment_ab_shift": [
+        5.972099781036377,
+        -3.3285000324249268
+      ],
+      "vehicle_reflection_pixels_changed": 5852,
+      "mean_rgb_change_active_reflection": 1.5658
+    },
+    {
+      "frame": 104,
+      "measured_smoothed_environment_ab_shift": [
+        5.9319000244140625,
+        -3.4930999279022217
+      ],
+      "vehicle_reflection_pixels_changed": 5822,
+      "mean_rgb_change_active_reflection": 1.5356
+    },
+    {
+      "frame": 105,
+      "measured_smoothed_environment_ab_shift": [
+        5.877900123596191,
+        -3.665800094604492
+      ],
+      "vehicle_reflection_pixels_changed": 5907,
+      "mean_rgb_change_active_reflection": 1.5177
+    },
+    {
+      "frame": 106,
+      "measured_smoothed_environment_ab_shift": [
+        5.804800033569336,
+        -3.848099946975708
+      ],
+      "vehicle_reflection_pixels_changed": 5838,
+      "mean_rgb_change_active_reflection": 1.4543
+    },
+    {
+      "frame": 107,
+      "measured_smoothed_environment_ab_shift": [
+        5.714799880981445,
+        -4.035799980163574
+      ],
+      "vehicle_reflection_pixels_changed": 6028,
+      "mean_rgb_change_active_reflection": 1.4202
+    },
+    {
+      "frame": 108,
+      "measured_smoothed_environment_ab_shift": [
+        5.615799903869629,
+        -4.220900058746338
+      ],
+      "vehicle_reflection_pixels_changed": 5905,
+      "mean_rgb_change_active_reflection": 1.4091
+    },
+    {
+      "frame": 109,
+      "measured_smoothed_environment_ab_shift": [
+        5.51800012588501,
+        -4.395500183105469
+      ],
+      "vehicle_reflection_pixels_changed": 5881,
+      "mean_rgb_change_active_reflection": 1.3973
+    },
+    {
+      "frame": 110,
+      "measured_smoothed_environment_ab_shift": [
+        5.429800033569336,
+        -4.557700157165527
+      ],
+      "vehicle_reflection_pixels_changed": 5761,
+      "mean_rgb_change_active_reflection": 1.3436
+    },
+    {
+      "frame": 111,
+      "measured_smoothed_environment_ab_shift": [
+        5.355299949645996,
+        -4.715700149536133
+      ],
+      "vehicle_reflection_pixels_changed": 5651,
+      "mean_rgb_change_active_reflection": 1.3283
+    },
+    {
+      "frame": 112,
+      "measured_smoothed_environment_ab_shift": [
+        5.295400142669678,
+        -4.88670015335083
+      ],
+      "vehicle_reflection_pixels_changed": 5623,
+      "mean_rgb_change_active_reflection": 1.2997
+    },
+    {
+      "frame": 113,
+      "measured_smoothed_environment_ab_shift": [
+        5.248499870300293,
+        -5.091400146484375
+      ],
+      "vehicle_reflection_pixels_changed": 5672,
+      "mean_rgb_change_active_reflection": 1.2764
+    },
+    {
+      "frame": 114,
+      "measured_smoothed_environment_ab_shift": [
+        5.212600231170654,
+        -5.343299865722656
+      ],
+      "vehicle_reflection_pixels_changed": 5602,
+      "mean_rgb_change_active_reflection": 1.2496
+    },
+    {
+      "frame": 115,
+      "measured_smoothed_environment_ab_shift": [
+        5.184500217437744,
+        -5.639999866485596
+      ],
+      "vehicle_reflection_pixels_changed": 5521,
+      "mean_rgb_change_active_reflection": 1.2454
+    },
+    {
+      "frame": 116,
+      "measured_smoothed_environment_ab_shift": [
+        5.159900188446045,
+        -5.9593000411987305
+      ],
+      "vehicle_reflection_pixels_changed": 5372,
+      "mean_rgb_change_active_reflection": 1.2175
+    },
+    {
+      "frame": 117,
+      "measured_smoothed_environment_ab_shift": [
+        5.132599830627441,
+        -6.264699935913086
+      ],
+      "vehicle_reflection_pixels_changed": 5456,
+      "mean_rgb_change_active_reflection": 1.1825
+    },
+    {
+      "frame": 118,
+      "measured_smoothed_environment_ab_shift": [
+        5.095799922943115,
+        -6.517099857330322
+      ],
+      "vehicle_reflection_pixels_changed": 5373,
+      "mean_rgb_change_active_reflection": 1.1732
+    },
+    {
+      "frame": 119,
+      "measured_smoothed_environment_ab_shift": [
+        5.04449987411499,
+        -6.689700126647949
+      ],
+      "vehicle_reflection_pixels_changed": 5139,
+      "mean_rgb_change_active_reflection": 1.158
+    },
+    {
+      "frame": 120,
+      "measured_smoothed_environment_ab_shift": [
+        4.977700233459473,
+        -6.777299880981445
+      ],
+      "vehicle_reflection_pixels_changed": 5124,
+      "mean_rgb_change_active_reflection": 1.1924
+    },
+    {
+      "frame": 121,
+      "measured_smoothed_environment_ab_shift": [
+        4.899099826812744,
+        -6.796899795532227
+      ],
+      "vehicle_reflection_pixels_changed": 5367,
+      "mean_rgb_change_active_reflection": 1.1871
+    },
+    {
+      "frame": 122,
+      "measured_smoothed_environment_ab_shift": [
+        4.815899848937988,
+        -6.77839994430542
+      ],
+      "vehicle_reflection_pixels_changed": 5254,
+      "mean_rgb_change_active_reflection": 1.183
+    },
+    {
+      "frame": 123,
+      "measured_smoothed_environment_ab_shift": [
+        4.736000061035156,
+        -6.751699924468994
+      ],
+      "vehicle_reflection_pixels_changed": 5404,
+      "mean_rgb_change_active_reflection": 1.1506
+    },
+    {
+      "frame": 124,
+      "measured_smoothed_environment_ab_shift": [
+        4.665299892425537,
+        -6.7368998527526855
+      ],
+      "vehicle_reflection_pixels_changed": 5228,
+      "mean_rgb_change_active_reflection": 1.1319
+    },
+    {
+      "frame": 125,
+      "measured_smoothed_environment_ab_shift": [
+        4.606299877166748,
+        -6.742000102996826
+      ],
+      "vehicle_reflection_pixels_changed": 5151,
+      "mean_rgb_change_active_reflection": 1.1387
+    },
+    {
+      "frame": 126,
+      "measured_smoothed_environment_ab_shift": [
+        4.558899879455566,
+        -6.76639986038208
+      ],
+      "vehicle_reflection_pixels_changed": 5122,
+      "mean_rgb_change_active_reflection": 1.1354
+    },
+    {
+      "frame": 127,
+      "measured_smoothed_environment_ab_shift": [
+        4.521599769592285,
+        -6.805799961090088
+      ],
+      "vehicle_reflection_pixels_changed": 5062,
+      "mean_rgb_change_active_reflection": 1.1586
+    },
+    {
+      "frame": 128,
+      "measured_smoothed_environment_ab_shift": [
+        4.49370002746582,
+        -6.8541998863220215
+      ],
+      "vehicle_reflection_pixels_changed": 4874,
+      "mean_rgb_change_active_reflection": 1.1935
+    },
+    {
+      "frame": 129,
+      "measured_smoothed_environment_ab_shift": [
+        4.475100040435791,
+        -6.904399871826172
+      ],
+      "vehicle_reflection_pixels_changed": 4820,
+      "mean_rgb_change_active_reflection": 1.2363
+    },
+    {
+      "frame": 130,
+      "measured_smoothed_environment_ab_shift": [
+        4.46589994430542,
+        -6.946599960327148
+      ],
+      "vehicle_reflection_pixels_changed": 4810,
+      "mean_rgb_change_active_reflection": 1.2391
+    },
+    {
+      "frame": 131,
+      "measured_smoothed_environment_ab_shift": [
+        4.46589994430542,
+        -6.971099853515625
+      ],
+      "vehicle_reflection_pixels_changed": 4785,
+      "mean_rgb_change_active_reflection": 1.2649
+    },
+    {
+      "frame": 132,
+      "measured_smoothed_environment_ab_shift": [
+        4.473899841308594,
+        -6.970900058746338
+      ],
+      "vehicle_reflection_pixels_changed": 4712,
+      "mean_rgb_change_active_reflection": 1.2645
+    },
+    {
+      "frame": 133,
+      "measured_smoothed_environment_ab_shift": [
+        4.487599849700928,
+        -6.945199966430664
+      ],
+      "vehicle_reflection_pixels_changed": 4688,
+      "mean_rgb_change_active_reflection": 1.2629
+    },
+    {
+      "frame": 134,
+      "measured_smoothed_environment_ab_shift": [
+        4.5046000480651855,
+        -6.897900104522705
+      ],
+      "vehicle_reflection_pixels_changed": 4665,
+      "mean_rgb_change_active_reflection": 1.2319
+    },
+    {
+      "frame": 135,
+      "measured_smoothed_environment_ab_shift": [
+        4.5218000411987305,
+        -6.8354997634887695
+      ],
+      "vehicle_reflection_pixels_changed": 4687,
+      "mean_rgb_change_active_reflection": 1.1921
+    },
+    {
+      "frame": 136,
+      "measured_smoothed_environment_ab_shift": [
+        4.536099910736084,
+        -6.763899803161621
+      ],
+      "vehicle_reflection_pixels_changed": 4583,
+      "mean_rgb_change_active_reflection": 1.1708
+    },
+    {
+      "frame": 137,
+      "measured_smoothed_environment_ab_shift": [
+        4.545199871063232,
+        -6.688199996948242
+      ],
+      "vehicle_reflection_pixels_changed": 4471,
+      "mean_rgb_change_active_reflection": 1.1516
+    },
+    {
+      "frame": 138,
+      "measured_smoothed_environment_ab_shift": [
+        4.547800064086914,
+        -6.614099979400635
+      ],
+      "vehicle_reflection_pixels_changed": 4394,
+      "mean_rgb_change_active_reflection": 1.1555
+    },
+    {
+      "frame": 139,
+      "measured_smoothed_environment_ab_shift": [
+        4.544300079345703,
+        -6.5482001304626465
+      ],
+      "vehicle_reflection_pixels_changed": 4329,
+      "mean_rgb_change_active_reflection": 1.1562
+    },
+    {
+      "frame": 140,
+      "measured_smoothed_environment_ab_shift": [
+        4.536799907684326,
+        -6.495999813079834
+      ],
+      "vehicle_reflection_pixels_changed": 4195,
+      "mean_rgb_change_active_reflection": 1.1628
+    },
+    {
+      "frame": 141,
+      "measured_smoothed_environment_ab_shift": [
+        4.52839994430542,
+        -6.460599899291992
+      ],
+      "vehicle_reflection_pixels_changed": 4199,
+      "mean_rgb_change_active_reflection": 1.1656
+    },
+    {
+      "frame": 142,
+      "measured_smoothed_environment_ab_shift": [
+        4.521900177001953,
+        -6.440999984741211
+      ],
+      "vehicle_reflection_pixels_changed": 4175,
+      "mean_rgb_change_active_reflection": 1.161
+    },
+    {
+      "frame": 143,
+      "measured_smoothed_environment_ab_shift": [
+        4.519499778747559,
+        -6.434899806976318
+      ],
+      "vehicle_reflection_pixels_changed": 4175,
+      "mean_rgb_change_active_reflection": 1.1589
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "full_result_file_sha256": "64b53f6e27ecaa0c6df84b2ddcba942d01f358823fd81248ca62787f184809fe",
+  "independently_probed_mp4_files": 101,
+  "variants": 100,
+  "single_mother": 1,
+  "width": 576,
+  "height": 384,
+  "frames_each": 144,
+  "fps": 24,
+  "duration": 6.0,
+  "decoded_original_stereo_48000_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+  "qualified": 98,
+  "original_model_checkpoint": "minimax_h3_video_vae_int8_convrot.safetensors",
+  "variant_pairs": {
+    "pairs": 4950,
+    "passes": 4949,
+    "min_qualifying_visible_frames": 89,
+    "rejected_pairs": [
+      [
+        "fill-013",
+        "fill-065",
+        89
+      ]
+    ]
+  },
+  "actual_visible_frame_count_range": [
+    89,
+    144
+  ],
+  "protected_rgb_mae_p95_range": [
+    0.8079119103604949,
+    0.8374861217469283
+  ],
+  "outside_rgb_mae_p95_range": [
+    0.7279684533223351,
+    0.7582433696361044
+  ],
+  "original_rgb_mae_in_target_range": [
+    7.892441090675103,
+    32.90078943008707
+  ],
+  "actual_rgb_mae_in_target_range": [
+    2.2713752626545456,
+    4.024704136331522
+  ],
+  "actual_rgb_change_in_target_range": [
+    7.32827401848041,
+    32.8647848553787
+  ],
+  "new_text_to_video_calls": 0,
+  "encode_calls": 100,
+  "decode_calls": 100,
+  "encode_model_stage_seconds_sum": 704.464,
+  "decode_model_stage_seconds_sum": 1102.832,
+  "pilot_reused_in_full": 3,
+  "variant_hypit_builds": 15,
+  "hypit_local_operations": 300,
+  "hypit_variant_build_seconds_sum": 143.177,
+  "batch_wall_seconds_including_delivery_and_checks": 3546.514,
+  "separate_pilot_wall_seconds": 114.311,
+  "resident_processes_unchanged": true,
+  "scope": "vehicle body fill lighting, 50 unique fixtures and power variation"
+}

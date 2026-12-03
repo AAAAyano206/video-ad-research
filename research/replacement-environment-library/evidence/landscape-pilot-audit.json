@@ -1,0 +1,197 @@
+{
+  "stage": "four 144-frame CPU ablation controls over two real archive environments",
+  "new_h3_calls": 0,
+  "new_hypit_calls": 0,
+  "new_delivered_ads": 0,
+  "results": [
+    {
+      "key": "grass-slope",
+      "label": "草坡乡道",
+      "comparison_filename": "grass-slope-geometry-compare.jpg",
+      "median_master_upper_pixels_preserved_by_anchor": 26011,
+      "fundamental_retargeting_boundary": "能用于有坡度、阴天的路线；需要先匹配道路切线和车辆的环境反光。",
+      "local_seconds_two_controls_and_anchored_preview": 8.204,
+      "controls": {
+        "full_height": {
+          "key": "grass-slope",
+          "stage": "RGB control before H3 VAE, isolated weights and Hypit",
+          "control_sha256": "03c74502d46082ad1aed268bf9c96f5b6bceb9586aa536a7b4237897359f8212",
+          "donor_video_sha256": "a4b987feb57f43eb575bf10e0de7c49b833b0b3e08fba912484fe1aa5c5309df",
+          "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+          "frames": 144,
+          "rendered_reference_frames_used": 39,
+          "donor_motion_consensus_steps": 38,
+          "donor_motion_total_steps": 38,
+          "horizontal_compensation_limited_steps": 109,
+          "donor_vertical_motion_px_diagnostic": [
+            -12.189783096313477,
+            10.085867881774902
+          ],
+          "plate_retime_continuity": {
+            "nearest": {
+              "neighbor_pairs": 143,
+              "duplicate_neighbor_pairs": 105,
+              "raw_plate_rgb_mean_abs_step_p95": 19.9581
+            },
+            "optical_flow": {
+              "neighbor_pairs": 143,
+              "duplicate_neighbor_pairs": 0,
+              "raw_plate_rgb_mean_abs_step_p95": 8.6378
+            }
+          },
+          "edited_frames": 144,
+          "editable_core_frame_median_rgb_mae": 67.9967,
+          "editable_core_frame_median_changed_pixels": 92037,
+          "changed_protected_pixels": {
+            "vehicle": 0,
+            "road_barrier": 0,
+            "outside": 0
+          },
+          "new_modelarts_h3_calls": 0,
+          "new_hypit_calls": 0,
+          "local_cpu_prepare_including_source_decode_and_control_save_s": 3.378,
+          "horizontal_scale": 1.9,
+          "barrier_anchored_vertical_scale": null
+        },
+        "barrier_anchored": {
+          "key": "grass-slope",
+          "stage": "RGB control before H3 VAE, isolated weights and Hypit",
+          "control_sha256": "2594dfdf643ca2a6cf044ae82db8e59cf10e9cf2407af003511367f529ac32e4",
+          "donor_video_sha256": "a4b987feb57f43eb575bf10e0de7c49b833b0b3e08fba912484fe1aa5c5309df",
+          "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+          "frames": 144,
+          "rendered_reference_frames_used": 39,
+          "donor_motion_consensus_steps": 38,
+          "donor_motion_total_steps": 38,
+          "horizontal_compensation_limited_steps": 109,
+          "donor_vertical_motion_px_diagnostic": [
+            -12.189783096313477,
+            10.085867881774902
+          ],
+          "plate_retime_continuity": {
+            "nearest": {
+              "neighbor_pairs": 143,
+              "duplicate_neighbor_pairs": 105,
+              "raw_plate_rgb_mean_abs_step_p95": 19.9581
+            },
+            "optical_flow": {
+              "neighbor_pairs": 143,
+              "duplicate_neighbor_pairs": 0,
+              "raw_plate_rgb_mean_abs_step_p95": 8.6378
+            }
+          },
+          "edited_frames": 144,
+          "editable_core_frame_median_rgb_mae": 65.5281,
+          "editable_core_frame_median_changed_pixels": 65170,
+          "changed_protected_pixels": {
+            "vehicle": 0,
+            "road_barrier": 0,
+            "outside": 0
+          },
+          "new_modelarts_h3_calls": 0,
+          "new_hypit_calls": 0,
+          "local_cpu_prepare_including_source_decode_and_control_save_s": 3.267,
+          "horizontal_scale": 1.9,
+          "barrier_anchored_vertical_scale": 1.9,
+          "control_preview_sha256": "37ca1cbc0feeb084072355253d508bafee2131a84698d270ea6e0def16645648",
+          "control_preview_source_audio_pcm_identical": true
+        }
+      }
+    },
+    {
+      "key": "woodland-lodge",
+      "label": "林间木屋",
+      "comparison_filename": "woodland-lodge-geometry-compare.jpg",
+      "median_master_upper_pixels_preserved_by_anchor": 0,
+      "fundamental_retargeting_boundary": "木屋是近景，后段有彩色外溢伪影。更适合换到低速靠近的镜头，并重验屋檐遮挡。",
+      "local_seconds_two_controls_and_anchored_preview": 9.128,
+      "controls": {
+        "full_height": {
+          "key": "woodland-lodge",
+          "stage": "RGB control before H3 VAE, isolated weights and Hypit",
+          "control_sha256": "3801dd532844d5e0b44b578a603d9049609c732841ad14b62af360772540f701",
+          "donor_video_sha256": "54930e366ec0ced6a65b2211f8c5fd3ffa603e040cd984fc085f28f8ed1c570f",
+          "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+          "frames": 144,
+          "rendered_reference_frames_used": 17,
+          "donor_motion_consensus_steps": 16,
+          "donor_motion_total_steps": 16,
+          "horizontal_compensation_limited_steps": 0,
+          "donor_vertical_motion_px_diagnostic": [
+            -0.0004128275322727859,
+            0.02965802140533924
+          ],
+          "plate_retime_continuity": {
+            "nearest": {
+              "neighbor_pairs": 143,
+              "duplicate_neighbor_pairs": 127,
+              "raw_plate_rgb_mean_abs_step_p95": 2.8584
+            },
+            "optical_flow": {
+              "neighbor_pairs": 143,
+              "duplicate_neighbor_pairs": 0,
+              "raw_plate_rgb_mean_abs_step_p95": 0.677
+            }
+          },
+          "edited_frames": 144,
+          "editable_core_frame_median_rgb_mae": 124.5442,
+          "editable_core_frame_median_changed_pixels": 92047,
+          "changed_protected_pixels": {
+            "vehicle": 0,
+            "road_barrier": 0,
+            "outside": 0
+          },
+          "new_modelarts_h3_calls": 0,
+          "new_hypit_calls": 0,
+          "local_cpu_prepare_including_source_decode_and_control_save_s": 4.153,
+          "horizontal_scale": 2.12,
+          "barrier_anchored_vertical_scale": null
+        },
+        "barrier_anchored": {
+          "key": "woodland-lodge",
+          "stage": "RGB control before H3 VAE, isolated weights and Hypit",
+          "control_sha256": "4a655bf7a4a416aa31fbe013962c1ff8f8a10714023ffa9fb7e8f1cac072d0dc",
+          "donor_video_sha256": "54930e366ec0ced6a65b2211f8c5fd3ffa603e040cd984fc085f28f8ed1c570f",
+          "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+          "frames": 144,
+          "rendered_reference_frames_used": 17,
+          "donor_motion_consensus_steps": 16,
+          "donor_motion_total_steps": 16,
+          "horizontal_compensation_limited_steps": 0,
+          "donor_vertical_motion_px_diagnostic": [
+            -0.0004128275322727859,
+            0.02965802140533924
+          ],
+          "plate_retime_continuity": {
+            "nearest": {
+              "neighbor_pairs": 143,
+              "duplicate_neighbor_pairs": 127,
+              "raw_plate_rgb_mean_abs_step_p95": 2.8584
+            },
+            "optical_flow": {
+              "neighbor_pairs": 143,
+              "duplicate_neighbor_pairs": 0,
+              "raw_plate_rgb_mean_abs_step_p95": 0.677
+            }
+          },
+          "edited_frames": 144,
+          "editable_core_frame_median_rgb_mae": 131.7139,
+          "editable_core_frame_median_changed_pixels": 92047,
+          "changed_protected_pixels": {
+            "vehicle": 0,
+            "road_barrier": 0,
+            "outside": 0
+          },
+          "new_modelarts_h3_calls": 0,
+          "new_hypit_calls": 0,
+          "local_cpu_prepare_including_source_decode_and_control_save_s": 3.427,
+          "horizontal_scale": 2.12,
+          "barrier_anchored_vertical_scale": 1.48,
+          "control_preview_sha256": "47745eec98ed882fdf2db4f48261190e89e467f513df387e57dc10497578c8bd",
+          "control_preview_source_audio_pcm_identical": true
+        }
+      }
+    }
+  ],
+  "measured_local_camera_and_output_stage_s_excluding_warm_master_read": 17.332
+}

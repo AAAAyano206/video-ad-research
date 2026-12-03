@@ -1,0 +1,174 @@
+[
+  {
+    "positive_luma_gain": 1.06,
+    "native_isolated_decode_reused": true,
+    "new_ModelArts_requests": 0,
+    "existing_H3_weights_touched": false,
+    "technical_pass_count": 99,
+    "pair_visibility": {
+      "passes": 4949,
+      "pairs": 4950,
+      "minimum_qualifying_frames": 89,
+      "failed_pairs": [
+        [
+          "fill-013",
+          "fill-065",
+          89
+        ]
+      ]
+    },
+    "reconstructed_Hypit": {
+      "name": "positive-luma",
+      "build_id": "bld_20261203T050910585Z_0CFA84FAA7",
+      "targets": [
+        "fill-029",
+        "fill-013"
+      ],
+      "local_operations": 6,
+      "external_provider_requests": 0,
+      "build_wall_s": 4.084,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    },
+    "per_order_quality": {
+      "fill-029": {
+        "original_rgb_mae_in_target": 20.943079522563515,
+        "delivered_rgb_mae_in_target": 3.4796500189584987,
+        "delivered_rgb_change_in_target": 21.955382481320115,
+        "protected_rgb_mae_p95": 0.8291978804598863,
+        "outside_edit_rgb_mae_p95": 0.7590112932952792,
+        "sampled_luma_shape_correlation": 0.9522575162480965,
+        "qualified_visible_frames": 93,
+        "qualifying_frames_by_quarter": [
+          0,
+          21,
+          36,
+          36
+        ],
+        "p95_temporal_luma_residual_second_difference": 0.3826822916666666,
+        "gates": {
+          "tracked_location_in_every_frame": true,
+          "target_color_improves": true,
+          "actual_change_present": true,
+          "track_and_outside_protected": true,
+          "spatial_brightness_matches_order": true,
+          "full_shot_brightness_visible": true,
+          "no_abrupt_lighting_error": true
+        },
+        "technical_pass": true
+      },
+      "fill-013": {
+        "original_rgb_mae_in_target": 16.75221879495355,
+        "delivered_rgb_mae_in_target": 3.0629014284230642,
+        "delivered_rgb_change_in_target": 17.131951585921655,
+        "protected_rgb_mae_p95": 0.8309231388696862,
+        "outside_edit_rgb_mae_p95": 0.7588895945574319,
+        "sampled_luma_shape_correlation": 0.9347291539797451,
+        "qualified_visible_frames": 89,
+        "qualifying_frames_by_quarter": [
+          0,
+          17,
+          36,
+          36
+        ],
+        "p95_temporal_luma_residual_second_difference": 0.4701822916666665,
+        "gates": {
+          "tracked_location_in_every_frame": true,
+          "target_color_improves": true,
+          "actual_change_present": true,
+          "track_and_outside_protected": true,
+          "spatial_brightness_matches_order": true,
+          "full_shot_brightness_visible": false,
+          "no_abrupt_lighting_error": true
+        },
+        "technical_pass": false
+      }
+    }
+  },
+  {
+    "positive_luma_gain": 1.1,
+    "native_isolated_decode_reused": true,
+    "new_ModelArts_requests": 0,
+    "existing_H3_weights_touched": false,
+    "technical_pass_count": 100,
+    "pair_visibility": {
+      "passes": 4950,
+      "pairs": 4950,
+      "minimum_qualifying_frames": 96,
+      "failed_pairs": []
+    },
+    "reconstructed_Hypit": {
+      "name": "positive-luma",
+      "build_id": "bld_20261203T050937123Z_6D794102B7",
+      "targets": [
+        "fill-029",
+        "fill-013"
+      ],
+      "local_operations": 6,
+      "external_provider_requests": 0,
+      "build_wall_s": 6.156,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ]
+    },
+    "per_order_quality": {
+      "fill-029": {
+        "original_rgb_mae_in_target": 20.943079522563515,
+        "delivered_rgb_mae_in_target": 4.0005585313217775,
+        "delivered_rgb_change_in_target": 22.903037191802806,
+        "protected_rgb_mae_p95": 0.8135230699639057,
+        "outside_edit_rgb_mae_p95": 0.7521300144970506,
+        "sampled_luma_shape_correlation": 0.9528081944653484,
+        "qualified_visible_frames": 92,
+        "qualifying_frames_by_quarter": [
+          0,
+          20,
+          36,
+          36
+        ],
+        "p95_temporal_luma_residual_second_difference": 0.3691406249999997,
+        "gates": {
+          "tracked_location_in_every_frame": true,
+          "target_color_improves": true,
+          "actual_change_present": true,
+          "track_and_outside_protected": true,
+          "spatial_brightness_matches_order": true,
+          "full_shot_brightness_visible": true,
+          "no_abrupt_lighting_error": true
+        },
+        "technical_pass": true
+      },
+      "fill-013": {
+        "original_rgb_mae_in_target": 16.75221879495355,
+        "delivered_rgb_mae_in_target": 3.3221750555892458,
+        "delivered_rgb_change_in_target": 17.80882462147295,
+        "protected_rgb_mae_p95": 0.8122882497121172,
+        "outside_edit_rgb_mae_p95": 0.7551914037294337,
+        "sampled_luma_shape_correlation": 0.9355131119276346,
+        "qualified_visible_frames": 92,
+        "qualifying_frames_by_quarter": [
+          0,
+          20,
+          36,
+          36
+        ],
+        "p95_temporal_luma_residual_second_difference": 0.40598958333333346,
+        "gates": {
+          "tracked_location_in_every_frame": true,
+          "target_color_improves": true,
+          "actual_change_present": true,
+          "track_and_outside_protected": true,
+          "spatial_brightness_matches_order": true,
+          "full_shot_brightness_visible": true,
+          "no_abrupt_lighting_error": true
+        },
+        "technical_pass": true
+      }
+    }
+  }
+]

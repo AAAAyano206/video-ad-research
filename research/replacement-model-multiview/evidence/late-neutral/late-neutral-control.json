@@ -1,0 +1,222 @@
+{
+  "scope": "One CPU-prepared two-image neutral reference experiment. No new H3 output, VAE run or Hypit delivery.",
+  "mother_frame": 134,
+  "neutral_canvas_width_height": [
+    384,
+    256
+  ],
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "f134_white_layout_source": {
+    "anchor_sha256": "e7148c61812a93e8b86f4da7af660687cfe70fd3db6446514d381a0eae672494",
+    "mesh_sha256": "ebee0b15f33ea53442b8f0b803cceacba636f935bdc89b78220f4d18671b408c",
+    "white_matte_sha256": "42d95d8aac606d38906f264dd9c98479eb52cbec95e1ffed3ebe17938f272463",
+    "source_bounds_native": {
+      "x0_y0_x1_y1_exclusive": [
+        21,
+        95,
+        283,
+        203
+      ],
+      "size_width_height": [
+        262,
+        108
+      ],
+      "margin_left_top_right_bottom": [
+        21,
+        95,
+        101,
+        53
+      ]
+    },
+    "same_camera_rasterized_matte_iou": 1.0,
+    "rim_centers_rear_then_front": [
+      [
+        51.93244437263528,
+        162.11923735868268
+      ],
+      [
+        194.67239461272288,
+        176.66898683727172
+      ]
+    ],
+    "tire_contacts_rear_then_front": [
+      [
+        53.97625322119091,
+        180.683220101968
+      ],
+      [
+        196.08357873328347,
+        201.4519711152433
+      ]
+    ],
+    "ground_points_in_source_shot_are_fit_inputs": true
+  },
+  "previous_actual_h3": {
+    "reference_sha256": "7cf55a88dcebd2c39ef79ec11b71dbe2a4bcc764d036d6ff861198f8824d905f",
+    "has_rear_tire": false,
+    "crosses_left_frame": true
+  },
+  "picture_1": {
+    "file": "picture-1-late-geometry.png",
+    "sha256": "59a36c86e8d5269e4176bb5db945327ef585a3eb8a931fd635fd9c85b874e74b",
+    "bounds": {
+      "x0_y0_x1_y1_exclusive": [
+        81,
+        93,
+        303,
+        184
+      ],
+      "size_width_height": [
+        222,
+        91
+      ],
+      "margin_left_top_right_bottom": [
+        81,
+        93,
+        81,
+        72
+      ]
+    },
+    "old_native_to_neutral": {
+      "uniform_scale": 0.8473282442748091,
+      "shift_xy": [
+        63.20610687022901,
+        11.992366412213755
+      ]
+    },
+    "neutral_to_old_native": {
+      "uniform_scale": 1.1801801801801801,
+      "shift_xy": [
+        -74.5945945945946,
+        -14.153153153153172
+      ]
+    },
+    "rim_centers_rear_then_front": [
+      [
+        107.21,
+        149.361
+      ],
+      [
+        228.158,
+        161.689
+      ]
+    ],
+    "tire_contacts_rear_then_front": [
+      [
+        108.942,
+        165.09
+      ],
+      [
+        229.353,
+        182.688
+      ]
+    ],
+    "bumper_extents_rear_then_front": [
+      [
+        81,
+        127.5
+      ],
+      [
+        302,
+        140.0
+      ]
+    ],
+    "wheel_span_px": 121.575,
+    "rear_to_front_wheel_axle_angle_deg": 5.82
+  },
+  "picture_2": {
+    "file": "picture-2-actual-early-appearance.png",
+    "sha256": "36ff673c605cb0b6d255b5af2cc4a157e8684982a68f128142443d573bf9c89c",
+    "bounds": {
+      "x0_y0_x1_y1_exclusive": [
+        81,
+        80,
+        303,
+        183
+      ],
+      "size_width_height": [
+        222,
+        103
+      ],
+      "margin_left_top_right_bottom": [
+        81,
+        80,
+        81,
+        73
+      ]
+    },
+    "source_reference_sha256": "b6d1e98370416ab7ca12b4375837a6b140c4f543db5032dad46be19bfdda369b",
+    "source_reference_prompt_id": "fa108119-d387-4a20-aae1-5d66fd90bc91",
+    "crop_method": "the frozen f31 silhouette with an antialias mask and a uniform similarity transform",
+    "old_native_to_neutral": {
+      "uniform_scale": 1.11,
+      "shift_xy": [
+        65.46,
+        -38.00000000000003
+      ]
+    },
+    "rim_centers_rear_then_front": [
+      [
+        98.76,
+        144.04
+      ],
+      [
+        188.67,
+        160.135
+      ]
+    ],
+    "tire_contacts_rear_then_front": [
+      [
+        98.427,
+        160.468
+      ],
+      [
+        188.337,
+        183.445
+      ]
+    ]
+  },
+  "pending_trial": {
+    "mode": "png",
+    "mother_frame": 134,
+    "prompt": "Create a single centered catalogue photograph of one complete silver four-door sedan, isolated on a seamless light neutral studio sweep. <Picture 1> fixes the camera angle, placement, size and two visible tire positions. Use the car from <Picture 2> solely as the body-design and material reference. Preserve its grille, headlamp shape, window outline, four doors, paint and overall design. Match the angle in <Picture 1>. Keep the whole front bumper, tail, roof and both near-side tires visible at the same small scale as <Picture 1>, with ample clear blank space across the left and right sides. Both tires touch the implied studio floor with soft local contact shadows. Crisp realism, no scene changes, no coastal scenery, no text, no collage, no closeup, no camera zoom.",
+    "picture_roles": {
+      "1": "exact f134 view and contact geometry",
+      "2": "actual f31 body appearance only"
+    },
+    "retain_for_comparison": {
+      "seed": 2012134,
+      "h3_output_extract_frame": 48,
+      "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "steps": 4
+    },
+    "causal_limit": "This joint change replaces both backdrops and the framing prompt."
+  },
+  "review": {
+    "whole_body_gate": "Both bumpers and the roof fully visible; both near tire centers and bottom contacts independently markable.",
+    "minimum_raw_margins_px": {
+      "left_right": 32,
+      "top_bottom": 24
+    },
+    "max_axle_angle_difference_deg": 5.0,
+    "max_raw_wheel_span_relative_difference": 0.15,
+    "maximum_held_out_contact_displacement_after_registering_wheel_centers_px": 5.0,
+    "maximum_held_out_bumper_extent_displacement_after_registering_wheel_centers_px": 12.0,
+    "manual_identity_check": [
+      "same grille",
+      "same headlamps",
+      "same four-door side and window outline"
+    ],
+    "output_annotation_keys": [
+      "rear_tire_visible",
+      "front_tire_visible",
+      "full_silhouette",
+      "same_body_design",
+      "bounds_x0_y0_x1_y1_exclusive",
+      "rim_centers_rear_then_front",
+      "tire_contacts_rear_then_front",
+      "bumper_extents_rear_then_front"
+    ],
+    "pose_and_texture_evaluation_precedes_any_actual_video": true
+  }
+}

@@ -36,14 +36,15 @@ def read_rows(markdown):
 def build_figure(rows):
     """Draw the sequence as separate nodes linked by directional arrows."""
     width = 1720
-    card_width, card_height = 520, 340
+    columns = 4
+    card_width, card_height = 394, 235
     start_x, start_y = 14, 12
-    x_pitch, y_pitch = 586, 408
-    height = ((len(rows) - 1) // 3 * y_pitch) + card_height + 2 * start_y
+    x_pitch, y_pitch = 432, 265
+    height = ((len(rows) - 1) // columns * y_pitch) + card_height + 2 * start_y
     image = Image.new("RGB", (width, height), "white")
     draw = ImageDraw.Draw(image)
-    heading = ImageFont.truetype(FONT, 45, index=1)
-    body = ImageFont.truetype(FONT, 33, index=1)
+    heading = ImageFont.truetype(FONT, 34, index=1)
+    body = ImageFont.truetype(FONT, 25, index=1)
     index_font = ImageFont.truetype(FONT, 31, index=1)
     teal, ink, muted = "#006C68", "#163849", "#405A61"
     cards = [("#EDF5F4", "#8BB7AF"), ("#F0F5F8", "#9EB7C4"), ("#EAF4F0", "#8DB8A8")]
@@ -52,19 +53,21 @@ def build_figure(rows):
         lines = []
         for paragraph in value.split("<br>"):
             line = ""
-            for char in paragraph:
-                if line and draw.textlength(line + char, font=body) > max_width:
-                    lines.append(line)
-                    line = ""
-                line += char
+            for token in re.findall(r"[A-Za-z0-9][A-Za-z0-9/,.%+\-]*|.", paragraph):
+                parts = (token,) if draw.textlength(token, font=body) <= max_width else token
+                for part in parts:
+                    if line and draw.textlength(line + part, font=body) > max_width:
+                        lines.append(line.rstrip())
+                        line = ""
+                    line += part if line else part.lstrip()
             if line:
                 lines.append(line)
         return lines
 
     def position(index):
-        row, col = divmod(index, 3)
+        row, col = divmod(index, columns)
         return start_x + (
-            2 - col if row % 2 else col
+            columns - 1 - col if row % 2 else col
         ) * x_pitch, start_y + row * y_pitch
 
     for index in range(len(rows) - 1):
@@ -93,19 +96,19 @@ def build_figure(rows):
             outline=border,
             width=3,
         )
-        draw.ellipse((x + 18, y + 15, x + 74, y + 71), fill=teal)
+        draw.ellipse((x + 18, y + 15, x + 65, y + 62), fill=teal)
         draw.text(
-            (x + 46, y + 43), str(index + 1), font=index_font, fill="white", anchor="mm"
+            (x + 42, y + 39), str(index + 1), font=index_font, fill="white", anchor="mm"
         )
-        draw.text((x + 91, y + 43), step, font=heading, fill=ink, anchor="lm")
+        draw.text((x + 76, y + 43), step, font=heading, fill=ink, anchor="lm")
         for lane, (label, value) in enumerate((("问", question), ("试", trial), ("得", conclusion))):
-            top = y + 95 + lane * 79
-            draw.text((x + 24, top), label, font=body, fill=teal, anchor="lt")
-            lines = fit_lines(value, card_width - 100)
+            top = y + 73 + lane * 51
+            draw.text((x + 16, top), label, font=body, fill=teal, anchor="lt")
+            lines = fit_lines(value, card_width - 75)
             if len(lines) > 2:
                 raise ValueError(f"请将首页流程图中的单项文字缩短至两行：{step} {value}")
             for offset, line in enumerate(lines):
-                draw.text((x + 76, top + offset * 36), line, font=body, fill=muted, anchor="lt")
+                draw.text((x + 55, top + offset * 25), line, font=body, fill=muted, anchor="lt")
     return image
 
 
@@ -144,14 +147,14 @@ def add_evidence_table(document, intro, rows):
     intro._p.addnext(table._tbl)
     table.autofit = False
     table.style = "Normal Table"
-    widths = [1.06, 1.16, 1.64, 2.12, 0.92]
+    widths = [1.20, 1.32, 1.67, 2.12, 0.59]
     for col, width in zip(table.columns, widths, strict=True):
         col.width = Inches(width)
     props = table._tbl.tblPr
     margins = OxmlElement("w:tblCellMar")
     for side, value in (
-        ("top", "124"),
-        ("bottom", "124"),
+        ("top", "5"),
+        ("bottom", "5"),
         ("left", "68"),
         ("right", "68"),
     ):
@@ -184,12 +187,12 @@ def add_evidence_table(document, intro, rows):
             f = p.paragraph_format
             f.space_before = Pt(0)
             f.space_after = Pt(0)
-            f.line_spacing = 1.10
+            f.line_spacing = Pt(8.9)
             f.keep_with_next = False
             if index and col == 0:
                 value = f"{index} {value}"
             run = p.add_run(value.replace("<br>", ""))
-            run.font.size = Pt(10 if col == 0 else 10.5)
+            run.font.size = Pt(8.7)
             run.bold = index == 0 or col == 0
             run.font.color.rgb = RGBColor.from_string(
                 "FFFFFF" if index == 0 else "17394C"
