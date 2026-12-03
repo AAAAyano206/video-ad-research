@@ -1,0 +1,171 @@
+"""Build the self-contained presenter snapshot from verified research artifacts."""
+from __future__ import annotations
+
+import argparse
+from hashlib import file_digest
+import json
+from pathlib import Path
+from shutil import copyfile
+import subprocess
+import tempfile
+import zipfile
+
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+RUNTIME = ROOT / ".runtime"
+WHEEL = HERE.parent / "replacement-wheel" / "evidence"
+WHEEL_RUN = RUNTIME / "replacement-wheel" / "refined"
+PAINT = HERE.parent / "paint-grid" / "evidence"
+PAINT_RUN = RUNTIME / "paint-grid" / "final-grid" / "delivery"
+PACKAGE_NAME = "汽车广告-领导演示"
+UI_FILES = ("index.html", "style.css", "demo.js", "presenter.md")
+
+
+def load(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def check_digest(path: Path, expected: str) -> None:
+    with path.open("rb") as file:
+        actual = file_digest(file, "sha256").hexdigest()
+    if actual != expected:
+        raise ValueError(f"Artifact digest does not match the selected evidence: {path}")
+
+
+def stage(path: Path, dest: Path, expected: str | None = None) -> None:
+    if expected is not None:
+        check_digest(path, expected)
+    copyfile(path, dest)
+    if expected is not None:
+        check_digest(dest, expected)
+
+
+def probe(path: Path, size: tuple[int, int]) -> None:
+    info = subprocess.check_output([
+        "ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", str(path),
+    ], timeout=20, text=True)
+    result = json.loads(info)
+    picture = next(row for row in result["streams"] if row["codec_type"] == "video")
+    sound = next((row for row in result["streams"] if row["codec_type"] == "audio"), None)
+    if ((picture["width"], picture["height"]) != size or picture["avg_frame_rate"] != "24/1"
+            or int(picture["nb_frames"]) != 144 or picture["codec_name"] != "h264"
+            or not sound or abs(float(result["format"]["duration"]) - 6) > .05):
+        raise ValueError(f"Unexpected deliverable media clock, audio, or codec: {path}")
+
+
+def poster(source: Path, target: Path, seconds: float) -> None:
+    subprocess.run([
+        "ffmpeg", "-v", "error", "-nostdin", "-y", "-ss", f"{seconds:.4f}", "-i", str(source),
+        "-map", "0:v:0", "-frames:v", "1", "-threads", "1", "-q:v", "2", str(target),
+    ], check=True, timeout=25)
+
+
+def wheel_snapshot(out: Path) -> dict:
+    evidence = load(WHEEL / "summary.json")
+    guide = load(WHEEL_RUN / "guide.json")
+    assets = {
+        "source-master.mp4": "source-master.mp4", "comparison-master.mp4": "wheel-master.mp4",
+        "wheel-replacement.mp4": "wheel-replacement.mp4", "same-time-wheel.jpg": "wheel-comparison.jpg",
+        "wheel-motion.jpg": "wheel-motion.jpg", "geometry-audit.jpg": "wheel-track.jpg", "road-motion.jpg": "wheel-phase.jpg",
+    }
+    for source, dest in assets.items():
+        stage(WHEEL / source, out / dest, evidence["output_sha256"][source])
+    stage(WHEEL / "summary.json", out / "wheel-receipt.json")
+    stage(WHEEL_RUN / "native.json", out / "wheel-native.json")
+    stage(WHEEL_RUN / "delivery" / "delivery.json", out / "wheel-delivery.json")
+    delivery = load(out / "wheel-delivery.json")
+    if delivery["variant"]["file_sha256"] != evidence["output_sha256"]["wheel-replacement.mp4"]:
+        raise ValueError("The local Hypit receipt does not match the released wheel sample.")
+    check_digest(WHEEL_RUN / "guide.mp4", guide["guide_sha256"])
+    poster(WHEEL_RUN / "guide.mp4", out / "wheel-guide.jpg", 134 / 24)
+    poster(out / "wheel-master.mp4", out / "master-poster.jpg", 134 / 24)
+    poster(out / "wheel-replacement.mp4", out / "wheel-variant-poster.jpg", 134 / 24)
+    for name, size in (("source-master.mp4", (384, 256)), ("wheel-master.mp4", (576, 384)), ("wheel-replacement.mp4", (576, 384))):
+        probe(out / name, size)
+    return {
+        "原母版 SHA-256": evidence["original_master_sha256"],
+        "实际成片 SHA-256": evidence["output_sha256"]["wheel-replacement.mp4"],
+        "轮面目标引导 SHA-256": guide["guide_sha256"],
+        "ModelArts 原 H3 VAE 作业": {phase: {name: {"工位": row["worker"], "秒": row["seconds"]}
+            for name, row in jobs.items()} for phase, jobs in evidence["actual_encode_and_decode_evidence"].items()},
+        "隔离权重": {"位置": evidence["weight_intervention"]["projection"], "秩": evidence["weight_intervention"]["rank"],
+                  "留出误差": [evidence["weight_intervention"][key] for key in ("heldout_activation_rmse_before", "heldout_activation_rmse_after")]},
+        "Hypit 实际构建": [{"作业": row["build_id"], "秒": row["build_wall_s"], "本地操作数": row["local_operations"]}
+                            for row in evidence["actual_hypit_builds"]],
+        "本次新增文生视频调用数": evidence["actual_totals"]["new_text_to_video_calls"],
+        "最终八项检查通过": evidence["all_eight_final_checks_pass"],
+    }
+
+
+def paint_snapshot(out: Path) -> tuple[dict, list[dict]]:
+    evidence = load(PAINT / "final-summary.json")
+    run = load(PAINT_RUN / "delivery.json")
+    if evidence["genuine_hypit_variants"] != 100 or run["variant_count"] != 100:
+        raise ValueError("The comparison must use the selected 100 actual painted deliveries.")
+    check_digest(PAINT_RUN / "delivery.json", evidence["proof_sha256"]["delivery/delivery.json"])
+    stage(PAINT_RUN / "master.mp4", out / "paint-master.mp4", run["master"]["file_sha256"])
+    probe(out / "paint-master.mp4", (576, 384))
+    stage(PAINT / "final-558.jpg", out / "paint-grid.jpg")
+    stage(PAINT / "final-summary.json", out / "paint-receipt.json")
+    rows = {row["id"]: row for row in run["variants"]}
+    selected = {row["order_id"]: row for row in evidence["selected_files"]}
+    clips = []
+    for variant in ("variant-016", "variant-084"):
+        row = rows[variant]
+        checksum = selected[variant]["mp4_sha256"]
+        if checksum != row["file_sha256"]:
+            raise ValueError(f"Selection and delivery disagree for {variant}")
+        clip, frame = f"paint-{variant}.mp4", f"paint-{variant}.jpg"
+        stage(PAINT_RUN / "variants" / f"{variant}.mp4", out / clip, checksum)
+        probe(out / clip, (576, 384))
+        poster(out / clip, out / frame, 134 / 24)
+        description = row["order"]
+        clips.append({"file": clip, "poster": frame, "title": f"{description['paint_zh']} · {description['light_zh']}"})
+    return ({
+        "原母版 SHA-256": evidence["master_sha256"],
+        "实际成片数量": evidence["genuine_hypit_variants"],
+        "主技术验收通过数": evidence["primary_automatic_qualification"],
+        "更严格颜色压测通过数": evidence["additional_color_stress_pass_under_red_calibration"],
+        "Hypit 本地操作数": evidence["local_hypit_operations"],
+        "本次新增文生视频调用数": evidence["new_text_to_video_calls"],
+        "两条当前样片 SHA-256": {name: selected[name]["mp4_sha256"] for name in ("variant-016", "variant-084")},
+    }, clips)
+
+
+def build(destination: Path, cost_path: Path | None) -> None:
+    destination.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix="build-", dir=destination) as work:
+        package = Path(work) / PACKAGE_NAME
+        assets = package / "assets"
+        assets.mkdir(parents=True)
+        for file in UI_FILES:
+            copyfile(HERE / file, package / file)
+        wheel = wheel_snapshot(assets)
+        paint, clips = paint_snapshot(assets)
+        if wheel["原母版 SHA-256"] != paint["原母版 SHA-256"]:
+            raise ValueError("Wheel and paint are not derived from the same frozen H3 master.")
+        data = {"receipts": {"wheel": wheel, "paint": paint}, "paints": clips}
+        if cost_path:
+            data["cost"] = load(cost_path)
+        (package / "snapshot.js").write_text("window.DEMO_SNAPSHOT = " + json.dumps(data, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")
+        with zipfile.ZipFile(Path(work) / f"{PACKAGE_NAME}.zip", "w", compression=zipfile.ZIP_DEFLATED, compresslevel=3) as archive:
+            for file in sorted(package.rglob("*")):
+                if file.is_file():
+                    archive.write(file, file.relative_to(work))
+        with zipfile.ZipFile(Path(work) / f"{PACKAGE_NAME}.zip") as archive:
+            corrupted_file = archive.testzip()
+            if corrupted_file:
+                raise ValueError(f"Archive failed self-test: {corrupted_file}")
+            archive.extractall(destination)
+        Path(work, f"{PACKAGE_NAME}.zip").replace(destination / f"{PACKAGE_NAME}.zip")
+    print(destination / PACKAGE_NAME / "index.html")
+    print(destination / f"{PACKAGE_NAME}.zip")
+
+
+if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--output", type=Path, default=RUNTIME / "leadership-demo")
+    cli.add_argument("--cost-json", type=Path, help="Add confirmed timings and cost scope to the snapshot.")
+    args = cli.parse_args()
+    build(args.output.resolve(), args.cost_json)

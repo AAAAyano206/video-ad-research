@@ -66,7 +66,7 @@ def execute(operation, worker, source_bytes, data_sha, key, cache):
         data = output.read_bytes()
         if digest(data) != info["output_sha256"]:
             raise RuntimeError(f"Invalid cached VAE result for {key}")
-        return info, data
+        return {**info, "cache_hit": True}, data
 
     def call(path, body=None):
         message = request.Request(base + path, data=None if body is None else json.dumps(body).encode(),
@@ -126,7 +126,7 @@ def execute(operation, worker, source_bytes, data_sha, key, cache):
                 "output_sha256": digest(content), "prompt_id": graph_id, "graph": graph,
                 "seconds": round(time.monotonic() - start, 3)}
         receipt.write_text(json.dumps(info))
-        return info, content
+        return {**info, "cache_hit": False}, content
     finally:
         staged.unlink(missing_ok=True)
         own_stage.unlink(missing_ok=True)

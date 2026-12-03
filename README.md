@@ -4,6 +4,8 @@
 
 ## 当前交付
 
+**演示包含轮毂同步对照、换漆批量结果、H3 参考设计及实际作业回放。** 离线包双击打开，原 H3 ModelArts 研究工位也可从终端重新生成一条轮毂样片。现场演练实测 **53.285 秒**，含两次新 VAE 解码及 Hypit 交付。 [演示与讲解稿](research/leadership-demo/README.md) · [实测耗时和成本口径](research/cost-audit/README.md)
+
 **同母版换轮毂已完成一条实片验证。** 前后轮都改为五组分叉轮辐，使用原 H3 潜变量、隔离权重和 Hypit 交付。实际成片通过八项检查，保留轮拱、接地区域和原声。滚动参考含图像估计与减速曲线的假设。
 
 [原片、换轮毂成片和同秒图](research/replacement-wheel/README.md)
