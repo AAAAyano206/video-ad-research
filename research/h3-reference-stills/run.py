@@ -46,18 +46,19 @@ def frame(path, index):
                                     "-f", "image2pipe", "-c:v", "png", "-"], timeout=20)
 
 
-def run(work, mode, anchor_path=None, prompt=None, anchor_kind=None, preceding_replay=None, worker=4):
+def run(work, mode, anchor_path=None, prompt=None, anchor_kind=None, preceding_replay=None, worker=4,
+        mother_frame=134, secondary=None):
     sys.path.insert(0, str(STUDIO))
     from engine.modelarts import save, ssh_argv
 
     if sha(MASTER.read_bytes()) != MASTER_SHA:
         raise ValueError("Input H3 mother changed")
-    source = frame(MASTER, 134)
+    source = frame(MASTER, mother_frame)
     work.mkdir(exist_ok=True, parents=True)
-    save(work / "source-f134.png", source)
+    save(work / f"source-f{mother_frame:03d}.png", source)
     data = anchor_path.read_bytes() if anchor_path else source
-    state = {"master_sha256": MASTER_SHA, "anchor_sha256": sha(data), "anchor_frame": 134,
-             "anchor_seconds": 134 / 24, "extract_frame": 48, "seed": 2012134,
+    state = {"master_sha256": MASTER_SHA, "anchor_sha256": sha(data), "anchor_frame": mother_frame,
+             "anchor_seconds": mother_frame / 24, "extract_frame": 48, "seed": 2012134,
              "mode": mode, "prompt": prompt or PROMPT}
     if worker != 4:
         state["worker"] = worker
@@ -70,6 +71,9 @@ def run(work, mode, anchor_path=None, prompt=None, anchor_kind=None, preceding_r
         if data == source:
             raise ValueError("Alternate anchor must be distinct from the default frame")
         state.update(anchor_kind=anchor_kind or "explicit alternate PNG condition", source_frame_sha256=sha(source))
+    extra = secondary.read_bytes() if secondary else None
+    if extra:
+        state["secondary_reference_sha256"] = sha(extra)
     task = str(uuid.uuid5(uuid.NAMESPACE_URL, "native-h3-shopping-brake-reference/" + json.dumps(state, sort_keys=True)))
     job = work / (f"{mode}-request.json" if worker == 4 else f"{mode}-worker-{worker}-request.json")
     if job.is_file() and json.loads(job.read_text()) != {**state, "task": task}:
@@ -78,6 +82,8 @@ def run(work, mode, anchor_path=None, prompt=None, anchor_kind=None, preceding_r
     envelope = {"common": (STUDIO / "engine/native_ad_remote.py").read_text(),
                 "scoped": (HERE / "remote.py").read_text(),
                 "payload": {"task": task, "state": state, "source": base64.b64encode(data).decode()}}
+    if extra:
+        envelope["payload"]["secondary"] = base64.b64encode(extra).decode()
     cmd = '"$HOME/work/minimax-h3-deployment/venv/bin/python" -B -c ' + shlex.quote(BOOT)
     start = time.perf_counter()
     result = subprocess.run([*ssh_argv(), cmd], input=json.dumps(envelope).encode(), capture_output=True, timeout=340)
@@ -116,9 +122,12 @@ if __name__ == "__main__":
     parser.add_argument("--prompt", help="target reference instructions")
     parser.add_argument("--preceding-replay", type=Path, help="optional prior-run evidence for exact replay binding")
     parser.add_argument("--worker", type=int, choices=(2, 4), default=4)
+    parser.add_argument("--mother-frame", type=int, default=134, choices=range(144), metavar="0..143")
+    parser.add_argument("--secondary-reference", type=Path, help="Second genuine reference PNG, after the layout anchor.")
     cli = parser.parse_args()
-    if cli.anchor is not None and cli.prompt is None:
-        parser.error("custom anchor requires --prompt")
+    if (cli.anchor or cli.secondary_reference) and not cli.prompt:
+        parser.error("custom anchors and additional references require --prompt")
     if cli.anchor_kind and cli.anchor is None:
         parser.error("--anchor-kind requires --anchor")
-    run(cli.out, cli.mode, cli.anchor, cli.prompt, cli.anchor_kind, cli.preceding_replay, cli.worker)
+    run(cli.out, cli.mode, cli.anchor, cli.prompt, cli.anchor_kind, cli.preceding_replay, cli.worker,
+        cli.mother_frame, cli.secondary_reference)

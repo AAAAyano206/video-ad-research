@@ -1,0 +1,1224 @@
+{
+  "scope": "Lossless RGB intermediate sensitivity only. The Hypit profile and input decoded RGB remained identical.",
+  "tested_prior_failures": 20,
+  "whole_input_rgb_frames_exact": 2880,
+  "strict_and_primary_recovered": [
+    "variant-002",
+    "variant-005",
+    "variant-030"
+  ],
+  "strict_passed_but_primary_failed": [],
+  "primary_regression_in_unchosen_trials": [
+    "variant-010",
+    "variant-020",
+    "variant-075",
+    "variant-090"
+  ],
+  "remaining_unresolved_in_subset": 17,
+  "changed_quality_thresholds": false,
+  "tested_against_existing_80_of_100_batch": true,
+  "new_vae_or_text_to_video_calls": 0,
+  "trial_delivery_sha256": "e8329a69febb38fbe96a86874d86e0352c5668ae22bc55822e049b2af198db4a",
+  "trial_strict_report_sha256": "39ba72524131b07b20956b712d4190edb05142a54eb1f7dce2a629a6e10bd12d",
+  "cases": {
+    "variant-002": {
+      "paint": "宝石红",
+      "light": "暖阳",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": true,
+      "primary_pass_after": true,
+      "strict_failure_after": [],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 8.242766,
+            "maximum": 9.853189,
+            "maximum_frame": 1,
+            "limit_p95": 9.028252,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 7.528718,
+            "maximum": 9.034392,
+            "maximum_frame": 25,
+            "limit_p95": 9.028252,
+            "limit_maximum": 9.657591,
+            "pass": true
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 9.192078,
+            "maximum": 10.794345,
+            "maximum_frame": 93,
+            "limit_p95": 9.786571,
+            "limit_maximum": 10.920213,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 9.336255,
+            "maximum": 10.4356,
+            "maximum_frame": 93,
+            "limit_p95": 9.786571,
+            "limit_maximum": 10.920213,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "a84662014c35b348817d9d7b47cfc2265bbbc53b70fb1c11658786c1b6cb3adf",
+        "rgb24_sha256_each_arm": "9e03677137c080a4c86bb51e979afd5df779665342df073620e861f2e293eea7",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "66933fb08035db2bc9aca866562d9836160a8e25c54ab5a83c420e1cf7091353",
+      "candidate_file_sha256": "ad5c46d0a65a43037281d40d8249494b1d805757ba6348ff14bea840d4f23d83",
+      "reference_bytes": 2783636,
+      "candidate_bytes": 2970016,
+      "candidate_build_id": "bld_20261203T020759944Z_289DD71746"
+    },
+    "variant-003": {
+      "paint": "宝石红",
+      "light": "冷晴光",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": true,
+      "strict_failure_after": [
+        "door_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 7.688531,
+            "maximum": 9.74618,
+            "maximum_frame": 1,
+            "limit_p95": 9.028252,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 7.535999,
+            "maximum": 11.432453,
+            "maximum_frame": 1,
+            "limit_p95": 9.028252,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 9.058557,
+            "maximum": 10.604446,
+            "maximum_frame": 82,
+            "limit_p95": 9.786571,
+            "limit_maximum": 10.920213,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 8.999746,
+            "maximum": 10.347012,
+            "maximum_frame": 93,
+            "limit_p95": 9.786571,
+            "limit_maximum": 10.920213,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "9b5df3f70d0eb5292ffee27d3f4f87be8451bff77cecc9948b79eb1f30909fbd",
+        "rgb24_sha256_each_arm": "08a562f86f5dd67a7a62cbd7b6827bc348b2687b8ca0ceb616d2fafbcc99c6cc",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "e959a23c321111bada84f6e318dfc9d0ffb26f9c3d167f19d9882627732c53e4",
+      "candidate_file_sha256": "00e1b1b7bc8ac96523b5a3038532bed1aabacf1e5171e034f18e0a9e78105e24",
+      "reference_bytes": 2763824,
+      "candidate_bytes": 2839683,
+      "candidate_build_id": "bld_20261203T020759944Z_289DD71746"
+    },
+    "variant-005": {
+      "paint": "宝石红",
+      "light": "明亮薄云",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": true,
+      "primary_pass_after": true,
+      "strict_failure_after": [],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 8.601663,
+            "maximum": 10.110625,
+            "maximum_frame": 1,
+            "limit_p95": 9.028252,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 8.336112,
+            "maximum": 9.613296,
+            "maximum_frame": 16,
+            "limit_p95": 9.028252,
+            "limit_maximum": 9.657591,
+            "pass": true
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 8.847301,
+            "maximum": 10.850042,
+            "maximum_frame": 93,
+            "limit_p95": 9.786571,
+            "limit_maximum": 10.920213,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 8.910717,
+            "maximum": 10.604447,
+            "maximum_frame": 82,
+            "limit_p95": 9.786571,
+            "limit_maximum": 10.920213,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "16ca3489dfbd5e7a4e42d22d30684e98db104b56f8d258d46dfb7d52a9485ed5",
+        "rgb24_sha256_each_arm": "4326d135e56e3f25efcb6c2c0146658fd974bfc5fa434443ce6290ef0e444e08",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "555ba214073be35245cec0684153cb21f6bd2307e5fa7d41011a1c54ac1ebeb4",
+      "candidate_file_sha256": "68bd8e532d8e9520e1c4d2cf8a6b6ca7514c966d7eb8b4ea6f0ece922261ba97",
+      "reference_bytes": 2756459,
+      "candidate_bytes": 2880184,
+      "candidate_build_id": "bld_20261203T020759944Z_289DD71746"
+    },
+    "variant-010": {
+      "paint": "宝石红",
+      "light": "澄透日光",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": false,
+      "strict_failure_after": [
+        "door_luma_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 8.08315,
+            "maximum": 10.573748,
+            "maximum_frame": 22,
+            "limit_p95": 9.028252,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 7.417368,
+            "maximum": 9.380857,
+            "maximum_frame": 22,
+            "limit_p95": 9.028252,
+            "limit_maximum": 9.657591,
+            "pass": true
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 9.486814,
+            "maximum": 11.420173,
+            "maximum_frame": 93,
+            "limit_p95": 9.786571,
+            "limit_maximum": 10.920213,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 9.592003,
+            "maximum": 10.604446,
+            "maximum_frame": 93,
+            "limit_p95": 9.786571,
+            "limit_maximum": 10.920213,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "f0d75c296a56fa99273e6f3b530ab80eed1aa926a8ca88c7663b82201fc493b0",
+        "rgb24_sha256_each_arm": "4392ec7512602a0362cf8a432b44ed150df56947ebf3def403fd46beca926f4c",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "17e2760bcd14f7a091fea2951365c64dc06273f5f5564f287d8427ef930f8f8b",
+      "candidate_file_sha256": "ba20e54163ad55df649a735e6315c8622962478c49ba9d5378ffb1f18a9edb92",
+      "reference_bytes": 2798025,
+      "candidate_bytes": 2975477,
+      "candidate_build_id": "bld_20261203T020759944Z_289DD71746"
+    },
+    "variant-013": {
+      "paint": "钴蓝",
+      "light": "冷晴光",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": true,
+      "strict_failure_after": [
+        "door_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 9.107841,
+            "maximum": 10.460442,
+            "maximum_frame": 13,
+            "limit_p95": 8.764239,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 8.676631,
+            "maximum": 10.519693,
+            "maximum_frame": 1,
+            "limit_p95": 8.764239,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 8.282067,
+            "maximum": 9.488452,
+            "maximum_frame": 93,
+            "limit_p95": 8.943937,
+            "limit_maximum": 10.025184,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 8.158909,
+            "maximum": 9.064489,
+            "maximum_frame": 93,
+            "limit_p95": 8.943937,
+            "limit_maximum": 10.025184,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "0bd1cd1576b11610bcc0983726b3b2b75cc382836b74ae1e8e61dc774ccb94ee",
+        "rgb24_sha256_each_arm": "c252d3a8bcff121bb2996853b5221c90a0d13e6bbfba09b69f7df8c11e6f0ed9",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "76cb0aa694ffdadae0ea0ca686c8c2ed5cb1225fe5fd8b8fda256d49e776669a",
+      "candidate_file_sha256": "81910c26690ffc7a1d66ab12ff3ec2b34294876128c1061e8aeb77defa140f83",
+      "reference_bytes": 2733855,
+      "candidate_bytes": 2908914,
+      "candidate_build_id": "bld_20261203T020759944Z_289DD71746"
+    },
+    "variant-015": {
+      "paint": "钴蓝",
+      "light": "明亮薄云",
+      "hypit_crf": 1,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": true,
+      "strict_failure_after": [
+        "door_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 9.683145,
+            "maximum": 10.915335,
+            "maximum_frame": 12,
+            "limit_p95": 8.764239,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 9.495559,
+            "maximum": 10.343678,
+            "maximum_frame": 12,
+            "limit_p95": 8.764239,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 7.674807,
+            "maximum": 9.188203,
+            "maximum_frame": 38,
+            "limit_p95": 8.943937,
+            "limit_maximum": 10.025184,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 7.776785,
+            "maximum": 9.26813,
+            "maximum_frame": 38,
+            "limit_p95": 8.943937,
+            "limit_maximum": 10.025184,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "b87255131ad8151e0d64354c7db531d381612cad3049a23eb4b22323bcd1a6db",
+        "rgb24_sha256_each_arm": "4b6e1dc9fef143faec1fdb16bbd78d0e03dabed35461083c2004e53db3307de5",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "302f3d5e2a60a6d7af8b1dac82f2f1b8a5d34e6fd801f4a9b218fb201d3a404e",
+      "candidate_file_sha256": "88b6ee6e4576e9bfa5df136bb7732747e3bccda9048de4b3c61a6979c2bd0c39",
+      "reference_bytes": 5765044,
+      "candidate_bytes": 6339091,
+      "candidate_build_id": "bld_20261203T020826907Z_6306D0D434"
+    },
+    "variant-018": {
+      "paint": "钴蓝",
+      "light": "海雾冷光",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": true,
+      "strict_failure_after": [
+        "door_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 9.233761,
+            "maximum": 10.091733,
+            "maximum_frame": 13,
+            "limit_p95": 8.764239,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 9.58897,
+            "maximum": 10.595625,
+            "maximum_frame": 12,
+            "limit_p95": 8.764239,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 7.436746,
+            "maximum": 8.195014,
+            "maximum_frame": 85,
+            "limit_p95": 8.943937,
+            "limit_maximum": 10.025184,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 7.523805,
+            "maximum": 8.3646,
+            "maximum_frame": 93,
+            "limit_p95": 8.943937,
+            "limit_maximum": 10.025184,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "46b566fe575656b9092120ce4c50efa47cfd618783613f03def87afe8453cd33",
+        "rgb24_sha256_each_arm": "e80193057e6f331677a291977e27141dbd2b5f477eb8905fc69978e5ab726dba",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "3476972cd1466f3986143c6363e15679f60d9f3a453a72a747678a4c59b9a5f4",
+      "candidate_file_sha256": "e6c1ffacbae6758de2f5a370f654a049a91bda8e408d40413d4da49cef3253aa",
+      "reference_bytes": 2695774,
+      "candidate_bytes": 2806554,
+      "candidate_build_id": "bld_20261203T020759944Z_289DD71746"
+    },
+    "variant-019": {
+      "paint": "钴蓝",
+      "light": "蓝紫余光",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": true,
+      "strict_failure_after": [
+        "door_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 8.593749,
+            "maximum": 9.995819,
+            "maximum_frame": 14,
+            "limit_p95": 8.764239,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 8.680315,
+            "maximum": 10.628985,
+            "maximum_frame": 9,
+            "limit_p95": 8.764239,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 7.616443,
+            "maximum": 8.576409,
+            "maximum_frame": 93,
+            "limit_p95": 8.943937,
+            "limit_maximum": 10.025184,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 7.779426,
+            "maximum": 8.816193,
+            "maximum_frame": 93,
+            "limit_p95": 8.943937,
+            "limit_maximum": 10.025184,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "e54d331be84f8b6784fafcc0cd368f827f0f71bbf40afd1db148f02ad34c71e6",
+        "rgb24_sha256_each_arm": "e980172a194b4bdd07b3b3be53f7ce268284d4b9d69d55696fda12a6fac2fe0a",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "ac9ac2940f4ea6a6ca73fcbb85cb7fcb2b15221a78eb10a6910e9ac1c7c57b21",
+      "candidate_file_sha256": "79a9978af29835f0d3d0da0042d857674010b2ca3e8e40e6c7cf2323ae265ac9",
+      "reference_bytes": 2617371,
+      "candidate_bytes": 2773015,
+      "candidate_build_id": "bld_20261203T020759944Z_6F30BF4DFF"
+    },
+    "variant-020": {
+      "paint": "钴蓝",
+      "light": "澄透日光",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": false,
+      "strict_failure_after": [
+        "door_color_flash_temporal",
+        "door_luma_flash_temporal",
+        "hood_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 10.694568,
+            "maximum": 12.411892,
+            "maximum_frame": 1,
+            "limit_p95": 8.764239,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 10.022369,
+            "maximum": 11.979936,
+            "maximum_frame": 1,
+            "limit_p95": 8.764239,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 9.105077,
+            "maximum": 10.347327,
+            "maximum_frame": 93,
+            "limit_p95": 8.943937,
+            "limit_maximum": 10.025184,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 9.127727,
+            "maximum": 10.312055,
+            "maximum_frame": 93,
+            "limit_p95": 8.943937,
+            "limit_maximum": 10.025184,
+            "pass": false
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "2a4608a62a26c32f51bf91080ffd9beb50fa7967934dc8a70c24f6d2b0e2781e",
+        "rgb24_sha256_each_arm": "7d1113ce815fc85a46d5a0fea3541118d50fda611c52195400401caf80dcd944",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "d89fd4e6aa7252ac8c74212852ac303f5a9a0d0cf2dc64515b099f0a1620b8cf",
+      "candidate_file_sha256": "04c010283cdf591a36aeacadd3b30948a6c32a4308e751aef85358c29d6bcdde",
+      "reference_bytes": 2780170,
+      "candidate_bytes": 2894591,
+      "candidate_build_id": "bld_20261203T020759944Z_6F30BF4DFF"
+    },
+    "variant-023": {
+      "paint": "翡翠绿",
+      "light": "冷晴光",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": true,
+      "strict_failure_after": [
+        "door_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 8.338689,
+            "maximum": 10.408136,
+            "maximum_frame": 12,
+            "limit_p95": 8.685626,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 7.988498,
+            "maximum": 9.713219,
+            "maximum_frame": 22,
+            "limit_p95": 8.685626,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 7.412458,
+            "maximum": 8.281482,
+            "maximum_frame": 93,
+            "limit_p95": 9.41114,
+            "limit_maximum": 10.920213,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 7.547003,
+            "maximum": 8.504793,
+            "maximum_frame": 92,
+            "limit_p95": 9.41114,
+            "limit_maximum": 10.920213,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "0a30fc4cef33058cb76da1aced3123302f5953b7835724fd4e300e8f1ec50126",
+        "rgb24_sha256_each_arm": "ccec3f3c288001f8aa9d8ca0be6bd6cfd65bc9fd34482a054ddbc0a2109151e6",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "3ee8e2ba74f66d50171f4dcd138e5e341fdae973a37c4af2691bdc80ed653eeb",
+      "candidate_file_sha256": "2d8f7488beaad8fa950ed9bc73869706532cf2f426def01689a3a542dd9bfa09",
+      "reference_bytes": 2686610,
+      "candidate_bytes": 2799863,
+      "candidate_build_id": "bld_20261203T020759944Z_6F30BF4DFF"
+    },
+    "variant-030": {
+      "paint": "翡翠绿",
+      "light": "澄透日光",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": true,
+      "primary_pass_after": true,
+      "strict_failure_after": [],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 8.996349,
+            "maximum": 10.43156,
+            "maximum_frame": 12,
+            "limit_p95": 8.685626,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 8.489176,
+            "maximum": 9.308501,
+            "maximum_frame": 2,
+            "limit_p95": 8.685626,
+            "limit_maximum": 9.657591,
+            "pass": true
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 8.178519,
+            "maximum": 8.786402,
+            "maximum_frame": 93,
+            "limit_p95": 9.41114,
+            "limit_maximum": 10.920213,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 8.323346,
+            "maximum": 8.791869,
+            "maximum_frame": 76,
+            "limit_p95": 9.41114,
+            "limit_maximum": 10.920213,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "0f60c0b1cf7bdad477030dca5a6253ec709c4acffaa37fdca6e8617da25bbbac",
+        "rgb24_sha256_each_arm": "ecaec24eff718f8174a226650826ec7308f76329b31b64b8044a45dcea438332",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "909e88587b0fed1e8485f642b92bfa1c417408cbb29dd52b2fbc2ff8e0b2d3cc",
+      "candidate_file_sha256": "c5851efb0e11b9b14179b53fe1ccaa088cae1257734aac0cca3192609a2954db",
+      "reference_bytes": 2703750,
+      "candidate_bytes": 2852454,
+      "candidate_build_id": "bld_20261203T020759944Z_6F30BF4DFF"
+    },
+    "variant-072": {
+      "paint": "海松青",
+      "light": "暖阳",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": true,
+      "strict_failure_after": [
+        "door_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 9.005263,
+            "maximum": 10.642269,
+            "maximum_frame": 11,
+            "limit_p95": 8.75959,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 8.90791,
+            "maximum": 10.200695,
+            "maximum_frame": 10,
+            "limit_p95": 8.75959,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 7.985809,
+            "maximum": 8.680861,
+            "maximum_frame": 93,
+            "limit_p95": 9.689291,
+            "limit_maximum": 10.837383,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 7.868228,
+            "maximum": 8.393324,
+            "maximum_frame": 93,
+            "limit_p95": 9.689291,
+            "limit_maximum": 10.837383,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "bf7f99839c02dde4a4a325af9b41ae53f515382b2f51b60ba265e0a83cfdabbb",
+        "rgb24_sha256_each_arm": "6784fe90a0393d18d11e057f3781fab020bc81c1a106e8b42c191710fa0be8b3",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "8a4ca412fabd3676a53d6ccbb99e22ae0ae487ecbc15a09f08966d32565ca929",
+      "candidate_file_sha256": "a91def08c9cb65c56c9516ab2ef7191bc97584c18aaa6cbf00059c4fee3cfadc",
+      "reference_bytes": 2767366,
+      "candidate_bytes": 2927124,
+      "candidate_build_id": "bld_20261203T020759944Z_6F30BF4DFF"
+    },
+    "variant-073": {
+      "paint": "海松青",
+      "light": "冷晴光",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": true,
+      "strict_failure_after": [
+        "door_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 9.565685,
+            "maximum": 10.871614,
+            "maximum_frame": 12,
+            "limit_p95": 8.75959,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 9.19021,
+            "maximum": 10.412924,
+            "maximum_frame": 12,
+            "limit_p95": 8.75959,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 8.34831,
+            "maximum": 9.080673,
+            "maximum_frame": 88,
+            "limit_p95": 9.689291,
+            "limit_maximum": 10.837383,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 8.312403,
+            "maximum": 9.297009,
+            "maximum_frame": 93,
+            "limit_p95": 9.689291,
+            "limit_maximum": 10.837383,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "f19e8311875e6476dde68599a672b5c2c0a5f9ea757cda91031fb63b5f988c3e",
+        "rgb24_sha256_each_arm": "50098c85dd3c32e9247f9927a24341e4755bef4690411c8663cc1bdac20abbed",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "524f691e65f9b03d4a8ac4cf5784e45f610c5e7bd83882fe1af33ff3a020c6cf",
+      "candidate_file_sha256": "98a80efff2ee236eeeb1ad7a41cb9f665b2cb534d7648141e9fc2aa749a4db2a",
+      "reference_bytes": 2795431,
+      "candidate_bytes": 2979993,
+      "candidate_build_id": "bld_20261203T020759944Z_6F30BF4DFF"
+    },
+    "variant-075": {
+      "paint": "海松青",
+      "light": "明亮薄云",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": false,
+      "strict_failure_after": [
+        "door_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 10.545431,
+            "maximum": 14.144051,
+            "maximum_frame": 12,
+            "limit_p95": 8.75959,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 11.022467,
+            "maximum": 12.925445,
+            "maximum_frame": 12,
+            "limit_p95": 8.75959,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 7.982352,
+            "maximum": 9.694084,
+            "maximum_frame": 5,
+            "limit_p95": 9.689291,
+            "limit_maximum": 10.837383,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 7.91485,
+            "maximum": 9.181994,
+            "maximum_frame": 5,
+            "limit_p95": 9.689291,
+            "limit_maximum": 10.837383,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "7c5127eb44a5dc7a8e2a6a1d1b0eb397de24949ccaf5698bd9632fe917296bfa",
+        "rgb24_sha256_each_arm": "ea8c8c5421f8d44a4bcf1c34d39d85afc567312e27f2620cf5e9d8193150a850",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "a1d6c277763435591db6cf55e11bc45beaf487cf506271e92e9b4cf70a4d230d",
+      "candidate_file_sha256": "62b5e3ab10027b890183654b8a8768adc8fbc0d9d876221de766195dd705e012",
+      "reference_bytes": 2878662,
+      "candidate_bytes": 3053040,
+      "candidate_build_id": "bld_20261203T020817253Z_1C8744CED6"
+    },
+    "variant-076": {
+      "paint": "海松青",
+      "light": "柔和漫射",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": true,
+      "strict_failure_after": [
+        "door_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 10.368083,
+            "maximum": 11.748599,
+            "maximum_frame": 11,
+            "limit_p95": 8.75959,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 9.024398,
+            "maximum": 10.22671,
+            "maximum_frame": 11,
+            "limit_p95": 8.75959,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 7.463417,
+            "maximum": 8.585014,
+            "maximum_frame": 93,
+            "limit_p95": 9.689291,
+            "limit_maximum": 10.837383,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 7.475946,
+            "maximum": 8.078403,
+            "maximum_frame": 93,
+            "limit_p95": 9.689291,
+            "limit_maximum": 10.837383,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "546982431c15638007c156790f7273456dfa2a9b952782950556413d50e84345",
+        "rgb24_sha256_each_arm": "9199b9ad96f964e91c979e7ca4cf0e7630b41a364f5540e37d0554998b4a8e48",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "67fbb01c0a8e6b8d90de1c34d816b84b9a5e2ad51eb828f2e4e3b5ebc125b3d4",
+      "candidate_file_sha256": "e07efe7dae9883f5b2049adb346126b71fca33659ff0072d24f2cdf8bbe996c0",
+      "reference_bytes": 2651909,
+      "candidate_bytes": 2795623,
+      "candidate_build_id": "bld_20261203T020817253Z_1C8744CED6"
+    },
+    "variant-079": {
+      "paint": "海松青",
+      "light": "蓝紫余光",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": true,
+      "strict_failure_after": [
+        "door_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 9.036515,
+            "maximum": 10.077465,
+            "maximum_frame": 15,
+            "limit_p95": 8.75959,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 9.542546,
+            "maximum": 10.043234,
+            "maximum_frame": 15,
+            "limit_p95": 8.75959,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 7.039986,
+            "maximum": 7.777174,
+            "maximum_frame": 85,
+            "limit_p95": 9.689291,
+            "limit_maximum": 10.837383,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 7.40745,
+            "maximum": 8.183148,
+            "maximum_frame": 93,
+            "limit_p95": 9.689291,
+            "limit_maximum": 10.837383,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "7041e1a8b1fb29ee54985344d8f105bf5e7c28083e1f6b744b26e167746d9ecf",
+        "rgb24_sha256_each_arm": "669e59f0426e3b404640054cf2a9bc98a2d676f87c6a71a2f2af05097586af0b",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "2a39cb80de4395ef91ffefdd70df19b3f55754828c452722bebd6532e0f39037",
+      "candidate_file_sha256": "30a46d7f26719ce4b8196f489cc63eeb503524aace1cfa8bc3366f1505c41f09",
+      "reference_bytes": 2577523,
+      "candidate_bytes": 2744707,
+      "candidate_build_id": "bld_20261203T020817253Z_1C8744CED6"
+    },
+    "variant-082": {
+      "paint": "熔岩橙",
+      "light": "暖阳",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": true,
+      "strict_failure_after": [
+        "door_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 8.018207,
+            "maximum": 10.344749,
+            "maximum_frame": 22,
+            "limit_p95": 8.741564,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 7.488042,
+            "maximum": 10.435621,
+            "maximum_frame": 21,
+            "limit_p95": 8.741564,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 8.94063,
+            "maximum": 10.263551,
+            "maximum_frame": 93,
+            "limit_p95": 9.508083,
+            "limit_maximum": 10.344164,
+            "pass": true
+          },
+          "rgb_control": {
+            "p95": 9.009694,
+            "maximum": 10.303711,
+            "maximum_frame": 83,
+            "limit_p95": 9.508083,
+            "limit_maximum": 10.344164,
+            "pass": true
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "3d0b09c244ce4934295ff4a7a4481feea93432f49ce68fec5abdaa1568a2f8a3",
+        "rgb24_sha256_each_arm": "0d06d490b7acefed0b775a8a007cd475556fc186192ef725cbfc559cccc548c7",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "92eba31140f0179c307539e3ff98f93b98266e2e0ca3566a6b7104d347c51e0f",
+      "candidate_file_sha256": "7a68bf54e6a49001234326c3ea1fee63d7fcdbe6e54b1f4e5968b5b49655864c",
+      "reference_bytes": 2727798,
+      "candidate_bytes": 2880471,
+      "candidate_build_id": "bld_20261203T020817253Z_1C8744CED6"
+    },
+    "variant-083": {
+      "paint": "熔岩橙",
+      "light": "冷晴光",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": true,
+      "strict_failure_after": [
+        "door_color_flash_temporal",
+        "hood_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 7.837356,
+            "maximum": 9.685194,
+            "maximum_frame": 22,
+            "limit_p95": 8.741564,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 7.844494,
+            "maximum": 10.25974,
+            "maximum_frame": 8,
+            "limit_p95": 8.741564,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 9.186043,
+            "maximum": 11.026289,
+            "maximum_frame": 84,
+            "limit_p95": 9.508083,
+            "limit_maximum": 10.344164,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 9.01154,
+            "maximum": 10.729343,
+            "maximum_frame": 93,
+            "limit_p95": 9.508083,
+            "limit_maximum": 10.344164,
+            "pass": false
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "a430f27885ca7a9c0bf76b97c151c17978238a8442d95bd995457c2d1b0d91fb",
+        "rgb24_sha256_each_arm": "d9f6d27c0633939118e49ee721bfbc92e64030aebe2f10fa50476f10350c80c4",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "42a1b1af3012abbbb5ad1a02076a52027c5c25040136d6481e9f82f68377e685",
+      "candidate_file_sha256": "79e1bdbbcf3b5cc4e547ac16cd7075843af63eb16e4f2cea8c29959e0f639fb8",
+      "reference_bytes": 2703202,
+      "candidate_bytes": 2840816,
+      "candidate_build_id": "bld_20261203T020817253Z_1C8744CED6"
+    },
+    "variant-089": {
+      "paint": "熔岩橙",
+      "light": "蓝紫余光",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": true,
+      "strict_failure_after": [
+        "door_color_flash_temporal",
+        "hood_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 7.858448,
+            "maximum": 10.095584,
+            "maximum_frame": 1,
+            "limit_p95": 8.741564,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 7.778788,
+            "maximum": 11.512308,
+            "maximum_frame": 1,
+            "limit_p95": 8.741564,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 8.432217,
+            "maximum": 11.141784,
+            "maximum_frame": 93,
+            "limit_p95": 9.508083,
+            "limit_maximum": 10.344164,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 8.704539,
+            "maximum": 11.223862,
+            "maximum_frame": 93,
+            "limit_p95": 9.508083,
+            "limit_maximum": 10.344164,
+            "pass": false
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "c7c4f61f23950cb0f598f7935ccfb53a79b1750b372a68f9c409a2ab03cd879b",
+        "rgb24_sha256_each_arm": "a8cd6094668bb34646cd2f325cbb58210277b544fd339dd89d37b4c935d0dbf6",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "a72559bbd3830345e5e60635930ff1800636181bc9f0a0c0244d2f1b17f1360b",
+      "candidate_file_sha256": "4532608be2177847a4ba823bbbe728217f22af037c98b72270725eeded4f2626",
+      "reference_bytes": 2601572,
+      "candidate_bytes": 2726782,
+      "candidate_build_id": "bld_20261203T020817253Z_1C8744CED6"
+    },
+    "variant-090": {
+      "paint": "熔岩橙",
+      "light": "澄透日光",
+      "hypit_crf": 8,
+      "strict_pass_before": false,
+      "strict_pass_after": false,
+      "primary_pass_after": false,
+      "strict_failure_after": [
+        "door_color_flash_temporal",
+        "hood_color_flash_temporal"
+      ],
+      "paint_regions": {
+        "door": {
+          "reference": {
+            "p95": 7.810506,
+            "maximum": 10.922226,
+            "maximum_frame": 22,
+            "limit_p95": 8.741564,
+            "limit_maximum": 9.657591,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 7.882412,
+            "maximum": 9.767271,
+            "maximum_frame": 1,
+            "limit_p95": 8.741564,
+            "limit_maximum": 9.657591,
+            "pass": false
+          }
+        },
+        "hood": {
+          "reference": {
+            "p95": 9.207794,
+            "maximum": 10.401031,
+            "maximum_frame": 93,
+            "limit_p95": 9.508083,
+            "limit_maximum": 10.344164,
+            "pass": false
+          },
+          "rgb_control": {
+            "p95": 9.348586,
+            "maximum": 10.398979,
+            "maximum_frame": 93,
+            "limit_p95": 9.508083,
+            "limit_maximum": 10.344164,
+            "pass": false
+          }
+        }
+      },
+      "unchanged_frame_input": {
+        "source_before_repack_sha256": "287d401c1360267237fd493be7b8a726151986efa1ff68d4032557df82f86984",
+        "rgb24_sha256_each_arm": "def3c83e5b3665371970ceaa585ebe15250b174a1e89d9b4ef34096324e9c4b9",
+        "frames": 144,
+        "decoded_pixels_byte_identical": true
+      },
+      "reference_file_sha256": "d601d43df9d5bee87ebec585703628f9e918cd57fbd28547b342210617ed7064",
+      "candidate_file_sha256": "cc8bf1a2e38713fc819111c88e2e015b08fd53825e678aa6bd98db8634e55b9e",
+      "reference_bytes": 2692419,
+      "candidate_bytes": 2885148,
+      "candidate_build_id": "bld_20261203T020817044Z_10C03B0562"
+    }
+  }
+}

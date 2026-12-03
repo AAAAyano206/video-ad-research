@@ -64,32 +64,34 @@ def schema_targets(http):
         raise RuntimeError("The expected native image-reference and still-output schemas changed")
 
 
-def build(folder, task, state, source, prefix, worker):
+def build(folder, task, state, images, prefix, worker):
     sys.path.insert(0, str(DEPLOY / "h3_bridge"))
     from bridge import make_workflow, validate
     from conditioning import prepare_assets, stage_assets
 
+    content = [{"type": "text", "text": state["prompt"]}]
+    content.extend({"type": "image_url", "role": "reference_image", "image_url": {
+        "url": "data:image/png;base64," + base64.b64encode(image).decode()}} for image in images)
     spec = validate({
         "model": "MiniMax-H3", "duration": 6, "resolution": "native", "ratio": "16:9",
         "local_options": {"preset": "custom", "ratio": "16:9", "width": 384, "height": 256,
                           "steps": 4, "seed": str(state["seed"])},
-        "content": [{"type": "text", "text": state["prompt"]},
-                    {"type": "image_url", "role": "reference_image", "image_url": {
-                        "url": "data:image/png;base64," + base64.b64encode(source).decode()}}],
+        "content": content,
     })
     stage = folder / "staged"
     stage.mkdir(exist_ok=True)
     assets = stage_assets(spec["assets"], stage)
-    if len(assets) != 1 or assets[0]["role"] != "reference_image" or assets[0]["sha256"] != sha(source):
+    if [(asset["role"], asset["sha256"]) for asset in assets] != [("reference_image", sha(image)) for image in images]:
         raise ValueError("Reference input did not survive media validation unchanged")
     spec["assets"] = prepare_assets(assets, stage, DEPLOY / f"instances/worker-{worker}/input", scope=task)
     graph = make_workflow(spec, task)
     nodes = graph["prompt"]
     seventh = nodes["7"]["inputs"]
-    reference = seventh.get("ref_images.ref_image_0")
+    references = [seventh.get(f"ref_images.ref_image_{index}") for index in range(len(images))]
     if (nodes["1"]["inputs"]["unet_name"] != MODEL or nodes["6"]["inputs"]["lora_name"] != TURBO
-            or nodes["7"]["class_type"] != "MiniMaxH3ReferenceToVideo" or not reference
-            or nodes[reference[0]]["class_type"] != "LoadImage" or any(key.startswith("ref_videos") for key in seventh)
+            or nodes["7"]["class_type"] != "MiniMaxH3ReferenceToVideo"
+            or any(not ref or nodes[ref[0]]["class_type"] != "LoadImage" for ref in references)
+            or any(key.startswith("ref_videos") for key in seventh)
             or nodes["17"]["inputs"]["image"] != ["13", 0]):
         raise ValueError("The request is not wired to the original H3 Ref2VA image-conditioned route")
     if state["mode"] == "png":
@@ -109,9 +111,13 @@ def scoped_reference(payload):
     task = uuid.UUID(payload["task"]).hex
     source = base64.b64decode(payload["source"], validate=True)
     state = payload["state"]
+    secondary = base64.b64decode(payload["secondary"], validate=True) if "secondary" in payload else None
+    images = (source,) if secondary is None else (source, secondary)
     worker = state.get("worker", 4)
-    if (not source.startswith(b"\x89PNG\r\n\x1a\n") or len(source) > 512*1024
-            or sha(source) != state["anchor_sha256"] or state["mode"] not in ("png", "mp4")
+    if (any(not image.startswith(b"\x89PNG\r\n\x1a\n") or len(image) > 512*1024 for image in images)
+            or sha(source) != state["anchor_sha256"]
+            or (sha(secondary) if secondary is not None else None) != state.get("secondary_reference_sha256")
+            or state["mode"] not in ("png", "mp4")
             or state["extract_frame"] != 48 or worker not in (2, 4)):
         raise ValueError("Expected the verified source PNG and a single two-second reference frame")
     http = client(8187 + worker)
@@ -142,7 +148,7 @@ def scoped_reference(payload):
                 fcntl.flock(slot, fcntl.LOCK_EX)
                 before = process_fingerprint()
                 schema_targets(http)
-                graph, spec = build(folder, task, state, source, prefix, worker)
+                graph, spec = build(folder, task, state, images, prefix, worker)
                 preflight = worker_memory(http, before, worker)
                 write(folder / "graph.json", graph)
                 write(intent, {"started": time.time(), "processes": before, "memory": preflight, "spec": spec})

@@ -4,7 +4,9 @@
 
 ## 当前交付
 
-**新一轮复测把百条车漆严格色度压测提升到 80/100。** 原发布版的 75 条通过片无回退，主技术筛查和 900 组配对差异继续通过。H3 车型参考也已用于后侧窗与车顶的真实局部派生。 [车漆编码复核](research/paint-grid-fidelity/README.md) · [真实 H3 车型参考派生](research/replacement-model-registered/README.md)
+**百条新一轮严格色度压测从 75/100 经 80/100 提升到 83/100。** 原通过片无回退，主技术筛查和 900 组配对差异继续通过。改善来自实测选择性编码，剩余 17 条待处理。 [车漆编码档位复核](research/paint-grid-fidelity/README.md) · [中间像素格式复核](research/paint-grid-format/README.md)
+
+**新增完整研究样片。** 车型用真实 H3 参考替换后段的后侧窗和车顶，车标用 H3 特写更换盾牌内图。另已导出第二母版后轮、远景电车站、薄海雾、坐稳副驾及门板柔光试样。各试样的覆盖范围和后续缺口在研究进展中逐项标记。 [车型局部派生](research/replacement-model-registered/README.md) · [车标特写](research/replacement-badge-closeup/README.md) · [研究进展](PROJECT_PROGRESS.md)
 
 **换漆演示默认展示同一光色下的十种车漆。** 离线包还包括百条成片同秒总览、逐条解码时长和 Hypit 交付明细。轮毂试样与 H3 参考设计可以在补充入口查看。 [换漆离线演示](research/leadership-demo/README.md) · [实测耗时与成本口径](research/cost-audit/README.md)
 

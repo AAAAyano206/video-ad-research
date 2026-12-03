@@ -1,0 +1,55 @@
+{
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "anchor_sha256": "2efc6998ee830b9645f819d9c9e0dc98a5f8c4858f84bfda9757081b16b7e5d6",
+  "anchor_frame": 134,
+  "anchor_seconds": 5.583333333333333,
+  "extract_frame": 48,
+  "seed": 2012134,
+  "mode": "mp4",
+  "prompt": "Macro automotive advertising shot closely based on the silver metallic front hood paint and natural reflection of <Picture 1>. Single stable camera held close to the hood, no whole car in view, six-second slow smooth push in. One simple raised silver metallic pentagonal shield emblem positioned in the centre on the hood, about one fourth of the frame width. Plain satin silver crest without text or fine decoration is cleanly visible, unblurred and fixed to the hood in every frame. A natural highlight glides gently across the crest and silver surrounding paint. No edits, no montage, no duplicate emblems, no fingers or hands, no camera tilt, authentic optical lighting.",
+  "anchor_kind": "close crop of the known H3 mother hood, to condition a separate close-up master",
+  "source_frame_sha256": "b5c76159fbae11a7ed6b1bc445e28ab5e9ccf7781453c8af35a5d19f6fa29e6b",
+  "frames": 158,
+  "width": 384,
+  "height": 256,
+  "steps": 4,
+  "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+  "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+  "decoded_output": "mp4",
+  "reference_input": "close crop of the known H3 mother hood, to condition a separate close-up master",
+  "worker": 4,
+  "task": "4d7484107da75175816b61fae8a345de",
+  "prompt_id": "3fd68fa9-8f33-459f-9f6b-a4c7991211ce",
+  "provider": "ModelArts",
+  "completed": true,
+  "graph_count": 1,
+  "graph_sha256": "a208d9e74e380c908189133aec97f5b3da02afc4b0094fc8be765f04098c0c34",
+  "output_sha256": "3fd0f59d9d5a3128f427206f535b49510694e6d7a38057f577926c60ab735d2a",
+  "graph_execution_seconds": 17.962,
+  "elapsed_seconds_including_queue_and_transfer": 18.284,
+  "preflight": {
+    "physical_devices": [
+      6,
+      7
+    ],
+    "physical_free_bytes": [
+      60078161920,
+      64470646784
+    ],
+    "minimum_free_bytes_per_device": 59055800320,
+    "api_free_bytes": [
+      61001303552,
+      64473713152
+    ],
+    "queue_running": 0,
+    "queue_pending": 0,
+    "service_process_identity_verified": true
+  },
+  "production_processes_unchanged": true,
+  "reference_png_sha256": "27527bba9bf39841025fff629570b41b5e691d2e3033f56e70bc098b7cf7aea1",
+  "local_transfer_wall_seconds": 20.415,
+  "source_kind": "original H3 Ref2VA image-conditioned video-model frame",
+  "new_reference_model_calls": 1,
+  "isolated_weights_modified": false,
+  "video_sha256": "3fd0f59d9d5a3128f427206f535b49510694e6d7a38057f577926c60ab735d2a"
+}

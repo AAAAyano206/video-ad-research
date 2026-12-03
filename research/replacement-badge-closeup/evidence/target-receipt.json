@@ -1,0 +1,54 @@
+{
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "anchor_sha256": "27527bba9bf39841025fff629570b41b5e691d2e3033f56e70bc098b7cf7aea1",
+  "anchor_frame": 134,
+  "anchor_seconds": 5.583333333333333,
+  "extract_frame": 48,
+  "seed": 2012134,
+  "mode": "png",
+  "prompt": "Use <Picture 1> for exact camera, perspective, silver hood and outer chrome pentagonal shield. Only replace the plain silver interior of that one shield with dark teal enamel and add a small single silver diagonal bar within the enamel. Keep the emblem exactly the same size and outline, keep it centered, preserve the silver hood texture and the panel seam below it. No words, no other symbols, no added objects, sharp believable macro automotive product photograph.",
+  "worker": 2,
+  "anchor_kind": "actual frame 48 from the native H3 badge close-up mother, silver shield centered",
+  "source_frame_sha256": "b5c76159fbae11a7ed6b1bc445e28ab5e9ccf7781453c8af35a5d19f6fa29e6b",
+  "frames": 158,
+  "width": 384,
+  "height": 256,
+  "steps": 4,
+  "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+  "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+  "decoded_output": "png",
+  "reference_input": "actual frame 48 from the native H3 badge close-up mother, silver shield centered",
+  "task": "76786e1cceb15014be5064559f2526ae",
+  "prompt_id": "26c894a8-1657-4d96-95ca-5a843a05f5ce",
+  "provider": "ModelArts",
+  "completed": true,
+  "graph_count": 1,
+  "graph_sha256": "cb81d1d6ffd2ba058da0e78f16ba46ce3660fda9b8159378af7b52833f86b8e0",
+  "output_sha256": "b5f4e691462f42cfb5abfd00c8b56d7c7b4009959c43689b2aa09d1cd254b303",
+  "graph_execution_seconds": 16.109,
+  "elapsed_seconds_including_queue_and_transfer": 17.056,
+  "preflight": {
+    "physical_devices": [
+      2,
+      3
+    ],
+    "physical_free_bytes": [
+      59850620928,
+      64545095680
+    ],
+    "minimum_free_bytes_per_device": 59055800320,
+    "api_free_bytes": [
+      60775286272,
+      64547949056
+    ],
+    "queue_running": 0,
+    "queue_pending": 0,
+    "service_process_identity_verified": true
+  },
+  "production_processes_unchanged": true,
+  "reference_png_sha256": "b5f4e691462f42cfb5abfd00c8b56d7c7b4009959c43689b2aa09d1cd254b303",
+  "local_transfer_wall_seconds": 19.06,
+  "source_kind": "original H3 Ref2VA image-conditioned video-model frame",
+  "new_reference_model_calls": 1,
+  "isolated_weights_modified": false
+}

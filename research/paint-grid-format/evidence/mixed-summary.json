@@ -1,0 +1,59 @@
+{
+  "scope": "100 actual outputs with selectively applied pixel-identical RGB repacks.",
+  "baseline_strict_pass": 80,
+  "mixed_strict_pass": 83,
+  "primary_pass": 100,
+  "newly_passed": [
+    "variant-002",
+    "variant-005",
+    "variant-030"
+  ],
+  "regressed": [],
+  "remaining_failures": [
+    "variant-003",
+    "variant-010",
+    "variant-013",
+    "variant-015",
+    "variant-018",
+    "variant-019",
+    "variant-020",
+    "variant-023",
+    "variant-072",
+    "variant-073",
+    "variant-075",
+    "variant-076",
+    "variant-079",
+    "variant-082",
+    "variant-083",
+    "variant-089",
+    "variant-090"
+  ],
+  "changed_intermediate_format": [
+    "variant-002",
+    "variant-005",
+    "variant-030"
+  ],
+  "unchanged_video_bytes_verified": 97,
+  "same_verified_candidate_bytes": 3,
+  "pair_count": 900,
+  "failed_sibling_pairs": {
+    "within_paint_across_lights": 0,
+    "within_light_across_paints": 0
+  },
+  "new_vae_or_t2v": 0,
+  "before_variant_bytes": 283912262,
+  "after_variant_bytes": 284371071,
+  "final_variant_bytes_increase_pct": 0.1616,
+  "selected_rgb_intermediate_bytes": {
+    "variant-002": 25049703,
+    "variant-005": 25025825,
+    "variant-030": 25408596
+  },
+  "selected_original_intermediate_bytes": {
+    "variant-002": 2897800,
+    "variant-005": 2967871,
+    "variant-030": 2956413
+  },
+  "hypit_receipt_sha256": "b71a7509c10fb0913108dc0541495c112f6dac3d74ad8a404740378d967d9989",
+  "full_strict_report_sha256": "1eaf7adfc34f7eea67486aac018b8ece57ad59c34019eebe1fdf26d79a305dcc"
+}

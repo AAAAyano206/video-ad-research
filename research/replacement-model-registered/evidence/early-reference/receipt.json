@@ -1,0 +1,55 @@
+{
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "anchor_sha256": "a2d2808baf6c7e255d0e0adbcdffceacdef279589c81db9c8530fe3a3ee76615",
+  "anchor_frame": 31,
+  "anchor_seconds": 1.2916666666666667,
+  "extract_frame": 48,
+  "seed": 2012134,
+  "mode": "png",
+  "prompt": "Use <Picture 1> exactly for the near-head-on early shot, horizon, background and camera framing. Insert the identical silver fastback car from <Picture 2>, preserving its thin angular black headlights, wide nose, long rear side glass and wheels. Put it on the existing parking lane and cover the empty dark road-level patch in <Picture 1>. Camera in front of the vehicle and a little out toward its near side, shows both of the two wheels on its near side if visible from that angle, noses toward camera-right. The complete body must be in frame, about half the image width, shot from the same low height. One realistic frame, no collage, sharp and continuous vehicle geometry.",
+  "anchor_kind": "frame 31 scene-only layout, original vehicle removed and road framing kept",
+  "source_frame_sha256": "4351ccff035ced51626831ffed5e75ed8017c56ab8c77be2c683d040a835b3fd",
+  "secondary_reference_sha256": "fc180355d952b9d552f7ccbabc837e930bf2b78f7238b2f3a5d76272d25cb99a",
+  "frames": 158,
+  "width": 384,
+  "height": 256,
+  "steps": 4,
+  "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+  "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+  "decoded_output": "png",
+  "reference_input": "frame 31 scene-only layout, original vehicle removed and road framing kept",
+  "worker": 4,
+  "task": "2051277d49cb5ab59a7c8e958eb5f57e",
+  "prompt_id": "aa70e5d0-c14b-4701-8cd7-5c08ad88ceb5",
+  "provider": "ModelArts",
+  "completed": true,
+  "graph_count": 1,
+  "graph_sha256": "a775d987e60de32ab150ee59a311f3e38d08a2b14f72427a6f2a6297f734be4c",
+  "output_sha256": "11721ad5890b94b65ad8ea8b6cdcca0d4d32f17400156911e97965c9a7763da8",
+  "graph_execution_seconds": 16.521,
+  "elapsed_seconds_including_queue_and_transfer": 17.074,
+  "preflight": {
+    "physical_devices": [
+      6,
+      7
+    ],
+    "physical_free_bytes": [
+      60079210496,
+      64470646784
+    ],
+    "minimum_free_bytes_per_device": 59055800320,
+    "api_free_bytes": [
+      61002012160,
+      64473713152
+    ],
+    "queue_running": 0,
+    "queue_pending": 0,
+    "service_process_identity_verified": true
+  },
+  "production_processes_unchanged": true,
+  "reference_png_sha256": "11721ad5890b94b65ad8ea8b6cdcca0d4d32f17400156911e97965c9a7763da8",
+  "local_transfer_wall_seconds": 19.231,
+  "source_kind": "original H3 Ref2VA image-conditioned video-model frame",
+  "new_reference_model_calls": 1,
+  "isolated_weights_modified": false
+}
