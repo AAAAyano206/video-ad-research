@@ -11,13 +11,13 @@
 | 浏览各类别的实际成片 | [汽车广告离线工作台](automotive-ad-offline-demo/index.html) |
 | 看本轮流程图、技术方法和中间图证 | [九项质量复验 Word](automotive-ad-variant-quality-round.docx) |
 | 查研究进展、实验和历史复现 | [进展账本](PROJECT_PROGRESS.md) · [研究目录](research/README.md) |
-| 查已冻结的原始报告和技术明细 | [图文研究手册](automotive-ad-research-report.docx) · [技术详版](automotive-ad-technical-briefing-detailed.docx) |
+| 按方向快速理解项目，再看工程实现与费用口径 | [图文研究手册](automotive-ad-research-report.docx) · [技术详版](automotive-ad-technical-briefing-detailed.docx) |
 
 **已验证基线**　九个方向各有整段代表样片通过相应技术校验。车漆在同一条六秒母版上完成 **100/100** 全量严格校验，返工 **17** 条，原 **83** 条文件保持一致。人物的新方法已验证同一机位下的两个身份。各例的验证边界见 [九项质量复验记录](research/quality-round/README.md)。
 
 ## 离线播放
 
-从 GitHub 的 `main` 下载后，双击 `automotive-ad-offline-demo/index.html`。离线工作台内有 **8 条分类母版、702 条变体**，包含页面、视频和海报。只需使用该工作台时，可以单独复制整个 `automotive-ad-offline-demo` 文件夹。九项质量复验页会引用仓库内的母版，使用它时请保留整个仓库的目录结构。
+从 GitHub 的 `main` 下载后，双击 `automotive-ad-offline-demo/index.html`。离线工作台内有 **8 个分类母版入口、702 条变体**，母版文件按指纹去重为 **5 个**，包含页面、视频和海报。只需使用该工作台时，可以单独复制整个 `automotive-ad-offline-demo` 文件夹。九项质量复验页会引用仓库内的母版，使用它时请保留整个仓库的目录结构。
 
 ```sh
 git clone --depth 1 --single-branch --branch main https://github.com/AAAAyano206/video-ad-research.git
