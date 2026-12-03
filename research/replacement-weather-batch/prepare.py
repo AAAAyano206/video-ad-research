@@ -125,9 +125,9 @@ def load_inputs():
     return far_meta, fog_meta, far, guards, phase, horizon, lights
 
 
-def target(recipe, source, source_linear, phase, horizon, support, lights, frame_ids=None):
+def opacity(recipe, phase, horizon, support, frame_ids=None):
     offset, spread, width, independent, lobes = DOMAINS[recipe.profile]
-    height, width_px = source.shape[1:3]
+    height, width_px = support.shape[1:3]
     y = np.arange(height, dtype=np.float32)[None, :, None]
     x = np.linspace(0, 1, width_px, dtype=np.float32)[None, None, :]
     registered = x - phase[:, None, None] / width_px
@@ -144,14 +144,18 @@ def target(recipe, source, source_linear, phase, horizon, support, lights, frame
     # In linear light, Beer-Lambert extinction and veiling radiance share
     # a single amount. The spatial profile represents relative optical
     # depth, using the visible horizon and far support as depth proxies.
-    clock = (np.arange(len(source)) if frame_ids is None else frame_ids) / (high.N-1)
+    clock = (np.arange(len(support)) if frame_ids is None else frame_ids) / (high.N-1)
     motion = {
         "steady": np.ones_like(clock),
         "approaching": .29 + 1.05*(clock*clock*(3.-2.*clock)),
         "clearing": 1.34 - 1.05*(clock*clock*(3.-2.*clock)),
     }[recipe.temporal_profile].astype(np.float32)
     tau = -np.log1p(-recipe.peak_weight) * motion[:, None, None]
-    amount = -np.expm1(-tau * profile * span) * support
+    return -np.expm1(-tau * profile * span) * support
+
+
+def target(recipe, source, source_linear, phase, horizon, support, lights, frame_ids=None):
+    amount = opacity(recipe, phase, horizon, support, frame_ids)
     guide = encode(source_linear * (1. - amount[..., None]) + lights * amount[..., None])
     guide[support == 0] = source[support == 0]
     return guide, amount

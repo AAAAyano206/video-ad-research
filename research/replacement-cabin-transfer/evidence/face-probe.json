@@ -1,0 +1,44 @@
+{
+  "stage": "CPU geometric face-only guide; not a full identity or new H3 result",
+  "source_sha256": "1e07c15725dfc4a958a086fc33025a678b4f9b68ac15bc92cfa6bc4409ea3f13",
+  "sized_source_sha256": "ba39d7bb1e17961267adbf56aa976c31c8679bd717ecc22110a02f35f3c0307d",
+  "controls_sha256": "6b6fd9da5d86ab294c62d32a977fd68cdac4c1ab1e9edca5754322855d324ba6",
+  "donor_face_original_H3_receipt": {
+    "case": "25202-occupied",
+    "seed": 25202,
+    "condition": "occupied",
+    "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+    "first_frame_sha256": "375e3fc7efbf38ebd154f5122a19fe010edad67df3da211a6010e92ef65556d0",
+    "first_frame_node": "LoadImage",
+    "video_sha256": "6837503c2ac4a4ce8b3cb2cf6ca0e8cf2540aa524f5d8e5894c070a5b4c2225b",
+    "request_id": "b57023ed-b1b0-41dd-8215-fea183bf3de5",
+    "seconds_to_download": 18.12,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "queued_when_idle": true,
+    "remote_completion": true
+  },
+  "source_window_protected_pixel_changes": {
+    "guard_driver": 0,
+    "guard_dashboard": 0,
+    "guard_glass_trim": 0,
+    "guard_outside": 0
+  },
+  "strong_face_area_range": [
+    3426,
+    4826
+  ],
+  "frame_median_face_RGB_mae_to_B": 50.91887035776955,
+  "face_only_edit": true,
+  "new_H3_reference_calls": 0,
+  "new_full_video_samples": 0,
+  "donor_is_source_clip_driver": true,
+  "selected_frames": [
+    12,
+    48,
+    84,
+    120
+  ],
+  "limit": "the donor driver's hair and visor intersect; local transfer tests visible face only"
+}

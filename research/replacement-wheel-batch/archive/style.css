@@ -1,0 +1,42 @@
+:root {
+  background: #f0f4f3;
+  color: #1c282b;
+  font: 16px/1.55 system-ui, sans-serif;
+}
+
+body { margin: 0; }
+main { margin: auto; max-width: 1060px; padding: 30px clamp(16px, 4vw, 40px) 60px; }
+h1, h2 { line-height: 1.2; }
+h1 { font-size: clamp(1.5rem, 4vw, 2.35rem); margin: 0 0 0.5rem; }
+h2 { font-size: 1.14rem; margin: 0 0 0.65rem; }
+header p { margin: 0 0 1.7rem; color: #445459; }
+section { margin: 1.25rem 0; }
+button, select { background: #fff; border: 1px solid #92a8a4; border-radius: 6px; color: inherit; font: inherit; min-height: 42px; padding: 5px 11px; }
+button { background: #204842; border-color: #204842; color: white; cursor: pointer; }
+a { color: #185b54; text-underline-offset: .2em; }
+button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid #1d7872; outline-offset: 4px; }
+.selection { display: flex; align-items: center; gap: 1rem; }
+.selection label { flex-shrink: 0; }
+select { min-width: 0; width: min(100%, 430px); }
+.players { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.players section { min-width: 0; }
+video { display: block; width: 100%; aspect-ratio: 3/2; background: #142623; border-radius: 8px; }
+.timeline { display: flex; align-items: center; gap: .7rem; }
+input[type=range] { min-width: 0; width: min(70%, 540px); accent-color: #204842; }
+output { white-space: nowrap; font-variant-numeric: tabular-nums; }
+#status { margin-top: .7rem; color: #415b41; }
+#status[data-review=true] { color: #85502d; }
+img { display: block; max-width: 100%; height: auto; border-radius: 8px; }
+.evidence, details { background: white; padding: 1rem 1.15rem; border: 1px solid #d1ddda; border-radius: 8px; }
+dl { display: grid; grid-template-columns: minmax(6.5rem, max-content) 1fr; gap: .35rem 1rem; margin: 0; }
+dt { color: #445459; }
+dd { margin: 0; overflow-wrap: anywhere; }
+.links { display: flex; flex-wrap: wrap; gap: .8rem 1.3rem; margin-top: .8rem; }
+details summary { font-weight: 600; cursor: pointer; }
+details img { margin-top: .9rem; }
+
+@media (max-width: 630px) {
+  .players { grid-template-columns: 1fr; gap: 0; margin: 1rem 0; }
+  .players section { margin: .5rem 0; }
+  dl { grid-template-columns: minmax(5.5rem, auto) 1fr; }
+}

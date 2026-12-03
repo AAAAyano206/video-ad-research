@@ -1,0 +1,2874 @@
+{
+  "stage": "CPU rendered, registered 144-frame model-input guides",
+  "source": {
+    "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+    "reference_sha256": "c3749ae60f112bee10a9d092c1f55bd19ec8711c72e07ede51bbaed8eeac1dfa",
+    "reference_receipt_sha256": "521a949f8f35c98175204703b97dbb42c8cec3302e69b0c77e3efc9f39def379",
+    "reference_anchor_sha256": "b5c76159fbae11a7ed6b1bc445e28ab5e9ccf7781453c8af35a5d19f6fa29e6b",
+    "reference_capture_seconds": 20.062,
+    "reference_patch_luma_8bit": [
+      73.0,
+      165.39480590820312
+    ],
+    "door_linear_calibration_delta": 0.3116307854652405,
+    "original_track_sha256": "5d5a176fc376df07debc7de184ac4fd089104d60bf2c9da94c8edc03e2298025",
+    "wheel_pose_sha256": "02e7ce75d8293c359800b7eb4e3fa528af05041a194ac224b2330d0f4940af0e",
+    "door_normal_receipt_sha256": "2e25456a573ef243e8304345d638e9d6daeeb62e4fff1ba78b1412a96818cfb3",
+    "door_curve_parameters_from_original": [
+      0.36,
+      0.39,
+      0.088
+    ]
+  },
+  "source_catalog_sha256": "c630d1b8b920fd284f261bb206580bf922ac8d3cf78d3721500422e1dd56d334",
+  "selected_input_count": 100,
+  "new_H3_ModelArts_calls": 0,
+  "new_Hypit_deliveries": 0,
+  "in_scope": "original silver car, additive neutral soft-box fill; no change of sun/shadow direction",
+  "origin_rgb_sha256": "bd3f17593066c32be1753f81ce6d8c7fce86415d9cd441f8eb91251f6dd910c2",
+  "support_sha256": "085ddf3ea7aec399b9751076eeda45a99bff6ac617279ff75890d57943c69a2b",
+  "pair_proof_sha256": "d25173fad06587ddcf9565fca88c354bf20a513dc9e35d15f99008fe0f9d1009",
+  "measured_pairs": 4950,
+  "qualified_pairs": 4950,
+  "sampled_points_each_full_frame": 384,
+  "frames_per_guide": 144,
+  "min_pair_qualifying_frames": 92,
+  "min_pair_qualifying_frames_by_quarter": [
+    0,
+    4,
+    21,
+    4
+  ],
+  "pairs_separated_in_each_quarter_12_frames": 4906,
+  "mean_luma_increase_gate": {
+    "minimum_active_fraction": 0.13,
+    "increase_8bit_luma": 6,
+    "minimum_frames": 90,
+    "frames_each_quarter_reported": true
+  },
+  "pair_visibility_gate": {
+    "minimum_active_fraction": 0.1,
+    "difference_8bit_luma": 5,
+    "minimum_frames": 90,
+    "frames_each_quarter_reported": true
+  },
+  "fixture_positions_count_without_power": 50,
+  "azimuth_distribution": {
+    "-72": 4,
+    "-48": 11,
+    "-24": 12,
+    "0": 14,
+    "24": 19,
+    "48": 21,
+    "72": 19
+  },
+  "motion_recipe": "convex linear-light transport between adjacent matching pixels preserving current support",
+  "motion_p95_of_p90_range": [
+    0.697,
+    5.56
+  ],
+  "cpu_wall_seconds": 56.442,
+  "rows": [
+    {
+      "id": "fill-351",
+      "fixture": [
+        "fill-351",
+        48,
+        37,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "0b054209df353832234adc46ed23a3b295eb69fa98b01b8ade4b684c2ea0b263",
+      "reconstructed_rgb_sha256": "b6f86c535ac041c1db4033e3f08f4833015984dcab86de3ef6048d932dc4b250",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 5.56,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3381,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-335",
+      "fixture": [
+        "fill-335",
+        48,
+        18,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "346e89c4f11f762c309b24c43fda3c25ff839750568466516cacd2e3566bf0d6",
+      "reconstructed_rgb_sha256": "67a4046a629b5c30b094b836c1995348f4edd9c1716ef374f740141c229ea4e3",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 5.3549,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3610,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-287",
+      "fixture": [
+        "fill-287",
+        24,
+        37,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "c6adaef3636f3cb46824a9711d02bf83389b99a928a1fdd5c51ba2d944836fdd",
+      "reconstructed_rgb_sha256": "215576f5f70abd4d894b1b97f96983a81ae335692a00ecc72313fe9679a172c5",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 4.4795,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3454,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-271",
+      "fixture": [
+        "fill-271",
+        24,
+        18,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "6921c3a262d9a55184288d2854682b06c535e026222635e56e4453a6f4c5c355",
+      "reconstructed_rgb_sha256": "e657c9cedc5ed4180095d61718ba59f5568aca56cf9993241c91aa17394ee94b",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 4.5411,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3570,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-415",
+      "fixture": [
+        "fill-415",
+        72,
+        37,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "9f1b6e4919c641a41ba6e11919d7d77e397285535e7e5b0c2743778730d4d40b",
+      "reconstructed_rgb_sha256": "b39feaa69d3ebda8e840106e3407fe4526adffcc6e73527250af39f58f47ff8c",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 4.9779,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3043,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-367",
+      "fixture": [
+        "fill-367",
+        48,
+        58,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "05ddc8f060a0c35b721c6c18f397aa048acd5dab0c67ad956e45f186ea1f35da",
+      "reconstructed_rgb_sha256": "2db3a9955c8f3093fdeb66a10ec9961e190d1ec83fb6020825537ec3a954b3dc",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 4.2166,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3041,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-431",
+      "fixture": [
+        "fill-431",
+        72,
+        58,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "cba5fb0cbbe6b4271a72670feaebd652fcda96487ac76a19d67491531f0e10c5",
+      "reconstructed_rgb_sha256": "cff96dba759618eb9237c00a042e48bbe5a89a75581cdc0d6ea45f03d828e5c8",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 4.1502,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2887,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-347",
+      "fixture": [
+        "fill-347",
+        48,
+        37,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "61ac7c37c1a8f4197688121101832d9e50df12aff8c7444fa0c3635bc5489597",
+      "reconstructed_rgb_sha256": "8f5755d677a3c1cadf71360d697d26607724f4d7816234deea51911b7e61d256",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 4.2605,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3286,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-331",
+      "fixture": [
+        "fill-331",
+        48,
+        18,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "a9f77817420f90d4ffb9e32f9cc0780dd393af7a21fef784d24d9fe6b1a94993",
+      "reconstructed_rgb_sha256": "2cff21d99fab67e8bcc237dbd93ee6cb4ba903ca6029026b846b669ab626aa00",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 4.2533,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3505,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-399",
+      "fixture": [
+        "fill-399",
+        72,
+        18,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "3942cc59f6c2373e006b93a86fe0057be0b7f274db039611c2c83c01ddcde700",
+      "reconstructed_rgb_sha256": "045d0508cc287cb879da1837e0a14a3fb5366b5847af9da8ce272464bfd2c88f",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 4.4336,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3219,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-223",
+      "fixture": [
+        "fill-223",
+        0,
+        37,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "bef68d5d5ad53eb71d764fac800c43e9c01346af39d953fe52a8e7be0ad14ac5",
+      "reconstructed_rgb_sha256": "c84f84a9f46e31673d5530b0001550a97bcd183cb6753e66a1687a706f5dbcb6",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.3904,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3331,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-303",
+      "fixture": [
+        "fill-303",
+        24,
+        58,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "7c890f05ef326712e72711c1ccb3a23917a74ec6b92a4fda83dd87a912a8cabb",
+      "reconstructed_rgb_sha256": "be229481890f6acb07be2c945e61b7e1c031e27364d25c761aa9280d11fa8542",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.7963,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3096,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-207",
+      "fixture": [
+        "fill-207",
+        0,
+        18,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "9daa2ea366c01e450129cef8c8e7f3560b27186828b0175693597d2423cfeb3d",
+      "reconstructed_rgb_sha256": "afd2cce40d2c714c48e2338cf5fb5171ebd5eebff852660c65eb36f98bfba2bd",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.2937,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3352,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-334",
+      "fixture": [
+        "fill-334",
+        48,
+        18,
+        1.08,
+        0.86,
+        "focused",
+        "车身补光试配"
+      ],
+      "packed_sha256": "69caa0c5939fc823774f460cc579a161179a2e6235154057311e61e558d71402",
+      "reconstructed_rgb_sha256": "8411bdd8966018c6b17f95f805fb910bae27c29bb6f786ab00d7ff3745f9f448",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 4.1514,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3392,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-350",
+      "fixture": [
+        "fill-350",
+        48,
+        37,
+        1.08,
+        0.86,
+        "focused",
+        "车身补光试配"
+      ],
+      "packed_sha256": "d480719e948547d9e62e214f18e9899a34c36170586942132a13de8e35debb6b",
+      "reconstructed_rgb_sha256": "dc8adefa012223475321c3631bd3edc2151f2153488223e383046899dba11dd0",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.732,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3141,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-413",
+      "fixture": [
+        "fill-413",
+        72,
+        37,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "3b1d0a9245df7257d83b364d7e7a9bdf1f6400b10ed4b3ce1d459100c7ead8dc",
+      "reconstructed_rgb_sha256": "d45f01dbd3ec3f694eb247e539fcb38db3228db7d65e8a60904518be633ec783",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 4.0594,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2812,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-283",
+      "fixture": [
+        "fill-283",
+        24,
+        37,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "84e02fbb618b74efd87e3774269238b08f3f5a6442502696396dd86f275c675a",
+      "reconstructed_rgb_sha256": "516423ac2a69fe6b4c09c02b820367515b4394ce102d769489def8e77c4d6fac",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.472,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3315,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-267",
+      "fixture": [
+        "fill-267",
+        24,
+        18,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "c5c54fcf0b8e47136698077671468719556c29c40c3545a0f36a73eb3a815710",
+      "reconstructed_rgb_sha256": "a18573ab14b0cd9d034ffa02e7a9cb0565ef0ce5d155616f58c70e109b797f6d",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.5169,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3442,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-411",
+      "fixture": [
+        "fill-411",
+        72,
+        37,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "975069b7c8983d246590f00cc152abcc368680f012d1e75bfcc3ac22751249d8",
+      "reconstructed_rgb_sha256": "f16e8421ceb989743147f1063543ed365e4c7964846684d122430f1b2e19b3ae",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.9125,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2921,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-239",
+      "fixture": [
+        "fill-239",
+        0,
+        58,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "0884bacd9934dbed9476f81c55ff441e79a9646420fa99f88cd007e17c6362f7",
+      "reconstructed_rgb_sha256": "c174c06d8660715821df7cf6fbfa2568d8105744fc89e9cc8875d3b43333426f",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.1133,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3049,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-269",
+      "fixture": [
+        "fill-269",
+        24,
+        18,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "bc6a4532b5d4971f4d4c12d92258dc99cf63a840ae1cd6a874031d428bd0b307",
+      "reconstructed_rgb_sha256": "ae693d2db0e2d29a3b936faf325060511580a1cc579892551898c33bead13204",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.8856,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3167,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-285",
+      "fixture": [
+        "fill-285",
+        24,
+        37,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "c88cefae7eb10ac27a13541c85b11bf8304982a6c4e4687ec02f3a8b7b06e8c1",
+      "reconstructed_rgb_sha256": "f814c20da01e944f1a7d9d140da1e417a4c766f38149bf49f2f5f88b3c8e062c",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.7457,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3102,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-397",
+      "fixture": [
+        "fill-397",
+        72,
+        18,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "fbed501819ae8013178aed341cb1be6b6751ae00bfa87bd994772246726b3db0",
+      "reconstructed_rgb_sha256": "8101d6de03af814cf15ea0acb9a6ecc239004e080c57e1eb0effd2316fd0a316",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.9024,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2863,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-363",
+      "fixture": [
+        "fill-363",
+        48,
+        58,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "87af5a8c8020116e3aa8f5356254c807e9552e3070f2b4c2b863d401d2fb5711",
+      "reconstructed_rgb_sha256": "1cf1967f6d185ff6c67702dd7700458b782432c423b96f64435ba808346cdd94",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.2489,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2944,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-159",
+      "fixture": [
+        "fill-159",
+        -24,
+        37,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "4f9b63619e8cc7ff359b6d338c9b7440c4482d27e4174927eb2fe0be818bb06f",
+      "reconstructed_rgb_sha256": "a19d0459835e0867017b3ac43a7970c5fc082774f4cc2d65cee7c87702266746",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.6174,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3052,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-427",
+      "fixture": [
+        "fill-427",
+        72,
+        58,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "861639be059647ca41884e29217397580c64ee034efce739c70389282e06db9e",
+      "reconstructed_rgb_sha256": "a5f9590b8ed9db6eceef6dacc7c372aa72d18d57e37931ebb731655ece2301c6",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.197,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2770,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-143",
+      "fixture": [
+        "fill-143",
+        -24,
+        18,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "25d8b5c3441b5feed1ca84a627f5e4c93a2a3b440b62945557a5d66184ba3eeb",
+      "reconstructed_rgb_sha256": "c0d20129ea1e5bc68afcf871262c506d3e6b87c2349bd2c6ff68448325bcd9cc",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.5413,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2973,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-395",
+      "fixture": [
+        "fill-395",
+        72,
+        18,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "2437b4ee703b54200e71711b7860fe43756d1f382b9d1967f32570862fc815c5",
+      "reconstructed_rgb_sha256": "75dd41ac35504d54f4cb262a53cc15193a4411695e8a7b833becf397dbac09c1",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.4862,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3096,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-219",
+      "fixture": [
+        "fill-219",
+        0,
+        37,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "9e2689d43a4773563890870513cfb1b5e2b5cc47b12a768c7186c1d29c0a90a2",
+      "reconstructed_rgb_sha256": "3c40eae6d5adff481c31492abbf741956c0104e371fcb6c141376c58c8aeb1b7",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.6513,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3167,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-383",
+      "fixture": [
+        "fill-383",
+        48,
+        76,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "3c8c659a51fc8d21535fd24f136b53a2b2e59476e6812a55372ab3d83b538ebc",
+      "reconstructed_rgb_sha256": "3d0f7c5ea602cc04f9f8da587190a7cdfed0e0e03ebc4ffde577980497ed2c92",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.0065,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2742,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-299",
+      "fixture": [
+        "fill-299",
+        24,
+        58,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "d65c68481b33baf280465c6945ed515877577d268a2356de30e66c9ce0ff29ca",
+      "reconstructed_rgb_sha256": "93ef8ec763580cda310f264662dfccf284efc524f30442c17152ef87163f9f4c",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.9199,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2998,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-205",
+      "fixture": [
+        "fill-205",
+        0,
+        18,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "cac7bea5a033b040e1d85469d4233ec1e451fea25708b82736d196224f9d9575",
+      "reconstructed_rgb_sha256": "207eafadcbd4fff40d638bf537e92766450dbd0f2b838aedac20c57b03d89283",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.3591,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2467,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-203",
+      "fixture": [
+        "fill-203",
+        0,
+        18,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "f5aec91fe434f83a75bdd2a9a2c13988926da0e56a547954c03b437dfab3e0a8",
+      "reconstructed_rgb_sha256": "0b535d30abedc1ce4ccf1f849c59491ea0b6011e9f4a0d1fd63d81d3057bfa5a",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.6274,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3225,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-330",
+      "fixture": [
+        "fill-330",
+        48,
+        18,
+        0.8,
+        0.86,
+        "focused",
+        "车身补光试配"
+      ],
+      "packed_sha256": "7702b19de1a0ed24a74d477007d4659f2aa5741f084ff0c74a7653550b149d02",
+      "reconstructed_rgb_sha256": "17820ce0083bac42be67d7d9ef0151636c1c305fca9838f7fb4a3c1a82d0241a",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.1414,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3251,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-221",
+      "fixture": [
+        "fill-221",
+        0,
+        37,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "447f9942c69679983bb409ff544bf416664048807f57392ac540f1fa45f55712",
+      "reconstructed_rgb_sha256": "7c2808fd31cd3f36dedb30e974b8c53f1e0f5e1926e02dc9d1f9acd61a7b64c8",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.2257,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2836,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-175",
+      "fixture": [
+        "fill-175",
+        -24,
+        58,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "b8e73ef49ffb14cfec6dfc3bd121d41352eacfcd02973b8f1a46b5406df4d19c",
+      "reconstructed_rgb_sha256": "73238570a30aefb9446294d3101647a1f897aa7af4195cda2ee23a7fac4883e3",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.5569,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2894,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-346",
+      "fixture": [
+        "fill-346",
+        48,
+        37,
+        0.8,
+        0.86,
+        "focused",
+        "车身补光试配"
+      ],
+      "packed_sha256": "89bad7babef653d43d9ac588c42762fc962023b281cdf772c84d8ef063745c83",
+      "reconstructed_rgb_sha256": "bf5d26a31cc613393ab399aff7ce9330ce63a216d422a6d215c4d6031c048f00",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.9658,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3046,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-343",
+      "fixture": [
+        "fill-343",
+        48,
+        37,
+        0.54,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "7fcd872a41a318144d5195992ffc6729686d1c03960c77544f72749af1c7c492",
+      "reconstructed_rgb_sha256": "2b8eb1cc2d1fbc8dfa77ac1504afbc61de06a35341dca7eb13cc65909859db55",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.0451,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3118,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-327",
+      "fixture": [
+        "fill-327",
+        48,
+        18,
+        0.54,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "607f1f17b4112ec25460b22023b85d1e27191d82d7ebfbd03bd80d89f956aec6",
+      "reconstructed_rgb_sha256": "e724e9b46dc520fb9c58eafea7ec388a057bc75024e40d2a45b983e05743728e",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.147,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3322,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-255",
+      "fixture": [
+        "fill-255",
+        0,
+        76,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "bb904e90eff143b747d33f723f3e4e2cea12ece97b2dde50aaa7d4a0514013d3",
+      "reconstructed_rgb_sha256": "c4e97a849b5df70c01aefb25370e1e192ca86fd6d7ab093834c02fdb84d323ac",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.7603,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2747,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-409",
+      "fixture": [
+        "fill-409",
+        72,
+        37,
+        0.8,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "c8f3a4fbc608cb0d81aeb4ea3439ad998a44434e454ee47aeea3f39e8ecf9994",
+      "reconstructed_rgb_sha256": "ba4cf9361343b8d7626dd593024bfe360caf677d2c220b5d97b0066019bc0e80",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.0618,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2711,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-365",
+      "fixture": [
+        "fill-365",
+        48,
+        58,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "75ff561d5d0a892dd2e56f0608dd2f7d5d2d6f979a7b28cb887ce5c120cafa72",
+      "reconstructed_rgb_sha256": "ec6c0e5a58ac33e294f15d690a6cf327e9201377e9b34cc12b440926e97037c9",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.6081,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2766,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-141",
+      "fixture": [
+        "fill-141",
+        -24,
+        18,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "72c6a925b8a5e186368d14881321a716909be0f414c203059fb609c7de21a81a",
+      "reconstructed_rgb_sha256": "10b36719204dec5a50bf6b209a7083e201df2d607a3026e405f40badcb8eae8d",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.0461,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 1361,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-235",
+      "fixture": [
+        "fill-235",
+        0,
+        58,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "ed722ec2e8687ac063e41abfbb0857ccb555c354b3dcefa1d77ea30270583811",
+      "reconstructed_rgb_sha256": "f48c33ee77183831714363070724340464cc4696f6155487df3363aea6dc0150",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.4052,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2933,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-301",
+      "fixture": [
+        "fill-301",
+        24,
+        58,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "ff137975c8248a639ff2382e36f9ec10fdedf4baa4ebf8b6f40dd4a849b47fd0",
+      "reconstructed_rgb_sha256": "865bc5e50c0a1bd89d06cf0b3a2dca0ecc64ce0bbd726ee7f49e585e716d7532",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.3634,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2742,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-265",
+      "fixture": [
+        "fill-265",
+        24,
+        18,
+        0.8,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "d9cf4949b2052dbe3f52916a33575a3801e7828253a0f2da057243a78259d556",
+      "reconstructed_rgb_sha256": "bf6483aaa5d3e31150a7d41db52e46188fbf01e968e8ac32ba9eb8cf70d092d9",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.24,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2991,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-157",
+      "fixture": [
+        "fill-157",
+        -24,
+        37,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "eb24d445efda74bb4b03052df6b4bf1290a8570dfca94b676b238daf3ac6233c",
+      "reconstructed_rgb_sha256": "ca93776838af60a2b4bee0a8d56e8fe2242c3dc348ee13d8b0ee155def578e9c",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.9599,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2030,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-429",
+      "fixture": [
+        "fill-429",
+        72,
+        58,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "7bbbef26240e3da6c921beb4d68cd7bef7e747e0a9f1be7ed32ec2d39883f6cb",
+      "reconstructed_rgb_sha256": "e7f9aaa7cc0f29c270800aad89592806218c99f68fb287e128b2d1df8f29e1c9",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.5954,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2612,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-281",
+      "fixture": [
+        "fill-281",
+        24,
+        37,
+        0.8,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "2a9520ce859f9a05603d7b4934a4558ecaf29c87c99357c822d4cb0846ab62d8",
+      "reconstructed_rgb_sha256": "c396a9c98261ad64a42ba99097e771ab3be6e610e19bdc20614e0731c38a283a",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.1398,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2954,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-279",
+      "fixture": [
+        "fill-279",
+        24,
+        37,
+        0.54,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "41b7d2ae5d710e5941be53f90e49079835335e5788c3a381610323946a196762",
+      "reconstructed_rgb_sha256": "5dabfe90950caa84e40c7c0377e25e425f4c00da221580cb0ecc706a343e77c3",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.5455,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3146,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-393",
+      "fixture": [
+        "fill-393",
+        72,
+        18,
+        0.8,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "aaef44f89210b5b8fb7a094730c5e8b85d1a95579eff7923c488854f0b899698",
+      "reconstructed_rgb_sha256": "2ce6b80d59631270f7810470d818a8a27e38758884c1352875d66daa8881bfa5",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 3.015,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2750,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-263",
+      "fixture": [
+        "fill-263",
+        24,
+        18,
+        0.54,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "75eecf4e9ef32551496ad01b26626e73bc0b3bb1334c1bda1c0e7b09d11d6206",
+      "reconstructed_rgb_sha256": "a069c130a582e50ab968c2e9e021ba3ee66152f0a0d988c2df2ae37dfe8a8d07",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.5733,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3221,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-407",
+      "fixture": [
+        "fill-407",
+        72,
+        37,
+        0.54,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "20a6dd7a4d993f35ec39b3af2bfe54169c3a1d250deef991a5482ddedd73b282",
+      "reconstructed_rgb_sha256": "b44e583d6dd589fdebde412b241a2035a8d115b5020523e0f335d94523363beb",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.8074,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2769,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-155",
+      "fixture": [
+        "fill-155",
+        -24,
+        37,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "aaca72f7ce0280122f4d205e7596b68fd91b5a392015dd174ef92dc69972b7cd",
+      "reconstructed_rgb_sha256": "15621276eae2a728490c3c8749873366797dccf01230cc2ff96bd06c0ee62397",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.0353,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2942,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-237",
+      "fixture": [
+        "fill-237",
+        0,
+        58,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "5ca78176eae3b619de3a8d111f63dd60d168f925f8073c45cc6803cab3b465af",
+      "reconstructed_rgb_sha256": "d13054c599389471c228356a852e068f6d039c3a9cfe4f72a492c1bb94d0ad0b",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.9795,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2678,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-201",
+      "fixture": [
+        "fill-201",
+        0,
+        18,
+        0.8,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "855adcf6ded9059d9699a9c645a0e1e1137b2be8d546fbebf42149eff316ff4a",
+      "reconstructed_rgb_sha256": "bd2ce1e7750cc6f5cea4502817e6ac805cfba805496c7adaf1c82cb424c330da",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.8454,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2265,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-379",
+      "fixture": [
+        "fill-379",
+        48,
+        76,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "ea7b325d43aae682fbf08011c536c9bc00cb4ac7dac11d80b9a22dc7dcec6948",
+      "reconstructed_rgb_sha256": "4ef5c400e6314c7ecab9d5d4a01aef6632069b3268a3e89ce936f64feee41540",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.318,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2653,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-192",
+      "fixture": [
+        "fill-192",
+        -24,
+        76,
+        1.08,
+        1.8,
+        "focused",
+        "车身补光试配"
+      ],
+      "packed_sha256": "62af8354153182b486149785d695f6fe5083511a40cb2a47c5a45970c5fbf4d3",
+      "reconstructed_rgb_sha256": "f8a12336d79a3c6a41bdc2b2a74ba98b89d91e5e08f6b029edab1cca55a16b0c",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.2104,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2678,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-423",
+      "fixture": [
+        "fill-423",
+        72,
+        58,
+        0.54,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "40082e4d24261a07c2d70ca31f37c2c0667e203882881fee7f77f321192c246c",
+      "reconstructed_rgb_sha256": "e691586da74421408feb164fd70b3a06b4e1ef2ca69b5fc33aa9f1f2ecb3a686",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.3412,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2618,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-111",
+      "fixture": [
+        "fill-111",
+        -48,
+        58,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "4d3f16b8a70bfb9d35f0a374889964989461291c82d7c3fed1716d32a131830e",
+      "reconstructed_rgb_sha256": "3b699b1308275dbe2065701dcbfbb85cad89c88af64a13ce2d4a9c92880559ca",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.9954,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2676,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-079",
+      "fixture": [
+        "fill-079",
+        -48,
+        18,
+        1.08,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "380b5b0a7cf23b38fa29cc99a11b1ea01782a6c71a2e14781a1218ddbe32d789",
+      "reconstructed_rgb_sha256": "c28176ca5f9e336e888614d5d936583120c164a0f8cf1e64c0eaf4ad67baf3ca",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.7709,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 1547,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-215",
+      "fixture": [
+        "fill-215",
+        0,
+        37,
+        0.54,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "dc9fd5390ce2ee1b92066dd0cd83b97689656310f561dc134d9a88c8b89d9f76",
+      "reconstructed_rgb_sha256": "bf5422bf7cb7a849ed83545d316b84aa97fe09d47cfab1c61f179926e1ab3ba7",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.9075,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2971,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-391",
+      "fixture": [
+        "fill-391",
+        72,
+        18,
+        0.54,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "5dabc7e0b558806cb65b212d209714490ff557f867137defe8cc4af9567d2d30",
+      "reconstructed_rgb_sha256": "ff5ceff64d1c53123a79714480744796bda4dec9d58d0531a4ddb2a4d90ee172",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.4494,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2880,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-295",
+      "fixture": [
+        "fill-295",
+        24,
+        58,
+        0.54,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "1f0530d926ef0e4f37d5c89f02de5024d2f286eb85ffa9f3c00c376e3cf09931",
+      "reconstructed_rgb_sha256": "9ecb6bd5884e8ec9c9dda744fc141e0c4de58c01d0ffe7108ad9fcb80fd38b3d",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.0604,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2840,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-077",
+      "fixture": [
+        "fill-077",
+        -48,
+        18,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "6b94519121fc4ae2c5cb813d91f716479d84f8a4c3a057520b9e87e8b21070e0",
+      "reconstructed_rgb_sha256": "962ca7189f1565a839da92fc5c228512b73ea79cfbc9e196a86e36b34204f088",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.5709,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 842,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-326",
+      "fixture": [
+        "fill-326",
+        48,
+        18,
+        0.54,
+        0.86,
+        "focused",
+        "车身补光试配"
+      ],
+      "packed_sha256": "05695f8493a43327c43180eed789c5ed800393531c70411742ee83ea28d4509d",
+      "reconstructed_rgb_sha256": "677c46a123eef822be25bd963950d84b80c4573145dd7c2e8a1ceb2230a7ac5d",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.2669,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 3060,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-361",
+      "fixture": [
+        "fill-361",
+        48,
+        58,
+        0.8,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "df11f82cef15ecadca9147d4ed1a5fc4959365416820133c249d15f1b6833f52",
+      "reconstructed_rgb_sha256": "8d7072a5a78ff92b79523061148caae59eac87f8d605c1e4550740779c4ab790",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.0228,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2657,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-173",
+      "fixture": [
+        "fill-173",
+        -24,
+        58,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "8a01b29b9e4f025988cc560ebf1b7a4f36d016bd12fb51bca86d384727c6170e",
+      "reconstructed_rgb_sha256": "3244e3193537c5923a37946633a6122f67e1ed0edf1f76fb789d4d9cd47b671e",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.5318,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2415,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-342",
+      "fixture": [
+        "fill-342",
+        48,
+        37,
+        0.54,
+        0.86,
+        "focused",
+        "车身补光试配"
+      ],
+      "packed_sha256": "fc5343ebec860007b564e9d9c8a5e01d56ff92996af7fa55b256fa5f34d978fe",
+      "reconstructed_rgb_sha256": "19a8cc0e6ab4261e0e58e9c76c394874feed213dad4d6cb7e719a6927244eca8",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.07,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2851,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-297",
+      "fixture": [
+        "fill-297",
+        24,
+        58,
+        0.8,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "a2cf5579657eceaf902f044811862f76b457de5cf18309c5c3cb3fcd8c278e93",
+      "reconstructed_rgb_sha256": "ba1b6c0f08eb591c58d7b36edbd14f1415abc363c9825118673117d18472ec64",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.8496,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2682,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-154",
+      "fixture": [
+        "fill-154",
+        -24,
+        37,
+        0.8,
+        0.86,
+        "focused",
+        "车身补光试配"
+      ],
+      "packed_sha256": "bfba4360b2c6d674e4d610fee7de11ce914d2f8eceb686b2547498de1363adcf",
+      "reconstructed_rgb_sha256": "fed084d6807d98030f8f330e3b1f9055c2eec8c87706a33efeb5bc345414445b",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.5717,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 1361,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-093",
+      "fixture": [
+        "fill-093",
+        -48,
+        37,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "1106fc96ef285fc4a2ba24e755ff83c8a16ac1cb94e538f3a7d31ecaf9251839",
+      "reconstructed_rgb_sha256": "fd24ec0ed481b932a38e12d518e2dad163e0ff9766f83670b5554a62ec13bb5c",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.4257,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 858,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-405",
+      "fixture": [
+        "fill-405",
+        72,
+        37,
+        0.54,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "ecf208acd3f23cbacdac55651954f0ddf89244da48582df38b1cf0a9cbff5cfa",
+      "reconstructed_rgb_sha256": "129f537afc21c09de67e541bd3bf04d9004631768f328b6aba3f7b50a819bf9b",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.2348,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2538,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-425",
+      "fixture": [
+        "fill-425",
+        72,
+        58,
+        0.8,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "6e12859d2d52fd2ec3e6560145ac916c49bbc5ab11fc95c7ddc261f30c4ba52d",
+      "reconstructed_rgb_sha256": "0f8e861194df6186cb2e5c04a47d1e32400a57569997d4f484d5222c4ab808ff",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.0709,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2520,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-187",
+      "fixture": [
+        "fill-187",
+        -24,
+        76,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "e3396c67d9a9b63da1575bcc74a5eb2f7450eacf8d9a267e5f4c3bd8ad77d547",
+      "reconstructed_rgb_sha256": "f3891586ea2582db9d16c7f9c9ca6b2b620c3ed925de4620686d2cf747e7624d",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.8943,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2621,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-262",
+      "fixture": [
+        "fill-262",
+        24,
+        18,
+        0.54,
+        0.86,
+        "focused",
+        "车身补光试配"
+      ],
+      "packed_sha256": "5b9b80a89b27c5f1a3d925f9abab8230d587c30d8810cb758a12d4b77824b4db",
+      "reconstructed_rgb_sha256": "f62b592a523d4d108dcc45c642c1258460c7a025673a21eb310f14a7387beaa6",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.5515,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2743,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-232",
+      "fixture": [
+        "fill-232",
+        0,
+        58,
+        0.54,
+        1.8,
+        "focused",
+        "车身补光试配"
+      ],
+      "packed_sha256": "5c1369cb597415fdcf29933aa721cdfcb6652e365d627045fa592a5589e9c13c",
+      "reconstructed_rgb_sha256": "e1de7505078bc74c99a8c3b2f94b8d04bb804f340f2348397bf8ceb78f231d33",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.7038,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2764,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-339",
+      "fixture": [
+        "fill-339",
+        48,
+        37,
+        0.32,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "71c0b4b5c2d05e0f43c3f11a2e6dd6db2663cff2a7fceee8a614fd1a66d4f9cc",
+      "reconstructed_rgb_sha256": "4ded44313c08d15e4f71c417398e6bba74d7b6df6bf50457f5f5eff6063846df",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.9506,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2885,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-091",
+      "fixture": [
+        "fill-091",
+        -48,
+        37,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "a21f70142e69ca25258671ce28e87055f9fb4375fd67f05c8003f7a97893f8a5",
+      "reconstructed_rgb_sha256": "78fb41ac2466692ba248918af0b6e26c85e87f84f49ebe8bab50b703f8c54c11",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.3633,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2459,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-389",
+      "fixture": [
+        "fill-389",
+        72,
+        18,
+        0.54,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "3a9862328e4555b5157f6584c78072eb717e6127e9bf51d207701fb2edb9c405",
+      "reconstructed_rgb_sha256": "9654d8f1c7524dc36f4782ba875a4a3ef61ba8f3290f8f8cbfd9000b1b35c941",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 2.1109,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2549,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-135",
+      "fixture": [
+        "fill-135",
+        -24,
+        18,
+        0.54,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "bac1aeaa192fcb18271d313a1895a477d24918b90aa303bcea501427151db15d",
+      "reconstructed_rgb_sha256": "83c68757f12b29939d297e56d343fd231d0e99c64d025edb74a4ff83d14e4d7c",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.4926,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2420,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-107",
+      "fixture": [
+        "fill-107",
+        -48,
+        58,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "2ac762120b96c2621881ea003896cd36f18bf02dbe1d15e911a7d7347879b63c",
+      "reconstructed_rgb_sha256": "8a782846647bccf942b620de962173e93c5f368f5ce44c2a758cbe93edd5ea69",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.5296,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2584,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-318",
+      "fixture": [
+        "fill-318",
+        24,
+        76,
+        1.08,
+        0.86,
+        "focused",
+        "车身补光试配"
+      ],
+      "packed_sha256": "a9bc59368ddadb3d995c2f8267c3cfdf557b97b3d040555a62b1847a39c34961",
+      "reconstructed_rgb_sha256": "fe9cafe4843c6b1bf049e09acfd4332e6c3a97dada4bc6f4bbca6532a3429b9f",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.5171,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2429,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-375",
+      "fixture": [
+        "fill-375",
+        48,
+        76,
+        0.54,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "ba85f6648c053a7cbe1e8e6b28f92bac1a546ef42a7f9eb76a0fabd4c1361fb0",
+      "reconstructed_rgb_sha256": "75cd332980cb5e1c31d54318e61b1dee606eafea18c8c4abbce0772aa705f09c",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.7303,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2537,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-073",
+      "fixture": [
+        "fill-073",
+        -48,
+        18,
+        0.8,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "63da228e51a50ed0bbfc7ea951f5434bd3f52046b20f213ec4c26563d33ed585",
+      "reconstructed_rgb_sha256": "2d89092c90995921b03e09c2cae48600a270acecf3e9af51c25d13a3563d3843",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.1958,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 765,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-275",
+      "fixture": [
+        "fill-275",
+        24,
+        37,
+        0.32,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "2e8a26521195dd8c099b369ec8db8072c0ffc4067e049ed27b1f888fe2216bbe",
+      "reconstructed_rgb_sha256": "9ff72dc166f1edce6beb6c1ab58929248294e6a65f464247c2ac5d0e41d83d01",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.5211,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2867,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-170",
+      "fixture": [
+        "fill-170",
+        -24,
+        58,
+        0.8,
+        0.86,
+        "focused",
+        "车身补光试配"
+      ],
+      "packed_sha256": "580dcf5c98ccb7aca541ee725f59b5f14e9ca66113bb56b10579c90f187e41c9",
+      "reconstructed_rgb_sha256": "fe235f9d36951a8fba1788cc6f7b4e7e21be99cf701455271b34ee1cd0456c52",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.1657,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 1961,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-089",
+      "fixture": [
+        "fill-089",
+        -48,
+        37,
+        0.8,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "11af377fb0613b4af253497e37cc79da2916aa08bb87dec660abbd5bed4b7ca1",
+      "reconstructed_rgb_sha256": "4580ee1a83a05931c3e32a391d7d2e92f50febc0246be2f7b200aed4ae494b74",
+      "qualifying_visible_frames": 143,
+      "qualifying_visible_frames_by_quarter": [
+        35,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.1331,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 725,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-357",
+      "fixture": [
+        "fill-357",
+        48,
+        58,
+        0.54,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "790dfd1723a1bfd7813c6e93e94926110cd201e2b77425bc86b584a1e72966da",
+      "reconstructed_rgb_sha256": "6f822601ff712c8a471e221cd2fb8b183d99993d6a0ddf779bc02433619c7986",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.4465,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2527,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-059",
+      "fixture": [
+        "fill-059",
+        -72,
+        76,
+        0.8,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "2b3b7b0f31b8e9436c3766051aea31eda8eb453cbffea29e67a33c0fb064134e",
+      "reconstructed_rgb_sha256": "74159d597524393b649da227d90d9ab4a202ff7ff17c88a2ad532d7a1f3a00b7",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.4094,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2403,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-195",
+      "fixture": [
+        "fill-195",
+        0,
+        18,
+        0.32,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "133b179c21bdc22498a539ab2c09b2b02edcb2d2026d78ca140b7778a63da07a",
+      "reconstructed_rgb_sha256": "8d089664ea793995dee3b7179652462e394ad6620e898cc3d0b6c3aae4feca3d",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.212,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2736,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-071",
+      "fixture": [
+        "fill-071",
+        -48,
+        18,
+        0.54,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "76378bafcedb2e88e14263af8f46433ca9ee60317bf20b4b4e80e11c6c8e4d99",
+      "reconstructed_rgb_sha256": "94073a8bd0615f916bad91b3df9579a1f60f06548b5aacac0c93792254157ba9",
+      "qualifying_visible_frames": 143,
+      "qualifying_visible_frames_by_quarter": [
+        35,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.0285,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 954,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-273",
+      "fixture": [
+        "fill-273",
+        24,
+        37,
+        0.32,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "1a9b7912eb25d464ed0a197ecf9e2ec4dc1719a80fa68ff11399e643dbdadd8e",
+      "reconstructed_rgb_sha256": "85fa222bfdfe9ba33d8af0a495bd5deaba16d2841322bfc678f2421b9119c9e5",
+      "qualifying_visible_frames": 141,
+      "qualifying_visible_frames_by_quarter": [
+        33,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.0425,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2532,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-385",
+      "fixture": [
+        "fill-385",
+        72,
+        18,
+        0.32,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "d794eada7ce27affe2777d40c60d4b0eccb3c8f38c3f52e4c6c170e51145324b",
+      "reconstructed_rgb_sha256": "7cdb7ffd418a06092a3355311fddf4015bd1f34e17c30b98735c382baaa71b66",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.3888,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2315,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-061",
+      "fixture": [
+        "fill-061",
+        -72,
+        76,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "65367828b1e7883cf4fbda39d0b7060c62dec5533618b3d94a2997f40ab31d1b",
+      "reconstructed_rgb_sha256": "fa3bfe188e9108993c0f5ba07fc82760508f93c96a64625ebef923406668c380",
+      "qualifying_visible_frames": 114,
+      "qualifying_visible_frames_by_quarter": [
+        6,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 0.9478,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 1897,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-029",
+      "fixture": [
+        "fill-029",
+        -72,
+        37,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "40136621b51e91b28999f150763ceac756c76ce8e730b6fe6ebf0438488d2321",
+      "reconstructed_rgb_sha256": "db2b4a2bab8bcd1697eedfbcd5dfb5d20406df0c33ec3b0e52db4266beacefd5",
+      "qualifying_visible_frames": 115,
+      "qualifying_visible_frames_by_quarter": [
+        7,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 0.8617,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 487,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-435",
+      "fixture": [
+        "fill-435",
+        72,
+        76,
+        0.32,
+        1.8,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "5865083408bf4553dcc332dacb0fd8252dcd2ec3a1be215c740eb3d3f5e10283",
+      "reconstructed_rgb_sha256": "fda7354fbbf6aa492420e74920e9caf6bfd2713d12557181b47d8e35745833cf",
+      "qualifying_visible_frames": 144,
+      "qualifying_visible_frames_by_quarter": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 1.0886,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2243,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-013",
+      "fixture": [
+        "fill-013",
+        -72,
+        18,
+        1.08,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "7ad729b373cde54d43fceb9dc0424923a1566ced875a6d89364795637ac7ca92",
+      "reconstructed_rgb_sha256": "65ea305d34ffbf0a4bfe2322f7f948658bb6f19e10df26b2ffa576647cbc59a8",
+      "qualifying_visible_frames": 110,
+      "qualifying_visible_frames_by_quarter": [
+        2,
+        36,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 0.7387,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 506,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-065",
+      "fixture": [
+        "fill-065",
+        -48,
+        18,
+        0.32,
+        0.86,
+        "soft",
+        "车身补光试配"
+      ],
+      "packed_sha256": "a271e08940a269fb8796d63129220069034bf6e8b6a011b4987dc0bb84c8a456",
+      "reconstructed_rgb_sha256": "a11626a65033380b607102bb32d91c887ced5b0cd88c11713130ea91b3d2646e",
+      "qualifying_visible_frames": 111,
+      "qualifying_visible_frames_by_quarter": [
+        4,
+        35,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 0.697,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 568,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    },
+    {
+      "id": "fill-116",
+      "fixture": [
+        "fill-116",
+        -48,
+        76,
+        0.32,
+        1.8,
+        "focused",
+        "车身补光试配"
+      ],
+      "packed_sha256": "a4a3fc41f1a2002943e364da5cdd26e3a9bde1428c4a31e7e351420be4acff2a",
+      "reconstructed_rgb_sha256": "72b5c863dd7f72c246d4860e2e55974c33fdad0cb703e22d3ca036830574e6cf",
+      "qualifying_visible_frames": 91,
+      "qualifying_visible_frames_by_quarter": [
+        0,
+        19,
+        36,
+        36
+      ],
+      "motion_compensated_8bit_luma_difference_p95_of_p90": 0.802,
+      "motion_pairs": 143,
+      "all_frames_with_visible_2_unit_change": 144,
+      "min_pixels_with_at_least_2_unit_change": 2174,
+      "modified_optics_wheel_road_shadow_pixels": 0,
+      "protected_samples_all_frames": 6261420,
+      "guard_scope_changed_pixels": 0
+    }
+  ]
+}

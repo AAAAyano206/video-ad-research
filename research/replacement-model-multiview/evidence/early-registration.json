@@ -1,0 +1,1631 @@
+{
+  "scope": "CPU-only short geometrical guide from one real original-H3 still; no new VAE or Hypit output",
+  "render_grid": [
+    576,
+    384,
+    24
+  ],
+  "frames_inclusive": [
+    24,
+    48
+  ],
+  "duration_s": 1.041667,
+  "guide_frames": 25,
+  "original_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "sized_master_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+  "modelarts_reference_prompt_id": "fa108119-d387-4a20-aae1-5d66fd90bc91",
+  "reference_png_sha256": "b6d1e98370416ab7ca12b4375837a6b140c4f543db5032dad46be19bfdda369b",
+  "reference_frame": 31,
+  "native_reference_rim_xy": [
+    [
+      30.0,
+      164.0
+    ],
+    [
+      111.0,
+      178.5
+    ]
+  ],
+  "native_reference_ground_xy": [
+    [
+      29.700000762939453,
+      178.8000030517578
+    ],
+    [
+      110.69999694824219,
+      199.5
+    ]
+  ],
+  "reference_annotation_uncertainty_native_px_estimate": 2.5,
+  "proxy_angle_limit_degrees": 5.0,
+  "max_actual_used_proxy_angle_deg": 4.967,
+  "contact_and_center_points_are_fitting_inputs": true,
+  "maximum_contact_residual_similarity_workgrid_px": 13.79,
+  "maximum_contact_residual_ground_workgrid_px": 0.0,
+  "maximum_contact_residual_body_workgrid_px": 0.0,
+  "body_profile_fit_uses_only_min_and_max_extent_in_wheel_coordinates": true,
+  "body_mask_centroid_step_change_p95_workgrid_px": 0.6661,
+  "lowest_rim_overlap_with_new_silhouette_fraction": 0.99456,
+  "revealed_body_pixels_with_temporal_original_scene_source_fraction": 0.60786,
+  "outside_body_union_modified_px": 0,
+  "all_original_core_rim_and_contact_guards_exact_before_video_compression": true,
+  "modelarts_new_calls": 0,
+  "hypit_new_calls": 0,
+  "videos": {
+    "master-early": {
+      "file": "master-early.mp4",
+      "sha256": "d77cd40ced2f0dfc714d26f67a6c3ddd004ce17a03ac73e70646543d779ffd53"
+    },
+    "similarity-early": {
+      "file": "similarity-early.mp4",
+      "sha256": "319628a094e0c8a84d20748a5aefbef25630cfa0907c0688745af173742654e8"
+    },
+    "ground-early": {
+      "file": "ground-early.mp4",
+      "sha256": "1489ca71b6d490d0ab06fb02d0ba27f6b1d3d7702e2c9b9e1b1e75a32619e9cc"
+    },
+    "registered-guide-early": {
+      "file": "registered-guide-early.mp4",
+      "sha256": "3965b344c63d91fbeff184af11ec6ad2103e218f363b95b90a55b9724d06258c"
+    }
+  },
+  "rows": [
+    {
+      "frame": 24,
+      "seconds": 1.0,
+      "same_white_camera_angle_relative_to_f31_degrees": 4.835,
+      "original_shell_box": [
+        87,
+        164,
+        326,
+        270
+      ],
+      "ground_variant_box": [
+        80,
+        157,
+        291,
+        272
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 80,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 0.99714,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        13.147,
+        13.79
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 5153,
+      "covered_by_registered_original_scene_pixels": 3360,
+      "background_only_frames_used": [
+        {
+          "source_frame": 16,
+          "inliers": 37,
+          "p80_native_px": 0.328,
+          "disocclusion_pixels_covered": 5143
+        },
+        {
+          "source_frame": 32,
+          "inliers": 42,
+          "p80_native_px": 0.868,
+          "disocclusion_pixels_covered": 1954
+        },
+        {
+          "source_frame": 9,
+          "inliers": 14,
+          "p80_native_px": 1.007,
+          "disocclusion_pixels_covered": 1193
+        },
+        {
+          "source_frame": 39,
+          "inliers": 10,
+          "p80_native_px": 1.113,
+          "disocclusion_pixels_covered": 601
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 57.81413454176655,
+        "same_frame_source_start_x": 342
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1022,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 25,
+      "seconds": 1.041667,
+      "same_white_camera_angle_relative_to_f31_degrees": 4.034,
+      "original_shell_box": [
+        84,
+        164,
+        327,
+        272
+      ],
+      "ground_variant_box": [
+        78,
+        158,
+        290,
+        273
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 78,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 0.99456,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        13.194,
+        13.332
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 5576,
+      "covered_by_registered_original_scene_pixels": 3579,
+      "background_only_frames_used": [
+        {
+          "source_frame": 17,
+          "inliers": 36,
+          "p80_native_px": 0.924,
+          "disocclusion_pixels_covered": 6183
+        },
+        {
+          "source_frame": 33,
+          "inliers": 38,
+          "p80_native_px": 0.661,
+          "disocclusion_pixels_covered": 1991
+        },
+        {
+          "source_frame": 10,
+          "inliers": 10,
+          "p80_native_px": 0.872,
+          "disocclusion_pixels_covered": 26
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 58.91938455771955,
+        "same_frame_source_start_x": 343
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1058,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 26,
+      "seconds": 1.083333,
+      "same_white_camera_angle_relative_to_f31_degrees": 3.066,
+      "original_shell_box": [
+        83,
+        162,
+        329,
+        272
+      ],
+      "ground_variant_box": [
+        75,
+        159,
+        288,
+        273
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 75,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 0.99646,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        13.115,
+        12.277
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 6157,
+      "covered_by_registered_original_scene_pixels": 3989,
+      "background_only_frames_used": [
+        {
+          "source_frame": 18,
+          "inliers": 27,
+          "p80_native_px": 0.488,
+          "disocclusion_pixels_covered": 5207
+        },
+        {
+          "source_frame": 34,
+          "inliers": 28,
+          "p80_native_px": 0.696,
+          "disocclusion_pixels_covered": 1893
+        },
+        {
+          "source_frame": 11,
+          "inliers": 10,
+          "p80_native_px": 0.996,
+          "disocclusion_pixels_covered": 2325
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 57.942928555092436,
+        "same_frame_source_start_x": 345
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1085,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 27,
+      "seconds": 1.125,
+      "same_white_camera_angle_relative_to_f31_degrees": 2.129,
+      "original_shell_box": [
+        80,
+        162,
+        330,
+        273
+      ],
+      "ground_variant_box": [
+        73,
+        160,
+        287,
+        274
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 73,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 0.99655,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        13.0,
+        11.188
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 6687,
+      "covered_by_registered_original_scene_pixels": 4107,
+      "background_only_frames_used": [
+        {
+          "source_frame": 19,
+          "inliers": 37,
+          "p80_native_px": 0.838,
+          "disocclusion_pixels_covered": 6625
+        },
+        {
+          "source_frame": 35,
+          "inliers": 31,
+          "p80_native_px": 0.568,
+          "disocclusion_pixels_covered": 1900
+        },
+        {
+          "source_frame": 12,
+          "inliers": 10,
+          "p80_native_px": 0.764,
+          "disocclusion_pixels_covered": 1274
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 58.42494511517732,
+        "same_frame_source_start_x": 346
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1119,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 28,
+      "seconds": 1.166667,
+      "same_white_camera_angle_relative_to_f31_degrees": 1.431,
+      "original_shell_box": [
+        78,
+        161,
+        332,
+        273
+      ],
+      "ground_variant_box": [
+        71,
+        160,
+        286,
+        275
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 71,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 0.99667,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        12.932,
+        10.572
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 7161,
+      "covered_by_registered_original_scene_pixels": 3981,
+      "background_only_frames_used": [
+        {
+          "source_frame": 20,
+          "inliers": 38,
+          "p80_native_px": 0.836,
+          "disocclusion_pixels_covered": 6515
+        },
+        {
+          "source_frame": 36,
+          "inliers": 36,
+          "p80_native_px": 0.628,
+          "disocclusion_pixels_covered": 2058
+        },
+        {
+          "source_frame": 13,
+          "inliers": 10,
+          "p80_native_px": 0.71,
+          "disocclusion_pixels_covered": 2322
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 58.02732480909337,
+        "same_frame_source_start_x": 348
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1154,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 29,
+      "seconds": 1.208333,
+      "same_white_camera_angle_relative_to_f31_degrees": 0.933,
+      "original_shell_box": [
+        75,
+        161,
+        333,
+        275
+      ],
+      "ground_variant_box": [
+        69,
+        160,
+        287,
+        275
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 69,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 0.99756,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        12.798,
+        10.289
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 7203,
+      "covered_by_registered_original_scene_pixels": 3774,
+      "background_only_frames_used": [
+        {
+          "source_frame": 21,
+          "inliers": 38,
+          "p80_native_px": 0.378,
+          "disocclusion_pixels_covered": 4743
+        },
+        {
+          "source_frame": 37,
+          "inliers": 40,
+          "p80_native_px": 1.161,
+          "disocclusion_pixels_covered": 2355
+        },
+        {
+          "source_frame": 14,
+          "inliers": 10,
+          "p80_native_px": 0.848,
+          "disocclusion_pixels_covered": 1774
+        },
+        {
+          "source_frame": 52,
+          "inliers": 11,
+          "p80_native_px": 0.881,
+          "disocclusion_pixels_covered": 47
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 58.113276602139706,
+        "same_frame_source_start_x": 349
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1193,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 30,
+      "seconds": 1.25,
+      "same_white_camera_angle_relative_to_f31_degrees": 0.454,
+      "original_shell_box": [
+        74,
+        159,
+        335,
+        275
+      ],
+      "ground_variant_box": [
+        68,
+        161,
+        289,
+        276
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 68,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 0.99842,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        12.513,
+        9.94
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 7370,
+      "covered_by_registered_original_scene_pixels": 3336,
+      "background_only_frames_used": [
+        {
+          "source_frame": 22,
+          "inliers": 33,
+          "p80_native_px": 0.847,
+          "disocclusion_pixels_covered": 4319
+        },
+        {
+          "source_frame": 38,
+          "inliers": 24,
+          "p80_native_px": 0.514,
+          "disocclusion_pixels_covered": 2537
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 58.798669540562855,
+        "same_frame_source_start_x": 351
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1247,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 31,
+      "seconds": 1.291667,
+      "same_white_camera_angle_relative_to_f31_degrees": 0.0,
+      "original_shell_box": [
+        72,
+        159,
+        338,
+        275
+      ],
+      "ground_variant_box": [
+        67,
+        161,
+        291,
+        277
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 67,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 0.99693,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        12.188,
+        9.598
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 7414,
+      "covered_by_registered_original_scene_pixels": 4886,
+      "background_only_frames_used": [
+        {
+          "source_frame": 23,
+          "inliers": 42,
+          "p80_native_px": 0.825,
+          "disocclusion_pixels_covered": 7055
+        },
+        {
+          "source_frame": 39,
+          "inliers": 22,
+          "p80_native_px": 0.277,
+          "disocclusion_pixels_covered": 2395
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 51.82278660571309,
+        "same_frame_source_start_x": 354
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1276,
+      "changed_outside_body_union_pixels": 0,
+      "white_silhouette_iou_similarity": 0.7444,
+      "white_silhouette_iou_ground": 0.7092,
+      "white_silhouette_iou_body": 0.8138
+    },
+    {
+      "frame": 32,
+      "seconds": 1.333333,
+      "same_white_camera_angle_relative_to_f31_degrees": 0.419,
+      "original_shell_box": [
+        72,
+        159,
+        341,
+        276
+      ],
+      "ground_variant_box": [
+        66,
+        161,
+        293,
+        278
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 66,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 0.99852,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        11.936,
+        9.339
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 7448,
+      "covered_by_registered_original_scene_pixels": 5386,
+      "background_only_frames_used": [
+        {
+          "source_frame": 24,
+          "inliers": 43,
+          "p80_native_px": 0.728,
+          "disocclusion_pixels_covered": 7079
+        },
+        {
+          "source_frame": 40,
+          "inliers": 34,
+          "p80_native_px": 0.415,
+          "disocclusion_pixels_covered": 2501
+        },
+        {
+          "source_frame": 17,
+          "inliers": 10,
+          "p80_native_px": 0.867,
+          "disocclusion_pixels_covered": 4577
+        },
+        {
+          "source_frame": 9,
+          "inliers": 12,
+          "p80_native_px": 0.923,
+          "disocclusion_pixels_covered": 3003
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 52.48298062083097,
+        "same_frame_source_start_x": 357
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1313,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 33,
+      "seconds": 1.375,
+      "same_white_camera_angle_relative_to_f31_degrees": 0.866,
+      "original_shell_box": [
+        71,
+        159,
+        344,
+        276
+      ],
+      "ground_variant_box": [
+        64,
+        161,
+        295,
+        279
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 64,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 0.99856,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        11.769,
+        9.132
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 7509,
+      "covered_by_registered_original_scene_pixels": 4919,
+      "background_only_frames_used": [
+        {
+          "source_frame": 25,
+          "inliers": 36,
+          "p80_native_px": 0.657,
+          "disocclusion_pixels_covered": 7061
+        },
+        {
+          "source_frame": 41,
+          "inliers": 34,
+          "p80_native_px": 0.395,
+          "disocclusion_pixels_covered": 2735
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 52.540087505434656,
+        "same_frame_source_start_x": 360
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1357,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 34,
+      "seconds": 1.416667,
+      "same_white_camera_angle_relative_to_f31_degrees": 1.362,
+      "original_shell_box": [
+        69,
+        159,
+        347,
+        278
+      ],
+      "ground_variant_box": [
+        62,
+        160,
+        297,
+        279
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 62,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 0.9993,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        11.621,
+        8.907
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 7775,
+      "covered_by_registered_original_scene_pixels": 4952,
+      "background_only_frames_used": [
+        {
+          "source_frame": 26,
+          "inliers": 33,
+          "p80_native_px": 0.468,
+          "disocclusion_pixels_covered": 7108
+        },
+        {
+          "source_frame": 42,
+          "inliers": 33,
+          "p80_native_px": 0.594,
+          "disocclusion_pixels_covered": 2925
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 53.24661353185998,
+        "same_frame_source_start_x": 363
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1403,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 35,
+      "seconds": 1.458333,
+      "same_white_camera_angle_relative_to_f31_degrees": 1.879,
+      "original_shell_box": [
+        69,
+        158,
+        350,
+        278
+      ],
+      "ground_variant_box": [
+        60,
+        160,
+        299,
+        280
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 60,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 0.99932,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        11.489,
+        8.691
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 7881,
+      "covered_by_registered_original_scene_pixels": 4824,
+      "background_only_frames_used": [
+        {
+          "source_frame": 27,
+          "inliers": 34,
+          "p80_native_px": 0.741,
+          "disocclusion_pixels_covered": 6491
+        },
+        {
+          "source_frame": 43,
+          "inliers": 29,
+          "p80_native_px": 0.445,
+          "disocclusion_pixels_covered": 2713
+        },
+        {
+          "source_frame": 20,
+          "inliers": 10,
+          "p80_native_px": 0.751,
+          "disocclusion_pixels_covered": 597
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 53.08453638774543,
+        "same_frame_source_start_x": 366
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1434,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 36,
+      "seconds": 1.5,
+      "same_white_camera_angle_relative_to_f31_degrees": 2.389,
+      "original_shell_box": [
+        68,
+        158,
+        353,
+        279
+      ],
+      "ground_variant_box": [
+        58,
+        160,
+        300,
+        281
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 58,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 1.0,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        11.37,
+        8.506
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 8033,
+      "covered_by_registered_original_scene_pixels": 4888,
+      "background_only_frames_used": [
+        {
+          "source_frame": 28,
+          "inliers": 35,
+          "p80_native_px": 0.486,
+          "disocclusion_pixels_covered": 6793
+        },
+        {
+          "source_frame": 44,
+          "inliers": 29,
+          "p80_native_px": 0.677,
+          "disocclusion_pixels_covered": 2561
+        },
+        {
+          "source_frame": 21,
+          "inliers": 10,
+          "p80_native_px": 0.913,
+          "disocclusion_pixels_covered": 20
+        },
+        {
+          "source_frame": 51,
+          "inliers": 13,
+          "p80_native_px": 0.761,
+          "disocclusion_pixels_covered": 159
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 53.93803012337719,
+        "same_frame_source_start_x": 369
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1478,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 37,
+      "seconds": 1.541667,
+      "same_white_camera_angle_relative_to_f31_degrees": 2.863,
+      "original_shell_box": [
+        66,
+        158,
+        356,
+        281
+      ],
+      "ground_variant_box": [
+        56,
+        159,
+        302,
+        282
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 56,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 1.0,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        11.262,
+        8.371
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 8273,
+      "covered_by_registered_original_scene_pixels": 4968,
+      "background_only_frames_used": [
+        {
+          "source_frame": 29,
+          "inliers": 41,
+          "p80_native_px": 1.19,
+          "disocclusion_pixels_covered": 6985
+        },
+        {
+          "source_frame": 45,
+          "inliers": 28,
+          "p80_native_px": 0.578,
+          "disocclusion_pixels_covered": 3259
+        },
+        {
+          "source_frame": 22,
+          "inliers": 12,
+          "p80_native_px": 0.881,
+          "disocclusion_pixels_covered": 3277
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 53.733977347837794,
+        "same_frame_source_start_x": 372
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1519,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 38,
+      "seconds": 1.583333,
+      "same_white_camera_angle_relative_to_f31_degrees": 3.275,
+      "original_shell_box": [
+        65,
+        156,
+        359,
+        281
+      ],
+      "ground_variant_box": [
+        54,
+        158,
+        304,
+        283
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 54,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 1.0,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        11.159,
+        8.298
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 8440,
+      "covered_by_registered_original_scene_pixels": 4115,
+      "background_only_frames_used": [
+        {
+          "source_frame": 30,
+          "inliers": 36,
+          "p80_native_px": 0.507,
+          "disocclusion_pixels_covered": 5627
+        },
+        {
+          "source_frame": 46,
+          "inliers": 21,
+          "p80_native_px": 0.953,
+          "disocclusion_pixels_covered": 1488
+        },
+        {
+          "source_frame": 23,
+          "inliers": 12,
+          "p80_native_px": 0.972,
+          "disocclusion_pixels_covered": 283
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 54.19568878481269,
+        "same_frame_source_start_x": 375
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1570,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 39,
+      "seconds": 1.625,
+      "same_white_camera_angle_relative_to_f31_degrees": 3.597,
+      "original_shell_box": [
+        63,
+        156,
+        362,
+        282
+      ],
+      "ground_variant_box": [
+        52,
+        158,
+        306,
+        284
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 52,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 1.0,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        11.058,
+        8.293
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 8551,
+      "covered_by_registered_original_scene_pixels": 7084,
+      "background_only_frames_used": [
+        {
+          "source_frame": 31,
+          "inliers": 29,
+          "p80_native_px": 0.423,
+          "disocclusion_pixels_covered": 5309
+        },
+        {
+          "source_frame": 47,
+          "inliers": 24,
+          "p80_native_px": 0.492,
+          "disocclusion_pixels_covered": 3298
+        },
+        {
+          "source_frame": 24,
+          "inliers": 12,
+          "p80_native_px": 0.911,
+          "disocclusion_pixels_covered": 52
+        },
+        {
+          "source_frame": 16,
+          "inliers": 10,
+          "p80_native_px": 1.19,
+          "disocclusion_pixels_covered": 12510
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 54.96097709714266,
+        "same_frame_source_start_x": 378
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1609,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 40,
+      "seconds": 1.666667,
+      "same_white_camera_angle_relative_to_f31_degrees": 3.804,
+      "original_shell_box": [
+        62,
+        156,
+        365,
+        282
+      ],
+      "ground_variant_box": [
+        51,
+        157,
+        309,
+        285
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 51,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 1.0,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        10.953,
+        8.361
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 8554,
+      "covered_by_registered_original_scene_pixels": 7356,
+      "background_only_frames_used": [
+        {
+          "source_frame": 32,
+          "inliers": 39,
+          "p80_native_px": 0.354,
+          "disocclusion_pixels_covered": 6109
+        },
+        {
+          "source_frame": 48,
+          "inliers": 22,
+          "p80_native_px": 0.747,
+          "disocclusion_pixels_covered": 3471
+        },
+        {
+          "source_frame": 25,
+          "inliers": 15,
+          "p80_native_px": 0.921,
+          "disocclusion_pixels_covered": 123
+        },
+        {
+          "source_frame": 17,
+          "inliers": 11,
+          "p80_native_px": 0.424,
+          "disocclusion_pixels_covered": 16459
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 57.85418531003293,
+        "same_frame_source_start_x": 381
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1664,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 41,
+      "seconds": 1.708333,
+      "same_white_camera_angle_relative_to_f31_degrees": 3.926,
+      "original_shell_box": [
+        62,
+        155,
+        368,
+        284
+      ],
+      "ground_variant_box": [
+        50,
+        156,
+        312,
+        286
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 50,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 1.0,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        10.799,
+        8.47
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 8841,
+      "covered_by_registered_original_scene_pixels": 5349,
+      "background_only_frames_used": [
+        {
+          "source_frame": 33,
+          "inliers": 35,
+          "p80_native_px": 0.479,
+          "disocclusion_pixels_covered": 6959
+        },
+        {
+          "source_frame": 49,
+          "inliers": 20,
+          "p80_native_px": 0.329,
+          "disocclusion_pixels_covered": 3357
+        },
+        {
+          "source_frame": 26,
+          "inliers": 12,
+          "p80_native_px": 0.841,
+          "disocclusion_pixels_covered": 38
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 60.31010659551427,
+        "same_frame_source_start_x": 384
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1689,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 42,
+      "seconds": 1.75,
+      "same_white_camera_angle_relative_to_f31_degrees": 4.025,
+      "original_shell_box": [
+        60,
+        155,
+        371,
+        284
+      ],
+      "ground_variant_box": [
+        50,
+        156,
+        315,
+        287
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 50,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 1.0,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        10.565,
+        8.578
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 8673,
+      "covered_by_registered_original_scene_pixels": 4900,
+      "background_only_frames_used": [
+        {
+          "source_frame": 34,
+          "inliers": 31,
+          "p80_native_px": 0.618,
+          "disocclusion_pixels_covered": 7068
+        },
+        {
+          "source_frame": 50,
+          "inliers": 22,
+          "p80_native_px": 0.439,
+          "disocclusion_pixels_covered": 3134
+        },
+        {
+          "source_frame": 27,
+          "inliers": 16,
+          "p80_native_px": 1.212,
+          "disocclusion_pixels_covered": 29
+        },
+        {
+          "source_frame": 57,
+          "inliers": 10,
+          "p80_native_px": 1.104,
+          "disocclusion_pixels_covered": 16
+        },
+        {
+          "source_frame": 19,
+          "inliers": 10,
+          "p80_native_px": 0.672,
+          "disocclusion_pixels_covered": 4784
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 59.349089859871384,
+        "same_frame_source_start_x": 387
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1760,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 43,
+      "seconds": 1.791667,
+      "same_white_camera_angle_relative_to_f31_degrees": 4.116,
+      "original_shell_box": [
+        60,
+        155,
+        374,
+        285
+      ],
+      "ground_variant_box": [
+        49,
+        155,
+        319,
+        288
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 49,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 1.0,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        10.27,
+        8.673
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 8571,
+      "covered_by_registered_original_scene_pixels": 4842,
+      "background_only_frames_used": [
+        {
+          "source_frame": 35,
+          "inliers": 26,
+          "p80_native_px": 0.519,
+          "disocclusion_pixels_covered": 6683
+        },
+        {
+          "source_frame": 51,
+          "inliers": 16,
+          "p80_native_px": 0.792,
+          "disocclusion_pixels_covered": 1453
+        },
+        {
+          "source_frame": 28,
+          "inliers": 12,
+          "p80_native_px": 1.036,
+          "disocclusion_pixels_covered": 1266
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 60.6035383721519,
+        "same_frame_source_start_x": 390
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1838,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 44,
+      "seconds": 1.833333,
+      "same_white_camera_angle_relative_to_f31_degrees": 4.215,
+      "original_shell_box": [
+        59,
+        153,
+        377,
+        285
+      ],
+      "ground_variant_box": [
+        48,
+        154,
+        324,
+        289
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 48,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 1.0,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        9.933,
+        8.745
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 8482,
+      "covered_by_registered_original_scene_pixels": 5272,
+      "background_only_frames_used": [
+        {
+          "source_frame": 36,
+          "inliers": 29,
+          "p80_native_px": 0.558,
+          "disocclusion_pixels_covered": 6912
+        },
+        {
+          "source_frame": 52,
+          "inliers": 17,
+          "p80_native_px": 0.859,
+          "disocclusion_pixels_covered": 70
+        },
+        {
+          "source_frame": 29,
+          "inliers": 14,
+          "p80_native_px": 1.04,
+          "disocclusion_pixels_covered": 61
+        },
+        {
+          "source_frame": 59,
+          "inliers": 13,
+          "p80_native_px": 1.139,
+          "disocclusion_pixels_covered": 86
+        },
+        {
+          "source_frame": 21,
+          "inliers": 11,
+          "p80_native_px": 0.541,
+          "disocclusion_pixels_covered": 4087
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 61.084401589191174,
+        "same_frame_source_start_x": 393
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1898,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 45,
+      "seconds": 1.875,
+      "same_white_camera_angle_relative_to_f31_degrees": 4.335,
+      "original_shell_box": [
+        59,
+        153,
+        380,
+        287
+      ],
+      "ground_variant_box": [
+        47,
+        153,
+        328,
+        290
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 47,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 1.0,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        9.571,
+        8.781
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 8350,
+      "covered_by_registered_original_scene_pixels": 5765,
+      "background_only_frames_used": [
+        {
+          "source_frame": 37,
+          "inliers": 25,
+          "p80_native_px": 0.588,
+          "disocclusion_pixels_covered": 7947
+        },
+        {
+          "source_frame": 53,
+          "inliers": 12,
+          "p80_native_px": 0.651,
+          "disocclusion_pixels_covered": 396
+        },
+        {
+          "source_frame": 30,
+          "inliers": 10,
+          "p80_native_px": 0.864,
+          "disocclusion_pixels_covered": 18
+        },
+        {
+          "source_frame": 22,
+          "inliers": 11,
+          "p80_native_px": 0.958,
+          "disocclusion_pixels_covered": 1645
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 61.791794220262034,
+        "same_frame_source_start_x": 396
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 1964,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 46,
+      "seconds": 1.916667,
+      "same_white_camera_angle_relative_to_f31_degrees": 4.491,
+      "original_shell_box": [
+        59,
+        153,
+        383,
+        287
+      ],
+      "ground_variant_box": [
+        47,
+        152,
+        332,
+        291
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 47,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 1.0,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        9.204,
+        8.772
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 8057,
+      "covered_by_registered_original_scene_pixels": 5530,
+      "background_only_frames_used": [
+        {
+          "source_frame": 38,
+          "inliers": 26,
+          "p80_native_px": 0.451,
+          "disocclusion_pixels_covered": 8231
+        },
+        {
+          "source_frame": 54,
+          "inliers": 15,
+          "p80_native_px": 1.147,
+          "disocclusion_pixels_covered": 30
+        },
+        {
+          "source_frame": 31,
+          "inliers": 13,
+          "p80_native_px": 0.955,
+          "disocclusion_pixels_covered": 39
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 62.68193490570239,
+        "same_frame_source_start_x": 399
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 2036,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 47,
+      "seconds": 1.958333,
+      "same_white_camera_angle_relative_to_f31_degrees": 4.697,
+      "original_shell_box": [
+        59,
+        153,
+        387,
+        288
+      ],
+      "ground_variant_box": [
+        46,
+        152,
+        336,
+        292
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 46,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 1.0,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        8.85,
+        8.705
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 8416,
+      "covered_by_registered_original_scene_pixels": 6000,
+      "background_only_frames_used": [
+        {
+          "source_frame": 39,
+          "inliers": 28,
+          "p80_native_px": 0.536,
+          "disocclusion_pixels_covered": 8446
+        },
+        {
+          "source_frame": 55,
+          "inliers": 13,
+          "p80_native_px": 0.536,
+          "disocclusion_pixels_covered": 402
+        },
+        {
+          "source_frame": 24,
+          "inliers": 10,
+          "p80_native_px": 0.773,
+          "disocclusion_pixels_covered": 3131
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 62.40066047426997,
+        "same_frame_source_start_x": 403
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 2103,
+      "changed_outside_body_union_pixels": 0
+    },
+    {
+      "frame": 48,
+      "seconds": 2.0,
+      "same_white_camera_angle_relative_to_f31_degrees": 4.967,
+      "original_shell_box": [
+        59,
+        153,
+        390,
+        288
+      ],
+      "ground_variant_box": [
+        45,
+        151,
+        339,
+        293
+      ],
+      "ground_variant_min_distance_to_frame_edge_px": 45,
+      "original_core_rim_area_covered_by_new_silhouette_fraction": 1.0,
+      "both_center_constraints_fit_by_design": true,
+      "contact_registration_error_similarity_in_fit_px": [
+        8.526,
+        8.572
+      ],
+      "contact_registration_error_ground_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "contact_registration_error_body_in_fit_px": [
+        0.0,
+        0.0
+      ],
+      "uncovered_original_shell_and_soft_edge_pixels": 8202,
+      "covered_by_registered_original_scene_pixels": 19,
+      "background_only_frames_used": [
+        {
+          "source_frame": 40,
+          "inliers": 29,
+          "p80_native_px": 0.929,
+          "disocclusion_pixels_covered": 326
+        },
+        {
+          "source_frame": 56,
+          "inliers": 17,
+          "p80_native_px": 0.944,
+          "disocclusion_pixels_covered": 32
+        },
+        {
+          "source_frame": 33,
+          "inliers": 12,
+          "p80_native_px": 0.902,
+          "disocclusion_pixels_covered": 75
+        },
+        {
+          "source_frame": 71,
+          "inliers": 11,
+          "p80_native_px": 1.064,
+          "disocclusion_pixels_covered": 104
+        },
+        {
+          "source_frame": 86,
+          "inliers": 13,
+          "p80_native_px": 0.801,
+          "disocclusion_pixels_covered": 110
+        }
+      ],
+      "depth_stratified_background_current_frame": {
+        "wall_height_over_car_median_px": 63.085546984809014,
+        "same_frame_source_start_x": 406
+      },
+      "unmodified_protected_rim_and_road_contact_pixels": 2151,
+      "changed_outside_body_union_pixels": 0
+    }
+  ]
+}

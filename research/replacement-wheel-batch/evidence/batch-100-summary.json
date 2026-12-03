@@ -1,0 +1,69 @@
+{
+  "scope": "One original H3 six-second master and 100 actual ModelArts original VAE wheel variants, validated and packaged offline",
+  "source": {
+    "frozen_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "sized_master_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+    "poses_sha256": "02e7ce75d8293c359800b7eb4e3fa528af05041a194ac224b2330d0f4940af0e",
+    "mattes_sha256": "09fa6951c384de353c137cc3765648d1ae80ebe438c207ffac320678ed597c5b",
+    "motion_sha256": "9ed5cb8109cbfdf3dee1dbe1ad8692c4e5bfa48b95a9f7e244e79fc69fe3fd03"
+  },
+  "frames": 144,
+  "length_s": 6,
+  "dimensions": [
+    576,
+    384
+  ],
+  "fps": 24,
+  "lineage": {
+    "baseline_motion_and_protection_passed": 99,
+    "chosen_motion_and_protection_passed": 100,
+    "unique_delivered_decoded_pictures": 100,
+    "audio_pcm_identical_samples_all_outputs": 100,
+    "source_audio_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+    "same_frame_visible_separation_passed": 100,
+    "min_wheel_rgb_mae_from_closest_distinct_orders": 3.565450668334961,
+    "nearest_pair": [
+      "wheel-034",
+      "wheel-032"
+    ],
+    "one_fixed_reroute_selected": [
+      "wheel-033"
+    ],
+    "unchanged_from_baseline": 99,
+    "new_full_text_to_video_calls": 0,
+    "native_vae_variant_encodes": 100,
+    "native_vae_variant_decodes": 100,
+    "native_vae_neutral_control_reused": true,
+    "production_processes_unchanged": true
+  },
+  "validation": {
+    "max_guards_rgb_mae_p95": {
+      "outside": 0.7666669368743897,
+      "front_arch": 1.5937730193138122,
+      "rear_arch": 1.7555553913116455,
+      "front_contact": 1.4701388657093046,
+      "rear_contact": 1.5
+    },
+    "minimum_per_variant_direction_agreement": {
+      "front": 0.8421052631578947,
+      "rear": 0.8214285714285714
+    },
+    "additional_full_human_content_review": "pending"
+  },
+  "compute": {
+    "original_vae_encode_model_seconds_sum": 704.421,
+    "original_vae_decode_model_seconds_sum": 804.564,
+    "variant_hypit_group_build_seconds": 137.126,
+    "variant_hypit_operations_in_selected_group_builds": 303,
+    "full_96_after_pilot_wall_seconds_excluding_guide_and_final_audit": 3105.394,
+    "separate_4_pilot_wall_seconds_excluding_guide_and_final_audit": 121.617
+  },
+  "archive": {
+    "filename": "汽车广告轮毂变体-100条.zip",
+    "sha256": "5721b01808114b5811a246bd3ffa92a8c08b5f9797462e7c52d33c8d74b872c6",
+    "bytes": 588433696,
+    "real_video_files": 101,
+    "offline_local_browser_desktop_and_mobile_verified": true
+  },
+  "final_audit_sha256": "137fae5ed9e34c29ac0c4c830cb0dd5043ca908abfcca65186fb9be8f95e9030"
+}

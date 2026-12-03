@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>汽车广告轮毂替换演示</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>汽车广告轮毂替换演示</h1>
+    <p id="summary"></p>
+  </header>
+  <div class="selection">
+    <label for="choice">轮毂样片</label>
+    <select id="choice"></select>
+  </div>
+  <div class="players">
+    <section>
+      <h2>原 H3 母版</h2>
+      <video id="master" controls playsinline preload="auto" src="media/master.mp4" poster="posters/master.jpg"></video>
+    </section>
+    <section>
+      <h2 id="variant-title">Hypit 成片</h2>
+      <video id="variant" controls muted playsinline preload="auto"></video>
+    </section>
+  </div>
+  <div class="timeline">
+    <button id="play" type="button">同步播放</button>
+    <label for="seek">同秒</label>
+    <input id="seek" type="range" min="0" max="5.958333" step="0.041667" value="0">
+    <output id="time" for="seek">0.00 秒</output>
+  </div>
+  <div id="status" role="status" aria-live="polite"></div>
+  <section>
+    <h2>同秒对照</h2>
+    <a id="comparison-link"><img id="comparison" height="965" width="1220"
+      alt="母版、计算参考及交付成片在六个同一时刻的轮面放大图"></a>
+  </section>
+  <section class="evidence">
+    <h2>实际作业与验收</h2>
+    <dl id="evidence"></dl>
+    <p id="stage-times"></p>
+    <div class="links">
+      <a id="video-download" download>获取当前 MP4</a>
+      <a id="receipt">查看本单回执</a>
+      <a href="manifest.json">查看批次与文件校验清单</a>
+    </div>
+  </section>
+  <details>
+    <summary>轮毂结构目录与 H3 VAE 对照</summary>
+    <p>目录显示轮面设计。右侧成片由原 H3 潜空间内的轮面差值、隔离的秩三校正及局部高频恢复形成，再由 Hypit 构建完整视频。</p>
+    <a href="evidence/target-catalog.jpg"><img src="evidence/target-catalog.jpg" width="1208" height="990" alt="十种原创轮辐和十种金属材质的设计目录" loading="lazy"></a>
+    <a href="evidence/pilot-027-ablation.jpg"><img src="evidence/pilot-027-ablation.jpg" width="1260" height="815" alt="同一次 H3 解码，关闭和开启高频轮辐恢复的同刻图" loading="lazy"></a>
+  </details>
+</main>
+</body>
+</html>

@@ -185,8 +185,7 @@ def screen(guard, phase):
             **{f"{side}_settled_phase": stopped(side) for side in PARTS}}
 
 
-def sheet(shot, key, candidate, guide, output):
-    master = native.high.read(shot.work / "delivery/master.mp4")
+def sheet(shot, key, master, candidate, guide, output):
     font = wheel_review.video_api.presentation_font(20)
     brush_image = Image.new("RGB", (1220, 965), "#eff4f6")
     brush = ImageDraw.Draw(brush_image)
@@ -206,8 +205,11 @@ def sheet(shot, key, candidate, guide, output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--work", type=Path, default=DEFAULT)
+    parser.add_argument("--delivery", type=Path, help="Verified alternate delivery folder")
+    parser.add_argument("--review", type=Path, help="Separate audit output folder")
     parser.add_argument("--ids", type=int, nargs="+", choices=range(1, 101))
     parser.add_argument("--full", action="store_true")
+    parser.add_argument("--all-sheets", action="store_true", help="Write each delivered video's same-second image")
     parser.add_argument("--guide-only", action="store_true", help="Measure CPU guides only; skip final video checks")
     args = parser.parse_args()
     cv2.setNumThreads(1)
@@ -215,12 +217,14 @@ def main():
         parser.error("Use --full or explicit IDs")
     selected = set(range(1, 101) if args.full else args.ids or PILOT)
     shot = Shot(args.work.resolve())
-    deliver = shot.work / "delivery"
-    result_path = shot.work / "review"
-    result_path.mkdir(exist_ok=True)
+    deliver = args.delivery.resolve() if args.delivery else shot.work / "delivery"
+    result_path = args.review.resolve() if args.review else shot.work / "review"
+    result_path.mkdir(parents=True, exist_ok=True)
     if args.guide_only:
         return guide_audit(shot, result_path, selected)
     checker = WheelAudit(shot, deliver / "master.mp4")
+    master_poster = result_path / "master-poster.jpg"
+    Image.fromarray(checker.actual_master[0]).save(master_poster, quality=94)
     stats, fingerprints, targets = {}, {}, {}
     expected = wheel_review.expected_phases(MOTION)
     expected_by_frame = {key: dict(enumerate(angles)) for key, angles in expected.items()}
@@ -246,8 +250,13 @@ def main():
                       "decoded_rgb_frames_sha256": record["delivery"]["decoded_rgb_frames_sha256"]}
         fingerprints[key] = checker.appearance(actual)
         targets[key] = checker.appearance(guide)
-        if len(active) <= 10 or key in {f"wheel-{index:03}" for index in PILOT}:
-            sheet(shot, key, actual, guide, result_path / f"{key}.jpg")
+        if args.all_sheets or len(active) <= 10 or key in {f"wheel-{index:03}" for index in PILOT}:
+            comparison = result_path / f"{key}.jpg"
+            poster = result_path / f"{key}-poster.jpg"
+            sheet(shot, key, checker.actual_master, actual, guide, comparison)
+            Image.fromarray(actual[0]).save(poster, quality=94)
+            stats[key]["comparison_jpg_sha256"] = native.digest(comparison)
+            stats[key]["poster_jpg_sha256"] = native.digest(poster)
         print(f"{key}: {sum(stats[key]['screen'].values())}/8 motion and protection checks pass", flush=True)
     nearest_pair = min(
         ((float(np.mean(np.abs(pixels - other))), a, b) for i, (a, pixels) in enumerate(fingerprints.items())
@@ -274,6 +283,7 @@ def main():
         }
     native.dump(result_path / "summary.json", {
         "source": shot.lineage, "frame_count": 144, "duration_s": 6,
+        "master_poster_jpg_sha256": native.digest(master_poster),
         "exported_checked": len(stats), "unique_decoded_pictures": len({row["decoded_rgb_frames_sha256"] for row in stats.values()}),
         "motion_and_protection_all_checks_pass": sum(all(row["screen"].values()) for row in stats.values()),
         "candidate_minimum_same_frame_canonical_rgb_mae": nearest_pair[0], "nearest_pair": nearest_pair[1:],

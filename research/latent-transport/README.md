@@ -19,3 +19,5 @@
 ```sh
 python3 research/latent-transport/verify.py --out research/latent-transport/evidence
 ```
+
+**回传真实历史解码文件。** 用相同 15 个输入再测一次，ModelArts 只读取已有真实原 H3 VAE 输出，将每组三路对应的 MP4 原样回传，本机逐条核验原作业 ID 和输出 SHA。五条一组的 SSH 中位时间，直接传原文件 **14.493 秒**，普通压缩 **8.322 秒**，共享母版差值 **3.657 秒**。含打包中位时间从 **14.529 降到 3.809 秒**。这是有解码缓存时的音视频文件往返与核验，包含当时机器和网络波动。模型没有再次解码。 [真实缓存往返回执](evidence/cache-roundtrip.json)

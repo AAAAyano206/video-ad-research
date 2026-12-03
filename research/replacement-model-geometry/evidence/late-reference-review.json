@@ -1,0 +1,65 @@
+{
+  "scope": "validated one genuine H3 still, rejected for second-view video acquisition",
+  "early_reference_sha256": "b6d1e98370416ab7ca12b4375837a6b140c4f543db5032dad46be19bfdda369b",
+  "late_reference_sha256": "7cf55a88dcebd2c39ef79ec11b71dbe2a4bcc764d036d6ff861198f8824d905f",
+  "late_white_anchor_sha256": "e7148c61812a93e8b86f4da7af660687cfe70fd3db6446514d381a0eae672494",
+  "rear_tire_visible": false,
+  "car_body_crosses_left_frame_edge": true,
+  "whole_vehicle_geometry_gate": false,
+  "new_variant_video_count": 0,
+  "h3_received": {
+    "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "anchor_sha256": "e7148c61812a93e8b86f4da7af660687cfe70fd3db6446514d381a0eae672494",
+    "anchor_frame": 134,
+    "anchor_seconds": 5.583333333333333,
+    "extract_frame": 48,
+    "seed": 2012134,
+    "mode": "png",
+    "prompt": "Use <Picture 1> for exact position, wheel contact, size, camera, and road layout. Render the same silver unbranded four-door sedan seen in <Picture 2> with identical grille, headlight shape and side-window design. Fit it exactly to <Picture 1> white-model silhouette and wheel centers, all bumpers fully in frame. A realistic six-second commercial still, naturally reflected sea and sky on subtle silver paint, preserve the original coast and camera, only one vehicle. Do not move or extend its wheelbase in the picture.",
+    "anchor_kind": "same H3 source background with 5.58 second contact-registered sedan white geometry",
+    "source_frame_sha256": "b5c76159fbae11a7ed6b1bc445e28ab5e9ccf7781453c8af35a5d19f6fa29e6b",
+    "secondary_reference_sha256": "b6d1e98370416ab7ca12b4375837a6b140c4f543db5032dad46be19bfdda369b",
+    "frames": 158,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+    "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "decoded_output": "png",
+    "reference_input": "same H3 source background with 5.58 second contact-registered sedan white geometry",
+    "worker": 4,
+    "task": "983eae29acf05e2ab2c3920daec94c2f",
+    "prompt_id": "64fe42c2-993a-44fe-91c4-57f62b986e04",
+    "provider": "ModelArts",
+    "completed": true,
+    "graph_count": 1,
+    "graph_sha256": "c985d8764f3d534d0a850b5381704faeb325569760a3618420f88274fcc81e5f",
+    "output_sha256": "7cf55a88dcebd2c39ef79ec11b71dbe2a4bcc764d036d6ff861198f8824d905f",
+    "graph_execution_seconds": 16.133,
+    "elapsed_seconds_including_queue_and_transfer": 16.462,
+    "preflight": {
+      "physical_devices": [
+        6,
+        7
+      ],
+      "physical_free_bytes": [
+        60078161920,
+        64470646784
+      ],
+      "minimum_free_bytes_per_device": 59055800320,
+      "api_free_bytes": [
+        61001045504,
+        64473455104
+      ],
+      "queue_running": 0,
+      "queue_pending": 0,
+      "service_process_identity_verified": true
+    },
+    "production_processes_unchanged": true,
+    "reference_png_sha256": "7cf55a88dcebd2c39ef79ec11b71dbe2a4bcc764d036d6ff861198f8824d905f",
+    "local_transfer_wall_seconds": 18.653,
+    "source_kind": "original H3 Ref2VA image-conditioned video-model frame",
+    "new_reference_model_calls": 1,
+    "isolated_weights_modified": false
+  }
+}

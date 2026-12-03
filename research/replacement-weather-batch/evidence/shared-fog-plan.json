@@ -1,0 +1,917 @@
+{
+  "status": "CPU_evidence_and_two_staged_latents",
+  "original_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "sized_master_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+  "new_modelarts_calls": 0,
+  "original_neutral_encode": {
+    "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+    "operation": "encode",
+    "worker": 2,
+    "input_sha256": "6788571b084fc17545843ba9abe4d66845bb1fb01578fda4b7b3e480eeeca8d4",
+    "output_sha256": "444ddf69d7cccc1ffb4c421901f655caf04cac73390cad2707129c9eb19db318",
+    "prompt_id": "cf8a5789-b9cb-4561-a81d-3c96ecb1b789",
+    "graph": {
+      "1": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoadVideo",
+        "inputs": {
+          "file": "latent-ad-encode-6788571b084fc17545843ba9abe4d66845bb1fb01578fda4b7b3e480eeeca8d4.mp4"
+        }
+      },
+      "3": {
+        "class_type": "GetVideoComponents",
+        "inputs": {
+          "video": [
+            "2",
+            0
+          ]
+        }
+      },
+      "4": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "vae": [
+            "1",
+            0
+          ],
+          "pixels": [
+            "3",
+            0
+          ]
+        }
+      },
+      "5": {
+        "class_type": "SaveLatent",
+        "inputs": {
+          "samples": [
+            "4",
+            0
+          ],
+          "filename_prefix": "lienyu-vae-latent-ad/latent-ad-encode-6788571b084fc17545843ba9abe4d66845bb1fb01578fda4b7b3e480eeeca8d4"
+        }
+      }
+    },
+    "seconds": 7.035,
+    "cache_hit": true
+  },
+  "thick_anchor_encode": {
+    "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+    "operation": "encode",
+    "worker": 4,
+    "input_sha256": "381e81a8d131b9db9046d42d0831fd5dbe0d162ba23950198dc9d3d436d42774",
+    "output_sha256": "51fd3de26db0be110e95f93e2dc022ce07ad83c522b351d3335b818e538f395e",
+    "prompt_id": "299d8e09-ed84-48dc-a32d-0ec18bf88b4b",
+    "graph": {
+      "1": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoadVideo",
+        "inputs": {
+          "file": "latent-ad-encode-381e81a8d131b9db9046d42d0831fd5dbe0d162ba23950198dc9d3d436d42774.mp4"
+        }
+      },
+      "3": {
+        "class_type": "GetVideoComponents",
+        "inputs": {
+          "video": [
+            "2",
+            0
+          ]
+        }
+      },
+      "4": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "vae": [
+            "1",
+            0
+          ],
+          "pixels": [
+            "3",
+            0
+          ]
+        }
+      },
+      "5": {
+        "class_type": "SaveLatent",
+        "inputs": {
+          "samples": [
+            "4",
+            0
+          ],
+          "filename_prefix": "lienyu-vae-latent-ad/latent-ad-encode-381e81a8d131b9db9046d42d0831fd5dbe0d162ba23950198dc9d3d436d42774"
+        }
+      }
+    },
+    "seconds": 7.052,
+    "cache_hit": false
+  },
+  "thin_reuse_after_holdout_encode": {
+    "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+    "operation": "encode",
+    "worker": 4,
+    "input_sha256": "698e4933eb4cd09f866c28ef271fda1253bcea9c0ad784c1017cc24bdf5672e2",
+    "output_sha256": "11834f32bfb8c0cc9ac4a083238556b554f676a9cf665dae393e7300a11b2b3d",
+    "prompt_id": "bd677294-3897-4888-94e9-dbd203515b5b",
+    "graph": {
+      "1": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "LoadVideo",
+        "inputs": {
+          "file": "latent-ad-encode-698e4933eb4cd09f866c28ef271fda1253bcea9c0ad784c1017cc24bdf5672e2.mp4"
+        }
+      },
+      "3": {
+        "class_type": "GetVideoComponents",
+        "inputs": {
+          "video": [
+            "2",
+            0
+          ]
+        }
+      },
+      "4": {
+        "class_type": "VAEEncode",
+        "inputs": {
+          "vae": [
+            "1",
+            0
+          ],
+          "pixels": [
+            "3",
+            0
+          ]
+        }
+      },
+      "5": {
+        "class_type": "SaveLatent",
+        "inputs": {
+          "samples": [
+            "4",
+            0
+          ],
+          "filename_prefix": "lienyu-vae-latent-ad/latent-ad-encode-698e4933eb4cd09f866c28ef271fda1253bcea9c0ad784c1017cc24bdf5672e2"
+        }
+      }
+    },
+    "seconds": 7.049,
+    "cache_hit": false
+  },
+  "verified_field_max_rgb_difference_u8": {
+    "thin": 0,
+    "thick": 0
+  },
+  "one_anchor_real_held_out_thin_vae": {
+    "shared_global": {
+      "target_region_relative_l2": 0.4849604070186615,
+      "strong_fog_relative_l2": 0.44760242104530334
+    },
+    "shared_optical": {
+      "target_region_relative_l2": 0.45889291167259216,
+      "strong_fog_relative_l2": 0.3652302026748657
+    },
+    "shared_radiance": {
+      "target_region_relative_l2": 0.45675647258758545,
+      "strong_fog_relative_l2": 0.3616461157798767
+    },
+    "best_single_direction_given_the_answer": {
+      "target_region_relative_l2": 0.3689992129802704,
+      "strong_fog_relative_l2": 0.32839521765708923
+    }
+  },
+  "two_anchors_interpolation_closure_on_known_endpoints": {
+    "thick": {
+      "tested_grid_cells": 13564,
+      "relative_l2": 5.978865846856252e-09
+    },
+    "thin": {
+      "tested_grid_cells": 9458,
+      "relative_l2": 9.459341088202677e-10
+    }
+  },
+  "estimated_latent_dtype_shape": [
+    "float32",
+    [
+      1,
+      24,
+      47,
+      24,
+      36
+    ]
+  ],
+  "trials": {
+    "mist-071": {
+      "recipe": {
+        "id": "mist-071",
+        "profile": "rolling",
+        "center_x_normalized": 0.5,
+        "peak_weight": 0.62,
+        "temporal_profile": "steady"
+      },
+      "ref_control_sha256": "6216680b5aa88f0f3e111cd156f30c775eb3078c7f01bd1f47e8b45b57d60d88",
+      "spatial_time_field_sha256": "5954f124eaef3605dead3ba470e19e1be6a4a84df9cb07a1241d8448eb182aa9",
+      "candidate_latent_sha256": "b6d2cbd9b2492df29d4aeec14f8e8ff72755e0c49677378e40d07272cfb14254",
+      "isolated_rank3_fit": {
+        "projection": "post_quant_conv",
+        "rank": 3,
+        "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+        "production_weight_written": false,
+        "heldout_activation_rmse_before": 0.01596686853505109,
+        "heldout_activation_rmse_after": 0.015150205017350036,
+        "heldout_cells": 496,
+        "training_cells": 1437,
+        "equivalent_forward_max_abs_error": 1.97347762263822e-08,
+        "relative_weight_frobenius_change": 0.03400000000000001
+      },
+      "coverage": {
+        "active_cells": 12892,
+        "extrapolation_radiance_share": 0.0,
+        "unsupported_radiance_share": 0.0,
+        "gain_cap_outside_reference": 1.15
+      },
+      "extrapolation_watch_level": 0.08,
+      "extrapolation_above_watch_level": false,
+      "state": "staged_latent_pending_original_H3_decode"
+    },
+    "mist-075-clearing": {
+      "recipe": {
+        "id": "mist-075-clearing",
+        "profile": "rolling",
+        "center_x_normalized": 0.72,
+        "peak_weight": 0.62,
+        "temporal_profile": "clearing"
+      },
+      "ref_control_sha256": "97fc6a248d162275809928d20dd2cee03381db658625e7e20d67198b6f3c50ca",
+      "spatial_time_field_sha256": "ed5f8d4215e377d41cf1e6836729e42df1532d8736405ae73674715c6ed4821a",
+      "candidate_latent_sha256": "a7cae542454d74699d58ba97cfcc0b6bd80a9cb90333e47afe853b21643e9288",
+      "isolated_rank3_fit": {
+        "projection": "post_quant_conv",
+        "rank": 3,
+        "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+        "production_weight_written": false,
+        "heldout_activation_rmse_before": 0.013603941748488101,
+        "heldout_activation_rmse_after": 0.012698949664155967,
+        "heldout_cells": 496,
+        "training_cells": 1437,
+        "equivalent_forward_max_abs_error": 1.8495461143533398e-08,
+        "relative_weight_frobenius_change": 0.034
+      },
+      "coverage": {
+        "active_cells": 11317,
+        "extrapolation_radiance_share": 0.051679130643606186,
+        "unsupported_radiance_share": 0.0010001265909522772,
+        "gain_cap_outside_reference": 1.15
+      },
+      "extrapolation_watch_level": 0.08,
+      "extrapolation_above_watch_level": false,
+      "state": "staged_latent_pending_original_H3_decode"
+    }
+  },
+  "target_guides_pair": [
+    0.16249999999999998,
+    "mist-071",
+    "mist-075-clearing"
+  ],
+  "frozen_order_catalog_sha256": "7b4b9175a4f6c76e6129571a43da2d5fc8c40a59dacbef1285ebfd9c7861462b",
+  "orders_under_8_percent_optical_extrapolation_watch_level": 58,
+  "full_batch_optical_coverage_only": {
+    "mist-012": {
+      "active_cells": 8067,
+      "extrapolation_radiance_share": 0.14101500809192657,
+      "unsupported_radiance_share": 8.707503729965538e-05,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-025": {
+      "active_cells": 4577,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-049": {
+      "active_cells": 9006,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-072": {
+      "active_cells": 13960,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-096": {
+      "active_cells": 10896,
+      "extrapolation_radiance_share": 0.26686567068099976,
+      "unsupported_radiance_share": 4.0982031350722536e-05,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-052-clearing": {
+      "active_cells": 11109,
+      "extrapolation_radiance_share": 0.3373600244522095,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-056-approaching": {
+      "active_cells": 11682,
+      "extrapolation_radiance_share": 0.09207063168287277,
+      "unsupported_radiance_share": 9.218697960022837e-05,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-066": {
+      "active_cells": 11392,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.00036009863833896816,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-007-approaching": {
+      "active_cells": 6935,
+      "extrapolation_radiance_share": 0.008951579220592976,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-048": {
+      "active_cells": 11616,
+      "extrapolation_radiance_share": 0.28774937987327576,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-076-clearing": {
+      "active_cells": 12587,
+      "extrapolation_radiance_share": 0.3051062524318695,
+      "unsupported_radiance_share": 0.0031441953033208847,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-087-clearing": {
+      "active_cells": 8766,
+      "extrapolation_radiance_share": 0.03270868957042694,
+      "unsupported_radiance_share": 1.644236544962041e-05,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-088-approaching": {
+      "active_cells": 10426,
+      "extrapolation_radiance_share": 0.1660759299993515,
+      "unsupported_radiance_share": 0.000316552264848724,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-076-approaching": {
+      "active_cells": 13262,
+      "extrapolation_radiance_share": 0.2953197658061981,
+      "unsupported_radiance_share": 0.00590455811470747,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-088-clearing": {
+      "active_cells": 9668,
+      "extrapolation_radiance_share": 0.2903572916984558,
+      "unsupported_radiance_share": 0.00023551913909614086,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-004-clearing": {
+      "active_cells": 7074,
+      "extrapolation_radiance_share": 0.15252497792243958,
+      "unsupported_radiance_share": 0.00033869498292915523,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-094-clearing": {
+      "active_cells": 7886,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-051-clearing": {
+      "active_cells": 10163,
+      "extrapolation_radiance_share": 0.03046632930636406,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-032-clearing": {
+      "active_cells": 5775,
+      "extrapolation_radiance_share": 0.13957861065864563,
+      "unsupported_radiance_share": 0.00010926801041932777,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-079": {
+      "active_cells": 12403,
+      "extrapolation_radiance_share": 0.022954421117901802,
+      "unsupported_radiance_share": 0.004842707421630621,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-072-clearing": {
+      "active_cells": 12660,
+      "extrapolation_radiance_share": 0.4847700893878937,
+      "unsupported_radiance_share": 0.0010477075120434165,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-068": {
+      "active_cells": 13687,
+      "extrapolation_radiance_share": 0.4063955247402191,
+      "unsupported_radiance_share": 0.002617504447698593,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-036-approaching": {
+      "active_cells": 5980,
+      "extrapolation_radiance_share": 0.30354657769203186,
+      "unsupported_radiance_share": 0.0003140050102956593,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-044-approaching": {
+      "active_cells": 10952,
+      "extrapolation_radiance_share": 0.16415630280971527,
+      "unsupported_radiance_share": 1.392779540765332e-05,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-071": {
+      "active_cells": 12892,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-050-approaching": {
+      "active_cells": 9728,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-087": {
+      "active_cells": 9832,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-078-approaching": {
+      "active_cells": 10592,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0015439159469678998,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-100-approaching": {
+      "active_cells": 10248,
+      "extrapolation_radiance_share": 0.20534980297088623,
+      "unsupported_radiance_share": 4.2421845137141645e-05,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-068-clearing": {
+      "active_cells": 12246,
+      "extrapolation_radiance_share": 0.4119817614555359,
+      "unsupported_radiance_share": 0.0024759620428085327,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-075-clearing": {
+      "active_cells": 11317,
+      "extrapolation_radiance_share": 0.051679130643606186,
+      "unsupported_radiance_share": 0.0010001265909522772,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-100-clearing": {
+      "active_cells": 9569,
+      "extrapolation_radiance_share": 0.19190827012062073,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-002": {
+      "active_cells": 6601,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-023": {
+      "active_cells": 5677,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-071-clearing": {
+      "active_cells": 11329,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-044-clearing": {
+      "active_cells": 10304,
+      "extrapolation_radiance_share": 0.34530550241470337,
+      "unsupported_radiance_share": 6.612915603909642e-05,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-067-approaching": {
+      "active_cells": 12054,
+      "extrapolation_radiance_share": 0.05352893844246864,
+      "unsupported_radiance_share": 0.000440889794845134,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-043-clearing": {
+      "active_cells": 8840,
+      "extrapolation_radiance_share": 0.18190911412239075,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-043": {
+      "active_cells": 10575,
+      "extrapolation_radiance_share": 0.07524516433477402,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-060": {
+      "active_cells": 11914,
+      "extrapolation_radiance_share": 0.1074143499135971,
+      "unsupported_radiance_share": 0.00030179493478499353,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-080": {
+      "active_cells": 13606,
+      "extrapolation_radiance_share": 0.2995549142360687,
+      "unsupported_radiance_share": 0.01059169415384531,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-003-clearing": {
+      "active_cells": 6462,
+      "extrapolation_radiance_share": 0.011079206131398678,
+      "unsupported_radiance_share": 4.917270416626707e-05,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-028": {
+      "active_cells": 6140,
+      "extrapolation_radiance_share": 0.012020178139209747,
+      "unsupported_radiance_share": 0.0004500511277001351,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-075-approaching": {
+      "active_cells": 12249,
+      "extrapolation_radiance_share": 0.043566640466451645,
+      "unsupported_radiance_share": 0.002350448165088892,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-082-clearing": {
+      "active_cells": 7250,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-084": {
+      "active_cells": 10494,
+      "extrapolation_radiance_share": 0.17855091392993927,
+      "unsupported_radiance_share": 0.0003300468670204282,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-090-approaching": {
+      "active_cells": 8750,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-027-clearing": {
+      "active_cells": 5220,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-092": {
+      "active_cells": 11103,
+      "extrapolation_radiance_share": 0.19103562831878662,
+      "unsupported_radiance_share": 0.00010441608174005523,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-035-approaching": {
+      "active_cells": 5499,
+      "extrapolation_radiance_share": 0.013066413812339306,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-064": {
+      "active_cells": 13161,
+      "extrapolation_radiance_share": 0.31035730242729187,
+      "unsupported_radiance_share": 0.0020724786445498466,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-003": {
+      "active_cells": 7094,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-001-clearing": {
+      "active_cells": 4819,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-022-approaching": {
+      "active_cells": 4722,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-069": {
+      "active_cells": 10126,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-083-approaching": {
+      "active_cells": 8856,
+      "extrapolation_radiance_share": 0.03142692148685455,
+      "unsupported_radiance_share": 0.00011008908768417314,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-027-approaching": {
+      "active_cells": 5484,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.00018712040036916733,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-035-clearing": {
+      "active_cells": 5288,
+      "extrapolation_radiance_share": 0.003798414021730423,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-020": {
+      "active_cells": 8057,
+      "extrapolation_radiance_share": 0.07154090702533722,
+      "unsupported_radiance_share": 1.359557791147381e-05,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-042": {
+      "active_cells": 9486,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-064-clearing": {
+      "active_cells": 11621,
+      "extrapolation_radiance_share": 0.32575997710227966,
+      "unsupported_radiance_share": 0.0018230996793136,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-091-approaching": {
+      "active_cells": 9653,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-040-clearing": {
+      "active_cells": 5653,
+      "extrapolation_radiance_share": 0.22180108726024628,
+      "unsupported_radiance_share": 2.2134177925181575e-05,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-020-clearing": {
+      "active_cells": 7346,
+      "extrapolation_radiance_share": 0.09265652298927307,
+      "unsupported_radiance_share": 6.691127055091783e-05,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-082-approaching": {
+      "active_cells": 7766,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-004-approaching": {
+      "active_cells": 7435,
+      "extrapolation_radiance_share": 0.12664826214313507,
+      "unsupported_radiance_share": 0.0003154501027893275,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-070": {
+      "active_cells": 11766,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-070-clearing": {
+      "active_cells": 10231,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-026-clearing": {
+      "active_cells": 4771,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-095": {
+      "active_cells": 10106,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-039": {
+      "active_cells": 5658,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-014-approaching": {
+      "active_cells": 6580,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-040": {
+      "active_cells": 6138,
+      "extrapolation_radiance_share": 0.2886195182800293,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-051-approaching": {
+      "active_cells": 10613,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-057-clearing": {
+      "active_cells": 6434,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-063-clearing": {
+      "active_cells": 10310,
+      "extrapolation_radiance_share": 0.16920757293701172,
+      "unsupported_radiance_share": 0.0007932480075396597,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-077-clearing": {
+      "active_cells": 7356,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-081-approaching": {
+      "active_cells": 6323,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-012-clearing": {
+      "active_cells": 7366,
+      "extrapolation_radiance_share": 0.2668229639530182,
+      "unsupported_radiance_share": 0.00018226630345452577,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-016-approaching": {
+      "active_cells": 7887,
+      "extrapolation_radiance_share": 0.18169532716274261,
+      "unsupported_radiance_share": 0.00018714976613409817,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-019": {
+      "active_cells": 7520,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-052": {
+      "active_cells": 11917,
+      "extrapolation_radiance_share": 0.1418631225824356,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-011": {
+      "active_cells": 7463,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-084-clearing": {
+      "active_cells": 9320,
+      "extrapolation_radiance_share": 0.21197010576725006,
+      "unsupported_radiance_share": 0.0002449049788992852,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-099-approaching": {
+      "active_cells": 9314,
+      "extrapolation_radiance_share": 0.05912927910685539,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-015-clearing": {
+      "active_cells": 6959,
+      "extrapolation_radiance_share": 0.0023292014375329018,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-028-approaching": {
+      "active_cells": 5962,
+      "extrapolation_radiance_share": 0.12622268497943878,
+      "unsupported_radiance_share": 0.000541382934898138,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-033": {
+      "active_cells": 4543,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-038-approaching": {
+      "active_cells": 4733,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-088": {
+      "active_cells": 10855,
+      "extrapolation_radiance_share": 0.24120557308197021,
+      "unsupported_radiance_share": 0.0003042407624889165,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-092-clearing": {
+      "active_cells": 9923,
+      "extrapolation_radiance_share": 0.339791864156723,
+      "unsupported_radiance_share": 0.0001479307102272287,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-069-clearing": {
+      "active_cells": 8662,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-072-approaching": {
+      "active_cells": 13522,
+      "extrapolation_radiance_share": 0.3075648248195648,
+      "unsupported_radiance_share": 0.0023325388319790363,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-091": {
+      "active_cells": 10190,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-092-approaching": {
+      "active_cells": 10706,
+      "extrapolation_radiance_share": 0.26483359932899475,
+      "unsupported_radiance_share": 0.0004007796524092555,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-068-approaching": {
+      "active_cells": 13252,
+      "extrapolation_radiance_share": 0.23888076841831207,
+      "unsupported_radiance_share": 0.0036677538882941008,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-013-approaching": {
+      "active_cells": 5779,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-018-clearing": {
+      "active_cells": 6178,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-031": {
+      "active_cells": 5945,
+      "extrapolation_radiance_share": 0.0,
+      "unsupported_radiance_share": 0.0,
+      "gain_cap_outside_reference": 1.15
+    },
+    "mist-064-approaching": {
+      "active_cells": 12637,
+      "extrapolation_radiance_share": 0.18488654494285583,
+      "unsupported_radiance_share": 0.002368781017139554,
+      "gain_cap_outside_reference": 1.15
+    }
+  },
+  "unencoded_anchor_plan_only": [
+    {
+      "unencoded_reference_proposal": "mist-068",
+      "orders_below_8_percent_watch_level": 71,
+      "worst_extrapolated_radiance_share": 0.3394484221935272
+    },
+    {
+      "unencoded_reference_proposal": "mist-076-approaching",
+      "orders_below_8_percent_watch_level": 80,
+      "worst_extrapolated_radiance_share": 0.3394484221935272
+    },
+    {
+      "unencoded_reference_proposal": "mist-076-clearing",
+      "orders_below_8_percent_watch_level": 89,
+      "worst_extrapolated_radiance_share": 0.3206096887588501
+    },
+    {
+      "unencoded_reference_proposal": "mist-044-clearing",
+      "orders_below_8_percent_watch_level": 96,
+      "worst_extrapolated_radiance_share": 0.21718893945217133
+    }
+  ],
+  "measured_controls_state": "independently encoded thin fog served as holdout for one-anchor test, then as second anchor",
+  "qualification_state": "awaiting matched shared vs direct ModelArts decode and Hypit outcomes"
+}

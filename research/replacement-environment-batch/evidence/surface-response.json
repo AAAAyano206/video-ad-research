@@ -1,0 +1,152 @@
+{
+  "ferry-surface": {
+    "stage": "VAE input guide only; approximate material-specific response to genuine H3 archive far plate",
+    "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+    "controls_sha256": "e011b97855ec6abf4fe6a5aed9bc18f7a0112e5877845ff2a3b1f70570da171c",
+    "source_scene_structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+    "lower_far_field_color_measurement": false,
+    "donor": {
+      "scene": "covered-ferry-exit",
+      "seed": 23108,
+      "frames": 144,
+      "video_sha256": "de37d48addfd9169b9e38a22afc2755f7cb80a38c7bacc83ebc89b5f3e2584f9",
+      "manifest_sha256": "8c398b8ce2ebda17e20955b23224b9e8eee6e417782d4a97fb0d73fb45ad28f9",
+      "h3_request": "8d240b8c-b27d-4045-82c4-a782b5315154",
+      "h3_elapsed_s": 20.29502034187317,
+      "package_contains_text_prompt": false,
+      "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "capture_sha256": "a03b35db5825a128b45a52f72129d9f14e7bd411e6ad7ed5d639735bdd638ec7",
+      "history_sha256": "76e7f3c2f29e3b77b74309e48df036c6a39281497d937204c2e46c2abddf5f3b",
+      "trace_sha256": "2d27163c5418632f02e2c213916d0a2cbe7a299c63f3b9b098346542f1b54ba5",
+      "frame_range": [
+        8,
+        78
+      ],
+      "highest_donor_row_used": 59,
+      "minimum_clearance_px": 7.502911999999995
+    },
+    "translated_donor_json_sha256": "73e40b9e8beb0c482b1326d6101e5c142307c61c4af1c2b126ada105dd7dff73",
+    "zero_driver_lamp_road_or_outside_pixels_changed_by_surface_addition": true,
+    "surface_pixels_median": 2229.0,
+    "sampled_frames": [
+      {
+        "frame": 36,
+        "actual_ferry_minus_source_lab_ab": [
+          0.6430000066757202,
+          1.8339999914169312
+        ],
+        "changed_surface_pixels": 1999,
+        "glass_rgb_mean_delta_on_core": 1.208,
+        "paint_rgb_mean_delta_on_core": 0.548
+      },
+      {
+        "frame": 72,
+        "actual_ferry_minus_source_lab_ab": [
+          0.46799999475479126,
+          0.20000000298023224
+        ],
+        "changed_surface_pixels": 2613,
+        "glass_rgb_mean_delta_on_core": 0.466,
+        "paint_rgb_mean_delta_on_core": 0.046
+      },
+      {
+        "frame": 104,
+        "actual_ferry_minus_source_lab_ab": [
+          -0.3370000123977661,
+          -0.27399998903274536
+        ],
+        "changed_surface_pixels": 2618,
+        "glass_rgb_mean_delta_on_core": 0.248,
+        "paint_rgb_mean_delta_on_core": 0.089
+      },
+      {
+        "frame": 134,
+        "actual_ferry_minus_source_lab_ab": [
+          -1.4630000591278076,
+          -0.5490000247955322
+        ],
+        "changed_surface_pixels": 4283,
+        "glass_rgb_mean_delta_on_core": 0.767,
+        "paint_rgb_mean_delta_on_core": 0.269
+      }
+    ],
+    "glass_rgb_mean_delta_on_core_all_frame_median": 0.825,
+    "paint_rgb_mean_delta_on_core_all_frame_median": 0.264
+  },
+  "ferry-surface-lower": {
+    "stage": "VAE input guide only; approximate material-specific response to genuine H3 archive far plate",
+    "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "sized_source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+    "controls_sha256": "0556490766e499ebd25c9f8bd6e61d299dea4fc60442021bab9d849c1dabcde2",
+    "source_scene_structure_sha256": "906204cb2b0c93d514ef0550e448dc3be236c14eb809476133b2b2b24f6b3e71",
+    "lower_far_field_color_measurement": true,
+    "donor": {
+      "scene": "covered-ferry-exit",
+      "seed": 23108,
+      "frames": 144,
+      "video_sha256": "de37d48addfd9169b9e38a22afc2755f7cb80a38c7bacc83ebc89b5f3e2584f9",
+      "manifest_sha256": "8c398b8ce2ebda17e20955b23224b9e8eee6e417782d4a97fb0d73fb45ad28f9",
+      "h3_request": "8d240b8c-b27d-4045-82c4-a782b5315154",
+      "h3_elapsed_s": 20.29502034187317,
+      "package_contains_text_prompt": false,
+      "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "capture_sha256": "a03b35db5825a128b45a52f72129d9f14e7bd411e6ad7ed5d639735bdd638ec7",
+      "history_sha256": "76e7f3c2f29e3b77b74309e48df036c6a39281497d937204c2e46c2abddf5f3b",
+      "trace_sha256": "2d27163c5418632f02e2c213916d0a2cbe7a299c63f3b9b098346542f1b54ba5",
+      "frame_range": [
+        8,
+        78
+      ],
+      "highest_donor_row_used": 59,
+      "minimum_clearance_px": 7.502911999999995
+    },
+    "translated_donor_json_sha256": "73e40b9e8beb0c482b1326d6101e5c142307c61c4af1c2b126ada105dd7dff73",
+    "zero_driver_lamp_road_or_outside_pixels_changed_by_surface_addition": true,
+    "surface_pixels_median": 6062.5,
+    "sampled_frames": [
+      {
+        "frame": 36,
+        "actual_ferry_minus_source_lab_ab": [
+          10.232000350952148,
+          19.63800048828125
+        ],
+        "changed_surface_pixels": 2597,
+        "glass_rgb_mean_delta_on_core": 11.9,
+        "paint_rgb_mean_delta_on_core": 5.14
+      },
+      {
+        "frame": 72,
+        "actual_ferry_minus_source_lab_ab": [
+          10.267000198364258,
+          16.492000579833984
+        ],
+        "changed_surface_pixels": 6636,
+        "glass_rgb_mean_delta_on_core": 12.026,
+        "paint_rgb_mean_delta_on_core": 3.933
+      },
+      {
+        "frame": 104,
+        "actual_ferry_minus_source_lab_ab": [
+          7.254000186920166,
+          10.755999565124512
+        ],
+        "changed_surface_pixels": 7773,
+        "glass_rgb_mean_delta_on_core": 7.235,
+        "paint_rgb_mean_delta_on_core": 2.238
+      },
+      {
+        "frame": 134,
+        "actual_ferry_minus_source_lab_ab": [
+          5.642000198364258,
+          9.887999534606934
+        ],
+        "changed_surface_pixels": 6322,
+        "glass_rgb_mean_delta_on_core": 6.489,
+        "paint_rgb_mean_delta_on_core": 1.994
+      }
+    ],
+    "glass_rgb_mean_delta_on_core_all_frame_median": 8.652,
+    "paint_rgb_mean_delta_on_core_all_frame_median": 3.139
+  }
+}

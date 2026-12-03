@@ -14,6 +14,8 @@
 
 **盾形车标 1 条母版加 100 条变体已实际导出。** 十种珐琅底色与十款原创银纹，固定同一外框、运镜和原声，自动技术筛查 100/100。ZIP 内包括全部 101 条视频、同秒总览和逐条文件回执。[下载车标百条 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/badge-grid-20261203/automotive-badge-100.zip) · [车标复现与验收](research/replacement-badge-batch/README.md)
 
+**轮毂 1 条母版加 100 条变体已实测。** 十种轮辐与十种材质，八项运动及保护技术筛查 100/100。离线包内可播放全部视频、定位相同时刻并查看每条作业回执。[下载轮毂百条 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/wheel-grid-20261203/automotive-wheel-100.zip) · [轮毂结果与失败修复](research/replacement-wheel-batch/README.md)
+
 **同母版换轮毂已完成一条实片验证。** 前后轮都改为五组分叉轮辐，使用原 H3 潜变量、隔离权重和 Hypit 交付。实际成片通过八项检查，保留轮拱、接地区域和原声。滚动参考含图像估计与减速曲线的假设。
 
 [原片、换轮毂成片和同秒图](research/replacement-wheel/README.md)

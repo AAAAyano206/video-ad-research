@@ -67,6 +67,24 @@ def measure(source, candidate, reference, support, guards):
             "technical_checks": tests, "technical_pass": all(tests.values())}
 
 
+def read_verified_group(checkpoint, master_sha, members, guides, finished):
+    previous = json.loads(checkpoint.read_text())
+    rows = previous["rows"]
+    if (previous["comparison_master_sha256"] != master_sha
+            or {item["id"] for item in rows} != set(members) or len(rows) != len(members)):
+        raise ValueError("The recovered weather group belongs to a different master or batch.")
+    strips = {}
+    for row in rows:
+        key = row["id"]
+        file = finished / f"{key}.mp4"
+        if row["hypit"]["file"] != file.name or row["control"]["controls_sha256"] != digest(guides[key]):
+            raise ValueError("The recovered weather group has a different registered input or output.")
+        delivery.require_hash(file, row["hypit"]["file_sha256"])
+        if key.startswith("mist-"):
+            strips[key] = weather_strip(high.read(file))
+    return previous["build"], rows, strips
+
+
 def run(work, name, orders, workers):
     start = time.perf_counter()
     cv2.setNumThreads(2)
@@ -109,9 +127,19 @@ def run(work, name, orders, workers):
     neutral = high.read(base_decoded).astype(np.float32)
     layer = projection(FRESH)
     results, fog_strips = [], {}
-    groups = []
+    groups, reused = [], 0
     for low in range(0, len(orders), 6):
         members = orders[low:low+6]
+        group_label = f"weather-{low//6 + 1:02d}"
+        checkpoint = experiment / "verified-groups" / f"{group_label}.json"
+        if checkpoint.is_file():
+            build, rows, recovered = read_verified_group(checkpoint, record["file_sha256"], members, guides, finished)
+            groups.append(build)
+            results.extend(rows)
+            fog_strips.update(recovered)
+            reused += 1
+            print(f"{group_label}: reuse {len(rows)} checksum-verified Hypit outputs", flush=True)
+            continue
         batch = {}
         encode_jobs = []
         for key in members:
@@ -144,10 +172,10 @@ def run(work, name, orders, workers):
             image = part_picture(original, matte, delta)
             candidates[key] = folder / "candidate.mp4"
             high.output(candidates[key], image, 0)
-        group = delivery.group_build(experiment / "hypit", f"weather-{low//6 + 1:02d}", candidates,
+        group = delivery.group_build(experiment / "hypit", group_label, candidates,
                                      {key: digest(path) for key, path in candidates.items()}, ffmpeg, ffprobe,
                                      2, 1, sound, mother["master_frame_hashes"])
-        groups.append(group["build"])
+        rows = []
         for member in group["outputs"]:
             key = member["id"]
             _, ref, matte, guards, description = batch[key]
@@ -161,9 +189,12 @@ def run(work, name, orders, workers):
             draw_comparison(experiment / f"{key}-comparison.jpg",
                             {"原 H3 母版": actual_master, "配准引导": ref, "Hypit 实际交付": actual},
                             INSPECT, (0, 35, 576, 365))
-            results.append({"id": key, "control": description, "model_vae_encode": encoded[key][1],
-                            "isolated_weights": interventions[key], "model_vae_decode": decoded[key][1],
-                            "hypit": member, "quality": measurements})
+            rows.append({"id": key, "control": description, "model_vae_encode": encoded[key][1],
+                         "isolated_weights": interventions[key], "model_vae_decode": decoded[key][1],
+                         "hypit": member, "quality": measurements})
+        dump(checkpoint, {"comparison_master_sha256": record["file_sha256"], "build": group["build"], "rows": rows})
+        groups.append(group["build"])
+        results.extend(rows)
         dump(experiment / "progress.json", {"expected": len(orders), "completed": len(results),
              "technical_pass_count": sum(row["quality"]["technical_pass"] for row in results),
              "wall_seconds": time.perf_counter()-start})
@@ -178,6 +209,7 @@ def run(work, name, orders, workers):
         "actual_decode_fog_pairwise": {"pairs": len(pairs), "passes": sum(x >= GATE for x, *_ in pairs),
                                       "required": GATE, "weakest_pairs": pairs[:15]},
         "new_text_to_video_calls": 0, "hypit_builds": [mother["build"], *groups],
+        "groups_reused_from_verified_file_checkpoint": reused,
         "original_pcm": mother["audio"], "workers": workers, "production_processes_unchanged": True,
         "seconds": time.perf_counter() - start, "mother_vae_encode": base_receipt,
         "mother_vae_decode": base_decode, "rows": results,
