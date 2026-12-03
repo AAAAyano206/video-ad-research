@@ -1,0 +1,169 @@
+{
+  "scope": "One CPU-only neutral-view experiment at f54 with original H3 photographic input and exact registered white projection",
+  "exact_white_rerender_equals_request_rgb": true,
+  "f054_original_receipt_keeps_rejection": true,
+  "source_evidence_sha256": "fa0a7eacd8fa47a5f4dcccd4c425df899246619f0e68312cca0b19f01be44e86",
+  "source_h3_png_sha256": "04fc7b585b627a51aaa63ce18971d124744c4023dbd65ef8ea5cf1674c9a67a3",
+  "white_png_sha256": "156e4b02653f26e543e09625b31d896597d8e5664fa9e4d307993f0438a5ed20",
+  "frozen_camera_pose": [
+    0.15700455190476212,
+    0.7011537100000009,
+    -0.036477200952381,
+    -1.3186254142857161,
+    0.927715043809525,
+    6.72138463095239
+  ],
+  "frame": 54,
+  "baseline": "two independently marked wheel centers for one common similarity transform",
+  "refinement": "monotonic cubic displacement starting ahead of the front tire, reaches the fitted bumper-tip displacement, inverse samples only the original H3 photograph",
+  "nose_fit_control": {
+    "raw_aligned_xy": [
+      325.393,
+      144.43
+    ],
+    "wanted_xy": [
+      302,
+      134.0
+    ],
+    "applied_xy_displacement": [
+      -23.393,
+      -10.43
+    ],
+    "fitted_control_residual_px": 0.0
+  },
+  "held_out_landmarks_max_native_annotation_uncertainty_px_estimate": 2.0,
+  "held_out_landmark_errors": {
+    "near_lamp_wheel_side_end": {
+      "original_h3_xy": [
+        205,
+        138
+      ],
+      "white_xy": [
+        219,
+        137
+      ],
+      "wheel_fit_xy": [
+        218.383,
+        133.776
+      ],
+      "nose_adjusted_xy": [
+        218.383,
+        133.776
+      ],
+      "before_error_px": 3.282,
+      "after_error_px": 3.282
+    },
+    "near_lamp_grille_side_end": {
+      "original_h3_xy": [
+        239,
+        143
+      ],
+      "white_xy": [
+        259,
+        138
+      ],
+      "wheel_fit_xy": [
+        255.889,
+        139.353
+      ],
+      "nose_adjusted_xy": [
+        250.608,
+        136.999
+      ],
+      "before_error_px": 3.393,
+      "after_error_px": 8.452
+    },
+    "intake_lobe_wheel_side_tip": {
+      "original_h3_xy": [
+        211,
+        162
+      ],
+      "white_xy": [
+        242,
+        160
+      ],
+      "wheel_fit_xy": [
+        224.961,
+        160.268
+      ],
+      "nose_adjusted_xy": [
+        224.961,
+        160.268
+      ],
+      "before_error_px": 17.041,
+      "after_error_px": 17.041
+    },
+    "intake_lobe_grille_side_tip": {
+      "original_h3_xy": [
+        237,
+        167
+      ],
+      "white_xy": [
+        258,
+        164
+      ],
+      "wheel_fit_xy": [
+        253.64,
+        165.831
+      ],
+      "nose_adjusted_xy": [
+        249.014,
+        163.768
+      ],
+      "before_error_px": 4.729,
+      "after_error_px": 8.989
+    },
+    "grille_near_top_corner": {
+      "original_h3_xy": [
+        247,
+        144
+      ],
+      "white_xy": [
+        267,
+        135
+      ],
+      "wheel_fit_xy": [
+        264.714,
+        140.471
+      ],
+      "nose_adjusted_xy": [
+        256.628,
+        136.866
+      ],
+      "before_error_px": 5.929,
+      "after_error_px": 10.538
+    }
+  },
+  "deformation": {
+    "foldover_pixels_on_work_grid": 0,
+    "minimum_grid_area_ratio": 0.65048,
+    "front_body_area_ratio_p05_and_median": [
+      0.65157,
+      0.73854
+    ],
+    "measurement_uses_area_after_initial_similarity_as_baseline": true,
+    "unchanged_output_columns_0_through": 225,
+    "unchanged_rim_centers_and_contact_xy_relative_to_initial_fit": true
+  },
+  "front_mask_vs_exact_white": {
+    "wheel_fit": {
+      "intersection_over_union": 0.68222,
+      "target_area_covered_by_donor_fraction": 1.0,
+      "donor_area_outside_white_fraction": 0.31778
+    },
+    "nose_adjusted": {
+      "intersection_over_union": 0.8495,
+      "target_area_covered_by_donor_fraction": 0.97734,
+      "donor_area_outside_white_fraction": 0.13343
+    }
+  },
+  "source_usage": "No generated fill. This still compares real texture cutouts against the neutral layout, including uncovered mismatched regions.",
+  "partial_video_disposition": "The lamp, intake and grille residuals do not justify an actual whole-car video segment. The protected side texture can serve as a bounded CPU diagnostic input.",
+  "whole_vehicle_variant_outputs": 0,
+  "new_modelarts_vae_hypit_calls": 0,
+  "files": {
+    "wheel-fit-f054.png": "14686de9a657b377c594452d6911ca12529c03e5d5bf2df1d4c8bde17a2564f9",
+    "nose-adjusted-f054.png": "9cb2f4495776c6d52a5731c003e386172d0639397905f401064d7d453a8114f0"
+  },
+  "board_sha256": "b34f22fa60427a0166917b3ba5bf167b9cbf93392172245c6268aee92b35cf9f"
+}

@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+import re
 import shutil
 import sys
 import time
@@ -73,8 +74,11 @@ def run(source, controls, output):
         guide, matte = asset['guide'], asset['matte']
         guard = {name.removeprefix('guard_'): asset[name] > 0 for name in asset.files if name.startswith('guard_')}
     reference_native = source/'native/original/decode/hero.mp4'
-    isolated_native = source/'native/river-bridge/isolated/hero.mp4'
-    for name, path in (('original', reference_native), ('river-bridge-isolated', isolated_native)):
+    edit = before_delivery['candidate']['native_decode']
+    if not re.fullmatch(r'[a-z0-9-]+-isolated', edit):
+        raise ValueError('Reuse a verified isolated decode for the environment order.')
+    isolated_native = source/'native'/edit.removesuffix('-isolated')/'isolated/hero.mp4'
+    for name, path in (('original', reference_native), (edit, isolated_native)):
         if native['decodes'][name]['output_sha256'] != digest(path):
             raise ValueError('The source is missing its original model output hash.')
     original = high.read(mother)

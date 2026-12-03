@@ -1,0 +1,195 @@
+{
+  "registered_controls_sha256": "23b6fa0c70ca62745637e04acd2e301c115bfb4102d846e0f6c4d6bce0233870",
+  "shared_original_h3_decode_reused": true,
+  "new_modelarts_calls": 0,
+  "actual_video_sha256_before": "ee8f88fb4c45b917eda18b0cc6ff9a31f86ee087fbeb811edccd1fb09d3e88be",
+  "source_audio_equal": true,
+  "local_wall_seconds": 18.902320082997903,
+  "new_delivery": {
+    "scope": "one actual same-shot part replacement and its original Hypit comparison",
+    "original_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "master": {
+      "file_sha256": "d59a2ab436a5612512cd5f20715520f1c5bde4b73cc943531826ff83635c4738",
+      "hypit_picture_archive_sha256": "6485de12e1784856db79ba243e8a6a312a8f2750f7bf1884575a329a866e5030",
+      "decoded_rgb_frames_sha256": "b4faeb439ec80b969f6a875a9da8cbe069845307b1a6f63be8246a8cb264cbdf",
+      "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "decoded_frames": 144,
+      "id": "master",
+      "file": "master.mp4",
+      "source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+      "original_input_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "hypit_build_id": "bld_20261203T055516799Z_8261CD563C",
+      "delivery_crf": 1
+    },
+    "variant": {
+      "file_sha256": "82bd91fba900b8b6c714f4bd1cf58cd944090d91d74190b6640d048e25cfe11f",
+      "hypit_picture_archive_sha256": "c2575b289f6925e2001033fbe21a242f7d91e44df16b9755d2cb2cc1e131a081",
+      "decoded_rgb_frames_sha256": "9a8266291c40671235135003e86e916f06255fb1e0bcbe3a57eb0a9fe6d23a76",
+      "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "decoded_frames": 144,
+      "id": "replacement",
+      "file": "replacement.mp4",
+      "source_sha256": "723436c2446f118feabc011f261cc31664ee7ceea9f263bd835198551aa2c8a2",
+      "original_input_sha256": "723436c2446f118feabc011f261cc31664ee7ceea9f263bd835198551aa2c8a2",
+      "hypit_build_id": "bld_20261203T055527645Z_7365654B55",
+      "delivery_crf": 1,
+      "changed_frames_vs_master": 144
+    },
+    "timeline": {
+      "width": 576,
+      "height": 384,
+      "fps": 24,
+      "frames": 144,
+      "duration_s": 6.0
+    },
+    "hypit_builds": [
+      {
+        "name": "mother",
+        "build_id": "bld_20261203T055516799Z_8261CD563C",
+        "targets": [
+          "master"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 3.462,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      },
+      {
+        "name": "delivered",
+        "build_id": "bld_20261203T055527645Z_7365654B55",
+        "targets": [
+          "replacement"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 4.158,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      }
+    ],
+    "hypit_local_operations": 6,
+    "hypit_external_provider_requests": 0,
+    "audio": {
+      "source_decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "delivery_decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "pcm_identical_to_source": true,
+      "source_samples_per_channel": 288000,
+      "delivery_decode_samples_per_channel": 288000,
+      "timeline_samples_per_channel": 288000,
+      "verification_pcm_sample_rate": 48000,
+      "delivery_aac_sample_rate": 32000,
+      "audio_mode": "copy original AAC packets"
+    },
+    "native_receipt_sha256": "d03d254763179d04fd90a46d460117caa2af9570bc9817e6930a82ff4349a3f0",
+    "candidate": {
+      "sha256": "723436c2446f118feabc011f261cc31664ee7ceea9f263bd835198551aa2c8a2",
+      "native_decode": "angular-museum-isolated",
+      "highpass_guide_share": 0.3
+    }
+  },
+  "early_flat_sky_before": {
+    "frames_measured": 48,
+    "median_spatial_luma_residual": 1.9873112440109253,
+    "p95_spatial_luma_residual": 2.8482277631759643
+  },
+  "early_flat_sky_after": {
+    "frames_measured": 48,
+    "median_spatial_luma_residual": 1.550670087337494,
+    "p95_spatial_luma_residual": 2.062191140651703
+  },
+  "full_video_before": {
+    "source_to_guide": {
+      "frames": 144,
+      "median_frame_rgb_mae": 46.58362818075287,
+      "p95_frame_rgb_mae": 47.54833916978749
+    },
+    "candidate_to_guide": {
+      "frames": 144,
+      "median_frame_rgb_mae": 4.027940188923438,
+      "p95_frame_rgb_mae": 4.26323890638429
+    },
+    "candidate_to_source_in_edit": {
+      "frames": 144,
+      "median_frame_rgb_mae": 49.71232980932233,
+      "p95_frame_rgb_mae": 50.88233844083361
+    },
+    "candidate_to_source_in_protected": {
+      "road_barrier": {
+        "frames": 144,
+        "median_frame_rgb_mae": 0.6313089827329321,
+        "p95_frame_rgb_mae": 0.6764469659614148
+      },
+      "vehicle": {
+        "frames": 144,
+        "median_frame_rgb_mae": 1.171200361359256,
+        "p95_frame_rgb_mae": 1.3106430223392473
+      },
+      "driver": {
+        "frames": 144,
+        "median_frame_rgb_mae": 1.143519032606143,
+        "p95_frame_rgb_mae": 1.2819767007489038
+      },
+      "lamps": {
+        "frames": 144,
+        "median_frame_rgb_mae": 1.3565030146425496,
+        "p95_frame_rgb_mae": 1.5653112349677498
+      },
+      "outside": {
+        "frames": 144,
+        "median_frame_rgb_mae": 0.7985685182351323,
+        "p95_frame_rgb_mae": 0.8819132400914721
+      }
+    }
+  },
+  "full_video_after": {
+    "source_to_guide": {
+      "frames": 144,
+      "median_frame_rgb_mae": 46.58362818075287,
+      "p95_frame_rgb_mae": 47.54833916978749
+    },
+    "candidate_to_guide": {
+      "frames": 144,
+      "median_frame_rgb_mae": 3.9970006305918826,
+      "p95_frame_rgb_mae": 4.2640798059311065
+    },
+    "candidate_to_source_in_edit": {
+      "frames": 144,
+      "median_frame_rgb_mae": 49.715569409771916,
+      "p95_frame_rgb_mae": 50.88626342326899
+    },
+    "candidate_to_source_in_protected": {
+      "road_barrier": {
+        "frames": 144,
+        "median_frame_rgb_mae": 0.6373488464052119,
+        "p95_frame_rgb_mae": 0.6895094383299802
+      },
+      "vehicle": {
+        "frames": 144,
+        "median_frame_rgb_mae": 1.178757400513195,
+        "p95_frame_rgb_mae": 1.3155099780460877
+      },
+      "driver": {
+        "frames": 144,
+        "median_frame_rgb_mae": 1.1522076733895992,
+        "p95_frame_rgb_mae": 1.3131137176776713
+      },
+      "lamps": {
+        "frames": 144,
+        "median_frame_rgb_mae": 1.3659096972122184,
+        "p95_frame_rgb_mae": 1.547178569414886
+      },
+      "outside": {
+        "frames": 144,
+        "median_frame_rgb_mae": 0.8003022622018119,
+        "p95_frame_rgb_mae": 0.9037195578677114
+      }
+    }
+  }
+}

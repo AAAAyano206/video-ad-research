@@ -1,0 +1,327 @@
+{
+  "scope": "One genuine f54 H3 Ref2VA PNG, with CPU-only manual geometry review",
+  "source_receipt": {
+    "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "anchor_sha256": "156e4b02653f26e543e09625b31d896597d8e5664fa9e4d307993f0438a5ed20",
+    "anchor_frame": 54,
+    "anchor_seconds": 2.25,
+    "extract_frame": 48,
+    "seed": 2012134,
+    "mode": "png",
+    "prompt": "Create a single centered catalogue photograph of one complete silver four-door sedan, isolated on a seamless light neutral studio sweep. <Picture 1> fixes the camera angle, placement, size and two visible tire positions. Use the car from <Picture 2> solely as the body-design and material reference. Preserve its grille, headlamp shape, window outline, four doors, paint and overall design. Match the angle in <Picture 1>. Keep the whole front bumper, tail, roof and both near-side tires visible at the same small scale as <Picture 1>, with ample clear blank space across the left and right sides. Both tires touch the implied studio floor with soft local contact shadows. Crisp realism, no scene changes, no coastal scenery, no text, no collage, no closeup, no camera zoom.",
+    "worker": 2,
+    "anchor_kind": "f054 target white geometry on neutral studio with safety margins",
+    "source_frame_sha256": "ce59bc1f83fd946c99927d107b4c6b5fe17855840fa7e37b06d0989bcd45590b",
+    "secondary_reference_sha256": "36ff673c605cb0b6d255b5af2cc4a157e8684982a68f128142443d573bf9c89c",
+    "frames": 158,
+    "width": 384,
+    "height": 256,
+    "steps": 4,
+    "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+    "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "decoded_output": "png",
+    "reference_input": "f054 target white geometry on neutral studio with safety margins",
+    "task": "927da50911355e5eb43d3ccdff594a1c",
+    "prompt_id": "65bcd3d6-c2b4-461c-8220-84e83143b66c",
+    "provider": "ModelArts",
+    "completed": true,
+    "graph_count": 1,
+    "graph_sha256": "88eef2338819da61ea26b1086db6d8b992d46b80d25247cc92134b590ec507fb",
+    "output_sha256": "04fc7b585b627a51aaa63ce18971d124744c4023dbd65ef8ea5cf1674c9a67a3",
+    "graph_execution_seconds": 17.453,
+    "elapsed_seconds_including_queue_and_transfer": 18.205,
+    "preflight": {
+      "physical_devices": [
+        2,
+        3
+      ],
+      "physical_free_bytes": [
+        60086550528,
+        64544047104
+      ],
+      "minimum_free_bytes_per_device": 59055800320,
+      "api_free_bytes": [
+        60988727296,
+        64547432960
+      ],
+      "queue_running": 0,
+      "queue_pending": 0,
+      "service_process_identity_verified": true
+    },
+    "production_processes_unchanged": true,
+    "reference_png_sha256": "04fc7b585b627a51aaa63ce18971d124744c4023dbd65ef8ea5cf1674c9a67a3",
+    "local_transfer_wall_seconds": 20.173,
+    "source_kind": "original H3 Ref2VA image-conditioned video-model frame",
+    "new_reference_model_calls": 1,
+    "isolated_weights_modified": false
+  },
+  "source_receipt_sha256": "56264578b49e1244cc980974f9072ee17151425049c01cfb61a090eddcd92aff",
+  "input_request_sha256": "5cdc5da9a1a85d547d6de3e69bff537bc5c3b5f6fd2196bdd72256de7e644aff",
+  "reprojection_annotations_sha256": "c3c06d1372c8ff8d1c7a26bdf945e3f02c44821cd57a9cfdc669b8c2c7ef1373",
+  "manual_annotations": {
+    "reference_png_sha256": "04fc7b585b627a51aaa63ce18971d124744c4023dbd65ef8ea5cf1674c9a67a3",
+    "rear_tire_visible": true,
+    "front_tire_visible": true,
+    "full_silhouette": true,
+    "same_body_design": true,
+    "bounds_x0_y0_x1_y1_exclusive": [
+      79,
+      80,
+      304,
+      187
+    ],
+    "rim_centers_rear_then_front": [
+      [
+        100.0,
+        147.0
+      ],
+      [
+        190.0,
+        162.5
+      ]
+    ],
+    "tire_contacts_rear_then_front": [
+      [
+        102.5,
+        162.5
+      ],
+      [
+        192.5,
+        185.0
+      ]
+    ],
+    "bumper_extents_rear_then_front": [
+      [
+        79.5,
+        130.0
+      ],
+      [
+        302.0,
+        147.5
+      ]
+    ],
+    "silhouette_polygon_xy": [
+      [
+        79,
+        127
+      ],
+      [
+        82,
+        113
+      ],
+      [
+        92,
+        106
+      ],
+      [
+        108,
+        102
+      ],
+      [
+        123,
+        93
+      ],
+      [
+        138,
+        86
+      ],
+      [
+        154,
+        82
+      ],
+      [
+        174,
+        80
+      ],
+      [
+        195,
+        81
+      ],
+      [
+        210,
+        83
+      ],
+      [
+        225,
+        91
+      ],
+      [
+        242,
+        103
+      ],
+      [
+        247,
+        108
+      ],
+      [
+        270,
+        114
+      ],
+      [
+        293,
+        125
+      ],
+      [
+        299,
+        132
+      ],
+      [
+        303,
+        147
+      ],
+      [
+        302,
+        160
+      ],
+      [
+        296,
+        165
+      ],
+      [
+        268,
+        171
+      ],
+      [
+        225,
+        177
+      ],
+      [
+        207,
+        179
+      ],
+      [
+        198,
+        184
+      ],
+      [
+        192,
+        186
+      ],
+      [
+        184,
+        184
+      ],
+      [
+        178,
+        179
+      ],
+      [
+        175,
+        170
+      ],
+      [
+        115,
+        156
+      ],
+      [
+        110,
+        161
+      ],
+      [
+        104,
+        163
+      ],
+      [
+        96,
+        161
+      ],
+      [
+        91,
+        154
+      ],
+      [
+        89,
+        146
+      ],
+      [
+        84,
+        143
+      ],
+      [
+        80,
+        138
+      ]
+    ],
+    "measurement_method": "Manual x/y readings on the unaltered 384 by 256 PNG, using 5× and 7× nearest-neighbor views. The wheel centers, lower rubber contact points and farthest visible painted bumper extents were marked separately. Estimated uncertainty about 1.5 native pixels."
+  },
+  "acceptance": {
+    "stage": "look at the photographed car and manually mark its visible points",
+    "gates": {
+      "rear_tire_visible": true,
+      "front_tire_visible": true,
+      "full_silhouette": true,
+      "same_body_design": true,
+      "horizontal_clearance": true,
+      "vertical_clearance": true,
+      "axle_angle": true,
+      "wheel_span": true,
+      "tire_contacts_rear_then_front": true,
+      "bumper_extents_rear_then_front": false
+    },
+    "geometry_registration_available": true,
+    "passed": false,
+    "axle_delta_deg": -0.092,
+    "relative_wheel_span_delta": -0.09369,
+    "wheel_center_fit_is_by_construction": true,
+    "held_back_errors_px_rear_then_front": {
+      "tire_contacts_rear_then_front": [
+        0.454,
+        1.945
+      ],
+      "bumper_extents_rear_then_front": [
+        6.812,
+        25.613
+      ]
+    }
+  },
+  "values_native_384x256": {
+    "observed_rim_center_span_px": 91.325,
+    "target_rim_center_span_px": 100.766,
+    "raw_side_margins_px": [
+      79,
+      80
+    ],
+    "frozen_target_bumper_points_rear_then_front": [
+      [
+        81.0,
+        118.0
+      ],
+      [
+        302.0,
+        134.0
+      ]
+    ],
+    "aligned_bumper_points_rear_then_front": [
+      [
+        79.924,
+        124.726
+      ],
+      [
+        325.393,
+        144.43
+      ]
+    ]
+  },
+  "manual_point_sensitivity": {
+    "purpose": "Additional numerical check, with the frozen gate unaltered.",
+    "considered_729_offsets_for_actual_two_rim_centers_and_front_bumper_each_coordinate_px": [
+      -1.5,
+      0,
+      1.5
+    ],
+    "observed_minimum_and_maximum_front_bumper_residual_px": [
+      15.885,
+      36.176
+    ]
+  },
+  "plan_states": {
+    "reference_54": "rejected",
+    "supported_frames": 25,
+    "new_supported_frames": 0,
+    "ready_for_full_cpu_rgb_trial": false
+  },
+  "allowed_to_use_f054_for_full_reprojection": false,
+  "full_vehicle_variant_outputs": 0,
+  "public_reference_sha256": "04fc7b585b627a51aaa63ce18971d124744c4023dbd65ef8ea5cf1674c9a67a3",
+  "board_sha256": "c856b2e73cc302c5c7ef27da197eeca15488bda9800119a2b47ce4cc7ce47b0c"
+}

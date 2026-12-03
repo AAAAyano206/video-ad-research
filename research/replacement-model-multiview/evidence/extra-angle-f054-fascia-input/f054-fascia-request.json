@@ -1,0 +1,291 @@
+{
+  "scope": "CPU-prepared condition for a single f54 fascia PNG, without whole-car generation",
+  "mother_frame": 54,
+  "mother_seconds": 2.25,
+  "mother_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "projection": {
+    "original_camera_pose": [
+      0.15700455190476212,
+      0.7011537100000009,
+      -0.036477200952381,
+      -1.3186254142857161,
+      0.927715043809525,
+      6.72138463095239
+    ],
+    "original_full_white_image_sha256": "156e4b02653f26e543e09625b31d896597d8e5664fa9e4d307993f0438a5ed20",
+    "mesh_sha256": "ebee0b15f33ea53442b8f0b803cceacba636f935bdc89b78220f4d18671b408c",
+    "native_384x256_clip_polygon_xy": [
+      [
+        210,
+        109
+      ],
+      [
+        226,
+        103
+      ],
+      [
+        248,
+        101
+      ],
+      [
+        270,
+        102
+      ],
+      [
+        290,
+        109
+      ],
+      [
+        308,
+        119
+      ],
+      [
+        310,
+        147
+      ],
+      [
+        304,
+        161
+      ],
+      [
+        281,
+        172
+      ],
+      [
+        253,
+        177
+      ],
+      [
+        224,
+        176
+      ],
+      [
+        224,
+        160
+      ],
+      [
+        220,
+        147
+      ],
+      [
+        210,
+        141
+      ]
+    ],
+    "native_to_request": {
+      "uniform_scale": 2.53,
+      "shift_xy": [
+        -465.79999999999995,
+        -221.14
+      ]
+    },
+    "request_to_native": {
+      "uniform_scale": 0.3952569169960475,
+      "shift_xy": [
+        184.11067193675888,
+        87.40711462450594
+      ]
+    },
+    "target_bounds_xyxy_exclusive": [
+      65,
+      36,
+      301,
+      223
+    ],
+    "near_bumper_outer_corner_native_xy": [
+      302,
+      134.0
+    ],
+    "near_bumper_outer_corner_request_xy": [
+      298.26,
+      117.88
+    ]
+  },
+  "picture_1": {
+    "file": "picture-1-f054-white-fascia.png",
+    "sha256": "cbd838a1bec605125771480043a1d9303aa2124edb52862dbc06604dd0df6da2",
+    "role": "precise f54 fascia only"
+  },
+  "picture_2": {
+    "file": "picture-2-f054-actual-fascia-materials.png",
+    "sha256": "cefa467922b1e219cb6e0704dae38003068e0bafcbd18071a044523cccf40a0e",
+    "role": "real f54 H3 material swatches only",
+    "donor_png_sha256": "04fc7b585b627a51aaa63ce18971d124744c4023dbd65ef8ea5cf1674c9a67a3",
+    "donor_prompt_id": "65bcd3d6-c2b4-461c-8220-84e83143b66c",
+    "material_crops": [
+      {
+        "label": "f54_silver_clearcoat",
+        "source_xyxy_exclusive": [
+          235,
+          123,
+          257,
+          135
+        ],
+        "source_crop_rgb_sha256": "31225b2e3580cccb855a0a09358037eb847365ad4f2446703d76bc064354cd3a",
+        "destination_xyxy_exclusive": [
+          51,
+          41,
+          139,
+          89
+        ]
+      },
+      {
+        "label": "f54_grille_mesh",
+        "source_xyxy_exclusive": [
+          258,
+          144,
+          287,
+          157
+        ],
+        "source_crop_rgb_sha256": "9eb14ec759bfe4ca97d35e3478f2793ae1d5e7992cd613f1efa262e564fe89f4",
+        "destination_xyxy_exclusive": [
+          226,
+          39,
+          342,
+          91
+        ]
+      },
+      {
+        "label": "f54_lower_intake_material",
+        "source_xyxy_exclusive": [
+          210,
+          160,
+          237,
+          172
+        ],
+        "source_crop_rgb_sha256": "e745fa339467736c435d6af30192ed4a8b6214c8b74fd9d92579466ab16b16ba",
+        "destination_xyxy_exclusive": [
+          41,
+          162,
+          149,
+          210
+        ]
+      },
+      {
+        "label": "f54_near_headlamp_led_signature",
+        "source_xyxy_exclusive": [
+          204,
+          137,
+          241,
+          147
+        ],
+        "source_crop_rgb_sha256": "30d9827d39c3b97989d36b1dcbbeb117a918853dec6e2adda6d9007169fe10f6",
+        "destination_xyxy_exclusive": [
+          210,
+          166,
+          358,
+          206
+        ]
+      }
+    ],
+    "separate_bicubic_tile_scale": 4,
+    "whole_vehicle_body_or_wheels_visible": false
+  },
+  "previous_cpu_correction": {
+    "prior_evidence_sha256": "af142d7bd57466de08eb154fcb697c3d971f1d969e7a9fe1bc5d3cdfa3a11c1f",
+    "unresolved_parts": [
+      "near headlamp inner tip",
+      "grille upper corner",
+      "lower intake lobe"
+    ],
+    "layout_pixels_without_actual_donor": 109,
+    "layout_pixels": 5322,
+    "connected_gaps_all_sizes": 5,
+    "connected_gaps_of_at_least_4_pixels": 2,
+    "connected_gap_sizes_native_px": [
+      89,
+      15,
+      3,
+      1,
+      1
+    ]
+  },
+  "pending_trial": {
+    "mother_frame": 54,
+    "mode": "png",
+    "prompt": "Produce one photorealistic close-up of an isolated silver sedan front-fascia panel, on the exact neutral light-gray canvas of <Picture 1>. <Picture 1> is the only geometry guide: keep its camera angle, perspective, exact panel silhouette, visual scale and position, the near headlamp position, grille center, lower intake position and outer bumper corner. Finish exactly the visible white face and hood strip in <Picture 1>, leaving the surrounding gray blank. Keep the clipped left and lower boundaries, without extending the painted part beyond them. <Picture 2> contains separate material close-ups from the same silver sedan. Use its dark honeycomb grille texture, thin white LED headlamp signature, black intake and silver clearcoat, at the scale of the geometry in <Picture 1>. Do not reproduce the arrangement of the material tiles. The output contains only this one front panel, never a complete car, wheel, tire, glass, side door, background scenery, cast shadow, labels or text. No rescaling or reframing.",
+    "retain_for_comparison": {
+      "seed": 2012134,
+      "h3_output_extract_frame": 48,
+      "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "steps": 4
+    }
+  },
+  "independent_landmarks": {
+    "near_lamp_wheel_side_end": {
+      "original_native_projection_xy": [
+        219,
+        137
+      ],
+      "request_canvas_xy": [
+        88.27,
+        125.47
+      ]
+    },
+    "near_lamp_grille_side_end": {
+      "original_native_projection_xy": [
+        259,
+        138
+      ],
+      "request_canvas_xy": [
+        189.47,
+        128.0
+      ]
+    },
+    "intake_lobe_wheel_side_tip": {
+      "original_native_projection_xy": [
+        242,
+        160
+      ],
+      "request_canvas_xy": [
+        146.46,
+        183.66
+      ]
+    },
+    "intake_lobe_grille_side_tip": {
+      "original_native_projection_xy": [
+        258,
+        164
+      ],
+      "request_canvas_xy": [
+        186.94,
+        193.78
+      ]
+    },
+    "grille_near_top_corner": {
+      "original_native_projection_xy": [
+        267,
+        135
+      ],
+      "request_canvas_xy": [
+        209.71,
+        120.41
+      ]
+    }
+  },
+  "review": {
+    "use_original_output_at_384x256_without_rescaling_or_fit": true,
+    "max_landmark_error_request_px": 8.0,
+    "equivalent_original_native_px": 3.162,
+    "required_visible_parts": [
+      "near headlamp with both tips",
+      "real H3 LED profile",
+      "same honeycomb grille",
+      "same black lower intake",
+      "silver clearcoat",
+      "complete approved bumper corner and clean edge"
+    ],
+    "preserve_exact_native_placement_and_exclude": [
+      "wheels",
+      "tire contacts",
+      "windows",
+      "doors",
+      "entire car",
+      "cast shadow"
+    ],
+    "test_composite_only_after_local_approval": "Place output at exact inverse affine, retain wheel/body pixels, show front seam and view consistency separately."
+  },
+  "new_model_calls": 0,
+  "new_generated_outputs": 0,
+  "board_sha256": "08800635440c9f5c63c3600118f7da909326b6cb4293cbfea32eb5560a633b92"
+}
