@@ -11,6 +11,8 @@ const fps = 24;
 const stepLabels = ['母版与目标', '跟踪与区域', 'H3 潜空间', 'Hypit 交付', '同秒验收'];
 const sequences = {
   wheel: {
+    title: '轮毂替换验证',
+    description: '同一条母版换成五组分叉轮辐。同步查看旋转、轮拱遮挡和接地。',
     source: 'wheel-master.mp4',
     markers: [[24, '1.00 秒 · 车轮接地'], [55, '2.29 秒 · 轮辐转动'], [134, '5.58 秒 · 前后轮放大']],
     receipt: 'wheel-receipt.json',
@@ -28,24 +30,27 @@ const sequences = {
     ],
   },
   paint: {
+    title: '换漆同秒对照',
+    description: '左侧是原母版。右侧十种车漆均使用同一档「琥珀逆光」，可直接比较颜色和反光。',
     source: 'paint-master.mp4',
     markers: [[24, '1.00 秒 · 远景'], [95, '3.96 秒 · 门板亮带'], [134, '5.58 秒 · 机盖及车门']],
     receipt: 'paint-receipt.json',
     steps: [
-      ['十种车漆 × 十种光色', '冻结同一条 6 秒母版。100 个订单只改车漆与场景光色，保留原车型、司机、环境、运镜和音轨。用右侧菜单切换两条已交付样片。'],
+      ['十种车漆 × 十种光色', '同一条 6 秒母版派生 100 个订单，保留原车型、司机、环境、运镜和音轨。右侧可切换同一光色下的十条实际成片。'],
       ['分开处理颜色和反光', '跟踪车身可漆区域，沿用原车门板和机盖的反射运动。共享基准方案保留窗、轮毂和灯缘，按不同漆色控制暗部和高光。'],
       ['共享参考，逐条解码', '原 H3 VAE 把参考编码为可复用的变化，按订单组合车漆和光色潜变量，通过 ModelArts 分别解码 100 条。隔离秩三补偿在研究任务中生效。'],
       ['100 条实文件经过 Hypit', '303 项本地操作完成成片；每条 576 × 384、24 帧每秒、144 帧。外部 Hypit 调用为零，原声逐样本一致。',
         '<a href="https://github.com/AAAAyano206/video-ad-research/releases/tag/paint-grid-20261203">下载已发布的 100 条完整工作台</a>'],
-      ['主筛查 100/100，附加压测 75/100', '这 100 条覆盖同一母版的研究验收。在更严格的跨漆色压测下有 75 条通过，商业签收和跨母版迁移还需独立验证。',
-        '<a href="assets/paint-receipt.json">打开 100 条验收与文件指纹</a>', 'paint-grid.jpg', '100 条 Hypit 实片的 5.58 秒同帧图'],
+      ['主筛查 100/100，附加压测 75/100', '当前展示的十条物料均通过附加压测。整个百条批次的严格色度压测通过 75 条。',
+        '<a href="#batch">查看 100 条同秒总览</a> <a href="assets/paint-receipt.json">打开百条验收与文件回执</a>'],
     ],
   },
 };
 
-let active = 'wheel';
+let active = 'paint';
 let currentStep = 0;
 let desiredTime = 0;
+let preview = false;
 let playing = false;
 let raf;
 
@@ -67,10 +72,11 @@ function halt() {
   cancelAnimationFrame(raf);
   source.pause();
   delivery.pause();
-  play.textContent = '同步播放';
+  play.textContent = preview ? '从头播放' : '同步播放';
 }
 
 function seek(frame) {
+  preview = false;
   halt();
   desiredTime = Number(frame) / fps;
   [source, delivery].forEach((video) => {
@@ -95,7 +101,7 @@ function status(text) {
 
 function syncPlay() {
   if (playing) return halt();
-  if (source.ended || delivery.ended || desiredTime >= 5.99) seek(0);
+  if (preview || source.ended || delivery.ended || desiredTime >= 5.99) seek(0);
   if (source.readyState < 1 || delivery.readyState < 1) return status('正在读取本地视频，请稍后再点播放。');
   status('');
   playing = true;
@@ -125,7 +131,7 @@ function refreshVideos(resetMaster) {
   }
   delivery.poster = `assets/${clip.poster}`;
   delivery.src = `assets/${clip.file}`;
-  find('variant-name').textContent = clip.title;
+  find('variant-name').textContent = active === 'paint' ? `Hypit 成片 · ${clip.title}` : clip.title;
   find('asset-error').hidden = true;
   status('');
   updateClock(desiredTime);
@@ -150,6 +156,8 @@ function switchSequence(value) {
   });
   find('paint-choice').hidden = active === 'wheel';
   const sequence = sequences[active];
+  find('play-title').textContent = sequence.title;
+  find('play-description').textContent = sequence.description;
   find('markers').replaceChildren(...sequence.markers.map(([frame, label]) => {
     const button = document.createElement('button');
     button.type = 'button';
@@ -163,6 +171,9 @@ function switchSequence(value) {
   find('receipt-file').href = `assets/${sequence.receipt}`;
   renderStep(0);
   refreshVideos(true);
+  seek(134);
+  preview = true;
+  play.textContent = '从头播放';
 }
 
 function initialize() {
@@ -181,17 +192,10 @@ function initialize() {
     return button;
   }));
   document.querySelectorAll('.tab').forEach((button) => button.addEventListener('click', () => switchSequence(button.dataset.demo)));
-  find('open-wheel-job').addEventListener('click', (event) => {
-    event.preventDefault();
-    if (active !== 'wheel') switchSequence('wheel');
-    halt();
-    renderStep(1);
-    find('step-view').querySelector('details').open = true;
-    find('steps').querySelector('[data-step="1"]').focus({preventScroll: true});
-    find('steps').scrollIntoView({block: 'start'});
-  });
   [source, delivery].forEach((video) => {
-    video.addEventListener('loadedmetadata', () => { video.currentTime = desiredTime; });
+    video.addEventListener('loadedmetadata', () => {
+      if (desiredTime > 0) video.currentTime = desiredTime;
+    });
     video.addEventListener('error', () => { find('asset-error').hidden = false; });
     video.addEventListener('ended', () => { halt(); updateClock(6); });
   });
@@ -203,23 +207,6 @@ function initialize() {
     event.currentTarget.setAttribute('aria-pressed', String(!source.muted));
     event.currentTarget.textContent = source.muted ? '打开原声' : '静音';
   });
-  if (manifest.cost) {
-    find('cost-cards').replaceChildren(...manifest.cost.cards.map(({title, lines}) => {
-      const card = document.createElement('article');
-      const heading = document.createElement('h3');
-      heading.textContent = title;
-      card.append(heading);
-      lines.forEach(({heading: label, value}) => {
-        const row = document.createElement('p');
-        const strong = document.createElement('strong');
-        strong.textContent = label;
-        row.append(strong, `　${value}`);
-        card.append(row);
-      });
-      return card;
-    }));
-    find('cost-note').textContent = manifest.cost.note;
-  }
   if (manifest.reference) {
     const {files, elapsed} = manifest.reference;
     find('h3-example-source').src = `assets/${files.source}`;
@@ -227,7 +214,7 @@ function initialize() {
     find('h3-example-receipt').textContent = `ModelArts 原 H3 Ref2VA · 4 步 · 384 × 256 PNG · 本次端到端取图 ${elapsed.toFixed(3)} 秒。`;
     find('h3-example').hidden = false;
   }
-  switchSequence('wheel');
+  switchSequence('paint');
 }
 
 initialize();

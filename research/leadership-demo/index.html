@@ -4,40 +4,54 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>汽车广告 · 母版派生演示</title>
+  <title>汽车广告 · 同母版换漆</title>
   <link rel="stylesheet" href="style.css">
   <script defer src="snapshot.js"></script>
   <script defer src="demo.js"></script>
 </head>
 <body>
   <header class="masthead wrap">
-    <a class="brand" href="#top"><span aria-hidden="true"></span>汽车广告研究</a>
-    <nav aria-label="演示目录"><a href="#playback">实操</a><a href="#design">设计</a><a href="#cost">耗时与成本</a><a href="#presenter">讲解稿</a></nav>
+    <a class="brand" href="#top"><span aria-hidden="true"></span>汽车广告换漆</a>
+    <nav aria-label="演示目录"><a href="#playback">换漆对照</a><a href="#batch">百条结果</a><a href="#cost">耗时与成本</a></nav>
   </header>
   <main class="wrap" id="top">
     <section class="intro" aria-labelledby="title">
-      <div><p class="mode"><span aria-hidden="true"></span>已完成作业 · 离线回放</p><h1 id="title">一条母版，<br><em>按需派生广告镜头。</em></h1><p class="lead">母版锁定运镜和原声。目标参考决定改哪里，原 H3 在 ModelArts 上完成潜空间编辑，Hypit 输出可以审片的文件。</p></div>
-      <dl class="hero-numbers"><div><dt>100</dt><dd>条同源换漆与光色交付</dd></div><div><dt>1</dt><dd>条轮毂替换完整样片</dd></div><div><dt>0</dt><dd>次派生时新增文生视频调用</dd></div></dl>
+      <div><h1 id="title">一条母版，<br><em>十种车漆。</em></h1><p class="lead">保留同一辆车、同一段运镜和原声。用原 H3 在 ModelArts 上编辑车漆与光色，再由 Hypit 交付完整视频。</p></div>
+      <dl class="hero-numbers"><div><dt>100</dt><dd>条实际交付 · 10 种车漆 × 10 种光色</dd></div><div><dt>6 秒</dt><dd>每条成片 · 144 帧</dd></div><div><dt>0</dt><dd>次变体阶段新增文生视频调用</dd></div></dl>
     </section>
 
     <section class="panel" id="playback" aria-labelledby="play-title">
-      <div class="section-head"><div><h2 id="play-title">实操回放</h2><p>先看同秒整片，再沿下方步骤查看输入、作业和验收。</p></div><div class="switch" role="group" aria-label="切换实验样片"><button type="button" class="tab active" data-demo="wheel" aria-pressed="true">换轮毂</button><button type="button" class="tab" data-demo="paint" aria-pressed="false">100 条换漆</button></div></div>
+      <div class="section-head"><div><h2 id="play-title">换漆同秒对照</h2><p id="play-description">左侧是原母版。右侧十种车漆均使用同一档「琥珀逆光」，可直接比较颜色和反光。</p></div><div class="switch" role="group" aria-label="切换实验样片"><button type="button" class="tab active" data-demo="paint" aria-pressed="true">换漆对照</button><button type="button" class="tab" data-demo="wheel" aria-pressed="false">轮毂补充</button></div></div>
       <noscript>请在浏览器中启用 JavaScript，以使用同步播放和实验切换。</noscript>
       <p class="notice" id="asset-error" hidden>当前文件夹缺少演示媒体。请打开解压后的完整离线包。</p>
       <div class="players">
-        <figure><video id="master" preload="auto" playsinline muted aria-label="同画幅母版"></video><figcaption><strong>原 H3 母版</strong><span>同画幅</span></figcaption></figure>
-        <figure><video id="variant" preload="auto" playsinline muted aria-label="Hypit 派生成片"></video><figcaption><strong id="variant-name">Hypit 实际交付</strong><label id="paint-choice" hidden>样片 <select id="paint-select" aria-label="选择换漆样片"></select></label></figcaption></figure>
+        <figure><video id="master" preload="auto" playsinline muted aria-label="同画幅母版"></video><figcaption><strong>原 H3 母版</strong><span>银灰原漆 · 原光色</span></figcaption></figure>
+        <figure><video id="variant" preload="auto" playsinline muted aria-label="Hypit 派生成片"></video><figcaption><strong id="variant-name">Hypit 实际交付</strong><label id="paint-choice" hidden>切换车漆 <select id="paint-select" aria-label="选择换漆样片"></select></label></figcaption></figure>
       </div>
       <div class="transport"><button type="button" class="primary" id="play">同步播放</button><label class="scrubber"><span class="visually-hidden">同步时间轴</span><input id="timeline" type="range" min="0" max="143" step="1" value="0"></label><output id="time" for="timeline">0.00 / 6.00 秒</output><button type="button" class="utility" id="audio" aria-pressed="false">打开原声</button></div>
       <div class="markers" id="markers" aria-label="跳转关键时刻"></div>
       <p class="small" id="video-status" role="status" hidden></p>
       <div class="sequence" id="steps" aria-label="实操步骤"></div>
       <div class="step-view" id="step-view" role="region" aria-live="polite" aria-label="所选实操步骤"></div>
-      <details class="technical"><summary>查看带指纹的作业回执</summary><pre id="receipt"></pre><a id="receipt-file" href="assets/wheel-receipt.json">打开完整原始回执</a></details>
+      <details class="technical"><summary>查看作业与文件回执</summary><pre id="receipt"></pre><a id="receipt-file" href="assets/paint-receipt.json">打开完整回执</a></details>
+    </section>
+
+    <section class="panel" id="batch" aria-labelledby="batch-title">
+      <div class="section-head"><div><h2 id="batch-title">100 条成片同秒总览</h2><p>实际 Hypit 成片的 5.58 秒画面。同一车型、司机、地点和运镜，逐条对照车漆与光色。</p></div></div>
+      <dl class="batch-numbers"><div><dt>100 / 100</dt><dd>主技术筛查通过</dd></div><div><dt>75 / 100</dt><dd>更严格的跨漆色色度压测通过</dd></div><div><dt>900 / 900</dt><dd>配对差异检查通过</dd></div></dl>
+      <figure class="batch-shot"><a href="assets/paint-grid.jpg"><img src="assets/paint-grid.jpg" alt="按十种车漆和十种光色排列的 100 条 Hypit 成片同秒截图" loading="lazy"></a><figcaption>点击查看原尺寸同秒图。</figcaption></figure>
+      <p class="small">本批覆盖单母版研究验证。主筛查覆盖图像、音轨、运镜和保护区域，商业签收与跨母版迁移待独立验证。</p>
+    </section>
+
+    <section class="panel" id="cost" aria-labelledby="cost-title">
+      <div class="section-head"><div><h2 id="cost-title">换漆耗时与成本</h2><p>100 条同母版变体的模型耗时、批量实测、交付和调用量。</p></div></div>
+      <!-- PAINT_COST_DATA -->
     </section>
 
     <section class="panel" id="design" aria-labelledby="design-title">
-      <div class="section-head"><div><h2 id="design-title">从目标参考到可审核成片</h2><p>后续六类替换的设计。每类先用 H3 生成对得上机位的参考图，再锁定该保留的部分。</p></div><span class="pill">后续验证设计</span></div>
+      <h2 id="design-title">其他替换方向</h2>
+      <details class="technical"><summary>查看后续六类替换与 H3 车型参考</summary>
+      <p class="small">每类先用 H3 取得目标参考，再对齐机位和结构，编辑潜空间并核验实片。</p>
       <div class="route" aria-label="派生设计流程"><span>冻结母版</span><span>生成 H3 参考图</span><span>几何配准和遮挡</span><span>原 H3 潜空间编辑</span><span>Hypit 交付验收</span></div>
       <div class="table-scroll"><table><thead><tr><th>替换订单</th><th>H3 参考图要给什么</th><th>实际成片要保住什么</th></tr></thead><tbody>
         <tr><th>车标</th><td>正视徽记、机盖同角度近景</td><td>徽记随视角变形，机盖连续反光</td></tr>
@@ -57,19 +71,7 @@
         <p class="small">先从母版保留道路、护栏和海平线的构图，再让 H3 给出完整车身。参考图中可见两只轮和新的后侧窗。往视频写回前，还要对齐轮心、轮拱和整段运镜。</p>
         <a href="assets/h3-example-receipt.json">打开这张图的生成回执</a>
       </details>
-      <p class="small">本页轮毂的既有参考来自项目绘制的轮辐引导。车标徽记试样和车顶局部几何试样需要用 H3 目标图继续验证迁移。</p>
-    </section>
-
-    <section class="panel" id="cost" aria-labelledby="cost-title">
-      <div class="section-head"><div><h2 id="cost-title">耗时与成本</h2><p>分别核算参考准备、ModelArts 和 Hypit。墙钟时间与工位累计时间各自记录。</p></div><a href="presenter.md" class="text-link">打开讲解稿</a></div>
-      <div class="cost-cards" id="cost-cards"><article><h3>轮毂</h3><p>作业阶段的时间可在实操回执展开。人工标点和引导准备另计。</p></article><article><h3>换漆</h3><p>100 条复用母版处理，逐条 VAE 解码，分组进行 Hypit 交付。</p></article></div>
-      <p class="small" id="cost-note">派生时新增文生视频请求为零。金额需使用实际账单费率；每类新增 H3 图片参考的成本需要单列。</p>
-    </section>
-
-    <section class="panel" id="presenter" aria-labelledby="presenter-title">
-      <div class="section-head"><div><h2 id="presenter-title">现场怎么讲</h2><p>用四分钟走完画面、原理、批量交付和验证边界。</p></div><a href="presenter.md" class="text-link">逐段讲稿</a></div>
-      <ol class="talk"><li><strong>0:00–0:45　先看画面</strong><span>同步播放同母版换轮毂，跳到 5.58 秒看轮拱和接地。</span></li><li><strong>0:45–2:00　点开真实作业</strong><span><a id="open-wheel-job" href="#steps">打开轮毂作业记录</a>，再点 03 看 ModelArts、04 看 Hypit。</span></li><li><strong>2:00–3:00　展示批量结果</strong><span>切换钴蓝与熔岩橙，打开 100 条同秒总图。</span></li><li><strong>3:00–4:00　交代下一步怎么做</strong><span>六类用 H3 参考图做目标，先逐类验收，再积累产能证据。</span></li></ol>
-      <details class="technical"><summary>现场重新生成一条轮毂样片</summary><p class="small">在已有原 H3 ModelArts 实验连接及 Hypit 环境的项目电脑上，从仓库根目录执行。页面里的播放功能复用已经完成的作业记录。</p><pre><code>uv run --offline --python 3.12 --with numpy --with pillow --with opencv-python-headless python research/replacement-wheel/rehearse.py --strength 1.14</code></pre><p class="small">已有相同参数的作业可能读到缓存。终端完成后会给出本次成片路径。已实跑的 1.12 强度用时 53.285 秒，现场耗时会随工位状态变化。</p></details>
+      </details>
     </section>
   </main>
   <footer class="wrap footer"><a href="#top">回到顶部</a><span>汽车广告技术验证</span></footer>
