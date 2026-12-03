@@ -1,0 +1,21 @@
+{
+  "scope": "joint support probe on two actual existing signed guides, without making a combined candidate",
+  "rule": {
+    "minimum_active_mask": 0.12,
+    "minimum_target_rgb_mae": 4.0,
+    "minimum_shared_pixels": 64,
+    "minimum_fraction_of_smaller_active_support": 0.05,
+    "minimum_frames_with_overlapping_active_support": 15,
+    "routing": "Hold for joint effect design when the two perceptible supports overlap in space and time."
+  },
+  "control_sha256": {
+    "environment": "487c006010ef778f1d3847f2d548494d94f44bbb9567f23f1b8aa1f17a49ad58",
+    "weather": "61471ce0ad0344c47d78f68a90f0107708bce961ff6a6d5e3c37633806474a96"
+  },
+  "shared_pixels_median": 22095.0,
+  "shared_pixels_p95": 29440.399999999998,
+  "relative_shared_support_p95": 0.5491357364426102,
+  "substantial_overlap_frames": 144,
+  "opposed_color_targets_inside_the_overlap": 1080,
+  "direct_merge_routed_to_joint_design": true
+}

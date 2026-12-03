@@ -1,0 +1,492 @@
+{
+  "scope": "re-Hypit across two archived H3 masters; independently introduced phase stress controls",
+  "native_jobs_this_round": 0,
+  "word_tokens_this_round": 0,
+  "gates": {
+    "stationary_max_p95_adjacent_deg": 7.0,
+    "stationary_max_p95_drift_deg": 7.0,
+    "stationary_min_phase_pairs": 100,
+    "guard_max_p95_near_rgb": 3.25,
+    "guard_max_p95_other_rgb": 2.5,
+    "changed_rear_core_p50_rgb": 2.5
+  },
+  "coast": {
+    "archived_original_h3_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "original_h3_isolated_latent_sha256": "5114812e3ff9bc5f51eee37c3b40a40b7898fedcdab8133efaab7584030ebec7",
+    "original_h3_isolated_video_sha256": "9a060b26fca374dde4bb547efacfa138871c4db2f7dce1b9727a16c3d29d1dd5",
+    "cached_optical_candidate_sha256": "d1c474b32143bae73e7edd9028d6e5bd4442d7f11b134492fc6f4e1ef043da49",
+    "phase_guide_sha256": "06674a7aa25c65469a3551d69a20c86ab6fee3881095242a9889cbce00b8a08a",
+    "poses_sha256": "02e7ce75d8293c359800b7eb4e3fa528af05041a194ac224b2330d0f4940af0e",
+    "mattes_sha256": "09fa6951c384de353c137cc3765648d1ae80ebe438c207ffac320678ed597c5b",
+    "motion_sha256": "9ed5cb8109cbfdf3dee1dbe1ad8692c4e5bfa48b95a9f7e244e79fc69fe3fd03",
+    "original_h3_isolated_rank": 3,
+    "stock_spoke_preflight": {
+      "front": {
+        "early_resolved_pairs": 27,
+        "early_nonzero_stock_phase_pairs": 0
+      },
+      "rear": {
+        "early_resolved_pairs": 25,
+        "early_nonzero_stock_phase_pairs": 0
+      }
+    },
+    "arms": {
+      "coast-roll": {
+        "phase": {
+          "front": {
+            "guide_clear_frames": 144,
+            "final_clear_frames": 144,
+            "resolved_moving_intervals": 55,
+            "direction_agreement": 1.0,
+            "median_step_error_degrees": 0.7068376516469641,
+            "resolved_rest_intervals": 77,
+            "rest_step_p95_degrees": 0.47026236854370057,
+            "rest_drift_p95_degrees": 0.5180143075523563,
+            "moving_harmonic": 5,
+            "rest_harmonic": 5
+          },
+          "rear": {
+            "guide_clear_frames": 123,
+            "final_clear_frames": 123,
+            "resolved_moving_intervals": 33,
+            "direction_agreement": 1.0,
+            "median_step_error_degrees": 0.5259316760185015,
+            "resolved_rest_intervals": 77,
+            "rest_step_p95_degrees": 0.45612261509707114,
+            "rest_drift_p95_degrees": 0.5580089394059514,
+            "moving_harmonic": 5,
+            "rest_harmonic": 5
+          }
+        },
+        "guards": {
+          "outside": {
+            "frames": 144,
+            "median_rgb_mae": 0.7975072763718316,
+            "p95_rgb_mae": 0.8502700215176621
+          },
+          "front_rim": {
+            "frames": 144,
+            "median_rgb_mae": 33.106431557561564,
+            "p95_rgb_mae": 40.434485482928544
+          },
+          "front_contact": {
+            "frames": 144,
+            "median_rgb_mae": 1.150636802810716,
+            "p95_rgb_mae": 1.4717278719397364
+          },
+          "rear_rim": {
+            "frames": 144,
+            "median_rgb_mae": 29.403480204342273,
+            "p95_rgb_mae": 32.482745381512196
+          },
+          "rear_contact": {
+            "frames": 144,
+            "median_rgb_mae": 1.1545138888888888,
+            "p95_rgb_mae": 1.4476409313725491
+          },
+          "front_arch": {
+            "frames": 135,
+            "median_rgb_mae": 1.2531969309462916,
+            "p95_rgb_mae": 1.5196933775881143
+          },
+          "rear_arch": {
+            "frames": 121,
+            "median_rgb_mae": 1.297979797979798,
+            "p95_rgb_mae": 1.6242424242424243
+          }
+        },
+        "gates": {
+          "outside_continuity": true,
+          "wheel_arch_continuity": true,
+          "tire_to_road_continuity": true,
+          "detected_rim_change": true,
+          "front_rolling_phase": true,
+          "rear_rolling_phase": true,
+          "front_settled_phase": true,
+          "rear_settled_phase": true
+        },
+        "passing_gates": 8,
+        "passes": true,
+        "hypit": {
+          "build": {
+            "name": "coast-roll-b5f248fcd157",
+            "build_id": "bld_20261203T142910778Z_D8B6B88B84",
+            "targets": [
+              "coast-roll"
+            ],
+            "local_operations": 3,
+            "external_provider_requests": 0,
+            "build_wall_s": 75.594,
+            "capabilities": [
+              "inspect-media",
+              "normalize-media",
+              "transform-media"
+            ]
+          },
+          "output": {
+            "file_sha256": "2ef47a7359cb0bd3cc6c5d85b9ea06b21fa440a79cdbe3437216cc1f3048b20a",
+            "hypit_picture_archive_sha256": "28332f5903e5209017c624ca1c95cbd6f9b41e7aec3a672c67e9f99c798e3db2",
+            "decoded_rgb_frames_sha256": "f6a0f6b9adc213ae13e55bf0cd3b21af2862dcd42dd04963a272380eca9d5b53",
+            "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "decoded_frames": 144,
+            "id": "coast-roll",
+            "file": "coast-roll.mp4",
+            "source_sha256": "b5f248fcd15725fb81e434172632d131af37881e95400400db3de2d437692870",
+            "original_input_sha256": "b5f248fcd15725fb81e434172632d131af37881e95400400db3de2d437692870",
+            "hypit_build_id": "bld_20261203T142910778Z_D8B6B88B84",
+            "delivery_crf": 1,
+            "changed_frames_vs_master": 144
+          },
+          "original_audio_pcm_verified": true
+        }
+      },
+      "coast-frozen": {
+        "phase": {
+          "front": {
+            "guide_clear_frames": 144,
+            "final_clear_frames": 144,
+            "resolved_moving_intervals": 55,
+            "direction_agreement": 0.18181818181818182,
+            "median_step_error_degrees": 5.105378846039045,
+            "resolved_rest_intervals": 77,
+            "rest_step_p95_degrees": 0.4740687672761709,
+            "rest_drift_p95_degrees": 0.5188419036612505,
+            "moving_harmonic": 5,
+            "rest_harmonic": 5
+          },
+          "rear": {
+            "guide_clear_frames": 123,
+            "final_clear_frames": 123,
+            "resolved_moving_intervals": 33,
+            "direction_agreement": 0.0,
+            "median_step_error_degrees": 3.505844672681114,
+            "resolved_rest_intervals": 77,
+            "rest_step_p95_degrees": 0.4389269257012842,
+            "rest_drift_p95_degrees": 0.5723953418055302,
+            "moving_harmonic": 5,
+            "rest_harmonic": 5
+          }
+        },
+        "guards": {
+          "outside": {
+            "frames": 144,
+            "median_rgb_mae": 0.7930061084214948,
+            "p95_rgb_mae": 0.8525872836166954
+          },
+          "front_rim": {
+            "frames": 144,
+            "median_rgb_mae": 32.99554911580131,
+            "p95_rgb_mae": 40.49780106516952
+          },
+          "front_contact": {
+            "frames": 144,
+            "median_rgb_mae": 1.122113997113997,
+            "p95_rgb_mae": 1.431007238700565
+          },
+          "rear_rim": {
+            "frames": 144,
+            "median_rgb_mae": 29.39257022409338,
+            "p95_rgb_mae": 32.52188693366084
+          },
+          "rear_contact": {
+            "frames": 144,
+            "median_rgb_mae": 1.1431878306878307,
+            "p95_rgb_mae": 1.4438492063492063
+          },
+          "front_arch": {
+            "frames": 135,
+            "median_rgb_mae": 1.255813953488372,
+            "p95_rgb_mae": 1.5209461899602743
+          },
+          "rear_arch": {
+            "frames": 121,
+            "median_rgb_mae": 1.264367816091954,
+            "p95_rgb_mae": 1.7301587301587302
+          }
+        },
+        "gates": {
+          "outside_continuity": true,
+          "wheel_arch_continuity": true,
+          "tire_to_road_continuity": true,
+          "detected_rim_change": true,
+          "front_rolling_phase": false,
+          "rear_rolling_phase": false,
+          "front_settled_phase": true,
+          "rear_settled_phase": true
+        },
+        "passing_gates": 6,
+        "passes": false,
+        "hypit": {
+          "build": {
+            "name": "coast-frozen-74dafefdd280",
+            "build_id": "bld_20261203T143850422Z_53ECF4A504",
+            "targets": [
+              "coast-frozen"
+            ],
+            "local_operations": 3,
+            "external_provider_requests": 0,
+            "build_wall_s": 39.895,
+            "capabilities": [
+              "inspect-media",
+              "normalize-media",
+              "transform-media"
+            ]
+          },
+          "output": {
+            "file_sha256": "5e7a7d204457a248ccd89c147b1c91b0cb20ac056b28ef6dfe2631aaa27df590",
+            "hypit_picture_archive_sha256": "7cb2af060ccdab790c3638e64070a5c031205f30bdb59f182efb0d1bf9deb495",
+            "decoded_rgb_frames_sha256": "8ff4b0cd18209a85eff98fc8d6b4f7e21502351125c12aeb0e0ba681f285c225",
+            "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "decoded_frames": 144,
+            "id": "coast-frozen",
+            "file": "coast-frozen.mp4",
+            "source_sha256": "74dafefdd280666e571c126f6d7c6e3287b8dd18f0508b870dfd0200b71b4799",
+            "original_input_sha256": "74dafefdd280666e571c126f6d7c6e3287b8dd18f0508b870dfd0200b71b4799",
+            "hypit_build_id": "bld_20261203T143850422Z_53ECF4A504",
+            "delivery_crf": 1,
+            "changed_frames_vs_master": 144
+          },
+          "original_audio_pcm_verified": true
+        }
+      },
+      "coast-reversed": {
+        "phase": {
+          "front": {
+            "guide_clear_frames": 144,
+            "final_clear_frames": 144,
+            "resolved_moving_intervals": 55,
+            "direction_agreement": 0.0,
+            "median_step_error_degrees": 11.370439617713554,
+            "resolved_rest_intervals": 77,
+            "rest_step_p95_degrees": 0.4691780249382136,
+            "rest_drift_p95_degrees": 0.5193093368602323,
+            "moving_harmonic": 5,
+            "rest_harmonic": 5
+          },
+          "rear": {
+            "guide_clear_frames": 123,
+            "final_clear_frames": 123,
+            "resolved_moving_intervals": 33,
+            "direction_agreement": 0.0,
+            "median_step_error_degrees": 6.366677376807502,
+            "resolved_rest_intervals": 77,
+            "rest_step_p95_degrees": 0.4532840128348767,
+            "rest_drift_p95_degrees": 0.5237235366263959,
+            "moving_harmonic": 5,
+            "rest_harmonic": 5
+          }
+        },
+        "guards": {
+          "outside": {
+            "frames": 144,
+            "median_rgb_mae": 0.793206163566929,
+            "p95_rgb_mae": 0.85249858949992
+          },
+          "front_rim": {
+            "frames": 144,
+            "median_rgb_mae": 33.02025367537891,
+            "p95_rgb_mae": 40.427145211232045
+          },
+          "front_contact": {
+            "frames": 144,
+            "median_rgb_mae": 1.1521464646464645,
+            "p95_rgb_mae": 1.4576388888888887
+          },
+          "rear_rim": {
+            "frames": 144,
+            "median_rgb_mae": 29.39427849059966,
+            "p95_rgb_mae": 32.495548387096775
+          },
+          "rear_contact": {
+            "frames": 144,
+            "median_rgb_mae": 1.1565563725490198,
+            "p95_rgb_mae": 1.4783854166666668
+          },
+          "front_arch": {
+            "frames": 135,
+            "median_rgb_mae": 1.2365296803652968,
+            "p95_rgb_mae": 1.6476129032258064
+          },
+          "rear_arch": {
+            "frames": 121,
+            "median_rgb_mae": 1.2325581395348837,
+            "p95_rgb_mae": 1.7342342342342343
+          }
+        },
+        "gates": {
+          "outside_continuity": true,
+          "wheel_arch_continuity": true,
+          "tire_to_road_continuity": true,
+          "detected_rim_change": true,
+          "front_rolling_phase": false,
+          "rear_rolling_phase": false,
+          "front_settled_phase": true,
+          "rear_settled_phase": true
+        },
+        "passing_gates": 6,
+        "passes": false,
+        "hypit": {
+          "build": {
+            "name": "coast-reversed-bc96a862df24",
+            "build_id": "bld_20261203T143946235Z_698C8790FC",
+            "targets": [
+              "coast-reversed"
+            ],
+            "local_operations": 3,
+            "external_provider_requests": 0,
+            "build_wall_s": 4.244,
+            "capabilities": [
+              "inspect-media",
+              "normalize-media",
+              "transform-media"
+            ]
+          },
+          "output": {
+            "file_sha256": "c0985cc4a46a8bf138a092c2253bc0c2a952849b2a76b1bbda8bee582977d031",
+            "hypit_picture_archive_sha256": "eda83c30504b6531e8595ac622cfbea1294a997932da8a8f89ff7eb3bdf551aa",
+            "decoded_rgb_frames_sha256": "dda53c38594a740edce6124f3a8c2dca29629514c9a94da27c68f0a32c80e952",
+            "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+            "decoded_frames": 144,
+            "id": "coast-reversed",
+            "file": "coast-reversed.mp4",
+            "source_sha256": "bc96a862df24455d2765cbffa8cf40e16cf079ba08894e968aac6d645d7e832a",
+            "original_input_sha256": "bc96a862df24455d2765cbffa8cf40e16cf079ba08894e968aac6d645d7e832a",
+            "hypit_build_id": "bld_20261203T143946235Z_698C8790FC",
+            "delivery_crf": 1,
+            "changed_frames_vs_master": 144
+          },
+          "original_audio_pcm_verified": true
+        }
+      }
+    },
+    "comparison_master_sha256": "d59a2ab436a5612512cd5f20715520f1c5bde4b73cc943531826ff83635c4738"
+  },
+  "tram": {
+    "archived_original_h3_master_sha256": "b745cbe2f9051159fd8ac7c5234a49e6b2d59a5e379848d6eee4c55b25d0ef48",
+    "original_h3_isolated_latent_sha256": "5cbb127d76b681f23b92daf9f954ef216ad1cd60c4ea490b2e0dfa7af2d5590c",
+    "original_h3_isolated_video_sha256": "d8966a9658f26299c5a9ea472fdb0a584d4522d1c33b9cca35ac6a4752c3b5f6",
+    "cached_optical_candidate_sha256": "9bbf3f88d1c9388284095e6b8a3e81ee90e7875b2eaec9fa1f63510b84235a07",
+    "original_h3_isolated_rank": 3,
+    "source_phase_is_neutral": true,
+    "source_did_not_establish_roll": true,
+    "arms": {
+      "tram-hold": {
+        "phase": {
+          "common_clear_frames": 144,
+          "phase_pairs": 143,
+          "stationary_step_p95_deg": 0.5200548024295225,
+          "stationary_drift_p95_deg": 0.7298003624613225
+        },
+        "guard_p95_rgb": {
+          "arch": 1.3348484848484847,
+          "tire": 1.2533803936624162,
+          "road_contact": 0.5131701517832306,
+          "front_held": 1.3608171297361944,
+          "outside": 1.0285371545576003
+        },
+        "rim_change_p50_rgb": 65.60240440374216,
+        "gates": {
+          "wheel_face_is_edited": true,
+          "protected_body_and_other_wheel": true,
+          "protected_contact_tire_and_arch": true,
+          "minimum_phase_pairs": true,
+          "low_step_when_held": true,
+          "low_drift_when_held": true
+        },
+        "passes": true,
+        "hypit": {
+          "build": {
+            "name": "tram-hold-48842aa2a429",
+            "build_id": "bld_20261203T144024423Z_5BDCB1C816",
+            "targets": [
+              "tram-hold"
+            ],
+            "local_operations": 3,
+            "external_provider_requests": 0,
+            "build_wall_s": 25.704,
+            "capabilities": [
+              "inspect-media",
+              "normalize-media",
+              "transform-media"
+            ]
+          },
+          "output": {
+            "file_sha256": "279858c0f666f5bbd95ddf2adf7281cdee54cb79e07e0b24e70ab818e21b6be7",
+            "hypit_picture_archive_sha256": "5a03386bc03e214a5e980ada4fda149289e6dada2b967d42d554ce65e9c1c7b3",
+            "decoded_rgb_frames_sha256": "57adcd0db69f37b4cd78ae53a468946ad23932d17d3018e62ce0e3d245b2bc56",
+            "decoded_pcm_sha256": "89dd246c519527a8a2a8c38c6bbc5e3ec7670a48d6f882c570c5ea29648f5979",
+            "decoded_frames": 144,
+            "id": "tram-hold",
+            "file": "tram-hold.mp4",
+            "source_sha256": "48842aa2a4291977e1fdebee82e0d18e7a8b3d080bcf1fee58a2c6ec8ec2689d",
+            "original_input_sha256": "48842aa2a4291977e1fdebee82e0d18e7a8b3d080bcf1fee58a2c6ec8ec2689d",
+            "hypit_build_id": "bld_20261203T144024423Z_5BDCB1C816",
+            "delivery_crf": 1,
+            "changed_frames_vs_master": 144
+          },
+          "original_audio_pcm_verified": true
+        }
+      },
+      "tram-false-spin": {
+        "phase": {
+          "common_clear_frames": 144,
+          "phase_pairs": 143,
+          "stationary_step_p95_deg": 13.487642988350986,
+          "stationary_drift_p95_deg": 35.30271667806845
+        },
+        "guard_p95_rgb": {
+          "arch": 1.4054255319488322,
+          "tire": 1.3152800303403664,
+          "road_contact": 0.5173541586606172,
+          "front_held": 1.404835730700485,
+          "outside": 1.0704412027613928
+        },
+        "rim_change_p50_rgb": 64.80086833851621,
+        "gates": {
+          "wheel_face_is_edited": true,
+          "protected_body_and_other_wheel": true,
+          "protected_contact_tire_and_arch": true,
+          "minimum_phase_pairs": true,
+          "low_step_when_held": false,
+          "low_drift_when_held": false
+        },
+        "passes": false,
+        "hypit": {
+          "build": {
+            "name": "tram-false-spin-a9d0ce34859c",
+            "build_id": "bld_20261203T144111927Z_4B6D9F071F",
+            "targets": [
+              "tram-false-spin"
+            ],
+            "local_operations": 3,
+            "external_provider_requests": 0,
+            "build_wall_s": 15.498,
+            "capabilities": [
+              "inspect-media",
+              "normalize-media",
+              "transform-media"
+            ]
+          },
+          "output": {
+            "file_sha256": "6ad030ac8a403e44c8a5832025ecd315c8a22a279d7c0960614f3e257537676f",
+            "hypit_picture_archive_sha256": "643ac23a49af460313ba1afa77f4a072cba471d38b339db0da0b22eee418efe2",
+            "decoded_rgb_frames_sha256": "62a2a60e474568150d79fbfe4ab54495ab73be4411ca82cf57b8e5fa1661e24d",
+            "decoded_pcm_sha256": "89dd246c519527a8a2a8c38c6bbc5e3ec7670a48d6f882c570c5ea29648f5979",
+            "decoded_frames": 144,
+            "id": "tram-false-spin",
+            "file": "tram-false-spin.mp4",
+            "source_sha256": "a9d0ce34859c869bb28251a44c61b6636592c203196a91c6c334f73358da42c2",
+            "original_input_sha256": "a9d0ce34859c869bb28251a44c61b6636592c203196a91c6c334f73358da42c2",
+            "hypit_build_id": "bld_20261203T144111927Z_4B6D9F071F",
+            "delivery_crf": 1,
+            "changed_frames_vs_master": 144
+          },
+          "original_audio_pcm_verified": true
+        }
+      }
+    },
+    "injected_negative_control_rotation_rad_per_frame": 0.21,
+    "comparison_master_sha256": "b9fa94766bdb10bc738864ce9b732beffeae28d70ec25b96afc703d45af481a6"
+  },
+  "acceptance_control_pass": true
+}

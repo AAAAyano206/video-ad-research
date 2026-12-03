@@ -1,0 +1,464 @@
+{
+  "scope": "one alternate 384x256 H3 Ref2VA exposure, three cobalt target strengths; linked to the 100-order silver parent, distinct frame content",
+  "original_model_receipt_sha256": "4432c712b0c69650f8f0da7e35940f45d34817675ad38256e9db75d332520954",
+  "original_source_sha256": "f6b99d9ac9d88d3bdb25c474e5155072f0b5f20895461e1fc82533d33959c28a",
+  "related_silver_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "rubric_sha256": "196c4bb0292370d2b1384593e1ca65e77cd6b213356a512a0d94284c92f24dad",
+  "arm": 1,
+  "media_delivery_seconds_wall": 32.78,
+  "new_video_model_calls": 0,
+  "new_vae_calls": 0,
+  "actual_hypit_builds": 3,
+  "hypit_delivery_sha256": "dd82a999b311261a1aa318c489393ad543849b6d9ec1505dc34ee871b9cfe4a9",
+  "mother": {
+    "file_sha256": "13568fe3d80aa3ff3469feb459001c6ef8df4e3c29c5a34193d11bf49773085f",
+    "hypit_picture_archive_sha256": "b6c83f3b17454ce7e996bebcb2300536a976a924df89bde9dd0fb34e3bf47a67",
+    "decoded_rgb_frames_sha256": "dfc74fd20b1a8a3f96eace772f87ae4891ca81ed3419f95cc5384ed0d12cf365",
+    "decoded_pcm_sha256": "c4cd1cf08b555988e0ef537b92a45eca07e3caaaf2c2b1678792658379efbf11",
+    "decoded_frames": 144,
+    "source_sha256": "f6b99d9ac9d88d3bdb25c474e5155072f0b5f20895461e1fc82533d33959c28a",
+    "hypit_build_id": "bld_20261203T135952234Z_5FBDBB625E",
+    "file": "master.mp4"
+  },
+  "scope_limits": [
+    "related same-coast camera and car, not an independent new location",
+    "one dark base coat, three versions of one cobalt family",
+    "same-shot authored color guides are grade targets, not ground-truth reflectance"
+  ],
+  "orders": {
+    "balanced": {
+      "outside_support_pre_encode_changed_pixels": 0,
+      "native": {
+        "validated_input_sha256": {
+          "scope.npz": "df8fa470f65de1b0400449120be67f2a9aed7f074c4cef52e165b4befc92c4e7",
+          "source/reference.mp4": "67017956dcc59f8e1d222cbf142a690486eb0327b73e760229d231db4aab4168",
+          "source/code.latent": "abda0fbae4859bbe64b140a6263d32d879a06f257c69e65c290ac6397da08e98",
+          "source/hero.mp4": "fdd47fe276c37f6384a6d2d5b17ec236132d12cf0767cd7c8e6b0ec78506016a",
+          "guide/reference.mp4": "90abaa8987a381e353d8dfc29d19f3d6ff7abfd78c289a8ea2cb07930344f2a9",
+          "guide/code.latent": "a45fe28c9d6d331a93697de8098e83378085a56c254db6db4eee466b456d3621",
+          "trial/edited.latent": "b3890407b1ba19d2304c50258e0c687c573837bc8529b0dd229bed0c025b6c14",
+          "trial/hero.mp4": "df56a66327ec4e8620fbec7409e2dde7b5c20c3e7d7c01dfae503e4cd3d1c10e",
+          "raw/variant-001.mp4": "734dca9ee678c7f71dbae7d45af514b40845d33000bec0c2c6195be59353d57d",
+          "delivery/variants/variant-001.mp4": "563afb0dbcd237045ca6c698b19541bb192e688d3dce3c8a12da8d04dd03a7c4"
+        },
+        "older_hypit_sha256": "563afb0dbcd237045ca6c698b19541bb192e688d3dce3c8a12da8d04dd03a7c4",
+        "archive_scope_sha256": "df8fa470f65de1b0400449120be67f2a9aed7f074c4cef52e165b4befc92c4e7",
+        "rank_one_projection": {
+          "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+          "projection": "post_quant_conv",
+          "rank": 1,
+          "relative_change": 0.011153117390633821,
+          "test_cells": 689,
+          "guard_activation_rmse_before": 0.00435753382491422,
+          "guard_activation_rmse_after": 0.00424842114070635,
+          "equivalence_abs_max": 1.56858880190347e-08
+        },
+        "native_jobs": {
+          "source": {
+            "input_sha256": "67017956dcc59f8e1d222cbf142a690486eb0327b73e760229d231db4aab4168",
+            "output_sha256": "abda0fbae4859bbe64b140a6263d32d879a06f257c69e65c290ac6397da08e98",
+            "seconds": 3.032
+          },
+          "guide": {
+            "input_sha256": "90abaa8987a381e353d8dfc29d19f3d6ff7abfd78c289a8ea2cb07930344f2a9",
+            "output_sha256": "a45fe28c9d6d331a93697de8098e83378085a56c254db6db4eee466b456d3621",
+            "seconds": 2.033
+          },
+          "source_decode": {
+            "input_sha256": "abda0fbae4859bbe64b140a6263d32d879a06f257c69e65c290ac6397da08e98",
+            "output_sha256": "fdd47fe276c37f6384a6d2d5b17ec236132d12cf0767cd7c8e6b0ec78506016a",
+            "seconds": 4.029
+          },
+          "edited_decode": {
+            "input_sha256": "b3890407b1ba19d2304c50258e0c687c573837bc8529b0dd229bed0c025b6c14",
+            "output_sha256": "df56a66327ec4e8620fbec7409e2dde7b5c20c3e7d7c01dfae503e4cd3d1c10e",
+            "seconds": 4.019
+          }
+        }
+      },
+      "unchanged_color_negative_control": {
+        "valid_paint_frames": 144,
+        "paint_progress_p10": 0.0,
+        "paint_progress_median": 0.0,
+        "paint_relative_color_flicker_p95": 3.0,
+        "paint_relative_color_flicker_max": 4.0,
+        "source_luma_texture_correlation_median": 1.0,
+        "source_luma_texture_gain_p10": 1.0,
+        "source_luma_texture_gain_p90": 1.0,
+        "exterior_mean_rgb_by_frame_p95": 0.0,
+        "guard_mean_rgb_by_frame_p95": 0.0
+      },
+      "unchanged_control_gates": {
+        "visible_paint_change_all_shot": true,
+        "paint_progress_p10": false,
+        "paint_progress_median": false,
+        "paint_relative_color_flicker_p95": true,
+        "source_luma_texture_correlation_median": true,
+        "source_luma_texture_gain_p10": true,
+        "source_luma_texture_gain_p90": true,
+        "exterior_mean_rgb_by_frame_p95": true,
+        "guard_mean_rgb_by_frame_p95": true
+      },
+      "reissued_archive_baseline": {
+        "valid_paint_frames": 144,
+        "paint_progress_p10": 0.3275,
+        "paint_progress_median": 0.59524,
+        "paint_relative_color_flicker_p95": 2.0,
+        "paint_relative_color_flicker_max": 3.0,
+        "source_luma_texture_correlation_median": 0.98576,
+        "source_luma_texture_gain_p10": 0.98762,
+        "source_luma_texture_gain_p90": 1.00983,
+        "exterior_mean_rgb_by_frame_p95": 1.2058,
+        "guard_mean_rgb_by_frame_p95": 2.00838
+      },
+      "baseline_gates": {
+        "visible_paint_change_all_shot": true,
+        "paint_progress_p10": false,
+        "paint_progress_median": true,
+        "paint_relative_color_flicker_p95": true,
+        "source_luma_texture_correlation_median": true,
+        "source_luma_texture_gain_p10": true,
+        "source_luma_texture_gain_p90": true,
+        "exterior_mean_rgb_by_frame_p95": true,
+        "guard_mean_rgb_by_frame_p95": true
+      },
+      "candidate": {
+        "valid_paint_frames": 144,
+        "paint_progress_p10": 0.81721,
+        "paint_progress_median": 0.88504,
+        "paint_relative_color_flicker_p95": 2.0,
+        "paint_relative_color_flicker_max": 2.0,
+        "source_luma_texture_correlation_median": 0.98572,
+        "source_luma_texture_gain_p10": 0.98806,
+        "source_luma_texture_gain_p90": 1.01024,
+        "exterior_mean_rgb_by_frame_p95": 0.92108,
+        "guard_mean_rgb_by_frame_p95": 1.6114
+      },
+      "candidate_gates": {
+        "visible_paint_change_all_shot": true,
+        "paint_progress_p10": true,
+        "paint_progress_median": true,
+        "paint_relative_color_flicker_p95": true,
+        "source_luma_texture_correlation_median": true,
+        "source_luma_texture_gain_p10": true,
+        "source_luma_texture_gain_p90": true,
+        "exterior_mean_rgb_by_frame_p95": true,
+        "guard_mean_rgb_by_frame_p95": true
+      },
+      "old_hypit_receipt": {
+        "file_sha256": "3861f262bd55c099da25212f0645e01e24f527be55830f1cee04ec0f88ea43e3",
+        "hypit_picture_archive_sha256": "44f54c7a9ae077062ea3178b2d8271f9527674bdd0ffd6ce49139e752234bb11",
+        "decoded_rgb_frames_sha256": "9dbf0f4a134d95ebc7577c2977dd8438c6ca7c29eee2d571f67ccb28bcf396bf",
+        "decoded_pcm_sha256": "c4cd1cf08b555988e0ef537b92a45eca07e3caaaf2c2b1678792658379efbf11",
+        "decoded_frames": 144,
+        "id": "variant-001",
+        "file": "variants/variant-001.mp4",
+        "source_sha256": "ddcc73e12dacae4de3b3263aebafd6fdcf2b6c2b0a74cbc71f9d5760453e0137",
+        "hypit_build_id": "bld_20261203T135958091Z_57AE141492",
+        "changed_frames_vs_master": 144
+      },
+      "new_hypit_receipt": {
+        "file_sha256": "2ae499ef221b1c411f3df43a1be16d137aba6f5889bc377b4006d8ec45c48dc2",
+        "hypit_picture_archive_sha256": "6db82aa7d6d1905c9eef3181c46a3b129158c00198094dbc6e11ca63605495da",
+        "decoded_rgb_frames_sha256": "47a0ca9c87053d1f42f6cd6241adb1438e82d2c16265ab2088cd6a1283d1e1ae",
+        "decoded_pcm_sha256": "c4cd1cf08b555988e0ef537b92a45eca07e3caaaf2c2b1678792658379efbf11",
+        "decoded_frames": 144,
+        "id": "variant-002",
+        "file": "variants/variant-002.mp4",
+        "source_sha256": "6dabd81de2f3925fa26a762c5007e8ec642062466fc97cb911f8dc4ad7811e19",
+        "hypit_build_id": "bld_20261203T135958091Z_57AE141492",
+        "changed_frames_vs_master": 144
+      }
+    },
+    "royal": {
+      "outside_support_pre_encode_changed_pixels": 0,
+      "native": {
+        "validated_input_sha256": {
+          "scope.npz": "d5a7d60b8785b11804f5478e58a9dfc4142ef66d850d55c52c23fc3b568188b5",
+          "source/reference.mp4": "67017956dcc59f8e1d222cbf142a690486eb0327b73e760229d231db4aab4168",
+          "source/code.latent": "abda0fbae4859bbe64b140a6263d32d879a06f257c69e65c290ac6397da08e98",
+          "source/hero.mp4": "fdd47fe276c37f6384a6d2d5b17ec236132d12cf0767cd7c8e6b0ec78506016a",
+          "guide/reference.mp4": "762634b384fe8754bf6e0158f06c3dfe4da921ce87e0e592be0bb408ff92403c",
+          "guide/code.latent": "1ed46bdb08cbdf232909eca99e24ff6fabcbf1d642769a391f9ee6854f4a23bd",
+          "trial/edited.latent": "61b0c9f622fbb8e172674be6985b75fb6a08bd06aad3a7c3157c3d296ef416d7",
+          "trial/hero.mp4": "141d21f29c6b113d7cf226a7143423466f8c940fb32d89bb54f4a0290ba4c2d2",
+          "raw/variant-001.mp4": "2548ba7bbe47c59e3588f5231ad2699bc1051e516f0af54fd00c7e9de617dc83",
+          "delivery/variants/variant-001.mp4": "a84730e9b75c4d9195a50edfd8efda689ab27232266e50ed723d59aa7944adbe"
+        },
+        "older_hypit_sha256": "a84730e9b75c4d9195a50edfd8efda689ab27232266e50ed723d59aa7944adbe",
+        "archive_scope_sha256": "d5a7d60b8785b11804f5478e58a9dfc4142ef66d850d55c52c23fc3b568188b5",
+        "rank_one_projection": {
+          "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+          "projection": "post_quant_conv",
+          "rank": 1,
+          "relative_change": 0.013999999999999999,
+          "test_cells": 689,
+          "guard_activation_rmse_before": 0.006576592495484127,
+          "guard_activation_rmse_after": 0.0064155314943322465,
+          "equivalence_abs_max": 1.4914941781629665e-08
+        },
+        "native_jobs": {
+          "source": {
+            "input_sha256": "67017956dcc59f8e1d222cbf142a690486eb0327b73e760229d231db4aab4168",
+            "output_sha256": "abda0fbae4859bbe64b140a6263d32d879a06f257c69e65c290ac6397da08e98",
+            "seconds": 3.032
+          },
+          "guide": {
+            "input_sha256": "762634b384fe8754bf6e0158f06c3dfe4da921ce87e0e592be0bb408ff92403c",
+            "output_sha256": "1ed46bdb08cbdf232909eca99e24ff6fabcbf1d642769a391f9ee6854f4a23bd",
+            "seconds": 2.235
+          },
+          "source_decode": {
+            "input_sha256": "abda0fbae4859bbe64b140a6263d32d879a06f257c69e65c290ac6397da08e98",
+            "output_sha256": "fdd47fe276c37f6384a6d2d5b17ec236132d12cf0767cd7c8e6b0ec78506016a",
+            "seconds": 4.029
+          },
+          "edited_decode": {
+            "input_sha256": "61b0c9f622fbb8e172674be6985b75fb6a08bd06aad3a7c3157c3d296ef416d7",
+            "output_sha256": "141d21f29c6b113d7cf226a7143423466f8c940fb32d89bb54f4a0290ba4c2d2",
+            "seconds": 4.018
+          }
+        }
+      },
+      "unchanged_color_negative_control": {
+        "valid_paint_frames": 144,
+        "paint_progress_p10": 0.0,
+        "paint_progress_median": 0.0,
+        "paint_relative_color_flicker_p95": 3.0,
+        "paint_relative_color_flicker_max": 4.0,
+        "source_luma_texture_correlation_median": 1.0,
+        "source_luma_texture_gain_p10": 1.0,
+        "source_luma_texture_gain_p90": 1.0,
+        "exterior_mean_rgb_by_frame_p95": 0.0,
+        "guard_mean_rgb_by_frame_p95": 0.0
+      },
+      "unchanged_control_gates": {
+        "visible_paint_change_all_shot": true,
+        "paint_progress_p10": false,
+        "paint_progress_median": false,
+        "paint_relative_color_flicker_p95": true,
+        "source_luma_texture_correlation_median": true,
+        "source_luma_texture_gain_p10": true,
+        "source_luma_texture_gain_p90": true,
+        "exterior_mean_rgb_by_frame_p95": true,
+        "guard_mean_rgb_by_frame_p95": true
+      },
+      "reissued_archive_baseline": {
+        "valid_paint_frames": 144,
+        "paint_progress_p10": 0.43768,
+        "paint_progress_median": 0.67347,
+        "paint_relative_color_flicker_p95": 3.0,
+        "paint_relative_color_flicker_max": 5.0,
+        "source_luma_texture_correlation_median": 0.97707,
+        "source_luma_texture_gain_p10": 0.97748,
+        "source_luma_texture_gain_p90": 1.00531,
+        "exterior_mean_rgb_by_frame_p95": 1.21107,
+        "guard_mean_rgb_by_frame_p95": 2.03609
+      },
+      "baseline_gates": {
+        "visible_paint_change_all_shot": true,
+        "paint_progress_p10": true,
+        "paint_progress_median": true,
+        "paint_relative_color_flicker_p95": true,
+        "source_luma_texture_correlation_median": true,
+        "source_luma_texture_gain_p10": true,
+        "source_luma_texture_gain_p90": true,
+        "exterior_mean_rgb_by_frame_p95": true,
+        "guard_mean_rgb_by_frame_p95": true
+      },
+      "candidate": {
+        "valid_paint_frames": 144,
+        "paint_progress_p10": 0.82704,
+        "paint_progress_median": 0.90385,
+        "paint_relative_color_flicker_p95": 2.0,
+        "paint_relative_color_flicker_max": 3.0,
+        "source_luma_texture_correlation_median": 0.97731,
+        "source_luma_texture_gain_p10": 0.97706,
+        "source_luma_texture_gain_p90": 1.0061,
+        "exterior_mean_rgb_by_frame_p95": 0.91823,
+        "guard_mean_rgb_by_frame_p95": 1.59681
+      },
+      "candidate_gates": {
+        "visible_paint_change_all_shot": true,
+        "paint_progress_p10": true,
+        "paint_progress_median": true,
+        "paint_relative_color_flicker_p95": true,
+        "source_luma_texture_correlation_median": true,
+        "source_luma_texture_gain_p10": true,
+        "source_luma_texture_gain_p90": true,
+        "exterior_mean_rgb_by_frame_p95": true,
+        "guard_mean_rgb_by_frame_p95": true
+      },
+      "old_hypit_receipt": {
+        "file_sha256": "c8c97ad240c4aaa63405ace2c75fa7d3dedb1cc016b02d6874500f4e8a5408b7",
+        "hypit_picture_archive_sha256": "0dcb2f2825f21b41ff41a103a0d499470f280a14b23ed71def8456c65e283a82",
+        "decoded_rgb_frames_sha256": "22d84ccdd8ac39d9fdae5f86e3113b1da460169094f0ac2b4a6eb0fcff61e6b7",
+        "decoded_pcm_sha256": "c4cd1cf08b555988e0ef537b92a45eca07e3caaaf2c2b1678792658379efbf11",
+        "decoded_frames": 144,
+        "id": "variant-003",
+        "file": "variants/variant-003.mp4",
+        "source_sha256": "025bd4a7ba7b583d75f3a3f45a4c873bffc2cc45cd4dc122991e8ba1952b7fc8",
+        "hypit_build_id": "bld_20261203T135958091Z_57AE141492",
+        "changed_frames_vs_master": 144
+      },
+      "new_hypit_receipt": {
+        "file_sha256": "601f3bd0287f56d0de0ce3be2e5947fcee7b458724511344855964119c3750c1",
+        "hypit_picture_archive_sha256": "7bdf4fea129fbe8cc1038bbf833c6c6936d7913827c784f06fe2bf5dcdf0e6dd",
+        "decoded_rgb_frames_sha256": "58da88381ee46246d48f0cb6b9b34aa87f2093241708edeb247bf3062c44276a",
+        "decoded_pcm_sha256": "c4cd1cf08b555988e0ef537b92a45eca07e3caaaf2c2b1678792658379efbf11",
+        "decoded_frames": 144,
+        "id": "variant-004",
+        "file": "variants/variant-004.mp4",
+        "source_sha256": "0076e16f37797493e1e93c67d9e721f3ce906af5a8d3b784bf3399638cfed4b9",
+        "hypit_build_id": "bld_20261203T140005435Z_AA329C5BA0",
+        "changed_frames_vs_master": 144
+      }
+    },
+    "spectral": {
+      "outside_support_pre_encode_changed_pixels": 0,
+      "native": {
+        "validated_input_sha256": {
+          "scope.npz": "367bd04f4dd4dab349457c369e65e437c951848e4d60ec50e848ccb3ee2d1c60",
+          "source/reference.mp4": "67017956dcc59f8e1d222cbf142a690486eb0327b73e760229d231db4aab4168",
+          "source/code.latent": "abda0fbae4859bbe64b140a6263d32d879a06f257c69e65c290ac6397da08e98",
+          "source/hero.mp4": "fdd47fe276c37f6384a6d2d5b17ec236132d12cf0767cd7c8e6b0ec78506016a",
+          "guide/reference.mp4": "9dafe8c1e89ba303765a9f6900091cf6361e838fdd058d51188f8e059ce7ccd3",
+          "guide/code.latent": "4bbf12321f8f81e97186ffa99637af43122a2d423e21be602815c59416ddf28b",
+          "trial/edited.latent": "0b554e6bb8d0cc74d960dbe4f4f33208cd4af77a8333917236c2f25243a0cadf",
+          "trial/hero.mp4": "a3b7864dd646d8a8b9bf5b667b8479d6fb5299c9981703a4557282aa17c1c51e",
+          "raw/variant-001.mp4": "45bb8e8a4f71ef570bc10c6e572c9f49c6bc5e995448f06a0972ba2c09a186fb",
+          "delivery/variants/variant-001.mp4": "a5adb519e5b60b7fdfa67ae26aad83985fae3f71eb408b663086287f93b83504"
+        },
+        "older_hypit_sha256": "a5adb519e5b60b7fdfa67ae26aad83985fae3f71eb408b663086287f93b83504",
+        "archive_scope_sha256": "367bd04f4dd4dab349457c369e65e437c951848e4d60ec50e848ccb3ee2d1c60",
+        "rank_one_projection": {
+          "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+          "projection": "post_quant_conv",
+          "rank": 1,
+          "relative_change": 0.014000000000000002,
+          "test_cells": 689,
+          "guard_activation_rmse_before": 0.012016657968862967,
+          "guard_activation_rmse_after": 0.011754764146025186,
+          "equivalence_abs_max": 1.4173995595279099e-08
+        },
+        "native_jobs": {
+          "source": {
+            "input_sha256": "67017956dcc59f8e1d222cbf142a690486eb0327b73e760229d231db4aab4168",
+            "output_sha256": "abda0fbae4859bbe64b140a6263d32d879a06f257c69e65c290ac6397da08e98",
+            "seconds": 3.032
+          },
+          "guide": {
+            "input_sha256": "9dafe8c1e89ba303765a9f6900091cf6361e838fdd058d51188f8e059ce7ccd3",
+            "output_sha256": "4bbf12321f8f81e97186ffa99637af43122a2d423e21be602815c59416ddf28b",
+            "seconds": 2.24
+          },
+          "source_decode": {
+            "input_sha256": "abda0fbae4859bbe64b140a6263d32d879a06f257c69e65c290ac6397da08e98",
+            "output_sha256": "fdd47fe276c37f6384a6d2d5b17ec236132d12cf0767cd7c8e6b0ec78506016a",
+            "seconds": 4.029
+          },
+          "edited_decode": {
+            "input_sha256": "0b554e6bb8d0cc74d960dbe4f4f33208cd4af77a8333917236c2f25243a0cadf",
+            "output_sha256": "a3b7864dd646d8a8b9bf5b667b8479d6fb5299c9981703a4557282aa17c1c51e",
+            "seconds": 4.017
+          }
+        }
+      },
+      "unchanged_color_negative_control": {
+        "valid_paint_frames": 144,
+        "paint_progress_p10": 0.0,
+        "paint_progress_median": 0.0,
+        "paint_relative_color_flicker_p95": 5.0,
+        "paint_relative_color_flicker_max": 9.0,
+        "source_luma_texture_correlation_median": 1.0,
+        "source_luma_texture_gain_p10": 1.0,
+        "source_luma_texture_gain_p90": 1.0,
+        "exterior_mean_rgb_by_frame_p95": 0.0,
+        "guard_mean_rgb_by_frame_p95": 0.0
+      },
+      "unchanged_control_gates": {
+        "visible_paint_change_all_shot": true,
+        "paint_progress_p10": false,
+        "paint_progress_median": false,
+        "paint_relative_color_flicker_p95": false,
+        "source_luma_texture_correlation_median": true,
+        "source_luma_texture_gain_p10": true,
+        "source_luma_texture_gain_p90": true,
+        "exterior_mean_rgb_by_frame_p95": true,
+        "guard_mean_rgb_by_frame_p95": true
+      },
+      "reissued_archive_baseline": {
+        "valid_paint_frames": 144,
+        "paint_progress_p10": 0.43485,
+        "paint_progress_median": 0.74074,
+        "paint_relative_color_flicker_p95": 3.0,
+        "paint_relative_color_flicker_max": 4.0,
+        "source_luma_texture_correlation_median": 0.93442,
+        "source_luma_texture_gain_p10": 0.96712,
+        "source_luma_texture_gain_p90": 1.05874,
+        "exterior_mean_rgb_by_frame_p95": 1.20332,
+        "guard_mean_rgb_by_frame_p95": 2.08226
+      },
+      "baseline_gates": {
+        "visible_paint_change_all_shot": true,
+        "paint_progress_p10": true,
+        "paint_progress_median": true,
+        "paint_relative_color_flicker_p95": true,
+        "source_luma_texture_correlation_median": true,
+        "source_luma_texture_gain_p10": true,
+        "source_luma_texture_gain_p90": true,
+        "exterior_mean_rgb_by_frame_p95": true,
+        "guard_mean_rgb_by_frame_p95": true
+      },
+      "candidate": {
+        "valid_paint_frames": 144,
+        "paint_progress_p10": 0.78586,
+        "paint_progress_median": 0.90833,
+        "paint_relative_color_flicker_p95": 2.0,
+        "paint_relative_color_flicker_max": 2.0,
+        "source_luma_texture_correlation_median": 0.9349,
+        "source_luma_texture_gain_p10": 0.96813,
+        "source_luma_texture_gain_p90": 1.05881,
+        "exterior_mean_rgb_by_frame_p95": 0.9169,
+        "guard_mean_rgb_by_frame_p95": 1.66119
+      },
+      "candidate_gates": {
+        "visible_paint_change_all_shot": true,
+        "paint_progress_p10": true,
+        "paint_progress_median": true,
+        "paint_relative_color_flicker_p95": true,
+        "source_luma_texture_correlation_median": true,
+        "source_luma_texture_gain_p10": true,
+        "source_luma_texture_gain_p90": true,
+        "exterior_mean_rgb_by_frame_p95": true,
+        "guard_mean_rgb_by_frame_p95": true
+      },
+      "old_hypit_receipt": {
+        "file_sha256": "5fe543d296f9ae51b505923232187cce44a7acacc476c08416fd762be3979b18",
+        "hypit_picture_archive_sha256": "7dd3644cc53dce1bd39dee156cf5146edbd64f618a35c9db28da0ca3e097fea3",
+        "decoded_rgb_frames_sha256": "fd61d2eacdff0bca68e6dfd38c2633cd1a760c4a0c293b92d84824e2086ccc7b",
+        "decoded_pcm_sha256": "c4cd1cf08b555988e0ef537b92a45eca07e3caaaf2c2b1678792658379efbf11",
+        "decoded_frames": 144,
+        "id": "variant-005",
+        "file": "variants/variant-005.mp4",
+        "source_sha256": "b83151f1f442e431c92f86f97ca17a9b6217b85f2917f151039af6837330309b",
+        "hypit_build_id": "bld_20261203T140005435Z_AA329C5BA0",
+        "changed_frames_vs_master": 144
+      },
+      "new_hypit_receipt": {
+        "file_sha256": "90c360ab1401954d982157ef9e6df2709f8f81da435e8078da597174a4e07af9",
+        "hypit_picture_archive_sha256": "1c7045c33e4f718ea0901463cf941bf0d7124b87ba0392290f60b6e5961049a8",
+        "decoded_rgb_frames_sha256": "8d7d087e9f02936e2ec82c15c607e0651a4fd28ab1c035dab363e63e80d85b10",
+        "decoded_pcm_sha256": "c4cd1cf08b555988e0ef537b92a45eca07e3caaaf2c2b1678792658379efbf11",
+        "decoded_frames": 144,
+        "id": "variant-006",
+        "file": "variants/variant-006.mp4",
+        "source_sha256": "1450c50ce68d4d47de6008503029bc090b7f145a17881966e21436644d96eb6e",
+        "hypit_build_id": "bld_20261203T140005435Z_AA329C5BA0",
+        "changed_frames_vs_master": 144
+      }
+    }
+  },
+  "passed": 3,
+  "baseline_passed": 2
+}

@@ -6,13 +6,14 @@
 
 | 场景 | 入口 |
 | --- | --- |
-| 看九项最新完整样片、同秒图和校验回执 | [九项质量复验](research/quality-round/index.html) |
+| 看跨母版和同单组合的最新试验 | [最新完整视频](research/transfer-validation/index.html) · [本轮 Word](automotive-ad-transfer-validation.docx) |
+| 看九项已有完整样片、同秒图和校验回执 | [九项质量复验](research/quality-round/index.html) |
 | 浏览各类别的实际成片 | [汽车广告离线工作台](automotive-ad-offline-demo/index.html) |
 | 看本轮流程图、技术方法和中间图证 | [九项质量复验 Word](automotive-ad-variant-quality-round.docx) |
 | 查研究进展、实验和历史复现 | [进展账本](PROJECT_PROGRESS.md) · [研究目录](research/README.md) |
 | 查已冻结的原始报告和技术明细 | [图文研究手册](automotive-ad-research-report.docx) · [技术详版](automotive-ad-technical-briefing-detailed.docx) |
 
-**当前结果**　九个方向各有整段代表样片通过相应技术校验。车漆在同一条六秒母版上完成 **100/100** 全量严格校验，返工 **17** 条，原 **83** 条文件保持一致。人物的新方法已验证同一机位下的两个身份。各例的验证边界见 [九项质量复验记录](research/quality-round/README.md)。
+**已验证基线**　九个方向各有整段代表样片通过相应技术校验。车漆在同一条六秒母版上完成 **100/100** 全量严格校验，返工 **17** 条，原 **83** 条文件保持一致。人物的新方法已验证同一机位下的两个身份。各例的验证边界见 [九项质量复验记录](research/quality-round/README.md)。
 
 ## 离线播放
 

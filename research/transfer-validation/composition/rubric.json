@@ -1,0 +1,14 @@
+{
+  "cohort": "two prequalified wheel designs crossed with two prequalified scene branches on the exact same coastal master",
+  "clock": {"frames": 144, "fps": 24, "seconds": 6, "width": 576, "height": 384},
+  "minimum_measured_pixels_per_target_per_frame": 48,
+  "minimum_single_edit_visible_rgb_mae_to_master": 4.0,
+  "maximum_target_error_to_single_edit_fraction": 0.20,
+  "maximum_protected_or_unedited_p95_rgb_mae_to_master": 1.8,
+  "maximum_p95_consecutive_second_difference_of_signed_scene_residual": 2.0,
+  "requires_existing_frozen_wheel_contact_and_phase_checks": true,
+  "requires_exact_source_pcm": true,
+  "requires_exact_outside_support_before_encode": true,
+  "negative_control": "make the scene the final whole-frame replacement, which discards all changes made by the wheel branch",
+  "scope": "registered same-mother final-picture compositing of independently verified original-H3 VAE residuals, not a shared latent inference or source-blind transfer"
+}

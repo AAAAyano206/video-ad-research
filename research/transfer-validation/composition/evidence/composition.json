@@ -1,0 +1,513 @@
+{
+  "original_h3_master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "sized_master_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+  "reference_master": "automotive-ad-offline-demo/media/wheels/master.mp4",
+  "reference_master_sha256": "d59a2ab436a5612512cd5f20715520f1c5bde4b73cc943531826ff83635c4738",
+  "source_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+  "rubric_sha256": "264f0973582d6828f7b7834583b92fdcc089825b511500caaa4835d917638c5a",
+  "new_modelarts_calls": 0,
+  "new_text_to_video_calls": 0,
+  "local_elapsed_s": 103.32667154200317,
+  "orders": [
+    {
+      "id": "weather-wheel-027",
+      "strict_pass": true,
+      "final_sha256": "6dab90913cb72fa2836e8bb176d453bedeea9056fbaf5fb794d0e86f7bf394e5",
+      "hypit_build": {
+        "name": "weather-wheel-027-c0d6dee0d4bd",
+        "build_id": "bld_20261203T142137936Z_9C0C8DA21E",
+        "targets": [
+          "weather-wheel-027"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 4.19,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      },
+      "wheel_source_output_sha256": "56dc4babb1e1281a0ab55fa954a8dcd2f9ed409a36f1f2fe3c04c19c3e956262",
+      "scene_source_output_sha256": "228b56c3343132d685acd764e6e2c617dd537184b31b8018c75e63374ca5765d",
+      "original_local_candidate_sha256": "c0d6dee0d4bd6e9f26beb9ceedda523f9fc9de9d0b781e34dd6776019cc75e64",
+      "exact_pcm": true,
+      "exact_outside_support_pre_encode": true,
+      "mean_overlap_pixels": 0.0,
+      "actual": {
+        "checks": {
+          "wheel_target_visible_and_retained": true,
+          "scene_target_visible_and_retained": true,
+          "registered_protected_areas": true,
+          "scene_temporal_residual": true,
+          "wheel_contact_rim_and_phase": true
+        },
+        "wheel": {
+          "minimum_pixels_per_frame": 339,
+          "target_signal_rgb_mae_median": 33.542795181274414,
+          "candidate_error_rgb_mae_median": 1.421423077583313,
+          "p95_error_fraction_vs_edit_signal": 0.06611151018683056
+        },
+        "scene": {
+          "minimum_pixels_per_frame": 33258,
+          "target_signal_rgb_mae_median": 14.969840049743652,
+          "candidate_error_rgb_mae_median": 0.7010155618190765,
+          "p95_error_fraction_vs_edit_signal": 0.05647973135746825
+        },
+        "protection_mean_absolute_rgb_error_p95": {
+          "guard_vehicle": 1.2963958561420441,
+          "guard_contact": 1.2095848143100738,
+          "guard_lane_markings": 1.4776001513004302,
+          "guard_walls_and_sky": 0.8016290158033371,
+          "guard_outside": 0.8399875283241272,
+          "outside_both_registered_supports": 0.8399875283241272
+        },
+        "scene_residual_second_difference_p95": 0.05013651475310325,
+        "wheel_checks": {
+          "wheel_arch_continuity": true,
+          "tire_to_road_continuity": true,
+          "detected_rim_change": true,
+          "front_rolling_phase": true,
+          "rear_rolling_phase": true,
+          "front_settled_phase": true,
+          "rear_settled_phase": true
+        },
+        "scope_pass": true,
+        "phase": {
+          "front": {
+            "guide_clear_frames": 144,
+            "final_clear_frames": 144,
+            "resolved_moving_intervals": 55,
+            "direction_agreement": 1.0,
+            "median_step_error_degrees": 0.7225751310720199,
+            "resolved_rest_intervals": 77,
+            "rest_step_p95_degrees": 0.48184327362995427,
+            "rest_drift_p95_degrees": 0.5013644722192202,
+            "moving_harmonic": 5,
+            "rest_harmonic": 5
+          },
+          "rear": {
+            "guide_clear_frames": 123,
+            "final_clear_frames": 123,
+            "resolved_moving_intervals": 33,
+            "direction_agreement": 1.0,
+            "median_step_error_degrees": 0.5233019958530818,
+            "resolved_rest_intervals": 77,
+            "rest_step_p95_degrees": 0.45658169917279573,
+            "rest_drift_p95_degrees": 0.5535843639556831,
+            "moving_harmonic": 5,
+            "rest_harmonic": 5
+          }
+        }
+      },
+      "last_whole_frame_overwrite_control": {
+        "checks": {
+          "wheel_target_visible_and_retained": false,
+          "scene_target_visible_and_retained": true,
+          "registered_protected_areas": true,
+          "scene_temporal_residual": true,
+          "wheel_contact_rim_and_phase": null
+        },
+        "wheel": {
+          "minimum_pixels_per_frame": 339,
+          "target_signal_rgb_mae_median": 33.542795181274414,
+          "candidate_error_rgb_mae_median": 33.61921501159668,
+          "p95_error_fraction_vs_edit_signal": 1.0041019194509233
+        },
+        "scene": {
+          "minimum_pixels_per_frame": 33258,
+          "target_signal_rgb_mae_median": 14.969840049743652,
+          "candidate_error_rgb_mae_median": 0.0,
+          "p95_error_fraction_vs_edit_signal": 0.0
+        },
+        "protection_mean_absolute_rgb_error_p95": {
+          "guard_vehicle": 1.2814622163772582,
+          "guard_contact": 1.1493646144866942,
+          "guard_lane_markings": 1.454234343767166,
+          "guard_walls_and_sky": 0.7967365473508834,
+          "guard_outside": 0.8362692028284072,
+          "outside_both_registered_supports": 0.8362692028284072
+        },
+        "scene_residual_second_difference_p95": 0.0,
+        "wheel_checks": {},
+        "scope_pass": false,
+        "unmeasured_fields": [
+          "wheel_contact_rim_and_phase"
+        ]
+      }
+    },
+    {
+      "id": "weather-wheel-046",
+      "strict_pass": true,
+      "final_sha256": "584670fedbd42b17cf6fd856c8ad53a91200f1d22ff9cb15259c94a0a7b6b248",
+      "hypit_build": {
+        "name": "weather-wheel-046-0e91dec72ec4",
+        "build_id": "bld_20261203T142159798Z_3F1451D50B",
+        "targets": [
+          "weather-wheel-046"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 4.214,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      },
+      "wheel_source_output_sha256": "7ec99242ff33acadced75453f85cbbd3d2b902465053dce8117bd98d86421ed3",
+      "scene_source_output_sha256": "228b56c3343132d685acd764e6e2c617dd537184b31b8018c75e63374ca5765d",
+      "original_local_candidate_sha256": "0e91dec72ec4d6457fa3893bca3e574201d3d5b103e42e3f5f7c8c77687d176e",
+      "exact_pcm": true,
+      "exact_outside_support_pre_encode": true,
+      "mean_overlap_pixels": 0.0,
+      "actual": {
+        "checks": {
+          "wheel_target_visible_and_retained": true,
+          "scene_target_visible_and_retained": true,
+          "registered_protected_areas": true,
+          "scene_temporal_residual": true,
+          "wheel_contact_rim_and_phase": true
+        },
+        "wheel": {
+          "minimum_pixels_per_frame": 338,
+          "target_signal_rgb_mae_median": 51.10279083251953,
+          "candidate_error_rgb_mae_median": 1.5662400126457214,
+          "p95_error_fraction_vs_edit_signal": 0.03916393184086311
+        },
+        "scene": {
+          "minimum_pixels_per_frame": 33258,
+          "target_signal_rgb_mae_median": 14.969840049743652,
+          "candidate_error_rgb_mae_median": 0.6999358832836151,
+          "p95_error_fraction_vs_edit_signal": 0.05722053743861563
+        },
+        "protection_mean_absolute_rgb_error_p95": {
+          "guard_vehicle": 1.295152235031128,
+          "guard_contact": 1.2227077722549438,
+          "guard_lane_markings": 1.4628965079784393,
+          "guard_walls_and_sky": 0.7961143165826797,
+          "guard_outside": 0.8333564192056656,
+          "outside_both_registered_supports": 0.8333564192056656
+        },
+        "scene_residual_second_difference_p95": 0.053497442603111234,
+        "wheel_checks": {
+          "wheel_arch_continuity": true,
+          "tire_to_road_continuity": true,
+          "detected_rim_change": true,
+          "front_rolling_phase": true,
+          "rear_rolling_phase": true,
+          "front_settled_phase": true,
+          "rear_settled_phase": true
+        },
+        "scope_pass": true,
+        "phase": {
+          "front": {
+            "guide_clear_frames": 144,
+            "final_clear_frames": 144,
+            "resolved_moving_intervals": 57,
+            "direction_agreement": 1.0,
+            "median_step_error_degrees": 0.652177528111487,
+            "resolved_rest_intervals": 77,
+            "rest_step_p95_degrees": 0.3116008110085069,
+            "rest_drift_p95_degrees": 0.24339025552556426,
+            "moving_harmonic": 6,
+            "rest_harmonic": 6
+          },
+          "rear": {
+            "guide_clear_frames": 123,
+            "final_clear_frames": 123,
+            "resolved_moving_intervals": 36,
+            "direction_agreement": 1.0,
+            "median_step_error_degrees": 0.3334458204174169,
+            "resolved_rest_intervals": 77,
+            "rest_step_p95_degrees": 0.23051265036460505,
+            "rest_drift_p95_degrees": 0.26715284787168303,
+            "moving_harmonic": 6,
+            "rest_harmonic": 6
+          }
+        }
+      },
+      "last_whole_frame_overwrite_control": {
+        "checks": {
+          "wheel_target_visible_and_retained": false,
+          "scene_target_visible_and_retained": true,
+          "registered_protected_areas": true,
+          "scene_temporal_residual": true,
+          "wheel_contact_rim_and_phase": null
+        },
+        "wheel": {
+          "minimum_pixels_per_frame": 338,
+          "target_signal_rgb_mae_median": 51.10279083251953,
+          "candidate_error_rgb_mae_median": 51.223175048828125,
+          "p95_error_fraction_vs_edit_signal": 1.003388280787282
+        },
+        "scene": {
+          "minimum_pixels_per_frame": 33258,
+          "target_signal_rgb_mae_median": 14.969840049743652,
+          "candidate_error_rgb_mae_median": 0.0,
+          "p95_error_fraction_vs_edit_signal": 0.0
+        },
+        "protection_mean_absolute_rgb_error_p95": {
+          "guard_vehicle": 1.2814622163772582,
+          "guard_contact": 1.1493646144866942,
+          "guard_lane_markings": 1.454234343767166,
+          "guard_walls_and_sky": 0.7967365473508834,
+          "guard_outside": 0.8362692028284072,
+          "outside_both_registered_supports": 0.8362692028284072
+        },
+        "scene_residual_second_difference_p95": 0.0,
+        "wheel_checks": {},
+        "scope_pass": false,
+        "unmeasured_fields": [
+          "wheel_contact_rim_and_phase"
+        ]
+      }
+    },
+    {
+      "id": "environment-wheel-027",
+      "strict_pass": true,
+      "final_sha256": "11319a01f55d6efedbbb1dd3e9eb5e350757cd66e66ccbe18c79e76457971c32",
+      "hypit_build": {
+        "name": "environment-wheel-027-ca9df14d8542",
+        "build_id": "bld_20261203T142220607Z_772957BEE3",
+        "targets": [
+          "environment-wheel-027"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 4.294,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      },
+      "wheel_source_output_sha256": "56dc4babb1e1281a0ab55fa954a8dcd2f9ed409a36f1f2fe3c04c19c3e956262",
+      "scene_source_output_sha256": "f66a23ef1e496fc48d4462b3efe46f44adc00aae4259cd94d11274a816cd8b9c",
+      "original_local_candidate_sha256": "ca9df14d8542ad36b14089ec1df4ff55e0a5f3fe0372648ec51c75ea2c770893",
+      "exact_pcm": true,
+      "exact_outside_support_pre_encode": true,
+      "mean_overlap_pixels": 0.0,
+      "actual": {
+        "checks": {
+          "wheel_target_visible_and_retained": true,
+          "scene_target_visible_and_retained": true,
+          "registered_protected_areas": true,
+          "scene_temporal_residual": true,
+          "wheel_contact_rim_and_phase": true
+        },
+        "wheel": {
+          "minimum_pixels_per_frame": 339,
+          "target_signal_rgb_mae_median": 33.542795181274414,
+          "candidate_error_rgb_mae_median": 1.4061343669891357,
+          "p95_error_fraction_vs_edit_signal": 0.06414486027063601
+        },
+        "scene": {
+          "minimum_pixels_per_frame": 93114,
+          "target_signal_rgb_mae_median": 61.26725959777832,
+          "candidate_error_rgb_mae_median": 1.0268718004226685,
+          "p95_error_fraction_vs_edit_signal": 0.019341680580358515
+        },
+        "protection_mean_absolute_rgb_error_p95": {
+          "guard_vehicle_hard": 1.375626814365387,
+          "guard_rail": 1.1142612040042876,
+          "guard_outside": 1.1245041370391846,
+          "outside_both_registered_supports": 1.1245041370391846
+        },
+        "scene_residual_second_difference_p95": 0.08004667088389393,
+        "wheel_checks": {
+          "wheel_arch_continuity": true,
+          "tire_to_road_continuity": true,
+          "detected_rim_change": true,
+          "front_rolling_phase": true,
+          "rear_rolling_phase": true,
+          "front_settled_phase": true,
+          "rear_settled_phase": true
+        },
+        "scope_pass": true,
+        "phase": {
+          "front": {
+            "guide_clear_frames": 144,
+            "final_clear_frames": 144,
+            "resolved_moving_intervals": 55,
+            "direction_agreement": 1.0,
+            "median_step_error_degrees": 0.6946806521480511,
+            "resolved_rest_intervals": 77,
+            "rest_step_p95_degrees": 0.4732751762939913,
+            "rest_drift_p95_degrees": 0.5046815403429268,
+            "moving_harmonic": 5,
+            "rest_harmonic": 5
+          },
+          "rear": {
+            "guide_clear_frames": 123,
+            "final_clear_frames": 123,
+            "resolved_moving_intervals": 33,
+            "direction_agreement": 1.0,
+            "median_step_error_degrees": 0.5357362276208093,
+            "resolved_rest_intervals": 77,
+            "rest_step_p95_degrees": 0.4325870936777477,
+            "rest_drift_p95_degrees": 0.5403699046086871,
+            "moving_harmonic": 5,
+            "rest_harmonic": 5
+          }
+        }
+      },
+      "last_whole_frame_overwrite_control": {
+        "checks": {
+          "wheel_target_visible_and_retained": false,
+          "scene_target_visible_and_retained": true,
+          "registered_protected_areas": true,
+          "scene_temporal_residual": true,
+          "wheel_contact_rim_and_phase": null
+        },
+        "wheel": {
+          "minimum_pixels_per_frame": 339,
+          "target_signal_rgb_mae_median": 33.542795181274414,
+          "candidate_error_rgb_mae_median": 33.631357192993164,
+          "p95_error_fraction_vs_edit_signal": 1.0046800875378956
+        },
+        "scene": {
+          "minimum_pixels_per_frame": 93114,
+          "target_signal_rgb_mae_median": 61.26725959777832,
+          "candidate_error_rgb_mae_median": 0.0,
+          "p95_error_fraction_vs_edit_signal": 0.0
+        },
+        "protection_mean_absolute_rgb_error_p95": {
+          "guard_vehicle_hard": 1.3604983508586883,
+          "guard_rail": 1.0942520380020142,
+          "guard_outside": 1.1048035800457001,
+          "outside_both_registered_supports": 1.1048035800457001
+        },
+        "scene_residual_second_difference_p95": 0.0,
+        "wheel_checks": {},
+        "scope_pass": false,
+        "unmeasured_fields": [
+          "wheel_contact_rim_and_phase"
+        ]
+      }
+    },
+    {
+      "id": "environment-wheel-046",
+      "strict_pass": true,
+      "final_sha256": "aff16812d167f6cdd0a462b5e992a2fe3d4f14e4bfb430f3b6e9168f40a28107",
+      "hypit_build": {
+        "name": "environment-wheel-046-83d5a402c82b",
+        "build_id": "bld_20261203T142244004Z_43015967E3",
+        "targets": [
+          "environment-wheel-046"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 5.816,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      },
+      "wheel_source_output_sha256": "7ec99242ff33acadced75453f85cbbd3d2b902465053dce8117bd98d86421ed3",
+      "scene_source_output_sha256": "f66a23ef1e496fc48d4462b3efe46f44adc00aae4259cd94d11274a816cd8b9c",
+      "original_local_candidate_sha256": "83d5a402c82b1873403b31fe0dca7ed7750a6849449b7377150d6f4a12bcc9fa",
+      "exact_pcm": true,
+      "exact_outside_support_pre_encode": true,
+      "mean_overlap_pixels": 0.0,
+      "actual": {
+        "checks": {
+          "wheel_target_visible_and_retained": true,
+          "scene_target_visible_and_retained": true,
+          "registered_protected_areas": true,
+          "scene_temporal_residual": true,
+          "wheel_contact_rim_and_phase": true
+        },
+        "wheel": {
+          "minimum_pixels_per_frame": 338,
+          "target_signal_rgb_mae_median": 51.10279083251953,
+          "candidate_error_rgb_mae_median": 1.5276787877082825,
+          "p95_error_fraction_vs_edit_signal": 0.039785436069828754
+        },
+        "scene": {
+          "minimum_pixels_per_frame": 93114,
+          "target_signal_rgb_mae_median": 61.26725959777832,
+          "candidate_error_rgb_mae_median": 1.0234209895133972,
+          "p95_error_fraction_vs_edit_signal": 0.019359356340051162
+        },
+        "protection_mean_absolute_rgb_error_p95": {
+          "guard_vehicle_hard": 1.370144009590149,
+          "guard_rail": 1.1069054305553436,
+          "guard_outside": 1.11751349568367,
+          "outside_both_registered_supports": 1.11751349568367
+        },
+        "scene_residual_second_difference_p95": 0.03736760839819907,
+        "wheel_checks": {
+          "wheel_arch_continuity": true,
+          "tire_to_road_continuity": true,
+          "detected_rim_change": true,
+          "front_rolling_phase": true,
+          "rear_rolling_phase": true,
+          "front_settled_phase": true,
+          "rear_settled_phase": true
+        },
+        "scope_pass": true,
+        "phase": {
+          "front": {
+            "guide_clear_frames": 144,
+            "final_clear_frames": 144,
+            "resolved_moving_intervals": 57,
+            "direction_agreement": 1.0,
+            "median_step_error_degrees": 0.6544891829021466,
+            "resolved_rest_intervals": 77,
+            "rest_step_p95_degrees": 0.3134021572218231,
+            "rest_drift_p95_degrees": 0.24904947111505324,
+            "moving_harmonic": 6,
+            "rest_harmonic": 6
+          },
+          "rear": {
+            "guide_clear_frames": 123,
+            "final_clear_frames": 123,
+            "resolved_moving_intervals": 36,
+            "direction_agreement": 1.0,
+            "median_step_error_degrees": 0.3374775722897496,
+            "resolved_rest_intervals": 77,
+            "rest_step_p95_degrees": 0.22638389227009414,
+            "rest_drift_p95_degrees": 0.2432011370190559,
+            "moving_harmonic": 6,
+            "rest_harmonic": 6
+          }
+        }
+      },
+      "last_whole_frame_overwrite_control": {
+        "checks": {
+          "wheel_target_visible_and_retained": false,
+          "scene_target_visible_and_retained": true,
+          "registered_protected_areas": true,
+          "scene_temporal_residual": true,
+          "wheel_contact_rim_and_phase": null
+        },
+        "wheel": {
+          "minimum_pixels_per_frame": 338,
+          "target_signal_rgb_mae_median": 51.10279083251953,
+          "candidate_error_rgb_mae_median": 51.211978912353516,
+          "p95_error_fraction_vs_edit_signal": 1.0037221637196072
+        },
+        "scene": {
+          "minimum_pixels_per_frame": 93114,
+          "target_signal_rgb_mae_median": 61.26725959777832,
+          "candidate_error_rgb_mae_median": 0.0,
+          "p95_error_fraction_vs_edit_signal": 0.0
+        },
+        "protection_mean_absolute_rgb_error_p95": {
+          "guard_vehicle_hard": 1.3604983508586883,
+          "guard_rail": 1.0942520380020142,
+          "guard_outside": 1.1048035800457001,
+          "outside_both_registered_supports": 1.1048035800457001
+        },
+        "scene_residual_second_difference_p95": 0.0,
+        "wheel_checks": {},
+        "scope_pass": false,
+        "unmeasured_fields": [
+          "wheel_contact_rim_and_phase"
+        ]
+      }
+    }
+  ]
+}

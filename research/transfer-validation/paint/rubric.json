@@ -1,0 +1,23 @@
+{
+  "episode": "related coastal Ref2VA burgundy master / archived same-shot cobalt references",
+  "scope": "one alternate 384x256 H3 Ref2VA exposure, three cobalt target strengths; linked to the 100-order silver parent, distinct frame content",
+  "frozen_order": ["balanced", "royal", "spectral"],
+  "axes": {
+    "full_codec_clock": true,
+    "original_audio_samples_equal": true,
+    "outside_support_pre_encode_changed_pixels_max": 0,
+    "all_input_and_hypit_receipt_hashes_match": true,
+    "paint_min_valid_frames": 132,
+    "paint_progress_p10_min": 0.42,
+    "paint_progress_median_min": 0.56,
+    "paint_relative_color_flicker_p95_max": 4.5,
+    "paint_relative_color_flicker_max": 9.5,
+    "source_luma_texture_correlation_median_min": 0.84,
+    "source_luma_texture_gain_p10_min": 0.70,
+    "source_luma_texture_gain_p90_max": 1.35,
+    "exterior_mean_rgb_by_frame_p95_max": 1.25,
+    "guard_mean_rgb_by_frame_p95_max": 2.70
+  },
+  "units": "8-bit RGB, Rec.709 luma; color acceleration is the second difference of the frame-median guide-relative blue-minus-red trace",
+  "replay_policy": "negative controls remain visible; C1 and C2 anchor settings are shared across all three arms; rank-one guarded ModelArts latent inputs and old deliveries must verify exactly"
+}

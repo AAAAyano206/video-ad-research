@@ -1,6 +1,6 @@
 # 实验与证据目录
 
-[九项质量复验](quality-round/README.md) 汇总当前通过的代表成片、对应回执和适用条件。[进展账本](../PROJECT_PROGRESS.md) 按研究轮次登记结果。旧实验的数字按当时的母版和验收条件解读。
+[跨母版与同单组合验证](transfer-validation/README.md) 记录本轮新增的实际实验。[九项质量复验](quality-round/README.md) 汇总原有代表成片、对应回执和适用条件。[进展账本](../PROJECT_PROGRESS.md) 按研究轮次登记结果。旧实验的数字按当时的母版和验收条件解读。
 
 ## 按方向查证据
 

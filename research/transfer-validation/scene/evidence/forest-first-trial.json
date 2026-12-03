@@ -1,0 +1,169 @@
+{
+  "metrics": {
+    "forest_luma_reduction_fraction": 0.626019906051474,
+    "static_opponent_flicker_p95_old": 14.174298286437988,
+    "static_opponent_flicker_p95_new": 7.170267581939697,
+    "road_hard_disc_edge_old": 1.225217342376709,
+    "road_hard_disc_edge_new": 0.8872212171554565,
+    "warm_windows_red_blue_delta_vs_suppressed_exposure": 15.831171035766602,
+    "warm_road_red_blue_delta_vs_before_road": 6.860456943511963,
+    "clean_static_texture_correlation": 0.9878589727770872,
+    "clean_static_frames": 144,
+    "clean_car_texture_correlation": 0.9843969057986562,
+    "clean_car_frames": 141,
+    "max_tracked_cabin_translation_pixels": 2.4980368614196777,
+    "archival_latent_contribution_affected_pixels_median": 46107,
+    "occluding_car_frames": 141
+  },
+  "technical_checks": {
+    "forest_exposure_is_day_to_night_range": true,
+    "stationary_chroma_and_luma_flicker_decreased": true,
+    "failed_circle_edge_decreased": true,
+    "warm_sources_are_visible": true,
+    "warm_ground_only_where_visible": true,
+    "clean_lodge_texture_retained": true,
+    "clean_vehicle_texture_retained": true,
+    "car_ground_mask_pre_hypit": true,
+    "isolated_vae_contribution_is_visible": true
+  },
+  "pass": true,
+  "holdout_ablation": {
+    "overpaint_without_occlusion_body_luma_gain": 1.9083890914916992,
+    "candidate_foreground_road_contribution_pixels_before_hypit": 0,
+    "visible_frames_without_road_projection_on_car": 139
+  },
+  "lineage": {
+    "original_h3_source_sha256": "26baa1e294d6fc2e72f27667a0bec58ace26831fd14773b825d5cd94d2804741",
+    "prior_rejected_hypit_sha256": "1fabd473759658fd7d4a2740a712970d4b454ffecd99b5ba8569ea2b9d22b75b",
+    "old_control_sha256": "401f926283da0ca438f28ad7efce67d2d696e3144992d97281114b590f2f7d7f",
+    "historical_native_job_receipts": [
+      {
+        "operation": "encode",
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "input_sha256": "93fe94d0236763ed122c47d07cb36316616f43ebad4d321bac7dda4397f44016",
+        "output_sha256": "200908cd7f4ff93882dd8b362556e42d6da495013177efd8a59c6fe6ab05572b",
+        "seconds": 4.027
+      },
+      {
+        "operation": "decode",
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "input_sha256": "200908cd7f4ff93882dd8b362556e42d6da495013177efd8a59c6fe6ab05572b",
+        "output_sha256": "c0b2a0b7cb734b53cc497c45dcda73ff601ac2305988418e0f17cb45f572881a",
+        "seconds": 4.02
+      },
+      {
+        "operation": "encode",
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "input_sha256": "b09924b5cfed5c138af2245ac88c9ef88eaedcbad374f84d134c86438d7da592",
+        "output_sha256": "89badcd8c179482c6c71df8270a8f2578170c5cb0c5e3fa29ab5aa4962257664",
+        "seconds": 3.255
+      },
+      {
+        "operation": "decode",
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "input_sha256": "e24aeb5b6be910de05475fd712f6a0d5ad52e13482cf379d93fcc1432d5de0e9",
+        "output_sha256": "d141fe557a288c6508ad6263cb7fda7035cd5c292e0fed18f7dba58a368ce87e",
+        "seconds": 4.02
+      }
+    ],
+    "historical_isolated_weights": {
+      "applied_rank": 3,
+      "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+      "activation_rmse_before": 0.02320952813956799,
+      "activation_rmse_after": 0.021732479248590265,
+      "equivalent_error": 2.697866148537731e-08,
+      "production_weights_written": false
+    },
+    "new_text_video_calls": 0,
+    "new_vae_calls": 0
+  },
+  "gates": {
+    "definition": "Pre-run acceptance for the existing forest 9207 H3 source. All gates apply to decoded final Hypit frames, except source binding and pre-encode guard checks.",
+    "clock": {
+      "width": 384,
+      "height": 256,
+      "fps": 24,
+      "frames": 144,
+      "duration_seconds": 6
+    },
+    "minimum_forest_luma_reduction_fraction": 0.29,
+    "maximum_forest_luma_reduction_fraction": 0.7,
+    "minimum_static_rgb_flicker_reduction_fraction": 0.3,
+    "minimum_ground_edge_reduction_fraction": 0.24,
+    "minimum_warm_glazing_rb_above_suppressed_grade": 6.0,
+    "minimum_visible_warm_ground_rb_above_suppressed_grade": 3.0,
+    "minimum_clean_scene_texture_median_correlation": 0.77,
+    "minimum_clean_car_texture_median_correlation": 0.78,
+    "maximum_guarded_subject_spill_pixels_before_delivery": 0,
+    "minimum_native_carrier_affected_median_pixels": 8000,
+    "model_and_audio": "Original H3 mother and paired rank-3 VAE receipts verified. Each final Hypit MP4 must reproduce mother PCM."
+  },
+  "source_pcm48k_sha256": "81692135f61162beb825446f4052d61eda5423dbdd72676034afa7aee973d8c0",
+  "actual_hypit_delivery": {
+    "master": {
+      "file_sha256": "56018ab94e5bacb2d140eb16a4b52f31ef443f4affb5a20704e4aeaefb103755",
+      "hypit_picture_archive_sha256": "6bdab38698ee97f5b133398d19d88d4c25a83f781279091ca432028366b32e06",
+      "decoded_rgb_frames_sha256": "7609246f387ea7232c0c219071a07a9d3980b4dbd053d3b512a28a460f079130",
+      "decoded_pcm_sha256": "81692135f61162beb825446f4052d61eda5423dbdd72676034afa7aee973d8c0",
+      "decoded_frames": 144,
+      "source_sha256": "26baa1e294d6fc2e72f27667a0bec58ace26831fd14773b825d5cd94d2804741",
+      "hypit_build_id": "bld_20261203T142004011Z_708807A9AD",
+      "file": "master.mp4"
+    },
+    "variants": [
+      {
+        "file_sha256": "56f169d0525885fe57f27130f58d39ec273c81ae32878ddc14bc6353c5bb2b24",
+        "hypit_picture_archive_sha256": "32a9ec8c889e06146bc84ce3bbaaf4997d25b7f642c3329cc0f114b6a34a1a0f",
+        "decoded_rgb_frames_sha256": "13f678a0dfde79043c52995355e4fd1d1d1b264e109156d71002707ccb9fa142",
+        "decoded_pcm_sha256": "81692135f61162beb825446f4052d61eda5423dbdd72676034afa7aee973d8c0",
+        "decoded_frames": 144,
+        "id": "variant-001",
+        "file": "variants/variant-001.mp4",
+        "source_sha256": "be952706acc1cd3720260e85bb689fc382176994fb1709831d11f707ca744961",
+        "hypit_build_id": "bld_20261203T142008451Z_CC7D7B4DB7",
+        "changed_frames_vs_master": 144
+      },
+      {
+        "file_sha256": "62c6c0374a8369b02d3b289c8e31f203aa3c41dae08ed886a0282f652ec7c9aa",
+        "hypit_picture_archive_sha256": "dc37a3bde4aec5b5f88c853265d205aa48862f2c4e958610df83d4728f5c1e4e",
+        "decoded_rgb_frames_sha256": "fc27727a4d3a0da65a3a1e1cc911fdeac317b0aa28c6bb471ec052b391729ea9",
+        "decoded_pcm_sha256": "81692135f61162beb825446f4052d61eda5423dbdd72676034afa7aee973d8c0",
+        "decoded_frames": 144,
+        "id": "variant-002",
+        "file": "variants/variant-002.mp4",
+        "source_sha256": "98b2a82c4480ca5313164e9a83c10b04108309421499249ccfa866392f09215b",
+        "hypit_build_id": "bld_20261203T142008451Z_CC7D7B4DB7",
+        "changed_frames_vs_master": 144
+      },
+      {
+        "file_sha256": "c3ed4b66d1c272dd4aacb9bca1d20fd97e2341d6ed24fcb8657927e57b2d2bba",
+        "hypit_picture_archive_sha256": "e4334a33ca11e52800fece111575947d3811a5adf9ee1fe10ac4ff5712e089c1",
+        "decoded_rgb_frames_sha256": "9544be5af9ff3a63bc582aaa9e89b7dc8ab341c7ccf12643ae0f28cfae2935dd",
+        "decoded_pcm_sha256": "81692135f61162beb825446f4052d61eda5423dbdd72676034afa7aee973d8c0",
+        "decoded_frames": 144,
+        "id": "variant-003",
+        "file": "variants/variant-003.mp4",
+        "source_sha256": "dbbbb59c64fcbbc53b7ea08631af98cafd9b1272bdf143c82ded6af0bd8c256b",
+        "hypit_build_id": "bld_20261203T142008451Z_CC7D7B4DB7",
+        "changed_frames_vs_master": 144
+      }
+    ],
+    "video": {
+      "frames": 144,
+      "fps": 24,
+      "duration_s": 6.0,
+      "width": 384,
+      "height": 256
+    },
+    "external_requests": 0,
+    "local_operations": 12,
+    "build_wall_s": 12.955,
+    "all_audio_verified": true
+  },
+  "local_preparation_seconds": 58.412,
+  "scope": "forest original H3 9207, six-second scene and car occlusion",
+  "approval": "quantitative technical test and technical visual inspection only",
+  "publication_verdict": "rejected after visual inspection: a ghost car shadow appears before the actual vehicle on the road at 0.33 and 1.50 seconds; first numerical rubric lacked this endpoint",
+  "later_held_out_empty_early_road_dark_ridge_p95": 17.39870262145996,
+  "new_empty_early_road_dark_ridge_limit": 11.0
+}

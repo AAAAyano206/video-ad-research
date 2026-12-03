@@ -1,0 +1,2692 @@
+{
+  "method": "nonoverlapping four-frame windows, two-wheel pavement motion and independent visible rear spokes",
+  "thresholds": {
+    "minimum_road_windows": 10,
+    "minimum_stock_windows": 10,
+    "minimum_joint_windows": 8,
+    "minimum_direction_agreement": 0.75,
+    "window_frames": 4,
+    "road_step_rad": 0.13,
+    "stock_step_rad": 0.13,
+    "min_polar_correlation": 0.75,
+    "min_score_gain": 0.04,
+    "min_unambiguous_gap": 0.018
+  },
+  "cases": [
+    {
+      "case": "covered-ferry-exit-23107",
+      "road_windows": 0,
+      "stock_windows": 0,
+      "joint_windows": 0,
+      "matching_direction": 0,
+      "gates": {
+        "road_windows": false,
+        "stock_windows": false,
+        "common_motion": false
+      },
+      "pass": false,
+      "measured": [
+        {
+          "frames": [
+            0,
+            4
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.28859075903892517,
+          "road_inliers": 30
+        },
+        {
+          "frames": [
+            4,
+            8
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8096150159835815,
+          "road_inliers": 26
+        },
+        {
+          "frames": [
+            8,
+            12
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6181207895278931,
+          "road_inliers": 31
+        },
+        {
+          "frames": [
+            12,
+            16
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.682488203048706,
+          "road_inliers": 41
+        },
+        {
+          "frames": [
+            16,
+            20
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.3412746489048004,
+          "road_inliers": 61
+        },
+        {
+          "frames": [
+            20,
+            24
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.40530383586883545,
+          "road_inliers": 52
+        },
+        {
+          "frames": [
+            24,
+            28
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6146664619445801,
+          "road_inliers": 47
+        },
+        {
+          "frames": [
+            28,
+            32
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.673346757888794,
+          "road_inliers": 26
+        },
+        {
+          "frames": [
+            32,
+            36
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.607722818851471,
+          "road_inliers": 20
+        },
+        {
+          "frames": [
+            36,
+            40
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.3403606116771698,
+          "road_inliers": 22
+        },
+        {
+          "frames": [
+            40,
+            44
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5824162364006042,
+          "road_inliers": 42
+        },
+        {
+          "frames": [
+            44,
+            48
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6490427851676941,
+          "road_inliers": 44
+        },
+        {
+          "frames": [
+            48,
+            52
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6686838865280151,
+          "road_inliers": 51
+        },
+        {
+          "frames": [
+            52,
+            56
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7120873332023621,
+          "road_inliers": 39
+        },
+        {
+          "frames": [
+            56,
+            60
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7232102155685425,
+          "road_inliers": 56
+        },
+        {
+          "frames": [
+            60,
+            64
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7109431028366089,
+          "road_inliers": 36
+        },
+        {
+          "frames": [
+            64,
+            68
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5068600177764893,
+          "road_inliers": 38
+        },
+        {
+          "frames": [
+            68,
+            72
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5053828358650208,
+          "road_inliers": 31
+        },
+        {
+          "frames": [
+            72,
+            76
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8201508522033691,
+          "road_inliers": 35
+        },
+        {
+          "frames": [
+            76,
+            80
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8702888488769531,
+          "road_inliers": 42
+        },
+        {
+          "frames": [
+            80,
+            84
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8375254273414612,
+          "road_inliers": 31
+        },
+        {
+          "frames": [
+            84,
+            88
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5285719633102417,
+          "road_inliers": 23
+        },
+        {
+          "frames": [
+            88,
+            92
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5812711715698242,
+          "road_inliers": 25
+        },
+        {
+          "frames": [
+            128,
+            132
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.4111177623271942,
+          "road_inliers": 39
+        },
+        {
+          "frames": [
+            132,
+            136
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.284963995218277,
+          "road_inliers": 42
+        },
+        {
+          "frames": [
+            136,
+            140
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6052851676940918,
+          "road_inliers": 37
+        }
+      ]
+    },
+    {
+      "case": "covered-ferry-exit-23108",
+      "road_windows": 0,
+      "stock_windows": 0,
+      "joint_windows": 0,
+      "matching_direction": 0,
+      "gates": {
+        "road_windows": false,
+        "stock_windows": false,
+        "common_motion": false
+      },
+      "pass": false,
+      "measured": [
+        {
+          "frames": [
+            44,
+            48
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6872110962867737,
+          "road_inliers": 24
+        },
+        {
+          "frames": [
+            48,
+            52
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5399587154388428,
+          "road_inliers": 69
+        },
+        {
+          "frames": [
+            52,
+            56
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5527568459510803,
+          "road_inliers": 40
+        },
+        {
+          "frames": [
+            88,
+            92
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.619861364364624,
+          "road_inliers": 34
+        },
+        {
+          "frames": [
+            104,
+            108
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.27556943893432617,
+          "road_inliers": 29
+        },
+        {
+          "frames": [
+            108,
+            112
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7234935760498047,
+          "road_inliers": 45
+        },
+        {
+          "frames": [
+            112,
+            116
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7147136926651001,
+          "road_inliers": 34
+        },
+        {
+          "frames": [
+            116,
+            120
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.850654125213623,
+          "road_inliers": 54
+        },
+        {
+          "frames": [
+            120,
+            124
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6594256162643433,
+          "road_inliers": 50
+        },
+        {
+          "frames": [
+            124,
+            128
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7783114314079285,
+          "road_inliers": 77
+        },
+        {
+          "frames": [
+            128,
+            132
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8145147562026978,
+          "road_inliers": 82
+        },
+        {
+          "frames": [
+            132,
+            136
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5999712944030762,
+          "road_inliers": 88
+        },
+        {
+          "frames": [
+            136,
+            140
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.35973942279815674,
+          "road_inliers": 45
+        }
+      ]
+    },
+    {
+      "case": "covered-ferry-exit-23109",
+      "road_windows": 0,
+      "stock_windows": 0,
+      "joint_windows": 0,
+      "matching_direction": 0,
+      "gates": {
+        "road_windows": false,
+        "stock_windows": false,
+        "common_motion": false
+      },
+      "pass": false,
+      "measured": [
+        {
+          "frames": [
+            0,
+            4
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9139317274093628,
+          "road_inliers": 42
+        },
+        {
+          "frames": [
+            4,
+            8
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7685492038726807,
+          "road_inliers": 32
+        },
+        {
+          "frames": [
+            8,
+            12
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8381834626197815,
+          "road_inliers": 37
+        },
+        {
+          "frames": [
+            12,
+            16
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6046378016471863,
+          "road_inliers": 42
+        },
+        {
+          "frames": [
+            16,
+            20
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5208264589309692,
+          "road_inliers": 31
+        },
+        {
+          "frames": [
+            36,
+            40
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7046101093292236,
+          "road_inliers": 32
+        },
+        {
+          "frames": [
+            40,
+            44
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8292187452316284,
+          "road_inliers": 55
+        },
+        {
+          "frames": [
+            44,
+            48
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8661311864852905,
+          "road_inliers": 68
+        },
+        {
+          "frames": [
+            48,
+            52
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8033654689788818,
+          "road_inliers": 42
+        },
+        {
+          "frames": [
+            52,
+            56
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8362321257591248,
+          "road_inliers": 20
+        },
+        {
+          "frames": [
+            100,
+            104
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7280399799346924,
+          "road_inliers": 76
+        },
+        {
+          "frames": [
+            112,
+            116
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5768522024154663,
+          "road_inliers": 63
+        },
+        {
+          "frames": [
+            116,
+            120
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7497355341911316,
+          "road_inliers": 57
+        },
+        {
+          "frames": [
+            120,
+            124
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5802661180496216,
+          "road_inliers": 36
+        },
+        {
+          "frames": [
+            124,
+            128
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.4050581455230713,
+          "road_inliers": 94
+        },
+        {
+          "frames": [
+            128,
+            132
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8316013216972351,
+          "road_inliers": 91
+        },
+        {
+          "frames": [
+            132,
+            136
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5662310123443604,
+          "road_inliers": 96
+        },
+        {
+          "frames": [
+            136,
+            140
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5035799741744995,
+          "road_inliers": 71
+        }
+      ]
+    },
+    {
+      "case": "overcast-tram-depot-23101",
+      "road_windows": 0,
+      "stock_windows": 0,
+      "joint_windows": 0,
+      "matching_direction": 0,
+      "gates": {
+        "road_windows": false,
+        "stock_windows": false,
+        "common_motion": false
+      },
+      "pass": false,
+      "measured": [
+        {
+          "frames": [
+            0,
+            4
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6914365887641907,
+          "road_inliers": 59
+        },
+        {
+          "frames": [
+            4,
+            8
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5142915844917297,
+          "road_inliers": 73
+        },
+        {
+          "frames": [
+            8,
+            12
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6720960140228271,
+          "road_inliers": 72
+        },
+        {
+          "frames": [
+            12,
+            16
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5953847169876099,
+          "road_inliers": 89
+        },
+        {
+          "frames": [
+            16,
+            20
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6740313768386841,
+          "road_inliers": 109
+        },
+        {
+          "frames": [
+            20,
+            24
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8038460612297058,
+          "road_inliers": 133
+        },
+        {
+          "frames": [
+            24,
+            28
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5131642818450928,
+          "road_inliers": 104
+        },
+        {
+          "frames": [
+            28,
+            32
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.850821316242218,
+          "road_inliers": 111
+        },
+        {
+          "frames": [
+            32,
+            36
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8036073446273804,
+          "road_inliers": 134
+        },
+        {
+          "frames": [
+            36,
+            40
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8146239519119263,
+          "road_inliers": 125
+        },
+        {
+          "frames": [
+            40,
+            44
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6671677827835083,
+          "road_inliers": 122
+        },
+        {
+          "frames": [
+            44,
+            48
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.922099232673645,
+          "road_inliers": 79
+        },
+        {
+          "frames": [
+            48,
+            52
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7159342765808105,
+          "road_inliers": 88
+        },
+        {
+          "frames": [
+            52,
+            56
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7664788365364075,
+          "road_inliers": 71
+        },
+        {
+          "frames": [
+            56,
+            60
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8735738396644592,
+          "road_inliers": 80
+        },
+        {
+          "frames": [
+            60,
+            64
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.874108076095581,
+          "road_inliers": 58
+        },
+        {
+          "frames": [
+            64,
+            68
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8524539470672607,
+          "road_inliers": 73
+        },
+        {
+          "frames": [
+            68,
+            72
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6861228942871094,
+          "road_inliers": 35
+        },
+        {
+          "frames": [
+            72,
+            76
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7346383929252625,
+          "road_inliers": 39
+        },
+        {
+          "frames": [
+            76,
+            80
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8015578985214233,
+          "road_inliers": 55
+        },
+        {
+          "frames": [
+            80,
+            84
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8456627130508423,
+          "road_inliers": 52
+        },
+        {
+          "frames": [
+            84,
+            88
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.802197277545929,
+          "road_inliers": 50
+        },
+        {
+          "frames": [
+            88,
+            92
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6388982534408569,
+          "road_inliers": 108
+        },
+        {
+          "frames": [
+            92,
+            96
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8455104827880859,
+          "road_inliers": 96
+        },
+        {
+          "frames": [
+            96,
+            100
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9432080388069153,
+          "road_inliers": 103
+        },
+        {
+          "frames": [
+            100,
+            104
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9234499335289001,
+          "road_inliers": 97
+        },
+        {
+          "frames": [
+            104,
+            108
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7049126029014587,
+          "road_inliers": 121
+        },
+        {
+          "frames": [
+            108,
+            112
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8571817278862,
+          "road_inliers": 85
+        },
+        {
+          "frames": [
+            112,
+            116
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.923767626285553,
+          "road_inliers": 128
+        },
+        {
+          "frames": [
+            116,
+            120
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9431582093238831,
+          "road_inliers": 108
+        },
+        {
+          "frames": [
+            120,
+            124
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7911181449890137,
+          "road_inliers": 81
+        },
+        {
+          "frames": [
+            124,
+            128
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7970474362373352,
+          "road_inliers": 134
+        },
+        {
+          "frames": [
+            128,
+            132
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8862020373344421,
+          "road_inliers": 132
+        },
+        {
+          "frames": [
+            132,
+            136
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9327498078346252,
+          "road_inliers": 128
+        },
+        {
+          "frames": [
+            136,
+            140
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8576812148094177,
+          "road_inliers": 112
+        }
+      ]
+    },
+    {
+      "case": "overcast-tram-depot-23102",
+      "road_windows": 0,
+      "stock_windows": 0,
+      "joint_windows": 0,
+      "matching_direction": 0,
+      "gates": {
+        "road_windows": false,
+        "stock_windows": false,
+        "common_motion": false
+      },
+      "pass": false,
+      "measured": [
+        {
+          "frames": [
+            0,
+            4
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8687024116516113,
+          "road_inliers": 55
+        },
+        {
+          "frames": [
+            4,
+            8
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7850721478462219,
+          "road_inliers": 64
+        },
+        {
+          "frames": [
+            8,
+            12
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7499110698699951,
+          "road_inliers": 82
+        },
+        {
+          "frames": [
+            12,
+            16
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7531882524490356,
+          "road_inliers": 39
+        },
+        {
+          "frames": [
+            16,
+            20
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.4984692633152008,
+          "road_inliers": 107
+        },
+        {
+          "frames": [
+            20,
+            24
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8039733171463013,
+          "road_inliers": 110
+        },
+        {
+          "frames": [
+            24,
+            28
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8727487325668335,
+          "road_inliers": 124
+        },
+        {
+          "frames": [
+            28,
+            32
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.555042564868927,
+          "road_inliers": 100
+        },
+        {
+          "frames": [
+            32,
+            36
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.673648476600647,
+          "road_inliers": 49
+        },
+        {
+          "frames": [
+            36,
+            40
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5293259620666504,
+          "road_inliers": 95
+        },
+        {
+          "frames": [
+            40,
+            44
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9343472719192505,
+          "road_inliers": 106
+        },
+        {
+          "frames": [
+            44,
+            48
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9143841862678528,
+          "road_inliers": 72
+        },
+        {
+          "frames": [
+            48,
+            52
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8286410570144653,
+          "road_inliers": 90
+        },
+        {
+          "frames": [
+            52,
+            56
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8783941268920898,
+          "road_inliers": 96
+        },
+        {
+          "frames": [
+            56,
+            60
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9470909833908081,
+          "road_inliers": 67
+        },
+        {
+          "frames": [
+            60,
+            64
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8052663803100586,
+          "road_inliers": 85
+        },
+        {
+          "frames": [
+            64,
+            68
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5957285165786743,
+          "road_inliers": 90
+        },
+        {
+          "frames": [
+            68,
+            72
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.3912575840950012,
+          "road_inliers": 52
+        },
+        {
+          "frames": [
+            72,
+            76
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7836863994598389,
+          "road_inliers": 77
+        },
+        {
+          "frames": [
+            76,
+            80
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9180209636688232,
+          "road_inliers": 86
+        },
+        {
+          "frames": [
+            80,
+            84
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9557694792747498,
+          "road_inliers": 77
+        },
+        {
+          "frames": [
+            84,
+            88
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.762912392616272,
+          "road_inliers": 56
+        },
+        {
+          "frames": [
+            88,
+            92
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.653789758682251,
+          "road_inliers": 79
+        },
+        {
+          "frames": [
+            92,
+            96
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8801820874214172,
+          "road_inliers": 83
+        },
+        {
+          "frames": [
+            96,
+            100
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.3517882823944092,
+          "road_inliers": 62
+        },
+        {
+          "frames": [
+            100,
+            104
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.586698055267334,
+          "road_inliers": 56
+        },
+        {
+          "frames": [
+            104,
+            108
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7964667081832886,
+          "road_inliers": 52
+        },
+        {
+          "frames": [
+            108,
+            112
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8922001123428345,
+          "road_inliers": 58
+        },
+        {
+          "frames": [
+            112,
+            116
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.741266131401062,
+          "road_inliers": 53
+        },
+        {
+          "frames": [
+            116,
+            120
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.813223123550415,
+          "road_inliers": 43
+        },
+        {
+          "frames": [
+            120,
+            124
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5925235152244568,
+          "road_inliers": 44
+        },
+        {
+          "frames": [
+            124,
+            128
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8278078436851501,
+          "road_inliers": 79
+        },
+        {
+          "frames": [
+            128,
+            132
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8744127750396729,
+          "road_inliers": 67
+        },
+        {
+          "frames": [
+            132,
+            136
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7722511291503906,
+          "road_inliers": 53
+        },
+        {
+          "frames": [
+            136,
+            140
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.576592206954956,
+          "road_inliers": 30
+        }
+      ]
+    },
+    {
+      "case": "overcast-tram-depot-23103",
+      "road_windows": 0,
+      "stock_windows": 2,
+      "joint_windows": 0,
+      "matching_direction": 0,
+      "gates": {
+        "road_windows": false,
+        "stock_windows": false,
+        "common_motion": false
+      },
+      "pass": false,
+      "measured": [
+        {
+          "frames": [
+            0,
+            4
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8522049784660339,
+          "road_inliers": 36
+        },
+        {
+          "frames": [
+            4,
+            8
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9032987952232361,
+          "road_inliers": 80
+        },
+        {
+          "frames": [
+            8,
+            12
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8831636905670166,
+          "road_inliers": 111
+        },
+        {
+          "frames": [
+            12,
+            16
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.733082115650177,
+          "road_inliers": 136
+        },
+        {
+          "frames": [
+            16,
+            20
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9200235605239868,
+          "road_inliers": 17
+        },
+        {
+          "frames": [
+            20,
+            24
+          ],
+          "stock_rotation_rad": 0.2181661564992912,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.773085355758667,
+          "road_inliers": 15
+        },
+        {
+          "frames": [
+            24,
+            28
+          ],
+          "stock_rotation_rad": -0.1308996938995747,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8191342353820801,
+          "road_inliers": 80
+        },
+        {
+          "frames": [
+            28,
+            32
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.941342830657959,
+          "road_inliers": 91
+        },
+        {
+          "frames": [
+            32,
+            36
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9434900879859924,
+          "road_inliers": 87
+        },
+        {
+          "frames": [
+            36,
+            40
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9174491167068481,
+          "road_inliers": 122
+        },
+        {
+          "frames": [
+            40,
+            44
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9180124402046204,
+          "road_inliers": 97
+        },
+        {
+          "frames": [
+            44,
+            48
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8838042616844177,
+          "road_inliers": 65
+        },
+        {
+          "frames": [
+            48,
+            52
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8681098818778992,
+          "road_inliers": 29
+        },
+        {
+          "frames": [
+            52,
+            56
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8583563566207886,
+          "road_inliers": 50
+        },
+        {
+          "frames": [
+            64,
+            68
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5818054676055908,
+          "road_inliers": 91
+        },
+        {
+          "frames": [
+            68,
+            72
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.3062558174133301,
+          "road_inliers": 60
+        },
+        {
+          "frames": [
+            72,
+            76
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6051750183105469,
+          "road_inliers": 76
+        },
+        {
+          "frames": [
+            76,
+            80
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7171646356582642,
+          "road_inliers": 148
+        },
+        {
+          "frames": [
+            80,
+            84
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6415735483169556,
+          "road_inliers": 159
+        },
+        {
+          "frames": [
+            84,
+            88
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.578243613243103,
+          "road_inliers": 107
+        },
+        {
+          "frames": [
+            88,
+            92
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6391552686691284,
+          "road_inliers": 148
+        },
+        {
+          "frames": [
+            92,
+            96
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7485986948013306,
+          "road_inliers": 95
+        },
+        {
+          "frames": [
+            96,
+            100
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7480028867721558,
+          "road_inliers": 30
+        },
+        {
+          "frames": [
+            100,
+            104
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5757990479469299,
+          "road_inliers": 9
+        },
+        {
+          "frames": [
+            104,
+            108
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6438582539558411,
+          "road_inliers": 92
+        },
+        {
+          "frames": [
+            108,
+            112
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8844355940818787,
+          "road_inliers": 92
+        },
+        {
+          "frames": [
+            112,
+            116
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6412772536277771,
+          "road_inliers": 92
+        },
+        {
+          "frames": [
+            116,
+            120
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6867365837097168,
+          "road_inliers": 90
+        },
+        {
+          "frames": [
+            120,
+            124
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7544854879379272,
+          "road_inliers": 130
+        },
+        {
+          "frames": [
+            124,
+            128
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.943070650100708,
+          "road_inliers": 86
+        },
+        {
+          "frames": [
+            128,
+            132
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7195848822593689,
+          "road_inliers": 99
+        },
+        {
+          "frames": [
+            132,
+            136
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9049537181854248,
+          "road_inliers": 27
+        },
+        {
+          "frames": [
+            136,
+            140
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7843899130821228,
+          "road_inliers": 55
+        }
+      ]
+    },
+    {
+      "case": "sunlit-glass-arcade-23104",
+      "road_windows": 3,
+      "stock_windows": 0,
+      "joint_windows": 0,
+      "matching_direction": 0,
+      "gates": {
+        "road_windows": false,
+        "stock_windows": false,
+        "common_motion": false
+      },
+      "pass": false,
+      "measured": [
+        {
+          "frames": [
+            0,
+            4
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8320221900939941,
+          "road_inliers": 45
+        },
+        {
+          "frames": [
+            4,
+            8
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6958012580871582,
+          "road_inliers": 31
+        },
+        {
+          "frames": [
+            8,
+            12
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6075417995452881,
+          "road_inliers": 0
+        },
+        {
+          "frames": [
+            12,
+            16
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.942621111869812,
+          "road_inliers": 33
+        },
+        {
+          "frames": [
+            16,
+            20
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8159122467041016,
+          "road_inliers": 18
+        },
+        {
+          "frames": [
+            20,
+            24
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8559738397598267,
+          "road_inliers": 31
+        },
+        {
+          "frames": [
+            24,
+            28
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9042047262191772,
+          "road_inliers": 38
+        },
+        {
+          "frames": [
+            28,
+            32
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8981700539588928,
+          "road_inliers": 59
+        },
+        {
+          "frames": [
+            32,
+            36
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8621805310249329,
+          "road_inliers": 0
+        },
+        {
+          "frames": [
+            36,
+            40
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7659004330635071,
+          "road_inliers": 9
+        },
+        {
+          "frames": [
+            40,
+            44
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9193906784057617,
+          "road_inliers": 22
+        },
+        {
+          "frames": [
+            44,
+            48
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8552695512771606,
+          "road_inliers": 21
+        },
+        {
+          "frames": [
+            48,
+            52
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9346373677253723,
+          "road_inliers": 33
+        },
+        {
+          "frames": [
+            52,
+            56
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.1620555818080902,
+          "road_inliers": 11
+        },
+        {
+          "frames": [
+            56,
+            60
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.3726692199707031,
+          "road_inliers": 7
+        },
+        {
+          "frames": [
+            60,
+            64
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.3161437213420868,
+          "road_inliers": 0
+        },
+        {
+          "frames": [
+            64,
+            68
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8262715339660645,
+          "road_inliers": 14
+        },
+        {
+          "frames": [
+            68,
+            72
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": 0.5123197417349294,
+          "maximum_polar_correlation": 0.6564502716064453,
+          "road_inliers": 18
+        },
+        {
+          "frames": [
+            72,
+            76
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7481149435043335,
+          "road_inliers": 26
+        },
+        {
+          "frames": [
+            76,
+            80
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6299660205841064,
+          "road_inliers": 30
+        },
+        {
+          "frames": [
+            80,
+            84
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6490457653999329,
+          "road_inliers": 25
+        },
+        {
+          "frames": [
+            84,
+            88
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": 0.7959360614954589,
+          "maximum_polar_correlation": 0.5625466108322144,
+          "road_inliers": 16
+        },
+        {
+          "frames": [
+            88,
+            92
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": 0.764142759165234,
+          "maximum_polar_correlation": 0.7667035460472107,
+          "road_inliers": 23
+        },
+        {
+          "frames": [
+            92,
+            96
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6841501593589783,
+          "road_inliers": 28
+        },
+        {
+          "frames": [
+            96,
+            100
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.45158451795578003,
+          "road_inliers": 21
+        },
+        {
+          "frames": [
+            100,
+            104
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7807505130767822,
+          "road_inliers": 15
+        },
+        {
+          "frames": [
+            104,
+            108
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5001622438430786,
+          "road_inliers": 9
+        },
+        {
+          "frames": [
+            108,
+            112
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7800338268280029,
+          "road_inliers": 20
+        },
+        {
+          "frames": [
+            112,
+            116
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8755123019218445,
+          "road_inliers": 13
+        },
+        {
+          "frames": [
+            116,
+            120
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7811934947967529,
+          "road_inliers": 17
+        },
+        {
+          "frames": [
+            120,
+            124
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.38234245777130127,
+          "road_inliers": 17
+        },
+        {
+          "frames": [
+            124,
+            128
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.28484880924224854,
+          "road_inliers": 20
+        }
+      ]
+    },
+    {
+      "case": "sunlit-glass-arcade-23105",
+      "road_windows": 0,
+      "stock_windows": 0,
+      "joint_windows": 0,
+      "matching_direction": 0,
+      "gates": {
+        "road_windows": false,
+        "stock_windows": false,
+        "common_motion": false
+      },
+      "pass": false,
+      "measured": [
+        {
+          "frames": [
+            0,
+            4
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9094772338867188,
+          "road_inliers": 20
+        },
+        {
+          "frames": [
+            4,
+            8
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9599499702453613,
+          "road_inliers": 18
+        },
+        {
+          "frames": [
+            8,
+            12
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9546652436256409,
+          "road_inliers": 45
+        },
+        {
+          "frames": [
+            12,
+            16
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9698231816291809,
+          "road_inliers": 22
+        },
+        {
+          "frames": [
+            16,
+            20
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9048956036567688,
+          "road_inliers": 18
+        },
+        {
+          "frames": [
+            20,
+            24
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8883745670318604,
+          "road_inliers": 22
+        },
+        {
+          "frames": [
+            24,
+            28
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9353703856468201,
+          "road_inliers": 29
+        },
+        {
+          "frames": [
+            28,
+            32
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9504678249359131,
+          "road_inliers": 28
+        },
+        {
+          "frames": [
+            32,
+            36
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.889262855052948,
+          "road_inliers": 15
+        },
+        {
+          "frames": [
+            36,
+            40
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9484857320785522,
+          "road_inliers": 23
+        },
+        {
+          "frames": [
+            40,
+            44
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8038787841796875,
+          "road_inliers": 23
+        },
+        {
+          "frames": [
+            44,
+            48
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9378232955932617,
+          "road_inliers": 22
+        },
+        {
+          "frames": [
+            48,
+            52
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9491845965385437,
+          "road_inliers": 22
+        },
+        {
+          "frames": [
+            52,
+            56
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.941673219203949,
+          "road_inliers": 32
+        },
+        {
+          "frames": [
+            56,
+            60
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8752425909042358,
+          "road_inliers": 46
+        },
+        {
+          "frames": [
+            60,
+            64
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8910645246505737,
+          "road_inliers": 45
+        },
+        {
+          "frames": [
+            64,
+            68
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.935165286064148,
+          "road_inliers": 23
+        },
+        {
+          "frames": [
+            68,
+            72
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8807594776153564,
+          "road_inliers": 24
+        },
+        {
+          "frames": [
+            72,
+            76
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8929990530014038,
+          "road_inliers": 12
+        },
+        {
+          "frames": [
+            76,
+            80
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9206418991088867,
+          "road_inliers": 8
+        },
+        {
+          "frames": [
+            80,
+            84
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.781988263130188,
+          "road_inliers": 6
+        },
+        {
+          "frames": [
+            84,
+            88
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7538226842880249,
+          "road_inliers": 19
+        },
+        {
+          "frames": [
+            88,
+            92
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.937799334526062,
+          "road_inliers": 11
+        },
+        {
+          "frames": [
+            92,
+            96
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9158717393875122,
+          "road_inliers": 8
+        },
+        {
+          "frames": [
+            96,
+            100
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.23370327055454254,
+          "road_inliers": 8
+        },
+        {
+          "frames": [
+            100,
+            104
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8064590692520142,
+          "road_inliers": 14
+        },
+        {
+          "frames": [
+            104,
+            108
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.24857160449028015,
+          "road_inliers": 16
+        },
+        {
+          "frames": [
+            120,
+            124
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5724203586578369,
+          "road_inliers": 21
+        },
+        {
+          "frames": [
+            132,
+            136
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9060119390487671,
+          "road_inliers": 32
+        },
+        {
+          "frames": [
+            136,
+            140
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8672963380813599,
+          "road_inliers": 47
+        }
+      ]
+    },
+    {
+      "case": "sunlit-glass-arcade-23106",
+      "road_windows": 0,
+      "stock_windows": 0,
+      "joint_windows": 0,
+      "matching_direction": 0,
+      "gates": {
+        "road_windows": false,
+        "stock_windows": false,
+        "common_motion": false
+      },
+      "pass": false,
+      "measured": [
+        {
+          "frames": [
+            0,
+            4
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8954896330833435,
+          "road_inliers": 8
+        },
+        {
+          "frames": [
+            4,
+            8
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9037973880767822,
+          "road_inliers": 12
+        },
+        {
+          "frames": [
+            8,
+            12
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9757267236709595,
+          "road_inliers": 21
+        },
+        {
+          "frames": [
+            12,
+            16
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9798592925071716,
+          "road_inliers": 0
+        },
+        {
+          "frames": [
+            16,
+            20
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.889937698841095,
+          "road_inliers": 0
+        },
+        {
+          "frames": [
+            20,
+            24
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6277097463607788,
+          "road_inliers": 0
+        },
+        {
+          "frames": [
+            24,
+            28
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.520878791809082,
+          "road_inliers": 21
+        },
+        {
+          "frames": [
+            28,
+            32
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.619050145149231,
+          "road_inliers": 0
+        },
+        {
+          "frames": [
+            32,
+            36
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7378920316696167,
+          "road_inliers": 0
+        },
+        {
+          "frames": [
+            36,
+            40
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6709360480308533,
+          "road_inliers": 0
+        },
+        {
+          "frames": [
+            40,
+            44
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.6071599721908569,
+          "road_inliers": 5
+        },
+        {
+          "frames": [
+            44,
+            48
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8847881555557251,
+          "road_inliers": 8
+        },
+        {
+          "frames": [
+            48,
+            52
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8267073631286621,
+          "road_inliers": 9
+        },
+        {
+          "frames": [
+            52,
+            56
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8693033456802368,
+          "road_inliers": 12
+        },
+        {
+          "frames": [
+            56,
+            60
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8952234983444214,
+          "road_inliers": 0
+        },
+        {
+          "frames": [
+            60,
+            64
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9087897539138794,
+          "road_inliers": 0
+        },
+        {
+          "frames": [
+            64,
+            68
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9353446960449219,
+          "road_inliers": 12
+        },
+        {
+          "frames": [
+            68,
+            72
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9185305833816528,
+          "road_inliers": 13
+        },
+        {
+          "frames": [
+            72,
+            76
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7978968620300293,
+          "road_inliers": 19
+        },
+        {
+          "frames": [
+            76,
+            80
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8655805587768555,
+          "road_inliers": 12
+        },
+        {
+          "frames": [
+            80,
+            84
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5704951286315918,
+          "road_inliers": 31
+        },
+        {
+          "frames": [
+            84,
+            88
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.532714307308197,
+          "road_inliers": 16
+        },
+        {
+          "frames": [
+            88,
+            92
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9686007499694824,
+          "road_inliers": 20
+        },
+        {
+          "frames": [
+            92,
+            96
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9145708084106445,
+          "road_inliers": 16
+        },
+        {
+          "frames": [
+            96,
+            100
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.9240813851356506,
+          "road_inliers": 22
+        },
+        {
+          "frames": [
+            100,
+            104
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7300155162811279,
+          "road_inliers": 9
+        },
+        {
+          "frames": [
+            116,
+            120
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5707962512969971,
+          "road_inliers": 8
+        },
+        {
+          "frames": [
+            120,
+            124
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7378579378128052,
+          "road_inliers": 0
+        },
+        {
+          "frames": [
+            124,
+            128
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8514001965522766,
+          "road_inliers": 7
+        },
+        {
+          "frames": [
+            128,
+            132
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5500072240829468,
+          "road_inliers": 0
+        },
+        {
+          "frames": [
+            132,
+            136
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.42060309648513794,
+          "road_inliers": 5
+        },
+        {
+          "frames": [
+            136,
+            140
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.7587827444076538,
+          "road_inliers": 7
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+<!doctype html><html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>跨母版与同单组合验证</title><style>
+:root { font:16px/1.55 system-ui,sans-serif;background:#eaf1f0;color:#172f37; }
+body { margin:0; } main { width:min(1160px,calc(100% - 2rem));margin:2.5rem auto; }
+h1 { font-size:clamp(2rem,5vw,3.3rem);line-height:1.15;margin:0 0 .9rem; }
+h2,p { margin:.55rem 0; } a { color:#176961;text-underline-offset:.2em; }
+nav,.buttons { display:flex;flex-wrap:wrap;align-items:center;gap:.65rem 1rem; }
+nav { margin:1.2rem 0; } article { margin:1.35rem 0;padding:1.25rem 1.5rem;border-radius:13px;background:white;border:1px solid #ccddda; }
+.status { color:#27665f;font-weight:650; } .films { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:.8rem; }
+figure { margin:0; } figcaption { margin:.75rem 0 .3rem; }
+video { width:100%;aspect-ratio:3/2;display:block;background:#0c1b20;border-radius:8px;object-fit:contain; }
+.buttons { margin:1rem 0; } button { font:inherit;border:0;border-radius:7px;background:#e4f0ed;color:#15453e;padding:.35rem .7rem;cursor:pointer; }
+button[data-play] { background:#165f56;color:white; } summary { cursor:pointer;color:#176961; }
+img { max-width:100%;max-height:780px;display:block;margin:.6rem auto; }
+</style></head><body><main>
+<h1>跨母版与同单组合验证</h1>
+<p>查看实际输出、旧对照与失败条件。每组回执登记原片、阈值和验收范围。</p>
+<p><a href="../quality-round/index.html">上轮九项复验</a> · <a href="README.md">研究索引</a> · <a href="verified.json">独立媒体核验</a></p>
+<nav aria-label="各试验"><a href="#second-cabin">第二座舱副驾</a> <a href="#weather-wheel-027">轮毂 027 与雨后路面</a> <a href="#environment-wheel-027">轮毂 027 与花田远景</a> <a href="#weather-wheel-046">轮毂 046 与雨后路面</a> <a href="#environment-wheel-046">轮毂 046 与花田远景</a> <a href="#related-coastal-paint">海岸相关母版换漆</a> <a href="#forest-paint">独立林间母版换漆</a> <a href="#forest-night">林间木屋夜景</a> <a href="#coast-roll">海岸滚动轮毂</a> <a href="#tram-hold">电车站静止轮毂</a></nav>
+<article id="second-cabin">
+<h2>第二座舱副驾</h2><p class="status">11/11，通过技术复验</p>
+<p>同一虚构身份移到另一条独立 H3 空座母版，连续躯干与衣领经过整段复验。机位相近。</p><div class="films"><figure><figcaption>母版</figcaption><video controls playsinline preload="metadata" src="person/evidence/master.mp4"></video></figure><figure><figcaption>对照</figcaption><video controls playsinline preload="metadata" src="person/evidence/baseline.mp4"></video></figure><figure><figcaption>本轮实际输出</figcaption><video controls playsinline preload="metadata" src="person/evidence/candidate.mp4"></video></figure></div>
+<div class="buttons"><button data-play>同步播放</button><button data-time="0.5">0.50 秒</button>
+<button data-time="3">3.00 秒</button><button data-time="5.58">5.58 秒</button>
+<a href="person/evidence/receipt.json">技术回执</a></div><details><summary>展开同秒图</summary><a href="person/evidence/comparison.jpg"><img alt="第二座舱副驾的同秒画面" src="person/evidence/comparison.jpg" loading="lazy"></a></details></article>
+<article id="weather-wheel-027">
+<h2>轮毂 027 与雨后路面</h2><p class="status">同单两项通过</p>
+<p>复用同一海岸母版的两路原 H3 局部结果。只改场景的对照保留原轮毂，同单候选同时保住两项变更。</p><div class="films"><figure><figcaption>母版</figcaption><video controls playsinline preload="metadata" src="../../automotive-ad-offline-demo/media/wheels/master.mp4"></video></figure><figure><figcaption>对照</figcaption><video controls playsinline preload="metadata" src="../quality-round/scene-weather/evidence/weather-refined.mp4"></video></figure><figure><figcaption>本轮实际输出</figcaption><video controls playsinline preload="metadata" src="composition/evidence/weather-wheel-027.mp4"></video></figure></div>
+<div class="buttons"><button data-play>同步播放</button><button data-time="0.5">0.50 秒</button>
+<button data-time="3">3.00 秒</button><button data-time="5.58">5.58 秒</button>
+<a href="composition/evidence/composition.json">技术回执</a></div><details><summary>展开同秒图</summary><a href="composition/evidence/weather-wheel-comparison.jpg"><img alt="轮毂 027 与雨后路面的同秒画面" src="composition/evidence/weather-wheel-comparison.jpg" loading="lazy"></a></details></article>
+<article id="environment-wheel-027">
+<h2>轮毂 027 与花田远景</h2><p class="status">同单两项通过</p>
+<p>复用同一海岸母版的两路原 H3 局部结果。只改场景的对照保留原轮毂，同单候选同时保住两项变更。</p><div class="films"><figure><figcaption>母版</figcaption><video controls playsinline preload="metadata" src="../../automotive-ad-offline-demo/media/wheels/master.mp4"></video></figure><figure><figcaption>对照</figcaption><video controls playsinline preload="metadata" src="../quality-round/scene-weather/evidence/environment-refined.mp4"></video></figure><figure><figcaption>本轮实际输出</figcaption><video controls playsinline preload="metadata" src="composition/evidence/environment-wheel-027.mp4"></video></figure></div>
+<div class="buttons"><button data-play>同步播放</button><button data-time="0.5">0.50 秒</button>
+<button data-time="3">3.00 秒</button><button data-time="5.58">5.58 秒</button>
+<a href="composition/evidence/composition.json">技术回执</a></div><details><summary>展开同秒图</summary><a href="composition/evidence/environment-wheel-comparison.jpg"><img alt="轮毂 027 与花田远景的同秒画面" src="composition/evidence/environment-wheel-comparison.jpg" loading="lazy"></a></details></article>
+<article id="weather-wheel-046">
+<h2>轮毂 046 与雨后路面</h2><p class="status">同单两项通过</p>
+<p>复用同一海岸母版的两路原 H3 局部结果。只改场景的对照保留原轮毂，同单候选同时保住两项变更。</p><div class="films"><figure><figcaption>母版</figcaption><video controls playsinline preload="metadata" src="../../automotive-ad-offline-demo/media/wheels/master.mp4"></video></figure><figure><figcaption>对照</figcaption><video controls playsinline preload="metadata" src="../quality-round/scene-weather/evidence/weather-refined.mp4"></video></figure><figure><figcaption>本轮实际输出</figcaption><video controls playsinline preload="metadata" src="composition/evidence/weather-wheel-046.mp4"></video></figure></div>
+<div class="buttons"><button data-play>同步播放</button><button data-time="0.5">0.50 秒</button>
+<button data-time="3">3.00 秒</button><button data-time="5.58">5.58 秒</button>
+<a href="composition/evidence/composition.json">技术回执</a></div></article>
+<article id="environment-wheel-046">
+<h2>轮毂 046 与花田远景</h2><p class="status">同单两项通过</p>
+<p>复用同一海岸母版的两路原 H3 局部结果。只改场景的对照保留原轮毂，同单候选同时保住两项变更。</p><div class="films"><figure><figcaption>母版</figcaption><video controls playsinline preload="metadata" src="../../automotive-ad-offline-demo/media/wheels/master.mp4"></video></figure><figure><figcaption>对照</figcaption><video controls playsinline preload="metadata" src="../quality-round/scene-weather/evidence/environment-refined.mp4"></video></figure><figure><figcaption>本轮实际输出</figcaption><video controls playsinline preload="metadata" src="composition/evidence/environment-wheel-046.mp4"></video></figure></div>
+<div class="buttons"><button data-play>同步播放</button><button data-time="0.5">0.50 秒</button>
+<button data-time="3">3.00 秒</button><button data-time="5.58">5.58 秒</button>
+<a href="composition/evidence/composition.json">技术回执</a></div></article>
+<article id="related-coastal-paint">
+<h2>海岸相关母版换漆</h2><p class="status">三档钴蓝方向通过</p>
+<p>相关海岸镜头的独立 Ref2VA 母版，历史固定位素材用于色漆迁移。三档为同一种颜色及三种配方。</p><div class="films"><figure><figcaption>母版</figcaption><video controls playsinline preload="metadata" src="paint/evidence/coast-burgundy-master.mp4"></video></figure><figure><figcaption>对照</figcaption><video controls playsinline preload="metadata" src="paint/evidence/spectral-before.mp4"></video></figure><figure><figcaption>本轮实际输出</figcaption><video controls playsinline preload="metadata" src="paint/evidence/spectral-after.mp4"></video></figure></div>
+<div class="buttons"><button data-play>同步播放</button><button data-time="0.5">0.50 秒</button>
+<button data-time="3">3.00 秒</button><button data-time="5.58">5.58 秒</button>
+<a href="paint/evidence/receipt.json">技术回执</a></div><details><summary>展开同秒图</summary><a href="paint/evidence/spectral-compare.jpg"><img alt="海岸相关母版换漆的同秒画面" src="paint/evidence/spectral-compare.jpg" loading="lazy"></a></details></article>
+<article id="forest-paint">
+<h2>独立林间母版换漆</h2><p class="status">10 项核心与 3 项边缘门槛通过</p>
+<p>原 H3 林间红车改为深钴蓝。独立核对入画跳色、窄边残红、车窗和轮胎保护。</p><div class="films"><figure><figcaption>母版</figcaption><video controls playsinline preload="metadata" src="paint/evidence/forest-master.mp4"></video></figure><figure><figcaption>对照</figcaption><video controls playsinline preload="metadata" src="paint/evidence/forest-edge-before.mp4"></video></figure><figure><figcaption>本轮实际输出</figcaption><video controls playsinline preload="metadata" src="paint/evidence/forest-edge-after.mp4"></video></figure></div>
+<div class="buttons"><button data-play>同步播放</button><button data-time="0.5">0.50 秒</button>
+<button data-time="3">3.00 秒</button><button data-time="5.58">5.58 秒</button>
+<a href="paint/evidence/forest-edge-receipt.json">技术回执</a></div><details><summary>展开同秒图</summary><a href="paint/evidence/forest-edge-compare.jpg"><img alt="独立林间母版换漆的同秒画面" src="paint/evidence/forest-edge-compare.jpg" loading="lazy"></a></details></article>
+<article id="forest-night">
+<h2>林间木屋夜景</h2><p class="status">10/10，通过技术复验</p>
+<p>同一林间原 H3 的完整母版。以木屋和路面的光源方位组织暖光，按车辆的真实遮挡收住光斑。</p><div class="films"><figure><figcaption>母版</figcaption><video controls playsinline preload="metadata" src="scene/evidence/forest-master.mp4"></video></figure><figure><figcaption>对照</figcaption><video controls playsinline preload="metadata" src="../mixed-order-pilot/media/time-03-repair.mp4"></video></figure><figure><figcaption>本轮实际输出</figcaption><video controls playsinline preload="metadata" src="scene/evidence/forest-night.mp4"></video></figure></div>
+<div class="buttons"><button data-play>同步播放</button><button data-time="0.5">0.50 秒</button>
+<button data-time="3">3.00 秒</button><button data-time="5.58">5.58 秒</button>
+<a href="scene/evidence/forest-night.json">技术回执</a></div><details><summary>展开同秒图</summary><a href="scene/evidence/forest-same-time.jpg"><img alt="林间木屋夜景的同秒画面" src="scene/evidence/forest-same-time.jpg" loading="lazy"></a></details></article>
+<article id="coast-roll">
+<h2>海岸滚动轮毂</h2><p class="status">8/8，滚动正例</p>
+<p>沿用已合格的海岸原 H3 母版验证实际滚动。冻结和反转两个对照各只通过 6/8。</p><div class="films"><figure><figcaption>母版</figcaption><video controls playsinline preload="metadata" src="../../automotive-ad-offline-demo/media/wheels/master.mp4"></video></figure><figure><figcaption>本轮实际输出</figcaption><video controls playsinline preload="metadata" src="wheels/evidence/coast-roll.mp4"></video></figure></div>
+<div class="buttons"><button data-play>同步播放</button><button data-time="0.5">0.50 秒</button>
+<button data-time="3">3.00 秒</button><button data-time="5.58">5.58 秒</button>
+<a href="wheels/evidence/hypit-motion-controls.json">技术回执</a></div><details><summary>展开同秒图</summary><a href="wheels/evidence/coast-phase-controls.jpg"><img alt="海岸滚动轮毂的同秒画面" src="wheels/evidence/coast-phase-controls.jpg" loading="lazy"></a></details></article>
+<article id="tram-hold">
+<h2>电车站静止轮毂</h2><p class="status">6/6，停车正例</p>
+<p>外观更换后保住原轮面静止相位。强塞转动的对照只过 4/6。</p><div class="films"><figure><figcaption>母版</figcaption><video controls playsinline preload="metadata" src="wheels/evidence/tram-master.mp4"></video></figure><figure><figcaption>本轮实际输出</figcaption><video controls playsinline preload="metadata" src="wheels/evidence/tram-hold.mp4"></video></figure></div>
+<div class="buttons"><button data-play>同步播放</button><button data-time="0.5">0.50 秒</button>
+<button data-time="3">3.00 秒</button><button data-time="5.58">5.58 秒</button>
+<a href="wheels/evidence/hypit-motion-controls.json">技术回执</a></div><details><summary>展开同秒图</summary><a href="wheels/evidence/tram-phase-controls.jpg"><img alt="电车站静止轮毂的同秒画面" src="wheels/evidence/tram-phase-controls.jpg" loading="lazy"></a></details></article>
+</main><script>
+document.querySelectorAll('article').forEach(article => {
+  const videos = [...article.querySelectorAll('video')];
+  const master = videos[0];
+  videos.slice(1).forEach(clip => { clip.muted = true; });
+  article.querySelectorAll('[data-time]').forEach(button => button.addEventListener('click', () => {
+    videos.forEach(clip => { clip.pause(); clip.currentTime = Math.min(Number(button.dataset.time), clip.duration || 0); });
+  }));
+  article.querySelector('[data-play]').addEventListener('click', async () => {
+    document.querySelectorAll('video').forEach(clip => { if (!videos.includes(clip)) clip.pause(); });
+    if (master.ended) master.currentTime = 0;
+    videos.slice(1).forEach(clip => { clip.currentTime = master.currentTime; });
+    try { await Promise.all(videos.map(clip => clip.play())); }
+    catch { videos.forEach(clip => clip.pause()); }
+  });
+});
+</script></body></html>

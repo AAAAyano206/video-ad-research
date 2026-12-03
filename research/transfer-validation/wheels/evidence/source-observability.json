@@ -1,0 +1,279 @@
+{
+  "scope": "observable apparent motion in archived original H3 frames",
+  "rules": {
+    "rim_deadband_rad": 0.045,
+    "road_deadband_rad": 0.045
+  },
+  "cases": [
+    {
+      "archive_case": "covered-ferry-exit-23107",
+      "source_sha256": "f2aea9cef4a4f3ca3c2f6eede79da7db526de521f6b85ee8ce8242de4072ebcf",
+      "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "source_annotation_sha256": "a9ad607a01507d2ac5e73fb67a28f8e9743ee5e70b334840906e62018457440b",
+      "capture_receipt_sha256": "a03b35db5825a128b45a52f72129d9f14e7bd411e6ad7ed5d639735bdd638ec7",
+      "archived_model_request": "28b9fe64-e117-470b-b158-6fb9375f30f9",
+      "frame_pairs": 143,
+      "rear_rim_visible_frames": 125,
+      "front_rim_visible_frames": 115,
+      "rear_rim_median_x_radius_px": 19.215031254718767,
+      "road_transform_pairs": 120,
+      "two_wheel_road_motion_pairs": 2,
+      "nonzero_stock_spoke_pairs": 0,
+      "joint_pairs": 0,
+      "joint_same_direction_pairs": 0,
+      "joint_same_direction_fraction": null,
+      "passed_observability": false,
+      "gates": {
+        "rear_face_coverage_at_least_96": true,
+        "at_least_20_two_wheel_road_motion_pairs": false,
+        "at_least_12_nonzero_stock_spoke_pairs": false,
+        "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+      },
+      "motion_step_ground_p50_abs_rad": 0.057845953842264236,
+      "stock_direction_counts": [
+        0,
+        0
+      ]
+    },
+    {
+      "archive_case": "covered-ferry-exit-23108",
+      "source_sha256": "de37d48addfd9169b9e38a22afc2755f7cb80a38c7bacc83ebc89b5f3e2584f9",
+      "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "source_annotation_sha256": "2d27163c5418632f02e2c213916d0a2cbe7a299c63f3b9b098346542f1b54ba5",
+      "capture_receipt_sha256": "a03b35db5825a128b45a52f72129d9f14e7bd411e6ad7ed5d639735bdd638ec7",
+      "archived_model_request": "8d240b8c-b27d-4045-82c4-a782b5315154",
+      "frame_pairs": 143,
+      "rear_rim_visible_frames": 85,
+      "front_rim_visible_frames": 97,
+      "rear_rim_median_x_radius_px": 19.882348285909373,
+      "road_transform_pairs": 104,
+      "two_wheel_road_motion_pairs": 1,
+      "nonzero_stock_spoke_pairs": 0,
+      "joint_pairs": 0,
+      "joint_same_direction_pairs": 0,
+      "joint_same_direction_fraction": null,
+      "passed_observability": false,
+      "gates": {
+        "rear_face_coverage_at_least_96": false,
+        "at_least_20_two_wheel_road_motion_pairs": false,
+        "at_least_12_nonzero_stock_spoke_pairs": false,
+        "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+      },
+      "motion_step_ground_p50_abs_rad": 0.050953186436007936,
+      "stock_direction_counts": [
+        0,
+        0
+      ]
+    },
+    {
+      "archive_case": "covered-ferry-exit-23109",
+      "source_sha256": "96a7693deedf69ca6c2d72bce5648b4f4b4909d8ead3dfcb170b24b856a773cd",
+      "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "source_annotation_sha256": "f5de16112cba5f02be48f06a722a6993aa132f58867fd51047a5650bb217bf5f",
+      "capture_receipt_sha256": "a03b35db5825a128b45a52f72129d9f14e7bd411e6ad7ed5d639735bdd638ec7",
+      "archived_model_request": "1d0234f0-b4bb-48e0-b051-f59aee5dc10c",
+      "frame_pairs": 143,
+      "rear_rim_visible_frames": 99,
+      "front_rim_visible_frames": 125,
+      "rear_rim_median_x_radius_px": 20.675478862721313,
+      "road_transform_pairs": 127,
+      "two_wheel_road_motion_pairs": 0,
+      "nonzero_stock_spoke_pairs": 0,
+      "joint_pairs": 0,
+      "joint_same_direction_pairs": 0,
+      "joint_same_direction_fraction": null,
+      "passed_observability": false,
+      "gates": {
+        "rear_face_coverage_at_least_96": true,
+        "at_least_20_two_wheel_road_motion_pairs": false,
+        "at_least_12_nonzero_stock_spoke_pairs": false,
+        "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+      },
+      "motion_step_ground_p50_abs_rad": null,
+      "stock_direction_counts": [
+        0,
+        0
+      ]
+    },
+    {
+      "archive_case": "overcast-tram-depot-23101",
+      "source_sha256": "b745cbe2f9051159fd8ac7c5234a49e6b2d59a5e379848d6eee4c55b25d0ef48",
+      "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "source_annotation_sha256": "6694f3e3c7a2a4e23d35b2b40207bfbb254cf28186c2e7cc66fe1844b106e83b",
+      "capture_receipt_sha256": "a03b35db5825a128b45a52f72129d9f14e7bd411e6ad7ed5d639735bdd638ec7",
+      "archived_model_request": "022e5605-972a-41b9-a772-e4a885550a03",
+      "frame_pairs": 143,
+      "rear_rim_visible_frames": 144,
+      "front_rim_visible_frames": 144,
+      "rear_rim_median_x_radius_px": 23.20867475534823,
+      "road_transform_pairs": 143,
+      "two_wheel_road_motion_pairs": 0,
+      "nonzero_stock_spoke_pairs": 0,
+      "joint_pairs": 0,
+      "joint_same_direction_pairs": 0,
+      "joint_same_direction_fraction": null,
+      "passed_observability": false,
+      "gates": {
+        "rear_face_coverage_at_least_96": true,
+        "at_least_20_two_wheel_road_motion_pairs": false,
+        "at_least_12_nonzero_stock_spoke_pairs": false,
+        "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+      },
+      "motion_step_ground_p50_abs_rad": null,
+      "stock_direction_counts": [
+        0,
+        0
+      ]
+    },
+    {
+      "archive_case": "overcast-tram-depot-23102",
+      "source_sha256": "d0176ccf9cc98775b4403e2e429114b22776369b5b248c407b965c7bad7bb3a1",
+      "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "source_annotation_sha256": "521ebb2fb3d618cabe8ce86d0bee16f9eb71046696f65427d432a8faaf928ab7",
+      "capture_receipt_sha256": "a03b35db5825a128b45a52f72129d9f14e7bd411e6ad7ed5d639735bdd638ec7",
+      "archived_model_request": "35fe7bf6-122d-464b-ba44-a9999f4602ed",
+      "frame_pairs": 143,
+      "rear_rim_visible_frames": 144,
+      "front_rim_visible_frames": 144,
+      "rear_rim_median_x_radius_px": 27.26010978018575,
+      "road_transform_pairs": 143,
+      "two_wheel_road_motion_pairs": 0,
+      "nonzero_stock_spoke_pairs": 0,
+      "joint_pairs": 0,
+      "joint_same_direction_pairs": 0,
+      "joint_same_direction_fraction": null,
+      "passed_observability": false,
+      "gates": {
+        "rear_face_coverage_at_least_96": true,
+        "at_least_20_two_wheel_road_motion_pairs": false,
+        "at_least_12_nonzero_stock_spoke_pairs": false,
+        "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+      },
+      "motion_step_ground_p50_abs_rad": null,
+      "stock_direction_counts": [
+        0,
+        0
+      ]
+    },
+    {
+      "archive_case": "overcast-tram-depot-23103",
+      "source_sha256": "eec8b1dd35d045b9e4286dbeae1571891f6665939b21f193b1c6e660be93a405",
+      "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "source_annotation_sha256": "49a8cff9adcd05f563636de7c7a6a302c5efde84cb8c51dd0cfb8907b9ae43c6",
+      "capture_receipt_sha256": "a03b35db5825a128b45a52f72129d9f14e7bd411e6ad7ed5d639735bdd638ec7",
+      "archived_model_request": "49e63380-4dd6-4d34-9be8-ad754bbc7753",
+      "frame_pairs": 143,
+      "rear_rim_visible_frames": 142,
+      "front_rim_visible_frames": 144,
+      "rear_rim_median_x_radius_px": 25.347328124015743,
+      "road_transform_pairs": 132,
+      "two_wheel_road_motion_pairs": 4,
+      "nonzero_stock_spoke_pairs": 2,
+      "joint_pairs": 1,
+      "joint_same_direction_pairs": 1,
+      "joint_same_direction_fraction": 1.0,
+      "passed_observability": false,
+      "gates": {
+        "rear_face_coverage_at_least_96": true,
+        "at_least_20_two_wheel_road_motion_pairs": false,
+        "at_least_12_nonzero_stock_spoke_pairs": false,
+        "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+      },
+      "motion_step_ground_p50_abs_rad": 0.07346736954173028,
+      "stock_direction_counts": [
+        1,
+        1
+      ]
+    },
+    {
+      "archive_case": "sunlit-glass-arcade-23104",
+      "source_sha256": "ccd104a89385e91e69589798dfbc471ae30bcd264f23716c28c3a77ce52f8be9",
+      "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "source_annotation_sha256": "df24ac85ee8874e4ba851e33f845c63959acf09541fd0068772b6bdf25f0ada7",
+      "capture_receipt_sha256": "a03b35db5825a128b45a52f72129d9f14e7bd411e6ad7ed5d639735bdd638ec7",
+      "archived_model_request": "cd9e85ec-3b1d-400a-bad5-dbdeb7e09633",
+      "frame_pairs": 143,
+      "rear_rim_visible_frames": 140,
+      "front_rim_visible_frames": 144,
+      "rear_rim_median_x_radius_px": 34.35661986754705,
+      "road_transform_pairs": 70,
+      "two_wheel_road_motion_pairs": 8,
+      "nonzero_stock_spoke_pairs": 0,
+      "joint_pairs": 0,
+      "joint_same_direction_pairs": 0,
+      "joint_same_direction_fraction": null,
+      "passed_observability": false,
+      "gates": {
+        "rear_face_coverage_at_least_96": true,
+        "at_least_20_two_wheel_road_motion_pairs": false,
+        "at_least_12_nonzero_stock_spoke_pairs": false,
+        "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+      },
+      "motion_step_ground_p50_abs_rad": 0.168104992935192,
+      "stock_direction_counts": [
+        0,
+        0
+      ]
+    },
+    {
+      "archive_case": "sunlit-glass-arcade-23105",
+      "source_sha256": "c5c126be698a4c780e78d79eefe273ef042b4978e5f2de25b4beec38e9946230",
+      "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "source_annotation_sha256": "b16df5c8438286f701deab4b5c14a36dfa748ec422661a2d81ff4d5a1f7f2058",
+      "capture_receipt_sha256": "a03b35db5825a128b45a52f72129d9f14e7bd411e6ad7ed5d639735bdd638ec7",
+      "archived_model_request": "9f374d04-d09e-4840-a108-d9af89dbe6ff",
+      "frame_pairs": 143,
+      "rear_rim_visible_frames": 131,
+      "front_rim_visible_frames": 144,
+      "rear_rim_median_x_radius_px": 36.380352234121595,
+      "road_transform_pairs": 98,
+      "two_wheel_road_motion_pairs": 0,
+      "nonzero_stock_spoke_pairs": 0,
+      "joint_pairs": 0,
+      "joint_same_direction_pairs": 0,
+      "joint_same_direction_fraction": null,
+      "passed_observability": false,
+      "gates": {
+        "rear_face_coverage_at_least_96": true,
+        "at_least_20_two_wheel_road_motion_pairs": false,
+        "at_least_12_nonzero_stock_spoke_pairs": false,
+        "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+      },
+      "motion_step_ground_p50_abs_rad": null,
+      "stock_direction_counts": [
+        0,
+        0
+      ]
+    },
+    {
+      "archive_case": "sunlit-glass-arcade-23106",
+      "source_sha256": "9442d76b9c62ee03f959860bb14bd4f26d80378acbb27a8a059597667ff0228a",
+      "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+      "source_annotation_sha256": "c20c25defc2202d083b3307b75a6316784a45f7c317f03fe6e6533ec83bb0a48",
+      "capture_receipt_sha256": "a03b35db5825a128b45a52f72129d9f14e7bd411e6ad7ed5d639735bdd638ec7",
+      "archived_model_request": "49b7a8d7-310c-4b0d-9cf7-a7dd4614675d",
+      "frame_pairs": 143,
+      "rear_rim_visible_frames": 139,
+      "front_rim_visible_frames": 134,
+      "rear_rim_median_x_radius_px": 35.07270107340423,
+      "road_transform_pairs": 45,
+      "two_wheel_road_motion_pairs": 3,
+      "nonzero_stock_spoke_pairs": 0,
+      "joint_pairs": 0,
+      "joint_same_direction_pairs": 0,
+      "joint_same_direction_fraction": null,
+      "passed_observability": false,
+      "gates": {
+        "rear_face_coverage_at_least_96": true,
+        "at_least_20_two_wheel_road_motion_pairs": false,
+        "at_least_12_nonzero_stock_spoke_pairs": false,
+        "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+      },
+      "motion_step_ground_p50_abs_rad": 0.0509841411141873,
+      "stock_direction_counts": [
+        0,
+        0
+      ]
+    }
+  ]
+}

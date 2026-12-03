@@ -1,0 +1,716 @@
+{
+  "trials": [
+    {
+      "id": "second-cabin",
+      "title": "第二座舱副驾",
+      "status": "11/11，通过技术复验",
+      "scope": "同一虚构身份移到另一条独立 H3 空座母版，连续躯干与衣领经过整段复验。机位相近。",
+      "master": "research/transfer-validation/person/evidence/master.mp4",
+      "video": "research/transfer-validation/person/evidence/candidate.mp4",
+      "illustration": "research/transfer-validation/person/evidence/comparison.jpg",
+      "receipt": "research/transfer-validation/person/evidence/receipt.json",
+      "video_sha_field": [
+        "final_hypit",
+        "candidate",
+        "file_sha256"
+      ],
+      "gates": [
+        {
+          "field": [
+            "strict_technical_pass"
+          ],
+          "expected": true
+        }
+      ],
+      "comparison": "research/transfer-validation/person/evidence/baseline.mp4",
+      "master_sha_field": [
+        "final_hypit",
+        "master",
+        "file_sha256"
+      ],
+      "comparison_sha_field": [
+        "final_hypit",
+        "baseline",
+        "file_sha256"
+      ],
+      "gate_tables": [
+        {
+          "field": [
+            "gate_results"
+          ],
+          "count": 11,
+          "passes": 11
+        }
+      ],
+      "rule_files": [
+        {
+          "asset": "research/transfer-validation/person/thresholds.json",
+          "field": [
+            "thresholds_sha256"
+          ],
+          "compare_json": false
+        }
+      ]
+    },
+    {
+      "id": "weather-wheel-027",
+      "title": "轮毂 027 与雨后路面",
+      "status": "同单两项通过",
+      "scope": "复用同一海岸母版的两路原 H3 局部结果。只改场景的对照保留原轮毂，同单候选同时保住两项变更。",
+      "master": "automotive-ad-offline-demo/media/wheels/master.mp4",
+      "video": "research/transfer-validation/composition/evidence/weather-wheel-027.mp4",
+      "illustration": "research/transfer-validation/composition/evidence/weather-wheel-comparison.jpg",
+      "receipt": "research/transfer-validation/composition/evidence/composition.json",
+      "video_sha_field": [
+        "orders",
+        0,
+        "final_sha256"
+      ],
+      "gates": [
+        {
+          "field": [
+            "orders",
+            0,
+            "strict_pass"
+          ],
+          "expected": true
+        }
+      ],
+      "comparison": "research/quality-round/scene-weather/evidence/weather-refined.mp4",
+      "master_sha_field": [
+        "reference_master_sha256"
+      ],
+      "comparison_sha_field": [
+        "orders",
+        0,
+        "scene_source_output_sha256"
+      ],
+      "gate_tables": [
+        {
+          "field": [
+            "orders",
+            0,
+            "actual",
+            "checks"
+          ],
+          "count": 5,
+          "passes": 5
+        },
+        {
+          "field": [
+            "orders",
+            0,
+            "actual",
+            "wheel_checks"
+          ],
+          "count": 7,
+          "passes": 7
+        }
+      ],
+      "rule_files": [
+        {
+          "asset": "research/transfer-validation/composition/rubric.json",
+          "field": [
+            "rubric_sha256"
+          ],
+          "compare_json": false
+        }
+      ]
+    },
+    {
+      "id": "environment-wheel-027",
+      "title": "轮毂 027 与花田远景",
+      "status": "同单两项通过",
+      "scope": "复用同一海岸母版的两路原 H3 局部结果。只改场景的对照保留原轮毂，同单候选同时保住两项变更。",
+      "master": "automotive-ad-offline-demo/media/wheels/master.mp4",
+      "video": "research/transfer-validation/composition/evidence/environment-wheel-027.mp4",
+      "illustration": "research/transfer-validation/composition/evidence/environment-wheel-comparison.jpg",
+      "receipt": "research/transfer-validation/composition/evidence/composition.json",
+      "video_sha_field": [
+        "orders",
+        2,
+        "final_sha256"
+      ],
+      "gates": [
+        {
+          "field": [
+            "orders",
+            2,
+            "strict_pass"
+          ],
+          "expected": true
+        }
+      ],
+      "comparison": "research/quality-round/scene-weather/evidence/environment-refined.mp4",
+      "master_sha_field": [
+        "reference_master_sha256"
+      ],
+      "comparison_sha_field": [
+        "orders",
+        2,
+        "scene_source_output_sha256"
+      ],
+      "gate_tables": [
+        {
+          "field": [
+            "orders",
+            2,
+            "actual",
+            "checks"
+          ],
+          "count": 5,
+          "passes": 5
+        },
+        {
+          "field": [
+            "orders",
+            2,
+            "actual",
+            "wheel_checks"
+          ],
+          "count": 7,
+          "passes": 7
+        }
+      ],
+      "rule_files": [
+        {
+          "asset": "research/transfer-validation/composition/rubric.json",
+          "field": [
+            "rubric_sha256"
+          ],
+          "compare_json": false
+        }
+      ]
+    },
+    {
+      "id": "weather-wheel-046",
+      "title": "轮毂 046 与雨后路面",
+      "status": "同单两项通过",
+      "scope": "复用同一海岸母版的两路原 H3 局部结果。只改场景的对照保留原轮毂，同单候选同时保住两项变更。",
+      "master": "automotive-ad-offline-demo/media/wheels/master.mp4",
+      "video": "research/transfer-validation/composition/evidence/weather-wheel-046.mp4",
+      "illustration": null,
+      "receipt": "research/transfer-validation/composition/evidence/composition.json",
+      "video_sha_field": [
+        "orders",
+        1,
+        "final_sha256"
+      ],
+      "gates": [
+        {
+          "field": [
+            "orders",
+            1,
+            "strict_pass"
+          ],
+          "expected": true
+        }
+      ],
+      "comparison": "research/quality-round/scene-weather/evidence/weather-refined.mp4",
+      "master_sha_field": [
+        "reference_master_sha256"
+      ],
+      "comparison_sha_field": [
+        "orders",
+        1,
+        "scene_source_output_sha256"
+      ],
+      "gate_tables": [
+        {
+          "field": [
+            "orders",
+            1,
+            "actual",
+            "checks"
+          ],
+          "count": 5,
+          "passes": 5
+        },
+        {
+          "field": [
+            "orders",
+            1,
+            "actual",
+            "wheel_checks"
+          ],
+          "count": 7,
+          "passes": 7
+        }
+      ],
+      "rule_files": [
+        {
+          "asset": "research/transfer-validation/composition/rubric.json",
+          "field": [
+            "rubric_sha256"
+          ],
+          "compare_json": false
+        }
+      ]
+    },
+    {
+      "id": "environment-wheel-046",
+      "title": "轮毂 046 与花田远景",
+      "status": "同单两项通过",
+      "scope": "复用同一海岸母版的两路原 H3 局部结果。只改场景的对照保留原轮毂，同单候选同时保住两项变更。",
+      "master": "automotive-ad-offline-demo/media/wheels/master.mp4",
+      "video": "research/transfer-validation/composition/evidence/environment-wheel-046.mp4",
+      "illustration": null,
+      "receipt": "research/transfer-validation/composition/evidence/composition.json",
+      "video_sha_field": [
+        "orders",
+        3,
+        "final_sha256"
+      ],
+      "gates": [
+        {
+          "field": [
+            "orders",
+            3,
+            "strict_pass"
+          ],
+          "expected": true
+        }
+      ],
+      "comparison": "research/quality-round/scene-weather/evidence/environment-refined.mp4",
+      "master_sha_field": [
+        "reference_master_sha256"
+      ],
+      "comparison_sha_field": [
+        "orders",
+        3,
+        "scene_source_output_sha256"
+      ],
+      "gate_tables": [
+        {
+          "field": [
+            "orders",
+            3,
+            "actual",
+            "checks"
+          ],
+          "count": 5,
+          "passes": 5
+        },
+        {
+          "field": [
+            "orders",
+            3,
+            "actual",
+            "wheel_checks"
+          ],
+          "count": 7,
+          "passes": 7
+        }
+      ],
+      "rule_files": [
+        {
+          "asset": "research/transfer-validation/composition/rubric.json",
+          "field": [
+            "rubric_sha256"
+          ],
+          "compare_json": false
+        }
+      ]
+    },
+    {
+      "id": "related-coastal-paint",
+      "title": "海岸相关母版换漆",
+      "status": "三档钴蓝方向通过",
+      "scope": "相关海岸镜头的独立 Ref2VA 母版，历史固定位素材用于色漆迁移。三档为同一种颜色及三种配方。",
+      "master": "research/transfer-validation/paint/evidence/coast-burgundy-master.mp4",
+      "video": "research/transfer-validation/paint/evidence/spectral-after.mp4",
+      "illustration": "research/transfer-validation/paint/evidence/spectral-compare.jpg",
+      "receipt": "research/transfer-validation/paint/evidence/receipt.json",
+      "video_sha_field": [
+        "orders",
+        "spectral",
+        "new_hypit_receipt",
+        "file_sha256"
+      ],
+      "gates": [
+        {
+          "field": [
+            "orders",
+            "spectral",
+            "candidate_gates",
+            "visible_paint_change_all_shot"
+          ],
+          "expected": true
+        },
+        {
+          "field": [
+            "orders",
+            "spectral",
+            "candidate_gates",
+            "paint_progress_p10"
+          ],
+          "expected": true
+        },
+        {
+          "field": [
+            "orders",
+            "spectral",
+            "candidate_gates",
+            "paint_progress_median"
+          ],
+          "expected": true
+        },
+        {
+          "field": [
+            "orders",
+            "spectral",
+            "candidate_gates",
+            "paint_relative_color_flicker_p95"
+          ],
+          "expected": true
+        },
+        {
+          "field": [
+            "orders",
+            "spectral",
+            "candidate_gates",
+            "source_luma_texture_correlation_median"
+          ],
+          "expected": true
+        },
+        {
+          "field": [
+            "orders",
+            "spectral",
+            "candidate_gates",
+            "source_luma_texture_gain_p10"
+          ],
+          "expected": true
+        },
+        {
+          "field": [
+            "orders",
+            "spectral",
+            "candidate_gates",
+            "source_luma_texture_gain_p90"
+          ],
+          "expected": true
+        },
+        {
+          "field": [
+            "orders",
+            "spectral",
+            "candidate_gates",
+            "exterior_mean_rgb_by_frame_p95"
+          ],
+          "expected": true
+        },
+        {
+          "field": [
+            "orders",
+            "spectral",
+            "candidate_gates",
+            "guard_mean_rgb_by_frame_p95"
+          ],
+          "expected": true
+        }
+      ],
+      "comparison": "research/transfer-validation/paint/evidence/spectral-before.mp4",
+      "master_sha_field": [
+        "mother",
+        "file_sha256"
+      ],
+      "comparison_sha_field": [
+        "orders",
+        "spectral",
+        "old_hypit_receipt",
+        "file_sha256"
+      ],
+      "gate_tables": [
+        {
+          "field": [
+            "orders",
+            "spectral",
+            "candidate_gates"
+          ],
+          "count": 9,
+          "passes": 9
+        }
+      ],
+      "rule_files": [
+        {
+          "asset": "research/transfer-validation/paint/rubric.json",
+          "field": [
+            "rubric_sha256"
+          ],
+          "compare_json": false
+        }
+      ]
+    },
+    {
+      "id": "forest-paint",
+      "title": "独立林间母版换漆",
+      "status": "10 项核心与 3 项边缘门槛通过",
+      "scope": "原 H3 林间红车改为深钴蓝。独立核对入画跳色、窄边残红、车窗和轮胎保护。",
+      "master": "research/transfer-validation/paint/evidence/forest-master.mp4",
+      "video": "research/transfer-validation/paint/evidence/forest-edge-after.mp4",
+      "comparison": "research/transfer-validation/paint/evidence/forest-edge-before.mp4",
+      "illustration": "research/transfer-validation/paint/evidence/forest-edge-compare.jpg",
+      "receipt": "research/transfer-validation/paint/evidence/forest-edge-receipt.json",
+      "video_sha_field": [
+        "actual_hypit_receipt",
+        "variants",
+        1,
+        "file_sha256"
+      ],
+      "gates": [
+        {
+          "field": [
+            "strict_pass"
+          ],
+          "expected": true
+        },
+        {
+          "field": [
+            "edge_results",
+            "reduction_gate"
+          ],
+          "expected": true
+        },
+        {
+          "field": [
+            "edge_results",
+            "all_zones_min_reduction_gate"
+          ],
+          "expected": true
+        },
+        {
+          "field": [
+            "edge_results",
+            "all_zones_visibility_gate"
+          ],
+          "expected": true
+        }
+      ],
+      "master_sha_field": [
+        "actual_hypit_receipt",
+        "master",
+        "file_sha256"
+      ],
+      "comparison_sha_field": [
+        "actual_hypit_receipt",
+        "variants",
+        0,
+        "file_sha256"
+      ],
+      "gate_tables": [
+        {
+          "field": [
+            "same_frozen_original_gates"
+          ],
+          "count": 10,
+          "passes": 10
+        }
+      ],
+      "rule_files": [
+        {
+          "asset": "research/transfer-validation/paint/edge-protocol.json",
+          "field": [
+            "protocol_sha256"
+          ],
+          "compare_json": false
+        },
+        {
+          "asset": "research/transfer-validation/paint/forest.json",
+          "field": [
+            "forest_rubric_sha256"
+          ],
+          "compare_json": false
+        }
+      ]
+    },
+    {
+      "id": "forest-night",
+      "title": "林间木屋夜景",
+      "status": "10/10，通过技术复验",
+      "scope": "同一林间原 H3 的完整母版。以木屋和路面的光源方位组织暖光，按车辆的真实遮挡收住光斑。",
+      "master": "research/transfer-validation/scene/evidence/forest-master.mp4",
+      "video": "research/transfer-validation/scene/evidence/forest-night.mp4",
+      "illustration": "research/transfer-validation/scene/evidence/forest-same-time.jpg",
+      "receipt": "research/transfer-validation/scene/evidence/forest-night.json",
+      "video_sha_field": [
+        "actual_hypit_delivery",
+        "variants",
+        0,
+        "file_sha256"
+      ],
+      "gates": [
+        {
+          "field": [
+            "pass"
+          ],
+          "expected": true
+        }
+      ],
+      "comparison": "research/mixed-order-pilot/media/time-03-repair.mp4",
+      "master_sha_field": [
+        "actual_hypit_delivery",
+        "master",
+        "file_sha256"
+      ],
+      "comparison_sha_field": [
+        "lineage",
+        "prior_rejected_hypit_sha256"
+      ],
+      "gate_tables": [
+        {
+          "field": [
+            "technical_checks"
+          ],
+          "count": 10,
+          "passes": 10
+        }
+      ],
+      "rule_files": [
+        {
+          "asset": "research/transfer-validation/scene/gates.json",
+          "field": [
+            "gates"
+          ],
+          "compare_json": true
+        }
+      ]
+    },
+    {
+      "id": "coast-roll",
+      "title": "海岸滚动轮毂",
+      "status": "8/8，滚动正例",
+      "scope": "沿用已合格的海岸原 H3 母版验证实际滚动。冻结和反转两个对照各只通过 6/8。",
+      "master": "automotive-ad-offline-demo/media/wheels/master.mp4",
+      "video": "research/transfer-validation/wheels/evidence/coast-roll.mp4",
+      "illustration": "research/transfer-validation/wheels/evidence/coast-phase-controls.jpg",
+      "receipt": "research/transfer-validation/wheels/evidence/hypit-motion-controls.json",
+      "video_sha_field": [
+        "coast",
+        "arms",
+        "coast-roll",
+        "hypit",
+        "output",
+        "file_sha256"
+      ],
+      "gates": [
+        {
+          "field": [
+            "coast",
+            "arms",
+            "coast-roll",
+            "passes"
+          ],
+          "expected": true
+        },
+        {
+          "field": [
+            "acceptance_control_pass"
+          ],
+          "expected": true
+        }
+      ],
+      "comparison": null,
+      "master_sha_field": [
+        "coast",
+        "comparison_master_sha256"
+      ],
+      "gate_tables": [
+        {
+          "field": [
+            "coast",
+            "arms",
+            "coast-roll",
+            "gates"
+          ],
+          "count": 8,
+          "passes": 8
+        },
+        {
+          "field": [
+            "coast",
+            "arms",
+            "coast-frozen",
+            "gates"
+          ],
+          "count": 8,
+          "passes": 6
+        },
+        {
+          "field": [
+            "coast",
+            "arms",
+            "coast-reversed",
+            "gates"
+          ],
+          "count": 8,
+          "passes": 6
+        }
+      ],
+      "rule_files": []
+    },
+    {
+      "id": "tram-hold",
+      "title": "电车站静止轮毂",
+      "status": "6/6，停车正例",
+      "scope": "外观更换后保住原轮面静止相位。强塞转动的对照只过 4/6。",
+      "master": "research/transfer-validation/wheels/evidence/tram-master.mp4",
+      "video": "research/transfer-validation/wheels/evidence/tram-hold.mp4",
+      "illustration": "research/transfer-validation/wheels/evidence/tram-phase-controls.jpg",
+      "receipt": "research/transfer-validation/wheels/evidence/hypit-motion-controls.json",
+      "video_sha_field": [
+        "tram",
+        "arms",
+        "tram-hold",
+        "hypit",
+        "output",
+        "file_sha256"
+      ],
+      "gates": [
+        {
+          "field": [
+            "tram",
+            "arms",
+            "tram-hold",
+            "passes"
+          ],
+          "expected": true
+        },
+        {
+          "field": [
+            "acceptance_control_pass"
+          ],
+          "expected": true
+        }
+      ],
+      "comparison": null,
+      "master_sha_field": [
+        "tram",
+        "comparison_master_sha256"
+      ],
+      "gate_tables": [
+        {
+          "field": [
+            "tram",
+            "arms",
+            "tram-hold",
+            "gates"
+          ],
+          "count": 6,
+          "passes": 6
+        },
+        {
+          "field": [
+            "tram",
+            "arms",
+            "tram-false-spin",
+            "gates"
+          ],
+          "count": 6,
+          "passes": 4
+        }
+      ],
+      "rule_files": []
+    }
+  ]
+}

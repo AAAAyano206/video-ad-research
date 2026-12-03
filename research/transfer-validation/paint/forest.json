@@ -1,0 +1,29 @@
+{
+  "episode": "forest-arrival original H3 9208 T0 / independent holdout",
+  "target": "cobalt; the archived M1 can supply paint palette only because its view and car pose differ",
+  "source_wide_x": 384,
+  "source_crop_top_y": 104,
+  "source_crop_height": 152,
+  "native_crop_shape": [158,80,192],
+  "frames": [0,4,12,16,28,40,52,64,76,88,100,112,124,140,143],
+  "nose_x": [-28,-20,0,32,125,218,290,345,370,373,370,369,369,370,371],
+  "front_wheel_x": [-112,-103,-90,-54,40,128,212,274,303,305,303,302,302,303,304],
+  "rear_wheel_x": [-309,-296,-281,-243,-154,-71,11,51,81,82,82,81,83,82,84],
+  "wheel_y": [202,202,203,205,205,205,205,205,204,203,203,203,203,203,203],
+  "strict": {
+    "visible_frames_min": 118,
+    "paint_guide_min_blue_red": 10.0,
+    "paint_progress_p10_min": 0.40,
+    "paint_progress_median_min": 0.56,
+    "color_flicker_p95_max": 5.0,
+    "color_flicker_max": 11.0,
+    "luma_texture_corr_median_min": 0.84,
+    "luma_texture_gain_p10_min": 0.70,
+    "luma_texture_gain_p90_max": 1.35,
+    "outside_mean_rgb_frame_p95_max": 1.25,
+    "glass_wheels_mean_rgb_frame_p95_max": 2.7,
+    "no_preencode_pixel_change_outside_support": true,
+    "original_audio_pcm_equal": true,
+    "hash_matched_native_and_hypit": true
+  }
+}

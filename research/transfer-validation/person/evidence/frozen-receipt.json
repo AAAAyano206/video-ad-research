@@ -1,0 +1,262 @@
+{
+  "scope": "second fixed cabin; same full-body B donor identity, measured high-motion holdout windows",
+  "review_resolution": [
+    576,
+    384
+  ],
+  "native_vae_resolution": [
+    384,
+    256
+  ],
+  "guide_history_mix": 0.35,
+  "original_h3_master_sha256": "282ce775bd3c825b78405179137ab277018326ce3c9c10880e9e407411d61a09",
+  "archives": {
+    "donor_sha256": "6837503c2ac4a4ce8b3cb2cf6ca0e8cf2540aa524f5d8e5894c070a5b4c2225b",
+    "controls_sha256": "22c81650b5da5c0a9b7fc00502bea4ed9c3109c714a59b49a118ab61e643d88d",
+    "archive_prior_sha256": "3d9d56137d27e9e62e23658cf82881cf3c933982937d1e7ce5c8817ecb3e5b53",
+    "native_jobs": [
+      {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "operation": "encode",
+        "prompt_id": "520a0f04-430e-4abc-9201-9452803b08dd",
+        "input_sha256": "7609b55adae1c2c2437a2e568ff1f3cbcd45f2758d999ca17850247514f6a9be",
+        "output_sha256": "d9ab34fb4467c71f9abf11c3ed8ba7eca5b8ee7806f8eb95ffc1c501e236e6f7"
+      },
+      {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "operation": "decode",
+        "prompt_id": "422fdfcd-302a-4504-9d03-44fdcbe02cfa",
+        "input_sha256": "d9ab34fb4467c71f9abf11c3ed8ba7eca5b8ee7806f8eb95ffc1c501e236e6f7",
+        "output_sha256": "41bb61e629e701b07b18c9d4547f929e1886b096874793c58f0e58870de073e1"
+      },
+      {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "operation": "encode",
+        "prompt_id": "59ca2896-05be-4c87-b708-72beeda03f6a",
+        "input_sha256": "c662c0911259c094e4c37a0e3d083f99ec2b42506749d2ca70ef7b8e097630c3",
+        "output_sha256": "7f5d76209251ad176fc1cc584d05317582b1a8cdbf1ac4adc95c0f6740102aef"
+      },
+      {
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "operation": "decode",
+        "prompt_id": "5cced240-ffda-46ba-affe-92f98c2e7475",
+        "input_sha256": "c67250c61decb6a7a9f5d6657dd09f2f393f0c45a43152d94cffb68db354e434",
+        "output_sha256": "e8dfeff8c32227242c3ac6e5ceb491056bab5a2e905af9800c88f6c4785e2efa"
+      }
+    ],
+    "native_weight": {
+      "applied_rank": 3,
+      "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+      "activation_rmse_before": 0.035984677001786036,
+      "activation_rmse_after": 0.03495736343883314,
+      "equivalent_error": 2.849426637696606e-08,
+      "production_weights_written": false
+    }
+  },
+  "new_h3_calls": 0,
+  "new_vae_calls": 0,
+  "new_hypit_builds": [
+    {
+      "id": "bld_20261203T140017539Z_24C32E8684",
+      "build_seconds": 10.173
+    },
+    {
+      "id": "bld_20261203T140029078Z_360FAC76AA",
+      "build_seconds": 4.01
+    }
+  ],
+  "thresholds_sha256": "3d7d20c5c1772a76c988f0d55a5ba03bfdc8439beac7cecc9900b45bba1fe198",
+  "final_hypit": {
+    "master": {
+      "file_sha256": "85ac4cc06029a514a703b2ab838fc6e71c9f4b778b4e34dff8e2b36e1269d24a",
+      "hypit_build_id": "bld_20261203T140017539Z_24C32E8684",
+      "decoded_frames": 144
+    },
+    "baseline": {
+      "file_sha256": "22c42810ac08b83bb94179d4800a509b9f075a1f07ad15a0458217266e57de1c",
+      "hypit_build_id": "bld_20261203T140029078Z_360FAC76AA",
+      "decoded_frames": 144
+    },
+    "candidate": {
+      "file_sha256": "738bd1a596912cbfdfc8e2e1150f4ce33dfa64e24e0df1b17fc0ec5d861fef47",
+      "hypit_build_id": "bld_20261203T140029078Z_360FAC76AA",
+      "decoded_frames": 144
+    }
+  },
+  "all_editable_support_frames": 144,
+  "opaque_core_area_range": [
+    49035,
+    49184
+  ],
+  "original_pcm_sha256": "94cf07fc2181589e4d2fbc0d295ee9a48eaa53180ec0be8eb7aafd5f76630438",
+  "pre_hypit_protected_pixels_changed": 0,
+  "fast_eye_holdout_frames": [
+    1,
+    5,
+    6,
+    9,
+    19,
+    21,
+    22,
+    25,
+    26,
+    30,
+    34,
+    46,
+    48,
+    49,
+    51,
+    52,
+    53,
+    55,
+    56,
+    57,
+    59,
+    60,
+    68,
+    69,
+    73,
+    75,
+    103,
+    107,
+    119,
+    120,
+    124,
+    128,
+    130,
+    131,
+    136,
+    137
+  ],
+  "fast_lip_holdout_frames": [
+    1,
+    5,
+    9,
+    13,
+    17,
+    18,
+    22,
+    25,
+    43,
+    46,
+    51,
+    53,
+    56,
+    60,
+    64,
+    72,
+    73,
+    79,
+    80,
+    85,
+    111,
+    117,
+    118,
+    119,
+    120,
+    121,
+    123,
+    124,
+    131,
+    132,
+    134,
+    136,
+    137,
+    139,
+    140,
+    141
+  ],
+  "metrics": {
+    "baseline": {
+      "all": {
+        "one_valid_face_frames": 144,
+        "valid_same_time_guide_pairs": 144,
+        "eye_center_to_guide_p95_px": 2.279723144200336,
+        "lip_aspect_to_guide_mae": 0.060923369453623644,
+        "detected_lip_aspect_interdecile_range": 0.19090548431847099,
+        "detected_lip_aspect_adjacent_acceleration_p95": 0.11198674477749379,
+        "median_seat_texture_projection": 0.5983081758022308,
+        "median_face_rgb_rms": 9.859853582555608,
+        "median_collar_rgb_rms": 11.02101993560791
+      },
+      "fast_eye_quartile": {
+        "one_valid_face_frames": 36,
+        "valid_same_time_guide_pairs": 36,
+        "eye_center_to_guide_p95_px": 2.3152368635159606,
+        "lip_aspect_to_guide_mae": 0.06658093190599763,
+        "detected_lip_aspect_interdecile_range": 0.22427122103983915,
+        "median_seat_texture_projection": 0.5946523249149323,
+        "median_face_rgb_rms": 9.871695556641951,
+        "median_collar_rgb_rms": 10.832019329071045
+      },
+      "fast_lip_quartile": {
+        "one_valid_face_frames": 36,
+        "valid_same_time_guide_pairs": 36,
+        "eye_center_to_guide_p95_px": 2.279734968050918,
+        "lip_aspect_to_guide_mae": 0.0670210879340564,
+        "detected_lip_aspect_interdecile_range": 0.2011892276083609,
+        "median_seat_texture_projection": 0.597281813621521,
+        "median_face_rgb_rms": 9.92320598023052,
+        "median_collar_rgb_rms": 10.960940837860107
+      },
+      "protected_rgb_mae_p95": {
+        "guard_driver_and_glass": 1.4540577370069308,
+        "guard_outside": 1.4810433422006155
+      }
+    },
+    "candidate": {
+      "all": {
+        "one_valid_face_frames": 144,
+        "valid_same_time_guide_pairs": 144,
+        "eye_center_to_guide_p95_px": 1.657234405442332,
+        "lip_aspect_to_guide_mae": 0.04318818772449503,
+        "detected_lip_aspect_interdecile_range": 0.1030788442344352,
+        "detected_lip_aspect_adjacent_acceleration_p95": 0.09527502786735345,
+        "median_seat_texture_projection": 0.04483247175812721,
+        "median_face_rgb_rms": 8.967462671333037,
+        "median_collar_rgb_rms": 12.34318733215332
+      },
+      "fast_eye_quartile": {
+        "one_valid_face_frames": 36,
+        "valid_same_time_guide_pairs": 36,
+        "eye_center_to_guide_p95_px": 1.6618834347692153,
+        "lip_aspect_to_guide_mae": 0.03975600472272394,
+        "detected_lip_aspect_interdecile_range": 0.1170931960726076,
+        "median_seat_texture_projection": 0.03765238635241985,
+        "median_face_rgb_rms": 8.79204895654032,
+        "median_collar_rgb_rms": 12.165267944335938
+      },
+      "fast_lip_quartile": {
+        "one_valid_face_frames": 36,
+        "valid_same_time_guide_pairs": 36,
+        "eye_center_to_guide_p95_px": 1.5468745964841841,
+        "lip_aspect_to_guide_mae": 0.0460373568797389,
+        "detected_lip_aspect_interdecile_range": 0.09441375713680983,
+        "median_seat_texture_projection": 0.04875176027417183,
+        "median_face_rgb_rms": 8.995224221842221,
+        "median_collar_rgb_rms": 12.32540225982666
+      },
+      "protected_rgb_mae_p95": {
+        "guard_driver_and_glass": 1.9615816995533324,
+        "guard_outside": 1.9683720026655815
+      }
+    }
+  },
+  "holdout_donor_mouth_amplitude_ratio": 0.8607478543936916,
+  "negative_frozen_trace_ratio": 0.0,
+  "gate_results": {
+    "clock_144_frames_24fps_576x384": true,
+    "original_pcm_unchanged": true,
+    "actual_archived_original_h3_and_isolated_rank_three": true,
+    "protected_rgb": true,
+    "one_robust_face_every_frame": true,
+    "eye_alignment_all_and_holdout": true,
+    "lip_shape_all_and_holdout": true,
+    "opaque_full_person": true,
+    "seat_texture_down": true,
+    "collar_continuity": false,
+    "fast_lip_motion_retained": true
+  },
+  "strict_technical_pass": false,
+  "user_or_commercial_review": "pending independent visual and cross-angle review"
+}
