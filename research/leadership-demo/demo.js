@@ -19,9 +19,9 @@ const sequences = {
         '<a href="assets/source-master.mp4">打开原始 384 × 256 母版</a>', 'wheel-guide.jpg', '5.58 秒目标引导 · 项目绘制轮辐'],
       ['让新轮辐跟着原车转动', '在母版上标定轮面、轮心和轮拱，逐帧拟合透视。画面中的路面特征给出相位约束，后段从 2.75 秒停止；曲线包含图像估计和运动假设。',
         '<a href="assets/wheel-phase.jpg">打开路面估计与相位曲线</a>', 'wheel-track.jpg', '原片跟踪、保护区与接地点'],
-      ['把差值写进被跟踪的轮面', 'ModelArts 让原 H3 VAE 分别读取母版和目标引导，取出潜空间里的差值。临时秩三补偿使轮面边缘更稳定，并用参考补回解码损失的部分细轮辐。',
+      ['把差值写进被跟踪的轮面', 'ModelArts 让原 H3 VAE 分别读取母版和目标引导，取出潜空间里的差值。临时秩三补偿使轮面边缘更稳定，并用参考补回解码损失的部分细轮辐。采用的隔离解码实际用时 11.027 秒。',
         '<a href="assets/wheel-native.json">原 H3 编解码回执</a>'],
-      ['由 Hypit 输出原声成片', '先准备同画幅母版，随后交付替换范围内完成的整条镜头。两次构建合计六项本地操作，实际原声 PCM 与母版逐样本一致。',
+      ['由 Hypit 输出原声成片', '替换片实际构建用时 3.859 秒。母版和替换片两次构建合计六项本地操作，实际原声 PCM 与母版逐样本一致。',
         '<a href="assets/wheel-replacement.mp4">打开 Hypit 成片</a> <a href="assets/wheel-delivery.json">Hypit 实际交付回执</a>'],
       ['盯住轮辐、轮拱和接地', '前轮 52/52、后轮 33/33 个可辨的移动间隔与参考同向。轮拱和接地区域保有母版几何。高倍细看能看到刹车盘纹理比母版平滑。',
         '<a href="assets/wheel-motion.jpg">打开 7 个连续原帧</a>', 'wheel-comparison.jpg', '原片 / Hypit 同秒局部放大'],
@@ -181,6 +181,15 @@ function initialize() {
     return button;
   }));
   document.querySelectorAll('.tab').forEach((button) => button.addEventListener('click', () => switchSequence(button.dataset.demo)));
+  find('open-wheel-job').addEventListener('click', (event) => {
+    event.preventDefault();
+    if (active !== 'wheel') switchSequence('wheel');
+    halt();
+    renderStep(1);
+    find('step-view').querySelector('details').open = true;
+    find('steps').querySelector('[data-step="1"]').focus({preventScroll: true});
+    find('steps').scrollIntoView({block: 'start'});
+  });
   [source, delivery].forEach((video) => {
     video.addEventListener('loadedmetadata', () => { video.currentTime = desiredTime; });
     video.addEventListener('error', () => { find('asset-error').hidden = false; });

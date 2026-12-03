@@ -68,7 +68,7 @@
 
     <section class="panel" id="presenter" aria-labelledby="presenter-title">
       <div class="section-head"><div><h2 id="presenter-title">现场怎么讲</h2><p>用四分钟走完画面、原理、批量交付和验证边界。</p></div><a href="presenter.md" class="text-link">逐段讲稿</a></div>
-      <ol class="talk"><li><strong>0:00–0:45　先看画面</strong><span>同步播放同母版换轮毂，跳到 5.58 秒看轮拱和接地。</span></li><li><strong>0:45–2:00　点开真实作业</strong><span>看跟踪图、ModelArts 编解码、隔离权重与 Hypit 回执。</span></li><li><strong>2:00–3:00　展示批量结果</strong><span>切换钴蓝与熔岩橙，打开 100 条同秒总图。</span></li><li><strong>3:00–4:00　交代下一步怎么做</strong><span>六类用 H3 参考图做目标，先逐类验收，再积累产能证据。</span></li></ol>
+      <ol class="talk"><li><strong>0:00–0:45　先看画面</strong><span>同步播放同母版换轮毂，跳到 5.58 秒看轮拱和接地。</span></li><li><strong>0:45–2:00　点开真实作业</strong><span><a id="open-wheel-job" href="#steps">打开轮毂作业记录</a>，再点 03 看 ModelArts、04 看 Hypit。</span></li><li><strong>2:00–3:00　展示批量结果</strong><span>切换钴蓝与熔岩橙，打开 100 条同秒总图。</span></li><li><strong>3:00–4:00　交代下一步怎么做</strong><span>六类用 H3 参考图做目标，先逐类验收，再积累产能证据。</span></li></ol>
       <details class="technical"><summary>现场重新生成一条轮毂样片</summary><p class="small">在已有原 H3 ModelArts 实验连接及 Hypit 环境的项目电脑上，从仓库根目录执行。页面里的播放功能复用已经完成的作业记录。</p><pre><code>uv run --offline --python 3.12 --with numpy --with pillow --with opencv-python-headless python research/replacement-wheel/rehearse.py --strength 1.14</code></pre><p class="small">已有相同参数的作业可能读到缓存。终端完成后会给出本次成片路径。已实跑的 1.12 强度用时 53.285 秒，现场耗时会随工位状态变化。</p></details>
     </section>
   </main>
