@@ -15,6 +15,10 @@
 
 **已验证基线**　九个方向各有整段代表样片通过相应技术校验。车漆在同一条六秒母版上完成 **100/100** 全量严格校验，返工 **17** 条，原 **83** 条文件保持一致。人物的新方法已验证同一机位下的两个身份。各例的验证边界见 [九项质量复验记录](research/quality-round/README.md)。
 
+## Word 字体
+
+四份报告都内嵌了 **Noto Sans SC** 的常规和粗体。若另一台电脑的 Word 仍提示缺失字体，请先退出 Word，安装仓库提供的同版字体，再重新打开文档。macOS 双击字体文件后点「安装字体」。Windows 右键字体文件后点「安装」。[常规字体](research/report-fonts/NotoSansSC-Regular.ttf) · [粗体字体](research/report-fonts/NotoSansSC-Bold.ttf) · [开源许可](research/report-fonts/OFL.txt)
+
 ## 离线播放
 
 从 GitHub 的 `main` 下载后，双击 `automotive-ad-offline-demo/index.html`。离线工作台内有 **8 个分类母版入口、702 条变体**，母版文件按指纹去重为 **5 个**，包含页面、视频和海报。只需使用该工作台时，可以单独复制整个 `automotive-ad-offline-demo` 文件夹。九项质量复验页会引用仓库内的母版，使用它时请保留整个仓库的目录结构。
