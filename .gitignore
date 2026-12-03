@@ -44,6 +44,11 @@
 *.svml
 *.svrun
 
+# Portable demos include the MP4s required for file:// playback.
+!/research/paint-showcase-demo/assets/*.mp4
+!/automotive-ad-latent-demo/*.mp4
+!/automotive-ad-latent-demo/variants/*.mp4
+
 # === 运行时 / 构建产物 ===
 **/node_modules/
 **/__pycache__/

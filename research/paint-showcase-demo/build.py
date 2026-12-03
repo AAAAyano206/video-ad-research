@@ -9,7 +9,6 @@ from shutil import copyfile
 from struct import unpack
 import subprocess
 import tempfile
-import zipfile
 
 from cost_view import render_cost
 
@@ -193,11 +192,12 @@ def build(destination: Path, cost_path: Path) -> None:
         decode = load(PAINT_RUN / "decoded/receipts.json")
         stress = load(PAINT_RUN / "quality-color-stress.json")
         stage(cost_path, assets / "paint-cost.json")
-        markup = (HERE / "index.html").read_text(encoding="utf-8")
+        markup = (HERE / "index.template.html").read_text(encoding="utf-8")
         if markup.count(COST_SLOT) != 1:
             raise ValueError("The showcase must include exactly one slot for the audited paint timings.")
+        page = markup.replace(COST_SLOT, render_cost(audit, delivery, decode, load(DIRECT_PATH)))
         (package / "index.html").write_text(
-            markup.replace(COST_SLOT, render_cost(audit, delivery, decode, load(DIRECT_PATH))), encoding="utf-8"
+            "\n".join(line.rstrip() for line in page.splitlines()) + "\n", encoding="utf-8"
         )
         wheel = wheel_snapshot(assets)
         paint, clips = paint_snapshot(assets, evidence, delivery, stress)
@@ -208,14 +208,6 @@ def build(destination: Path, cost_path: Path) -> None:
         if reference:
             data["reference"] = reference
         (package / "snapshot.js").write_text("window.DEMO_SNAPSHOT = " + json.dumps(data, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")
-        with zipfile.ZipFile(Path(work) / f"{PACKAGE_NAME}.zip", "w", compression=zipfile.ZIP_DEFLATED, compresslevel=3) as archive:
-            for file in sorted(package.rglob("*")):
-                if file.is_file():
-                    archive.write(file, file.relative_to(work))
-        with zipfile.ZipFile(Path(work) / f"{PACKAGE_NAME}.zip") as archive:
-            corrupted_file = archive.testzip()
-            if corrupted_file:
-                raise ValueError(f"Archive failed self-test: {corrupted_file}")
         previous = Path(work) / "previous"
         current = destination / PACKAGE_NAME
         if current.exists():
@@ -226,9 +218,7 @@ def build(destination: Path, cost_path: Path) -> None:
             if previous.exists():
                 previous.replace(current)
             raise
-        Path(work, f"{PACKAGE_NAME}.zip").replace(destination / f"{PACKAGE_NAME}.zip")
     print(destination / PACKAGE_NAME / "index.html")
-    print(destination / f"{PACKAGE_NAME}.zip")
 
 
 if __name__ == "__main__":

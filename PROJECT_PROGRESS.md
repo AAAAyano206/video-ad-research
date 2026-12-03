@@ -19,7 +19,7 @@
 
 ## 林间红车换蓝的作业溯源
 
-**旧例采用条件向量编辑与原 H3 四步重采样。** 检查林间种子 9207 的原片重放 T0、定向 M1 和随机 M2，三路初始视频潜变量和噪声同指纹。M1 在既有条件张量（1×46×5120）里加入红到蓝方向，强度 4；派生图无文字输入和文本编码。原 H3 四步重采样时，每步把车辆以外的中间潜变量锁回原轨迹，最后由原视频 VAE 解码。模型权重和 Turbo 推理组件沿用原版。Hypit 把结果放回 18 秒广告的 6–12 秒位置，验证首尾 288 帧和整段 PCM 一致。[完整对照页](汽车广告演示-中间段是潜空间生成的/research.html) · [生成、盲评和交付回执](汽车广告演示-中间段是潜空间生成的/evidence.json)
+**旧例采用条件向量编辑与原 H3 四步重采样。** 检查林间种子 9207 的原片重放 T0、定向 M1 和随机 M2，三路初始视频潜变量和噪声同指纹。M1 在既有条件张量（1×46×5120）里加入红到蓝方向，强度 4；派生图无文字输入和文本编码。原 H3 四步重采样时，每步把车辆以外的中间潜变量锁回原轨迹，最后由原视频 VAE 解码。模型权重和 Turbo 推理组件沿用原版。Hypit 把结果放回 18 秒广告的 6–12 秒位置，验证首尾 288 帧和整段 PCM 一致。[完整对照页](automotive-ad-latent-demo/research.html) · [生成、盲评和交付回执](automotive-ad-latent-demo/evidence.json)
 
 **实际边界。** M1 命中蓝漆且时间稳定，车身、机位及其他保护项未通过。原归档同组 9/9 命中目标颜色，严格筛查 0/9。当前海岸百条则成对编码母版与参考，直接在视频 VAE 潜变量局部写入，再用隔离秩三解码和 Hypit 交付；两种路线的通过数独立记录。[海岸百条方法](research/paint-grid/README.md)
 
@@ -146,7 +146,7 @@
 
 **替换方向只读预检**　原 H3 视频节点有首尾帧及 Ref2VA 图像、视频参考入口。通用 ControlNet 的加载和应用节点存在，实际 H3 视频节点暂未发现显式 ControlNet 输入。三份 Gitee 本地克隆与当时远端默认分支相符，短提交号为 `f5ca67f`、`a32389c`、`95540d8`。H3-Image 的 ControlNet 属图像路径。FL2VA 仅列为结构条件候选，当前 Ref2VA pruned 文件头不兼容。既有轮芯遮罩覆盖 **144/144 帧**，连接区域宽度第 10 百分位为 **1.809**、中位数 **4.641** 个原生 VAE 格，轮毂转动和车标配准仍需测。外景抽查 **49 帧**，可靠人物骨架／脸部 **均为 0 帧**。本次只查询工位与检查现有母版，新生成替换视频 **0 条**。[实际预检回执](research/paint-grid/evidence/replacement-preflight.json)
 
-[百条订单与复现说明](research/paint-grid/README.md) · [最终摘要](research/paint-grid/evidence/final-summary.json) · [百条离线演示 ZIP](汽车广告演示-100条同母版离线工作台.zip)
+[百条订单与复现说明](research/paint-grid/README.md) · [最终摘要](research/paint-grid/evidence/final-summary.json) · [换漆演示入口](research/paint-showcase-demo/index.html)
 
 ## 单条精修与早期百条的阶段记录
 

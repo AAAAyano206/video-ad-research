@@ -8,7 +8,9 @@
 
 **新增完整研究样片。** 车型用真实 H3 参考替换后段的后侧窗和车顶，车标用 H3 特写更换盾牌内图。另已导出第二母版后轮、远景电车站、薄海雾、坐稳副驾及门板柔光试样。各试样的覆盖范围和后续缺口在研究进展中逐项标记。 [车型局部派生](research/replacement-model-registered/README.md) · [车标特写](research/replacement-badge-closeup/README.md) · [研究进展](PROJECT_PROGRESS.md)
 
-**换漆演示默认展示同一光色下的十种车漆。** 下载 ZIP 并解压，打开 `index.html` 即可播放。离线包还包括百条成片同秒总览、逐条解码时长和 Hypit 交付明细。轮毂试样与 H3 参考设计可从补充入口查看。[直接下载 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/paint-showcase-20261203/automotive-paint-showcase.zip) · [换漆离线演示说明](research/paint-showcase-demo/README.md) · [实测耗时与成本口径](research/cost-audit/README.md)
+**换漆演示默认展示同一光色下的十种车漆。** 在本地用浏览器打开 `research/paint-showcase-demo/index.html` 即可离线播放。还有百条成片同秒总览、逐条解码时长和 Hypit 交付明细。轮毂试样与 H3 参考设计可从补充入口查看。[换漆演示入口](research/paint-showcase-demo/index.html) · [换漆离线演示说明](research/paint-showcase-demo/README.md) · [实测耗时与成本口径](research/cost-audit/README.md)
+
+早期汽车广告入口在 [automotive-ad-demo](automotive-ad-demo/index.html)。独立分享潜空间样片时，复制整个 [automotive-ad-latent-demo](automotive-ad-latent-demo/index.html) 目录。
 
 **盾形车标 1 条母版加 100 条变体已实际导出。** 十种珐琅底色与十款原创银纹，固定同一外框、运镜和原声，自动技术筛查 100/100。ZIP 内包括全部 101 条视频、同秒总览和逐条文件回执。[下载车标百条 ZIP](https://github.com/AAAAyano206/video-ad-research/releases/download/badge-grid-20261203/automotive-badge-100.zip) · [车标复现与验收](research/replacement-badge-batch/README.md)
 
@@ -110,7 +112,7 @@
 
 | 研究问题 | 入口 |
 | --- | --- |
-| 潜空间怎样控制车身、漆色和环境 | [批量编辑实现](h3-live-studio/engine/latent_ad_batch.py) · [本轮车漆、天空及墙沿实测](research/latent-paint/) · [原 H3 VAE 画面解码](h3-live-studio/engine/latent_vae_remote.py) · [历史条件编辑与逐步去噪轨迹锁定对照](汽车广告演示-中间段是潜空间生成的/research.html) |
+| 潜空间怎样控制车身、漆色和环境 | [批量编辑实现](h3-live-studio/engine/latent_ad_batch.py) · [本轮车漆、天空及墙沿实测](research/latent-paint/) · [原 H3 VAE 画面解码](h3-live-studio/engine/latent_vae_remote.py) · [历史条件编辑与逐步去噪轨迹锁定对照](automotive-ad-latent-demo/research.html) |
 | Hypit 怎样定位受影响的时间段与声音 | [Hypit 时间线试验](research/hypit-native/) · [半秒叠化的逐帧对照](lienyu-h3-ad-workbench/research-cards/README.md) · [旧母版的在线改单镜](h3-live-studio/README.md) |
 | 白模、骨架与面朝向怎样提供结构条件 | [结构控制实验](research/structure-controls/) · [ControlNet 分支实测](research/controlnet/) |
 | 哪些模型内部干预可复用 | [原 H3 VAE 权重探针](research/weight-probe/) · [H3 条件包跨进程重放](batch-pipeline/README.md) · [注意力探针与真实写回](lienyu-h3-ad-workbench/attention-pilot/writeback/README.md) |

@@ -1,0 +1,148 @@
+{
+  "scope": "Observed job time, rehearsal elapsed time and direct H3 call counts; no cloud invoice.",
+  "inputs": {
+    "direct": {
+      "path": "research/fresh100/inputs/receipt-summary.json",
+      "sha256": "05e898f90eccbf566ea803ebb2408234478bdb8c5d790f3de4f902b0e9aa6475"
+    },
+    "paint": {
+      "path": ".runtime/paint-grid/final-grid/decoded/receipts.json",
+      "sha256": "5251bb1cf6acbec4fed094d90012dce2d6d5467fe79217bdc512552b1f4157d4"
+    },
+    "paint_early_wall": {
+      "path": ".runtime/paint-grid/shared-v3/decoded/receipts.json",
+      "sha256": "60420b6dc3843abe56ce183d7482e4a8bf6a793ce414feb8656f4b5526bb7466"
+    },
+    "paint_basis": {
+      "path": ".runtime/paint-grid/final-grid/basis.json",
+      "sha256": "c88af9857e7e95f1651c4e77835981761ee13bdfa86abe3c6ea760c79af46df9"
+    },
+    "hypit": {
+      "path": ".runtime/paint-grid/final-grid/delivery/delivery.json",
+      "sha256": "c8da6972ff281bd5e6d737caf363d92846771a5bda228e44e6ff5636829aa854"
+    },
+    "wheel_first": {
+      "path": ".runtime/replacement-wheel/native.json",
+      "sha256": "a531acebcc8c3d38f0f1372c0a07024b682aac54206d75bdfae72b5e1e5768d2"
+    },
+    "wheel": {
+      "path": ".runtime/replacement-wheel/refined/native.json",
+      "sha256": "e79d79127433eb98efde13cdc0b7ea939b63f1d4f83dd1903c235b2ef96a8fdf"
+    },
+    "wheel_hypit": {
+      "path": ".runtime/replacement-wheel/refined/delivery/delivery.json",
+      "sha256": "2ba8ff526b75ac2ccd725d571ab614451e14bdb5ebbe0d715ad25fb24bd2558e"
+    },
+    "wheel_rehearsal": {
+      "path": ".runtime/leadership-live/wheel-new-strength/rehearsal-timing.json",
+      "sha256": "957b77b49f8869a2687344d7480c210c7c002a725ca4818d9e9abfa276be1afa"
+    }
+  },
+  "direct_h3_controls": {
+    "details": {
+      "count": 3,
+      "sum_s": 54.933,
+      "mean_s": 18.311,
+      "median_s": 18.274,
+      "range_s": [
+        18.211,
+        18.448
+      ]
+    },
+    "model_resolution": [
+      384,
+      256
+    ],
+    "seconds": 6,
+    "request_to_download": {
+      "count": 3,
+      "sum_s": 59.195,
+      "mean_s": 19.73167,
+      "median_s": 19.699,
+      "range_s": [
+        19.651,
+        19.845
+      ]
+    }
+  },
+  "released_paint": {
+    "decode_seconds": {
+      "count": 100,
+      "sum_s": 956.993,
+      "mean_s": 9.56993,
+      "median_s": 11.0245,
+      "range_s": [
+        8.032,
+        11.031
+      ]
+    },
+    "video": {
+      "width": 576,
+      "height": 384,
+      "fps": 24,
+      "frames": 144,
+      "duration_s": 6.0
+    },
+    "median_task_seconds_delta_vs_direct": 7.2495,
+    "median_task_time_reduction_pct": 39.671,
+    "same_length_not_same_compute_path_or_resolution": true,
+    "shared_basis_encode_seconds": {
+      "count": 20,
+      "sum_s": 140.786,
+      "mean_s": 7.0393,
+      "median_s": 7.034,
+      "range_s": [
+        7.029,
+        7.102
+      ]
+    },
+    "shared_basis_neutral_decode_seconds": 11.026,
+    "hypit_build_count_including_master": 15,
+    "hypit_build_seconds_summed_including_master": 159.746,
+    "hypit_builds_overlap": true,
+    "variant_text_to_video_calls": 0,
+    "earlier_shared_basis_render_wall_s": 828.751,
+    "earlier_wall_scope": "Full 100-order render for the earlier shared-v3 using the prepared basis; prior to final routing and delivery"
+  },
+  "one_wheel_replacement": {
+    "initial_native_seconds_summed": 44.165,
+    "refinement_new_native_seconds_summed": 26.1,
+    "refinement_new_native_tasks": 3,
+    "selected_new_guide_encode_and_isolated_decode_s": 18.063,
+    "selected_isolated_decode_s": 11.027,
+    "hypit_builds_s": [
+      [
+        "bld_20261202T233501532Z_A70164ABC9",
+        3.427
+      ],
+      [
+        "bld_20261202T233553656Z_1C672B4422",
+        3.859
+      ]
+    ],
+    "variant_text_to_video_calls": 0,
+    "new_strength_live_rehearsal": {
+      "guide_and_native_ablation_s": 47.666,
+      "hypit_delivery_and_checks_s": 5.619,
+      "visible_elapsed_s": 53.285,
+      "strength": 1.12,
+      "reused_vae_tasks": [
+        "encodes/original",
+        "encodes/wheels",
+        "decodes/original"
+      ],
+      "new_vae_tasks": [
+        "decodes/wheels-isolated",
+        "decodes/wheels-latent-only"
+      ],
+      "vae_cache_state_unavailable": [],
+      "scope": "One wheel order with cached geometry, original H3 inference or verified VAE cache reuse, and new Hypit export"
+    },
+    "same_target_direct_control_available": false
+  },
+  "billing_and_model_tokens": {
+    "model_invoice_available": false,
+    "cloud_sku_actual_rate_available": false,
+    "per_request_billable_token_meter_available": false
+  }
+}

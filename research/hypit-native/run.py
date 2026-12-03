@@ -313,7 +313,7 @@ def make_timeline(path: Path, changed, cue) -> None:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--work", type=Path, required=True, help="New empty location outside the repo")
-    ap.add_argument("--materials", type=Path, default=ROOT / "汽车广告演示-中间段是潜空间生成的")
+    ap.add_argument("--materials", type=Path, default=ROOT / "automotive-ad-latent-demo")
     ap.add_argument("--chrome", type=Path, required=True)
     ap.add_argument("--evidence", type=Path, default=HERE / "evidence")
     args = ap.parse_args()

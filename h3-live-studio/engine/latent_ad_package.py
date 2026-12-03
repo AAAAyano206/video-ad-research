@@ -9,7 +9,6 @@ import json
 from pathlib import Path
 from shutil import copy2
 import subprocess
-from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -17,7 +16,7 @@ from .latent_ad_batch import DONORS, RESULT, SHAPE, STUDIO, read_latent, sha
 from .modelarts import save
 from .native_ad_plan import plan
 
-DEMO = STUDIO.parent / "汽车广告演示-中间段是潜空间生成的"
+DEMO = STUDIO.parent / "automotive-ad-latent-demo"
 TEMPLATE = STUDIO / "evidence/native-delivery/index.html"
 METHOD = "h3_video_vae_regional_delta"
 ORDER_FIELDS = ("id", "index", "title", "vehicle", "vehicle_id", "paint", "paint_id",
@@ -207,18 +206,7 @@ def package(root, folder, make_figures):
         catalog(folder, variants)
     if check_file.exists():
         copy2(check_file, folder / "batch-visual-review.json")
-    archive = folder.with_suffix(".zip")
-    temporary = archive.with_suffix(".part.zip")
-    with ZipFile(temporary, "w") as bundle:
-        for file in sorted(folder.rglob("*")):
-            if file.is_file() and not file.name.startswith("."):
-                codec = ZIP_STORED if file.suffix in (".jpg", ".mp4") else ZIP_DEFLATED
-                bundle.write(file, file.relative_to(folder), compress_type=codec)
-    with ZipFile(temporary) as bundle:
-        if bundle.testzip():
-            raise RuntimeError("Failed ZIP CRC")
-    temporary.replace(archive)
-    print(f"{folder}: 1 mother + 50 variants; {archive.stat().st_size} bytes")
+    print(f"{folder}: 1 mother + 50 variants")
 
 
 def main():

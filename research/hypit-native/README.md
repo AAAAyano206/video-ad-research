@@ -34,7 +34,7 @@
     python3 research/hypit-native/run.py \
       --work /tmp/hypit-range-demo \
       --chrome '/path/to/chrome' \
-      --materials '汽车广告演示-中间段是潜空间生成的'
+      --materials automotive-ad-latent-demo
 
 素材目录内需要 master.mp4、variants/variant-007.mp4 和 variants/variant-014.mp4。脚本把对应媒体拷入独立临时项目，生成 SVRUN，运行 Plan、Build、Get，保留原始日志并校验结果。完整局部重建样片位于临时目录的 B-remux.mp4。指定 --evidence 可将复跑图和汇总写至另一个目录，避免覆盖本轮归档。
 

@@ -1,6 +1,6 @@
 # H3 潜空间编辑与 Hypit 工作台
 
-**当前演示是 1 条母版和 50 条潜空间变体。** 可按车型、车漆和环境筛选，在同一时点对比。派生订单由参数选取原 H3 视频 VAE 的潜变量，改完只解码车镜，Hypit 负责组片和原声绑定。[工作台](../汽车广告演示/index.html) · [离线 ZIP](../汽车广告演示-中间段是潜空间生成的.zip) · [批量技术回执](../汽车广告演示-中间段是潜空间生成的/batch-evidence.json)
+**当前演示是 1 条母版和 50 条潜空间变体。** 可按车型、车漆和环境筛选，在同一时点对比。派生订单由参数选取原 H3 视频 VAE 的潜变量，改完只解码车镜，Hypit 负责组片和原声绑定。[工作台](../automotive-ad-demo/index.html) · [可单独分享的离线演示](../automotive-ad-latent-demo/index.html) · [批量技术回执](../automotive-ad-latent-demo/batch-evidence.json)
 
 ## 批量实验怎样运行
 
@@ -9,7 +9,7 @@
 3. Hypit 保留开场与收尾以及整条母版音轨，逐条导出 **18 秒、24 帧每秒**的成片。比较 288 个公共帧和整段解码 PCM，三时点抽帧的人工问题另记。
 4. 潜变量文件、VAE 作业和 Hypit 构建按任务编号保存在本机归档，公开回执可追到导出的成片。待重跑时，在已经具备原 H3 模型和供体的 ModelArts 研究工作位使用相同冻结输入。
 
-[批量代码](engine/latent_ad_batch.py) · [VAE 节点图](engine/latent_vae_remote.py) · [50 条同秒图](../汽车广告演示-中间段是潜空间生成的/batch-comparison.jpg) · [耗时核算](evidence/latent-cost-audit/metrics.json)
+[批量代码](engine/latent_ad_batch.py) · [VAE 节点图](engine/latent_vae_remote.py) · [50 条同秒图](../automotive-ad-latent-demo/batch-comparison.jpg) · [耗时核算](evidence/latent-cost-audit/metrics.json)
 
 双击本目录的打开工作台命令会先打开潜空间样片。命令传入 --live 可启动已有的本地研究服务。历史真车、三维和提示语样批的链接需有原实验电脑上的媒体归档。服务保留已有任务入口和回执。本机缓存位于 `.runtime/jobs/` 和 `.runtime/archive/`，不进入 Git。旧的提示语对照素材及完整演示包已归档到根目录的 `.research-archive/`。
 
