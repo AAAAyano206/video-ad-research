@@ -9,10 +9,10 @@ from pathlib import Path
 
 import numpy as np
 
-from review_panoramas import HERE, ROOT, RUNTIME, extract, load, probe, sha
+from review_panoramas import HERE, RUNTIME, extract, load, probe, sha
 
-PANOS=ROOT/'.runtime/replacement-environment-library/panoramas'
 GATE=.10
+VAE='minimax_h3_video_vae_int8_convrot.safetensors'
 
 
 def roster(path):
@@ -20,12 +20,23 @@ def roster(path):
 
 
 def collect(work, planned):
+    pilot=RUNTIME/'pano-mountain'
+    audit=load(pilot/'summary.json')
+    choice=load(pilot/'delivery/delivery.json')
+    original=audit['original_master_sha256']
+    master=choice['master']
+    native=audit['native']
+    probe(pilot/'delivery'/master['file'], master)
     movies={}
     for run in sorted((work/'npu-runs').glob('env-*')):
         path=run/'result.json'
         if not path.is_file():
             continue
         proof=load(path)
+        if (proof['status'] != 'complete' or proof['original_master_sha256'] != original
+                or proof['master']['file_sha256'] != master['file_sha256']
+                or not proof['production_processes_unchanged'] or proof['new_text_to_video_calls'] != 0):
+            raise ValueError(f'Finished run lacks the same frozen original H3 and production guard: {run.name}.')
         for order in proof['rows']:
             identity=order['control']['donor']['asset_id']
             if identity not in planned:
@@ -33,21 +44,36 @@ def collect(work, planned):
             proof_file=run/'delivery'/order['hypit']['file']
             if identity in movies:
                 raise ValueError(f'A registered environment was dispatched twice: {identity}.')
+            encode,decode=order['model_vae_encode'],order['model_vae_decode']
+            if (order['hypit']['decoded_pcm_sha256'] != master['decoded_pcm_sha256']
+                    or order['control']['source_sha256'] != original
+                    or order['control']['donor']['license_id'] != 'CC0-1.0'
+                    or encode['model'] != VAE or decode['model'] != VAE
+                    or order['isolated_weights']['rank'] != 3 or order['isolated_weights']['production_weight_written']):
+                raise ValueError(f'Clip lacks same-master audio, source license or isolated VAE operation: {identity}.')
             movies[identity]={'file':proof_file, 'receipt':order['hypit'], 'quality':order['quality'],
-                              'source':order['control']['donor'],'source_result_sha256':sha(path)}
-    pilot=RUNTIME/'pano-mountain'
-    audit=load(pilot/'summary.json')
-    choice=load(pilot/'delivery/delivery.json')
+                              'source':order['control']['donor'],'source_result_sha256':sha(path),
+                              'encode_seconds':encode['seconds'],'decode_seconds':decode['seconds']}
     if audited:=audit.get('actual_hypit_delivery'):
         protect=max(value['p95_frame_rgb_mae'] for value in audited['candidate_to_source_in_protected'].values())
         transfer=audited['candidate_to_guide']['median_frame_rgb_mae'] < .66*audited['source_to_guide']['median_frame_rgb_mae']
         identity=audit['controls']['donor']['asset_id']
         if identity in movies:
             raise ValueError('The separate original pilot would double count an environment order.')
+        encode=native['encodes']['pano-fouriesburg']
+        decode=native['decodes']['pano-fouriesburg-isolated']
+        if (native['master_sha256'] != original or not native['resident_processes_unchanged']
+                or native['variant_text_to_video_calls'] != 0 or encode['model'] != VAE or decode['model'] != VAE
+                or choice['variant']['decoded_pcm_sha256'] != master['decoded_pcm_sha256']):
+            raise ValueError('The original mountain pilot lacks its source H3 receipt or audio.')
         movies[identity]={'file':pilot/'delivery/replacement.mp4', 'receipt':choice['variant'],
                           'quality':{'technical_pass':protect <= 1.8 and transfer, 'measurements':audited},
-                          'source':audit['controls']['donor'],'source_result_sha256':sha(pilot/'summary.json')}
-    return movies
+                          'source':audit['controls']['donor'],'source_result_sha256':sha(pilot/'summary.json'),
+                          'encode_seconds':encode['seconds'],'decode_seconds':decode['seconds']}
+    for fingerprints in ('file_sha256','decoded_rgb_frames_sha256'):
+        if len({movie['receipt'][fingerprints] for movie in movies.values()}) != len(movies):
+            raise ValueError('Distinct geographic references produced duplicate finished videos.')
+    return movies, master
 
 
 def bounded_cover(edges, limit, priority):
@@ -74,7 +100,7 @@ def select(work, output, partial):
     supplement=roster(HERE/'panorama_supplement_recipes.json')
     assert len(primary)==len(set(primary))==100 and len(set(primary+supplement))==len(primary)+len(supplement)
     planned=primary+supplement
-    movies=collect(work, set(planned))
+    movies,master=collect(work, set(planned))
     missing=sorted(set(planned)-set(movies))
     if missing and not partial:
         raise ValueError(f'{len(missing)} distinct registered landscape movies still lack a verified Hypit output.')
@@ -102,6 +128,9 @@ def select(work, output, partial):
         raise ValueError('The selected location set does not satisfy the actual video distinction checks.')
     proof={'planned_unique_places':len(planned),'actual_distinct_prepared_sources':len(movies),
            'actual_with_per_video_technical_pass':len(quality),'validated_research_cohort_clips':len(selected),
+           'master':master,'new_text_to_video_calls':0,'production_processes_unchanged':True,
+           'selected_vae_encode_task_seconds':round(sum(movies[key]['encode_seconds'] for key in selected),3),
+           'selected_vae_decode_task_seconds':round(sum(movies[key]['decode_seconds'] for key in selected),3),
            'actual_weak_pairs':[{'a':a,'b':b,'median_changed_area':pairs[a,b]} for a,b in edges],
            'pair_metric':{'frames':[8,72,134],'per_channel_average_change_threshold':16,
                           'min_area':GATE,'roi':[44,44,540,134]},

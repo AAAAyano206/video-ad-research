@@ -1,0 +1,2887 @@
+{
+  "planned_unique_places": 108,
+  "actual_distinct_prepared_sources": 108,
+  "actual_with_per_video_technical_pass": 108,
+  "validated_research_cohort_clips": 100,
+  "master": {
+    "file_sha256": "d59a2ab436a5612512cd5f20715520f1c5bde4b73cc943531826ff83635c4738",
+    "hypit_picture_archive_sha256": "6485de12e1784856db79ba243e8a6a312a8f2750f7bf1884575a329a866e5030",
+    "decoded_rgb_frames_sha256": "b4faeb439ec80b969f6a875a9da8cbe069845307b1a6f63be8246a8cb264cbdf",
+    "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+    "decoded_frames": 144,
+    "id": "master",
+    "file": "master.mp4",
+    "source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+    "original_input_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "hypit_build_id": "bld_20261203T062754475Z_1FDF115833",
+    "delivery_crf": 1
+  },
+  "new_text_to_video_calls": 0,
+  "production_processes_unchanged": true,
+  "selected_vae_encode_task_seconds": 704.047,
+  "selected_vae_decode_task_seconds": 956.497,
+  "actual_weak_pairs": [
+    {
+      "a": "geislingen_an_der_steige",
+      "b": "illovo_beach_balcony",
+      "median_changed_area": 0.05609
+    },
+    {
+      "a": "geislingen_an_der_steige",
+      "b": "valley_of_desolation",
+      "median_changed_area": 0.08871
+    },
+    {
+      "a": "illovo_beach_balcony",
+      "b": "pizzo_pernice",
+      "median_changed_area": 0.03145
+    },
+    {
+      "a": "illovo_beach_balcony",
+      "b": "valley_of_desolation",
+      "median_changed_area": 0.09041
+    },
+    {
+      "a": "kloofendal_43d_clear",
+      "b": "lonely_road_afternoon",
+      "median_changed_area": 0.04023
+    }
+  ],
+  "pair_metric": {
+    "frames": [
+      8,
+      72,
+      134
+    ],
+    "per_channel_average_change_threshold": 16,
+    "min_area": 0.1,
+    "roi": [
+      44,
+      44,
+      540,
+      134
+    ]
+  },
+  "verified_cohort_pairs": 4950,
+  "minimum_selected_median_changed_area": 0.12536,
+  "missing_actual_throughput": [],
+  "technical_rejections": [],
+  "locations_removed_after_pair_review": [
+    "illovo_beach_balcony",
+    "lonely_road_afternoon",
+    "geislingen_an_der_steige"
+  ],
+  "primary_locations_replaced": [
+    "geislingen_an_der_steige",
+    "illovo_beach_balcony",
+    "lonely_road_afternoon"
+  ],
+  "supplemental_locations_kept": [
+    "dusseldorf_bridge",
+    "greenwich_park",
+    "shanghai_riverside"
+  ],
+  "selected": [
+    {
+      "asset_id": "fouriesburg_mountain_midday",
+      "original_site": {
+        "asset_id": "fouriesburg_mountain_midday",
+        "asset_url": "https://polyhaven.com/a/fouriesburg_mountain_midday",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/fouriesburg_mountain_midday_2k.hdr",
+        "official_md5": "1b1503a52b632930243b5d381869ce13",
+        "raw_sha256": "b90323b69c7945d739daa7a1152bd0fbc36f6d6307c7ba5a6b4aac111606d44c",
+        "raw_bytes": 5648460
+      },
+      "delivery": {
+        "file_sha256": "f651963c3ad5ab742ace9b86fd39ef0c7d4e9a72d3b493e21604faef130d47e6",
+        "hypit_picture_archive_sha256": "daedd6b0a9c88d0c0d34217e21223abb16bf2adfede3379a95e7afc2d34732df",
+        "decoded_rgb_frames_sha256": "5a95a82fbd324e01ec1a490a9af9ab8284a3e38c6090c9795aa8c5df526fabe1",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "replacement",
+        "file": "replacement.mp4",
+        "source_sha256": "618233d6fe08eea836a812c2ee5b3f628673b5cd15e60dac545b47350af5ce5b",
+        "original_input_sha256": "618233d6fe08eea836a812c2ee5b3f628673b5cd15e60dac545b47350af5ce5b",
+        "hypit_build_id": "bld_20261203T062920679Z_198298863D",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "c90d327ad9f1229a1ed9ceecf67a231d9701514fe8e5107eb82b49355089ed0f"
+    },
+    {
+      "asset_id": "simons_town_harbour",
+      "original_site": {
+        "asset_id": "simons_town_harbour",
+        "asset_url": "https://polyhaven.com/a/simons_town_harbour",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/simons_town_harbour_2k.hdr",
+        "official_md5": "b72043506e8853b7469cfdd6f2506ae7",
+        "raw_sha256": "dd33fa737855ef2272f872d5fc33f76de74c7c1a829dd95b81e22b364d58b631",
+        "raw_bytes": 6329630
+      },
+      "delivery": {
+        "file_sha256": "415747c1e725ab8e9d849433612cb3533e8a9b7063c50f5e624331688c94bbc2",
+        "hypit_picture_archive_sha256": "522b70efb6b8e3574511712020434da0cc82b0b469101e5e23007bd2e55ed753",
+        "decoded_rgb_frames_sha256": "4b0d43c01040e694ea0e53a08c58b7cb4132e987f468b490cf9d64f78a13675a",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-simons-town-harbour",
+        "file": "pano-simons-town-harbour.mp4",
+        "source_sha256": "8596f9fa58284ada3c5c4e004b48c4bf44a91801b06bbcef1a6e1bce3e3fcf7e",
+        "original_input_sha256": "8596f9fa58284ada3c5c4e004b48c4bf44a91801b06bbcef1a6e1bce3e3fcf7e",
+        "hypit_build_id": "bld_20261203T063856041Z_E73D55EEB0",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "a59bd705bcf6c790c0609cee506099eae0aa89bc90b119f1a9d37333dde11de3"
+    },
+    {
+      "asset_id": "cedar_bridge_2",
+      "original_site": {
+        "asset_id": "cedar_bridge_2",
+        "asset_url": "https://polyhaven.com/a/cedar_bridge_2",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/cedar_bridge_2_2k.hdr",
+        "official_md5": "17320939d3d10a68f1a0e2ab2db63cef",
+        "raw_sha256": "204d4874bdc3c611005275b657a5e554bd10b474c43b045c226358d41f34fb3b",
+        "raw_bytes": 6292380
+      },
+      "delivery": {
+        "file_sha256": "1857845fa658f32e86da5e8b1b376d61a9993eb32b53353748029a67e84e576a",
+        "hypit_picture_archive_sha256": "ebc600c618044c7807e34c1c88540477a6acea1820eb2a98634fa36292bea5e7",
+        "decoded_rgb_frames_sha256": "d3f7eaf3a0d136f4b1848c7831d3d92b7dec550e755aa07f754e55c2daa94686",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-cedar-bridge-2",
+        "file": "pano-cedar-bridge-2.mp4",
+        "source_sha256": "81aac459c9b2528ff238eec3ac52794d79726e3ecb8bb9eb1525461958cc322c",
+        "original_input_sha256": "81aac459c9b2528ff238eec3ac52794d79726e3ecb8bb9eb1525461958cc322c",
+        "hypit_build_id": "bld_20261203T063856041Z_E73D55EEB0",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "a59bd705bcf6c790c0609cee506099eae0aa89bc90b119f1a9d37333dde11de3"
+    },
+    {
+      "asset_id": "sunny_country_road",
+      "original_site": {
+        "asset_id": "sunny_country_road",
+        "asset_url": "https://polyhaven.com/a/sunny_country_road",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/sunny_country_road_2k.hdr",
+        "official_md5": "0298e0ccf1628db7935a48acf20d1c0b",
+        "raw_sha256": "93e8875e95b7e398ca9d0b2f0203ddf5143682564cf3c11290b723c9097a3804",
+        "raw_bytes": 6456061
+      },
+      "delivery": {
+        "file_sha256": "d483fa2fab9c47b61981696e7b43cf97eaadb675d33d26d065aa48647995e9c0",
+        "hypit_picture_archive_sha256": "dfabc044cd0106f386aaedc02e3f0ac3f3ef5f69a2a6645e5038d6d2b2b73432",
+        "decoded_rgb_frames_sha256": "f81ef9a94bc9ef08c95c0665d6e02cad27be13cc85c4268cf485c783906442d1",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-sunny-country-road",
+        "file": "pano-sunny-country-road.mp4",
+        "source_sha256": "776f062874e27bb9675f990bd1dac4c0ffb1b07f9e0404e8b4e717da281d7b61",
+        "original_input_sha256": "776f062874e27bb9675f990bd1dac4c0ffb1b07f9e0404e8b4e717da281d7b61",
+        "hypit_build_id": "bld_20261203T063856041Z_E73D55EEB0",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "a59bd705bcf6c790c0609cee506099eae0aa89bc90b119f1a9d37333dde11de3"
+    },
+    {
+      "asset_id": "dry_cracked_lake",
+      "original_site": {
+        "asset_id": "dry_cracked_lake",
+        "asset_url": "https://polyhaven.com/a/dry_cracked_lake",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/dry_cracked_lake_2k.hdr",
+        "official_md5": "1526684813341d23432dde5e335ecab6",
+        "raw_sha256": "e0b7782fa6af0b21bdaceef44b14664e77287d8caffe237d74d6ef13ecdeba94",
+        "raw_bytes": 6139217
+      },
+      "delivery": {
+        "file_sha256": "2d869a5196ffbe2be21474bd84aeabaf3a8fa6f7794948f0a22d7cbcfa10508a",
+        "hypit_picture_archive_sha256": "dd094e203918f7db8a6ee4d4f918151e732cb6a348e7c4a68a4f1d8526dc6b66",
+        "decoded_rgb_frames_sha256": "a5c8f162ab3d68b97b5ac346537114df0c39a6af082ab6185115e69daa948a76",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-dry-cracked-lake",
+        "file": "pano-dry-cracked-lake.mp4",
+        "source_sha256": "4211857d070327a49192307de9e009788328499b85ec075cf706307c3fe32afa",
+        "original_input_sha256": "4211857d070327a49192307de9e009788328499b85ec075cf706307c3fe32afa",
+        "hypit_build_id": "bld_20261203T063918277Z_58A99217D1",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "7bbb7692b23494efe7ebbe9f99084ed1951afda8ce30a58c5c349fa5ce24205d"
+    },
+    {
+      "asset_id": "lakeside",
+      "original_site": {
+        "asset_id": "lakeside",
+        "asset_url": "https://polyhaven.com/a/lakeside",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/lakeside_2k.hdr",
+        "official_md5": "1cbbdf506a1b795d43bcc91319560cd1",
+        "raw_sha256": "9d8abff0b80a446b92af29cf99894babd87d07b22fb2090188cb80c1c398a962",
+        "raw_bytes": 6026852
+      },
+      "delivery": {
+        "file_sha256": "5d4c5e40e9096795b3a46ca01ac94460306ee36a909a3b78b04cea9901160432",
+        "hypit_picture_archive_sha256": "93ba9a3a848ecc28618c2a76ea2daed9db52c26df84f76bb41edb40b4d0be50e",
+        "decoded_rgb_frames_sha256": "b2584debf4c1051a8a34a1c61193c26a820479a69b063c33d4f1ea4175ae6df8",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-lakeside",
+        "file": "pano-lakeside.mp4",
+        "source_sha256": "57827ef68a7424699e86d9b4d977c0bea740279caccba54a755b6b7bbd3f12ae",
+        "original_input_sha256": "57827ef68a7424699e86d9b4d977c0bea740279caccba54a755b6b7bbd3f12ae",
+        "hypit_build_id": "bld_20261203T065751176Z_93DA51E00E",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "5d457256766797a47939e266e398f6d59681cda0c2166e9f73d91859b3bd02d4"
+    },
+    {
+      "asset_id": "docklands_01",
+      "original_site": {
+        "asset_id": "docklands_01",
+        "asset_url": "https://polyhaven.com/a/docklands_01",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/docklands_01_2k.hdr",
+        "official_md5": "bb74ee2babe47d59ad092b3a3cd2059e",
+        "raw_sha256": "23b07370b526c97201ef49b432c920501239efba084ce6ea02cd90f0f996a01b",
+        "raw_bytes": 6369990
+      },
+      "delivery": {
+        "file_sha256": "d55356bf7d3bd84cd42ed7f92ac580344285bdd2c88cb227fe3f33cd64cd66a6",
+        "hypit_picture_archive_sha256": "23701ab28d6e278b10c234012defa1b5087bf09cff453f974800893edf8ec5e8",
+        "decoded_rgb_frames_sha256": "a22c3f80a47c0d5900d205a66bc2385824be1da98d3eb106628cff55ae72b9a5",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-docklands-01",
+        "file": "pano-docklands-01.mp4",
+        "source_sha256": "9d39c5a06f9249115e3c2a376e6c568409cb0c62ff9d142d8d9208621de2d163",
+        "original_input_sha256": "9d39c5a06f9249115e3c2a376e6c568409cb0c62ff9d142d8d9208621de2d163",
+        "hypit_build_id": "bld_20261203T063856041Z_E73D55EEB0",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "a59bd705bcf6c790c0609cee506099eae0aa89bc90b119f1a9d37333dde11de3"
+    },
+    {
+      "asset_id": "flower_road",
+      "original_site": {
+        "asset_id": "flower_road",
+        "asset_url": "https://polyhaven.com/a/flower_road",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/flower_road_2k.hdr",
+        "official_md5": "6cbe4aedcd7ebcd9f233829a4e6a8b6c",
+        "raw_sha256": "aa36ad9b4a9832097798de2a59a9009069c99f6cca1538722bd65e5c4af38c27",
+        "raw_bytes": 5153699
+      },
+      "delivery": {
+        "file_sha256": "e5ab44b532ed0cd87f67b3b728ac0bda90d693fff13804f2ba05484eb2b900ac",
+        "hypit_picture_archive_sha256": "fd55cc4ab33d1edad243bbd19c857fda20b31344831dbac3599451e14a633f4a",
+        "decoded_rgb_frames_sha256": "7417f01e4ef87f6467da3d09363fe3c5f5fce70f5693e170f869065b3bcf924e",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-flower-road",
+        "file": "pano-flower-road.mp4",
+        "source_sha256": "aab1209df77a49ec4f325c548a281027cc26e7c4b86f6654de8a36df1d0cafe7",
+        "original_input_sha256": "aab1209df77a49ec4f325c548a281027cc26e7c4b86f6654de8a36df1d0cafe7",
+        "hypit_build_id": "bld_20261203T063856041Z_E73D55EEB0",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "a59bd705bcf6c790c0609cee506099eae0aa89bc90b119f1a9d37333dde11de3"
+    },
+    {
+      "asset_id": "poolbeg",
+      "original_site": {
+        "asset_id": "poolbeg",
+        "asset_url": "https://polyhaven.com/a/poolbeg",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/poolbeg_2k.hdr",
+        "official_md5": "7c1e085fb212240489332b883c26f33b",
+        "raw_sha256": "c64f1405016ffdef647d50820c353d979c0294136dbbf3a160ea4f00f1856aba",
+        "raw_bytes": 6416136
+      },
+      "delivery": {
+        "file_sha256": "7a0cad8229615ae5d0b82c79fff4fd54c619d09e7e51ab2dbda54202b39b6c65",
+        "hypit_picture_archive_sha256": "0b46e7f751358b68b4a67f7198f64a2c3c6dc301c89bd4ab41cf45fd48ecf78c",
+        "decoded_rgb_frames_sha256": "a62a250c4fc6e60051bde22bec93cf3f9619de64fa98d797d3338bd4bb893b53",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-poolbeg",
+        "file": "pano-poolbeg.mp4",
+        "source_sha256": "3c7f62e5b9c4fbfa78bf76f361dad66f6b4caaf4f6cdc4da3c4040dfd08af932",
+        "original_input_sha256": "3c7f62e5b9c4fbfa78bf76f361dad66f6b4caaf4f6cdc4da3c4040dfd08af932",
+        "hypit_build_id": "bld_20261203T065130020Z_807C419AA9",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "31f0097128cc80b6060c10c788ebefee5c59cb2a45e99c4bbe4de54a84d32bed"
+    },
+    {
+      "asset_id": "homecoming_center_rooftop",
+      "original_site": {
+        "asset_id": "homecoming_center_rooftop",
+        "asset_url": "https://polyhaven.com/a/homecoming_center_rooftop",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/homecoming_center_rooftop_2k.hdr",
+        "official_md5": "3981bb92752efb68e5001ce8f61326f0",
+        "raw_sha256": "7c8ec0494b6fd21cd638673cdce72fd7d23d0e30c34b98f5d0ce4b3213f3b04b",
+        "raw_bytes": 6193877
+      },
+      "delivery": {
+        "file_sha256": "49e905e9d8bc4a4f6807167fc14390c33a8955aa1d3320618cfbe9b0c8923fc7",
+        "hypit_picture_archive_sha256": "fa9a2fa3d54385d3b2054fc41a4dbea54f97ef7902dc0405edc40eafe6af8558",
+        "decoded_rgb_frames_sha256": "13a39a1385f1cfd54383b3389311901862b31d40afd93bf8d57a4dfdbbec19d4",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-homecoming-center-rooftop",
+        "file": "pano-homecoming-center-rooftop.mp4",
+        "source_sha256": "ad1479ef5c3f24bda09f2409d3ce4f8d9a8d3bdda7ee383d8e938fbe2d4769dd",
+        "original_input_sha256": "ad1479ef5c3f24bda09f2409d3ce4f8d9a8d3bdda7ee383d8e938fbe2d4769dd",
+        "hypit_build_id": "bld_20261203T065751176Z_93DA51E00E",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "5d457256766797a47939e266e398f6d59681cda0c2166e9f73d91859b3bd02d4"
+    },
+    {
+      "asset_id": "pizzo_pernice",
+      "original_site": {
+        "asset_id": "pizzo_pernice",
+        "asset_url": "https://polyhaven.com/a/pizzo_pernice",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/pizzo_pernice_2k.hdr",
+        "official_md5": "da369c6fa2006059c08ff5336f944290",
+        "raw_sha256": "b483b72c2b2b2b8a9e2d89c3f2ec689a28228df3d1dc5c5473db8aa7af0047a6",
+        "raw_bytes": 6080816
+      },
+      "delivery": {
+        "file_sha256": "c57a34eedfb5a5079b2f9a09ee00be2fbb0859cd41f73af95ee6de7bb26d8553",
+        "hypit_picture_archive_sha256": "03903de3e6e995499e39776da03ca0904efc434b64ba62bfed00ae6e7c8ca45f",
+        "decoded_rgb_frames_sha256": "0fe6aa742cda18cda7ea864a7c2dd0f4a8bd06c79d725bf5f93c543e057f0209",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-pizzo-pernice",
+        "file": "pano-pizzo-pernice.mp4",
+        "source_sha256": "764622d22f94c1ca041947b870f876dfcaffbee466186b3c70c78ec307fa0aa9",
+        "original_input_sha256": "764622d22f94c1ca041947b870f876dfcaffbee466186b3c70c78ec307fa0aa9",
+        "hypit_build_id": "bld_20261203T063918277Z_58A99217D1",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "7bbb7692b23494efe7ebbe9f99084ed1951afda8ce30a58c5c349fa5ce24205d"
+    },
+    {
+      "asset_id": "cannon",
+      "original_site": {
+        "asset_id": "cannon",
+        "asset_url": "https://polyhaven.com/a/cannon",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/cannon_2k.hdr",
+        "official_md5": "dede8625d6ca239bf802cfa07d33cbce",
+        "raw_sha256": "8decf09d69aca7ccdd60ef5d01995eda85f1cd915ffc841dd3dd5ba4a496327f",
+        "raw_bytes": 5682084
+      },
+      "delivery": {
+        "file_sha256": "ba21e6a0ef4321b18e7e34aa1ecb8d2bf142a2a5d733cf6028994da5bfc61837",
+        "hypit_picture_archive_sha256": "d6c5016ff8803273d87861a10d1577bd4ec005f55468c8c2ef173df8fbad0793",
+        "decoded_rgb_frames_sha256": "4ed1ca79eee9184af098df30ceabd7c3077317d0fe1d5946e97d6ae4cab20c11",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-cannon",
+        "file": "pano-cannon.mp4",
+        "source_sha256": "1d7261a5e45091a09fb8a45ac8b7e6a9d0789d2c7004236ab7855d7ce7638c10",
+        "original_input_sha256": "1d7261a5e45091a09fb8a45ac8b7e6a9d0789d2c7004236ab7855d7ce7638c10",
+        "hypit_build_id": "bld_20261203T063918277Z_58A99217D1",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "7bbb7692b23494efe7ebbe9f99084ed1951afda8ce30a58c5c349fa5ce24205d"
+    },
+    {
+      "asset_id": "nowhere_road",
+      "original_site": {
+        "asset_id": "nowhere_road",
+        "asset_url": "https://polyhaven.com/a/nowhere_road",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/nowhere_road_2k.hdr",
+        "official_md5": "4d5331d684f70117eedd6554854e1884",
+        "raw_sha256": "bf673ddeba8b1a71183ff3ec8bfc93e901d2ceed78883d68b0555b6bfa017861",
+        "raw_bytes": 6096509
+      },
+      "delivery": {
+        "file_sha256": "11ad3363d0f55aa5afda90dd669cd16df155518d650aa965e893fd6b42c1db21",
+        "hypit_picture_archive_sha256": "56ca87ac9f22856f026957a476590e339ae9763636bcc63c7fbe5b17318bb706",
+        "decoded_rgb_frames_sha256": "24ea7452590039430106907cbe9f418ea8122c8966c5b67dc53a5352f3d0db00",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-nowhere-road",
+        "file": "pano-nowhere-road.mp4",
+        "source_sha256": "d17595312472481d4932a459f0611bfd7de7b1254f304fd338a9d5ad1aae7ba7",
+        "original_input_sha256": "d17595312472481d4932a459f0611bfd7de7b1254f304fd338a9d5ad1aae7ba7",
+        "hypit_build_id": "bld_20261203T063918277Z_58A99217D1",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "7bbb7692b23494efe7ebbe9f99084ed1951afda8ce30a58c5c349fa5ce24205d"
+    },
+    {
+      "asset_id": "ludwikowice_farmland",
+      "original_site": {
+        "asset_id": "ludwikowice_farmland",
+        "asset_url": "https://polyhaven.com/a/ludwikowice_farmland",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/ludwikowice_farmland_2k.hdr",
+        "official_md5": "590c2e145d40b10d8f71c79ff5db1b3f",
+        "raw_sha256": "060a0ae1c2a1746942b1beffc25661050bbd8f3815de5ff71a710adc3e3dae09",
+        "raw_bytes": 6487933
+      },
+      "delivery": {
+        "file_sha256": "0e2451db1d52f92ef2f499e76a889f0c801edcfca20383a30b5592320711bbab",
+        "hypit_picture_archive_sha256": "0c7d76dcb296745beb3ffe649395aa77876607a9ec25e4d8a99efd58f5e50a14",
+        "decoded_rgb_frames_sha256": "06cdfb2c94baff22b2091b54a4b9bed4244646e4b38f46e1b8d339e7086e3e04",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-ludwikowice-farmland",
+        "file": "pano-ludwikowice-farmland.mp4",
+        "source_sha256": "66439ddbaa311e6ae8216844007b8493e58d8b16aa2fafb99890d3771248cb30",
+        "original_input_sha256": "66439ddbaa311e6ae8216844007b8493e58d8b16aa2fafb99890d3771248cb30",
+        "hypit_build_id": "bld_20261203T063918277Z_58A99217D1",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "7bbb7692b23494efe7ebbe9f99084ed1951afda8ce30a58c5c349fa5ce24205d"
+    },
+    {
+      "asset_id": "dam_wall",
+      "original_site": {
+        "asset_id": "dam_wall",
+        "asset_url": "https://polyhaven.com/a/dam_wall",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/dam_wall_2k.hdr",
+        "official_md5": "33b05a652d5021d50fe26d52b2ca5ff2",
+        "raw_sha256": "55fa08c20aa29a70cc23d02eb75660aed94edd80fb90dab055187510c1ab021f",
+        "raw_bytes": 6234838
+      },
+      "delivery": {
+        "file_sha256": "de9153958c3d402a98942910a2f98c6bdfa90deb3d151d10255c40caf2befac5",
+        "hypit_picture_archive_sha256": "fd7757ad059c36f7c129809d8c93f69a81eaef0b930bf340752e1c464027e30b",
+        "decoded_rgb_frames_sha256": "2707d446d7859dc550e53b8fa519bfff6fca14b18c37834873413aba23766db0",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-dam-wall",
+        "file": "pano-dam-wall.mp4",
+        "source_sha256": "58ecde518724f9693603b894b75fbf45a3a1d15b1a599558ce5af82b911f4790",
+        "original_input_sha256": "58ecde518724f9693603b894b75fbf45a3a1d15b1a599558ce5af82b911f4790",
+        "hypit_build_id": "bld_20261203T063918277Z_58A99217D1",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "7bbb7692b23494efe7ebbe9f99084ed1951afda8ce30a58c5c349fa5ce24205d"
+    },
+    {
+      "asset_id": "autumn_hill_view",
+      "original_site": {
+        "asset_id": "autumn_hill_view",
+        "asset_url": "https://polyhaven.com/a/autumn_hill_view",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/autumn_hill_view_2k.hdr",
+        "official_md5": "70b9094c977767d1055d38be00b5c6fd",
+        "raw_sha256": "a058aad79dc08bce05c1d4e2c9105293a82ec292b07ec9188daec415a4c8a3d4",
+        "raw_bytes": 6420814
+      },
+      "delivery": {
+        "file_sha256": "74a3bc3858695fb8af43bfe969741cca412b227831f07160586dded5c5d26786",
+        "hypit_picture_archive_sha256": "cb47d9f9118054e554aadb93983825fa5200c7c104c468e34447a5d7d180b4af",
+        "decoded_rgb_frames_sha256": "965bd011627c8b7050527b292d3db03e8901a4a0aed4ccde5c6eaf810760d595",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-autumn-hill-view",
+        "file": "pano-autumn-hill-view.mp4",
+        "source_sha256": "9fa73049feb9fb647a80a5ca4370f50d6dd2999cdaee5666cbf94f2c4057f15e",
+        "original_input_sha256": "9fa73049feb9fb647a80a5ca4370f50d6dd2999cdaee5666cbf94f2c4057f15e",
+        "hypit_build_id": "bld_20261203T064658623Z_1A361E591B",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "6da7110328ba81991422c356fea0d1ad15898252396ae87a6639f4eb5203375b"
+    },
+    {
+      "asset_id": "green_point_park",
+      "original_site": {
+        "asset_id": "green_point_park",
+        "asset_url": "https://polyhaven.com/a/green_point_park",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/green_point_park_2k.hdr",
+        "official_md5": "452a789a83eedf4a96282b5320d34bfb",
+        "raw_sha256": "01ee12eae82eddb9fd01d428217ce50c6b9e54e5332f2c428abd52cea46b120b",
+        "raw_bytes": 6591186
+      },
+      "delivery": {
+        "file_sha256": "ef0343c6ee0df5540e292a0239187effb83c43586ad128b4f550ea96accad49d",
+        "hypit_picture_archive_sha256": "967874ebf16472f6e27232e0bad7df525e86a09ee3357ed96d089a629adaf692",
+        "decoded_rgb_frames_sha256": "9c05df94df84933af3a591ceef8b5edf6d65c410c4117a5f0509dbb259133cc6",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-green-point-park",
+        "file": "pano-green-point-park.mp4",
+        "source_sha256": "4e35c79e90da2481eeb56913e0339800e03cd81b489bd2967011516ffd6c9062",
+        "original_input_sha256": "4e35c79e90da2481eeb56913e0339800e03cd81b489bd2967011516ffd6c9062",
+        "hypit_build_id": "bld_20261203T064658623Z_1A361E591B",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "6da7110328ba81991422c356fea0d1ad15898252396ae87a6639f4eb5203375b"
+    },
+    {
+      "asset_id": "golden_gate_hills",
+      "original_site": {
+        "asset_id": "golden_gate_hills",
+        "asset_url": "https://polyhaven.com/a/golden_gate_hills",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/golden_gate_hills_2k.hdr",
+        "official_md5": "a4625a381e8351903f2f05316ae9d6db",
+        "raw_sha256": "dfe7389710b1d911c213068d4358a142902307ed7d498185b447d92565fc308f",
+        "raw_bytes": 6500010
+      },
+      "delivery": {
+        "file_sha256": "b61e97644ea4f68fb889e14def0e69db48eb825f84e222d432923a4362a6f648",
+        "hypit_picture_archive_sha256": "82d227f946b88cc30bc785ea79b000f045a04e42a67f14887951d1fa6cdc5c12",
+        "decoded_rgb_frames_sha256": "4dc8c42974efee20fe542751ea481ed62428ce01c761ebce6058b7c9c57c82ca",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-golden-gate-hills",
+        "file": "pano-golden-gate-hills.mp4",
+        "source_sha256": "2c1a86606938a7db1edbd32d788d608f7483c57f6f40a7eb5932dd8f42957793",
+        "original_input_sha256": "2c1a86606938a7db1edbd32d788d608f7483c57f6f40a7eb5932dd8f42957793",
+        "hypit_build_id": "bld_20261203T064658623Z_1A361E591B",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "6da7110328ba81991422c356fea0d1ad15898252396ae87a6639f4eb5203375b"
+    },
+    {
+      "asset_id": "hilltop_construction",
+      "original_site": {
+        "asset_id": "hilltop_construction",
+        "asset_url": "https://polyhaven.com/a/hilltop_construction",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/hilltop_construction_2k.hdr",
+        "official_md5": "3f5d1a65200f42b627d6f59d2da83213",
+        "raw_sha256": "78e80207fe48889ee670e3fc360f9d8a8369abb753c878ca588abb2b83bc6317",
+        "raw_bytes": 6675377
+      },
+      "delivery": {
+        "file_sha256": "866ee50dc3641b822934a83cc81c17e67e4430b734aab180358d79c5cdb9f33e",
+        "hypit_picture_archive_sha256": "ab532be03da552ab4abf7b5ad4abbb86d5d9458902be0d29bbe8490744c7623a",
+        "decoded_rgb_frames_sha256": "0e3c925dc3f8f0d487c3ee4532ae8421e839009380b3e22439fc54ffdf4f5995",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-hilltop-construction",
+        "file": "pano-hilltop-construction.mp4",
+        "source_sha256": "148e4cec0d06e18b5d6f38de02186936940a88fde3247510b47d7cf617624712",
+        "original_input_sha256": "148e4cec0d06e18b5d6f38de02186936940a88fde3247510b47d7cf617624712",
+        "hypit_build_id": "bld_20261203T064658623Z_1A361E591B",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "6da7110328ba81991422c356fea0d1ad15898252396ae87a6639f4eb5203375b"
+    },
+    {
+      "asset_id": "montorfano",
+      "original_site": {
+        "asset_id": "montorfano",
+        "asset_url": "https://polyhaven.com/a/montorfano",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/montorfano_2k.hdr",
+        "official_md5": "111909d321439a5e03b197a2b26cd0ab",
+        "raw_sha256": "2283c694917e1b51a49d87febe833c38dfa24951d12f61839e95396d8afbff24",
+        "raw_bytes": 6671361
+      },
+      "delivery": {
+        "file_sha256": "ce047296ca84c993b8741842be7b672ffd678a33bc182a78893fe8aa8d7302ea",
+        "hypit_picture_archive_sha256": "1a1447e414d081b6d1e0dd855a9ff4a887f94b14d23d9ee49e0945664e7b3f37",
+        "decoded_rgb_frames_sha256": "ad1052e9afc6fc2185cdf5ac3ab62f9e31fb39c1e481fd7b223aa4b42a8a24a3",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-montorfano",
+        "file": "pano-montorfano.mp4",
+        "source_sha256": "7c174cd01960c3f46dd70835429e8cb11f3fd20cd31891ceb835b1d3f8aff306",
+        "original_input_sha256": "7c174cd01960c3f46dd70835429e8cb11f3fd20cd31891ceb835b1d3f8aff306",
+        "hypit_build_id": "bld_20261203T064658623Z_1A361E591B",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "6da7110328ba81991422c356fea0d1ad15898252396ae87a6639f4eb5203375b"
+    },
+    {
+      "asset_id": "hausdorf_clear_sky",
+      "original_site": {
+        "asset_id": "hausdorf_clear_sky",
+        "asset_url": "https://polyhaven.com/a/hausdorf_clear_sky",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/hausdorf_clear_sky_2k.hdr",
+        "official_md5": "9aa1b354c3bab737861a2a9a9f79d0c8",
+        "raw_sha256": "fbfe5f24b4587a4c26064db17b482011f31abc5c65d6ebbc1ff543a96958e50b",
+        "raw_bytes": 6186147
+      },
+      "delivery": {
+        "file_sha256": "56f93961ea0172e918c1fc49a478c61b4378c153786d7a0cc5c7511979c12bbb",
+        "hypit_picture_archive_sha256": "b05c64703eb7f5eeac3a10934f249558a57510839c633429a9e59168ac32d2b6",
+        "decoded_rgb_frames_sha256": "f4f692a13d08047f77f6aa30762cf1cd02352b0d13b69f86a56d6d4de54138e7",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-hausdorf-clear-sky",
+        "file": "pano-hausdorf-clear-sky.mp4",
+        "source_sha256": "f0eeb5c0a7240f8c879d6c08b88e27f813e2ecd5cd63468865ba048ca5cc336e",
+        "original_input_sha256": "f0eeb5c0a7240f8c879d6c08b88e27f813e2ecd5cd63468865ba048ca5cc336e",
+        "hypit_build_id": "bld_20261203T064930263Z_E2F9938C0D",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "0f0b4e6018a8aeaa51ef101d44bf081c2e508972a890492d17992c0ab3ce1a90"
+    },
+    {
+      "asset_id": "dalkey_view",
+      "original_site": {
+        "asset_id": "dalkey_view",
+        "asset_url": "https://polyhaven.com/a/dalkey_view",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/dalkey_view_2k.hdr",
+        "official_md5": "84fb459d732a60f901f99da456b1976a",
+        "raw_sha256": "b9e4145a0d4b6a9e1d0ff3c50d16a9880475ddb6cf41e8c96ad4ee296ecd602f",
+        "raw_bytes": 6484981
+      },
+      "delivery": {
+        "file_sha256": "ab3fbc904a51e8d99704ddc82c6c850b1f089dcf3f9448db5f183c6e62b349ce",
+        "hypit_picture_archive_sha256": "efe77fa2fb9694aa8f4e1ca109d0d9dd2b2f1ffc9e309f97f4e57173e92ff952",
+        "decoded_rgb_frames_sha256": "6164b757136e0edfabb435b94af92c4d118f5948988b122382b4174c456e44f7",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-dalkey-view",
+        "file": "pano-dalkey-view.mp4",
+        "source_sha256": "1e668ec281a4af6aa9c4d2c1f6cddce5403daa0c3bad9818b621e674d47ce60b",
+        "original_input_sha256": "1e668ec281a4af6aa9c4d2c1f6cddce5403daa0c3bad9818b621e674d47ce60b",
+        "hypit_build_id": "bld_20261203T064930263Z_E2F9938C0D",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "0f0b4e6018a8aeaa51ef101d44bf081c2e508972a890492d17992c0ab3ce1a90"
+    },
+    {
+      "asset_id": "harties_cliff_view",
+      "original_site": {
+        "asset_id": "harties_cliff_view",
+        "asset_url": "https://polyhaven.com/a/harties_cliff_view",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/harties_cliff_view_2k.hdr",
+        "official_md5": "067d9d3062e0a72d7ed57dafac78d98b",
+        "raw_sha256": "fe5440711cefc4a4400734ce9670676ba8a44732fb374e11a0a900409f769f6d",
+        "raw_bytes": 6637838
+      },
+      "delivery": {
+        "file_sha256": "16a6d4693424eaa8698fffbe47f0eb448a57c739dd18587db5a32faf04e41a57",
+        "hypit_picture_archive_sha256": "195d64a8b87d2b3b78b2bd1a0f434ab327a88d14446900bab2e99c1c7be4cd41",
+        "decoded_rgb_frames_sha256": "ba37041747e296519980df429ec4ec2d2cedd68e270f41703159b12d59886b48",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-harties-cliff-view",
+        "file": "pano-harties-cliff-view.mp4",
+        "source_sha256": "9571d7f5222d826facfaaa7fe77b160adf754957afed182b835e381da9b82d7a",
+        "original_input_sha256": "9571d7f5222d826facfaaa7fe77b160adf754957afed182b835e381da9b82d7a",
+        "hypit_build_id": "bld_20261203T064930263Z_E2F9938C0D",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "0f0b4e6018a8aeaa51ef101d44bf081c2e508972a890492d17992c0ab3ce1a90"
+    },
+    {
+      "asset_id": "bloem_train_track_cloudy",
+      "original_site": {
+        "asset_id": "bloem_train_track_cloudy",
+        "asset_url": "https://polyhaven.com/a/bloem_train_track_cloudy",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/bloem_train_track_cloudy_2k.hdr",
+        "official_md5": "e1f62fb6de3af9f8b313aeac2d619701",
+        "raw_sha256": "2eca7b3649761ee4562a297b39b8c90895f12b8546da23c1b84ee8da9ae1e297",
+        "raw_bytes": 6531288
+      },
+      "delivery": {
+        "file_sha256": "a2863580c649e5d9f9e3996e3780a2297774808d4415b06101f3868ade7d5c27",
+        "hypit_picture_archive_sha256": "e96b3c2a959ded716e6167cd7393e942f56f24ecf714f7953a31b9cf9d02af86",
+        "decoded_rgb_frames_sha256": "32b5946ccc3e4d9695ac377edbb0a243f8c8b5a1eb5919deb095bad02d683895",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-bloem-train-track-cloudy",
+        "file": "pano-bloem-train-track-cloudy.mp4",
+        "source_sha256": "4469b581ba437c0c09d16d7bf84a820549750d981c9b56be0cd97957ae8d8dd8",
+        "original_input_sha256": "4469b581ba437c0c09d16d7bf84a820549750d981c9b56be0cd97957ae8d8dd8",
+        "hypit_build_id": "bld_20261203T064930263Z_E2F9938C0D",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "0f0b4e6018a8aeaa51ef101d44bf081c2e508972a890492d17992c0ab3ce1a90"
+    },
+    {
+      "asset_id": "bloem_hill_03",
+      "original_site": {
+        "asset_id": "bloem_hill_03",
+        "asset_url": "https://polyhaven.com/a/bloem_hill_03",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/bloem_hill_03_2k.hdr",
+        "official_md5": "01b2c1ff4fcafe2f312593ec499c1e34",
+        "raw_sha256": "5b1f2958cd1b0d7ae46b3cb24adf69c86b51fc9748864890e89fc43356cb44a6",
+        "raw_bytes": 6463766
+      },
+      "delivery": {
+        "file_sha256": "bb3d116b7ea6be3d0666e32b39d99ed8d4e8752107724bd191138fa59f86ba08",
+        "hypit_picture_archive_sha256": "72537c13a9925a84055eb6413fdba9d1672ee97239bb7cc14faaeab39ff4b4f8",
+        "decoded_rgb_frames_sha256": "0afa8a3ba36b4ad29b5838a7e0bd0179c1b374f58491fd5322a30e685a5d5cd8",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-bloem-hill-03",
+        "file": "pano-bloem-hill-03.mp4",
+        "source_sha256": "472b65f4550dacc44f76c55af6bb1cf89c9681069abf40b598ffbd6f41c4f9e6",
+        "original_input_sha256": "472b65f4550dacc44f76c55af6bb1cf89c9681069abf40b598ffbd6f41c4f9e6",
+        "hypit_build_id": "bld_20261203T064930263Z_E2F9938C0D",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "0f0b4e6018a8aeaa51ef101d44bf081c2e508972a890492d17992c0ab3ce1a90"
+    },
+    {
+      "asset_id": "kiara_6_afternoon",
+      "original_site": {
+        "asset_id": "kiara_6_afternoon",
+        "asset_url": "https://polyhaven.com/a/kiara_6_afternoon",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kiara_6_afternoon_2k.hdr",
+        "official_md5": "a8a709e7aa885f61fd88fc47a5f35fe9",
+        "raw_sha256": "cb3477a6480526f90df1ce279aa7d1fd89129dcdd72679696dd029ed00e22ab7",
+        "raw_bytes": 6199217
+      },
+      "delivery": {
+        "file_sha256": "b34f9ded979197652950dda9d8079a206b9e81ace6570a57d3f63d52c1b3f96a",
+        "hypit_picture_archive_sha256": "ea625bc181df69a7ff667cd0c1dcc45d802c640277cee270f69d18e82be966b8",
+        "decoded_rgb_frames_sha256": "c95e81fd8900b75b2cf66c3a31fdff5ff7dfe3949fc0f7af801f287d966e51df",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-kiara-6-afternoon",
+        "file": "pano-kiara-6-afternoon.mp4",
+        "source_sha256": "51016103f9a57ef0b59c3dda8b39a9a122924e11b80acc7d6c8c037d57221f03",
+        "original_input_sha256": "51016103f9a57ef0b59c3dda8b39a9a122924e11b80acc7d6c8c037d57221f03",
+        "hypit_build_id": "bld_20261203T064930263Z_E2F9938C0D",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "0f0b4e6018a8aeaa51ef101d44bf081c2e508972a890492d17992c0ab3ce1a90"
+    },
+    {
+      "asset_id": "alps_field",
+      "original_site": {
+        "asset_id": "alps_field",
+        "asset_url": "https://polyhaven.com/a/alps_field",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/alps_field_2k.hdr",
+        "official_md5": "5abfeb43c4d60566973da21483e8cfbd",
+        "raw_sha256": "90ef5a4e0c46d0177a06406b59142a6bb426176a85c195fa23d2e443383a9e12",
+        "raw_bytes": 6531494
+      },
+      "delivery": {
+        "file_sha256": "d98e5d0960cc75611ba29f0ce71aaab904dddd5e802c94b80a44700b64d99aef",
+        "hypit_picture_archive_sha256": "0dbef71a6c97d7db4c3f1e7e9d5f794fdd8b254cd90b1255eda4bf156d58253a",
+        "decoded_rgb_frames_sha256": "50b703adf51880d26132a956044b224fa23da64a42d4b2c123fcde1ef7809a3c",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-alps-field",
+        "file": "pano-alps-field.mp4",
+        "source_sha256": "88ba730fc314fea2b8361e1642c925e644c7d848db26446cf36d310d334b7274",
+        "original_input_sha256": "88ba730fc314fea2b8361e1642c925e644c7d848db26446cf36d310d334b7274",
+        "hypit_build_id": "bld_20261203T064658623Z_1A361E591B",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "6da7110328ba81991422c356fea0d1ad15898252396ae87a6639f4eb5203375b"
+    },
+    {
+      "asset_id": "red_hill_curve",
+      "original_site": {
+        "asset_id": "red_hill_curve",
+        "asset_url": "https://polyhaven.com/a/red_hill_curve",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/red_hill_curve_2k.hdr",
+        "official_md5": "cca8b5028d20ad64550c49c3819770ce",
+        "raw_sha256": "bda4babdf0657edbb2e25ad92896e076448a3940e694038d4da1f5e27dc7132e",
+        "raw_bytes": 6868820
+      },
+      "delivery": {
+        "file_sha256": "42281b1775180f15e1776043eeb4616b174d82ccc23aaac27058d9c707a90788",
+        "hypit_picture_archive_sha256": "2efce149a02c447d28db06c85c538be44b664d840290d007ef8f0c3c258d18bb",
+        "decoded_rgb_frames_sha256": "b44cb1d06259d60c0c82e7f903fde4f2a4036bea2764b0be31d5bfaecb30573e",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-red-hill-curve",
+        "file": "pano-red-hill-curve.mp4",
+        "source_sha256": "adb34952411014027b3ac6ee0ad5dc5251669f924f4891cc1c34632f5f5ae019",
+        "original_input_sha256": "adb34952411014027b3ac6ee0ad5dc5251669f924f4891cc1c34632f5f5ae019",
+        "hypit_build_id": "bld_20261203T065322514Z_7691377E45",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "0f0b4e6018a8aeaa51ef101d44bf081c2e508972a890492d17992c0ab3ce1a90"
+    },
+    {
+      "asset_id": "immenstadter_horn",
+      "original_site": {
+        "asset_id": "immenstadter_horn",
+        "asset_url": "https://polyhaven.com/a/immenstadter_horn",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/immenstadter_horn_2k.hdr",
+        "official_md5": "f142c92a6820e305402956322dcc0162",
+        "raw_sha256": "0f9d4bf11bac1b10381902037de48e7b87a7374bf17f37348cb5b3d22274c632",
+        "raw_bytes": 6836690
+      },
+      "delivery": {
+        "file_sha256": "17d58966fafff2e28d89cfe3cbd99aeaf64ddba594790e18225753dc6bc6b712",
+        "hypit_picture_archive_sha256": "7d3a667c399fef223c96b80e8322c86b42b420be850e5e71138d970091a3eb33",
+        "decoded_rgb_frames_sha256": "97a5c9d8318d97bd2e94c2bd3e06b4ee74d9436ba995bfdf5702a5965015ee4b",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-immenstadter-horn",
+        "file": "pano-immenstadter-horn.mp4",
+        "source_sha256": "de31c2aa31d661a30b8624a62926584805750f26489fc189ae60fb3216a29f79",
+        "original_input_sha256": "de31c2aa31d661a30b8624a62926584805750f26489fc189ae60fb3216a29f79",
+        "hypit_build_id": "bld_20261203T065322514Z_7691377E45",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "0f0b4e6018a8aeaa51ef101d44bf081c2e508972a890492d17992c0ab3ce1a90"
+    },
+    {
+      "asset_id": "clarens_midday",
+      "original_site": {
+        "asset_id": "clarens_midday",
+        "asset_url": "https://polyhaven.com/a/clarens_midday",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/clarens_midday_2k.hdr",
+        "official_md5": "a67abb36bea89c6a07b2425b65441e24",
+        "raw_sha256": "a81c7b7ba6016856ef66de3e9b18780eec9edea8b41c312c2453f1b6180c8a70",
+        "raw_bytes": 6476415
+      },
+      "delivery": {
+        "file_sha256": "e335a2735b39859d262aac02855871877cc53c6cc1d5e79b2ac80668d2810538",
+        "hypit_picture_archive_sha256": "4ebd8b64c0bba410cd9fceccbb97b42b478c3b50ca81672e3c9ba256ffdd18a4",
+        "decoded_rgb_frames_sha256": "ded8c8b8fbb2d80ce80775d2a1f8ecdcbd4761931e85d4f1ab9438f677db4e00",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-clarens-midday",
+        "file": "pano-clarens-midday.mp4",
+        "source_sha256": "e15b279031940db98a80631fdc409f8981b622c015cc367a6bb06bd57d43f70a",
+        "original_input_sha256": "e15b279031940db98a80631fdc409f8981b622c015cc367a6bb06bd57d43f70a",
+        "hypit_build_id": "bld_20261203T065322514Z_7691377E45",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "0f0b4e6018a8aeaa51ef101d44bf081c2e508972a890492d17992c0ab3ce1a90"
+    },
+    {
+      "asset_id": "versveldpas",
+      "original_site": {
+        "asset_id": "versveldpas",
+        "asset_url": "https://polyhaven.com/a/versveldpas",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/versveldpas_2k.hdr",
+        "official_md5": "abf4ab76c56b5957aa8e4b1843c0776b",
+        "raw_sha256": "ddbba68587bbb80d648571c95b2fd97d9a76afeb8a4e399cf3d31e411ace320b",
+        "raw_bytes": 5809816
+      },
+      "delivery": {
+        "file_sha256": "98ed684040ce7056f50bd97342792530f05cc4cc098ad54a542ed15b012ed618",
+        "hypit_picture_archive_sha256": "a77dad271f480bb7d2aefd953824a653aa8bce612dd949b0c38d7f8ccdf2ee8b",
+        "decoded_rgb_frames_sha256": "e315dd2d745933bd64e16ac9f55cd2bfd446f07977ac53fa6f300a7ae136011c",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-versveldpas",
+        "file": "pano-versveldpas.mp4",
+        "source_sha256": "336c52ea263c4d0394f376a3f05b232ca74aa131be6a82b7a576604a02d9b46d",
+        "original_input_sha256": "336c52ea263c4d0394f376a3f05b232ca74aa131be6a82b7a576604a02d9b46d",
+        "hypit_build_id": "bld_20261203T065322514Z_7691377E45",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "0f0b4e6018a8aeaa51ef101d44bf081c2e508972a890492d17992c0ab3ce1a90"
+    },
+    {
+      "asset_id": "circus_maximus_1",
+      "original_site": {
+        "asset_id": "circus_maximus_1",
+        "asset_url": "https://polyhaven.com/a/circus_maximus_1",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/circus_maximus_1_2k.hdr",
+        "official_md5": "defd38460a72bde1f2a4b6e27c15a08d",
+        "raw_sha256": "14d97e3560a2a57f5c40e2b482558a23226caa18b12bcfe955dfd1eec29382cb",
+        "raw_bytes": 6669725
+      },
+      "delivery": {
+        "file_sha256": "2a098f765bafe8dc87c6abf54cf3b1a212eaa410bf684537a005784eb8b91ef3",
+        "hypit_picture_archive_sha256": "3b5166734e0ed39eacff15e0d2fc5c002ac1059488645f7c8150a54b8369e69f",
+        "decoded_rgb_frames_sha256": "611d758ff0a7d9f233edea7e7951a6dfde135e411b6535d50fef9615432ddb69",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-circus-maximus-1",
+        "file": "pano-circus-maximus-1.mp4",
+        "source_sha256": "c0f6034ca5b1bd938dd34f8e82360ad86ff086554441cab020b75ff8f1cb567d",
+        "original_input_sha256": "c0f6034ca5b1bd938dd34f8e82360ad86ff086554441cab020b75ff8f1cb567d",
+        "hypit_build_id": "bld_20261203T065322514Z_7691377E45",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "0f0b4e6018a8aeaa51ef101d44bf081c2e508972a890492d17992c0ab3ce1a90"
+    },
+    {
+      "asset_id": "drakensberg_solitary_mountain",
+      "original_site": {
+        "asset_id": "drakensberg_solitary_mountain",
+        "asset_url": "https://polyhaven.com/a/drakensberg_solitary_mountain",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/drakensberg_solitary_mountain_2k.hdr",
+        "official_md5": "e1cf54e9ec1e57525a2aa7afbaeee6c8",
+        "raw_sha256": "ca4ca03f6f6fe0c5584ef3394b04f4531b4813fc76b69cb4422bbcfec94b8341",
+        "raw_bytes": 6059339
+      },
+      "delivery": {
+        "file_sha256": "b6610d8f3456261936e4ee53ebde49431d79d2e02af9306635aa87ebba0d0bd2",
+        "hypit_picture_archive_sha256": "0b2ca5541a2776005769c269c5fd740aacf07c9c907d76b46f615401a3fbebe8",
+        "decoded_rgb_frames_sha256": "0d4213e079d5ec47643d346299ad20b1a503b8d45ff86622b8ee7737883d39e6",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-drakensberg-solitary-mountain",
+        "file": "pano-drakensberg-solitary-mountain.mp4",
+        "source_sha256": "2934a8ee61cc8019f2305598adbd4d864adf2ea9229a29843145958f381af7fd",
+        "original_input_sha256": "2934a8ee61cc8019f2305598adbd4d864adf2ea9229a29843145958f381af7fd",
+        "hypit_build_id": "bld_20261203T065322514Z_7691377E45",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "0f0b4e6018a8aeaa51ef101d44bf081c2e508972a890492d17992c0ab3ce1a90"
+    },
+    {
+      "asset_id": "small_rural_road",
+      "original_site": {
+        "asset_id": "small_rural_road",
+        "asset_url": "https://polyhaven.com/a/small_rural_road",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/small_rural_road_2k.hdr",
+        "official_md5": "d750f57608bc03709ecf719ca487f426",
+        "raw_sha256": "1998dd0d88b07f54649429ab52fae58b996230045285a731172025cfa9642b0e",
+        "raw_bytes": 6504293
+      },
+      "delivery": {
+        "file_sha256": "59299b59bfc743c771f37a486075f69cbfbb44fa66b1bcc065c710decb643aa2",
+        "hypit_picture_archive_sha256": "56a2dc2611a32055efed3cf336898014eaade74e16f5a5b181219a1992352adc",
+        "decoded_rgb_frames_sha256": "c88a07ad84f9cd22da1c495b8d820b37da8a1358f7ea9fed21f4fb70634db24c",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-small-rural-road",
+        "file": "pano-small-rural-road.mp4",
+        "source_sha256": "4dbd8d1dfd8007da844e2311d0c78e7a8d8cc9d3051ca3b66093e7253a8875e6",
+        "original_input_sha256": "4dbd8d1dfd8007da844e2311d0c78e7a8d8cc9d3051ca3b66093e7253a8875e6",
+        "hypit_build_id": "bld_20261203T065130020Z_807C419AA9",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "31f0097128cc80b6060c10c788ebefee5c59cb2a45e99c4bbe4de54a84d32bed"
+    },
+    {
+      "asset_id": "passendorf_snow",
+      "original_site": {
+        "asset_id": "passendorf_snow",
+        "asset_url": "https://polyhaven.com/a/passendorf_snow",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/passendorf_snow_2k.hdr",
+        "official_md5": "4f766d40b3deda718354faafe36c1aaf",
+        "raw_sha256": "21476e3b0e1835b397cb47441543213e593f922f4a230c749c7b42376dd1805f",
+        "raw_bytes": 5514266
+      },
+      "delivery": {
+        "file_sha256": "5a2dae549378e6ef831dcbf74fb674e1c65da636248a47b5ee6f2058c1806bbe",
+        "hypit_picture_archive_sha256": "4bac8bc3d5d9072c5d7067a4391e254239b31d7e77e00e036adb208eb55135f0",
+        "decoded_rgb_frames_sha256": "fb4b3056e576be2b4ec8e3fa97ee0002152aafe63799e19d2cd9fea5206e22d1",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-passendorf-snow",
+        "file": "pano-passendorf-snow.mp4",
+        "source_sha256": "c21cd5acea386efdb53ebfaca710de5d360aec7592e0ac668d60ce5a95b820e4",
+        "original_input_sha256": "c21cd5acea386efdb53ebfaca710de5d360aec7592e0ac668d60ce5a95b820e4",
+        "hypit_build_id": "bld_20261203T065130020Z_807C419AA9",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "31f0097128cc80b6060c10c788ebefee5c59cb2a45e99c4bbe4de54a84d32bed"
+    },
+    {
+      "asset_id": "cayley_lookout",
+      "original_site": {
+        "asset_id": "cayley_lookout",
+        "asset_url": "https://polyhaven.com/a/cayley_lookout",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/cayley_lookout_2k.hdr",
+        "official_md5": "050097d1e383a128b1330d6197972ec0",
+        "raw_sha256": "03681fa30969c439493c5b4e5fd860c18813e37018c2453c26d810d9d97c04f7",
+        "raw_bytes": 6382102
+      },
+      "delivery": {
+        "file_sha256": "7587a928719ca1168fcae6cf1f067ec20d57ae6e3ab961dea84ea5ee1fb52091",
+        "hypit_picture_archive_sha256": "c0e5cb95cadd9b1b5c86a94b17a966d00c89acce5a876b0c3e594c0306d72633",
+        "decoded_rgb_frames_sha256": "8cf3bbd2596d8258c41ffccc6c3523d47e09ddbd8a7db90dff7e4b848c3e2aae",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-cayley-lookout",
+        "file": "pano-cayley-lookout.mp4",
+        "source_sha256": "e1865bbd63ea8b2da5390b947fd29e8c3fbbb730ec42edd91ff5a317a3f5fe42",
+        "original_input_sha256": "e1865bbd63ea8b2da5390b947fd29e8c3fbbb730ec42edd91ff5a317a3f5fe42",
+        "hypit_build_id": "bld_20261203T065751176Z_93DA51E00E",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "5d457256766797a47939e266e398f6d59681cda0c2166e9f73d91859b3bd02d4"
+    },
+    {
+      "asset_id": "blau_river",
+      "original_site": {
+        "asset_id": "blau_river",
+        "asset_url": "https://polyhaven.com/a/blau_river",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/blau_river_2k.hdr",
+        "official_md5": "d7505b63104a26705753fea221d28c91",
+        "raw_sha256": "2d807f6f28a715d8a29f2c0efcff86ad9dedfbfebc3583756164a06f72fc311b",
+        "raw_bytes": 6862194
+      },
+      "delivery": {
+        "file_sha256": "3bdaef49b8faaf395613cb8aecb19d802fa0b7b0939d442c701c2c3f59f6822b",
+        "hypit_picture_archive_sha256": "2324a66e51926f54a02657ebeed224c296eaf173e0b3b2b47d4a01a5fa488240",
+        "decoded_rgb_frames_sha256": "760f45619911ce82f51b30c3f0719cc511a0c01f79902b6aa7cbe39b74c2ba8b",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-blau-river",
+        "file": "pano-blau-river.mp4",
+        "source_sha256": "02227d66cf84f3f13d2596feedaafe75aadb96609bbaf78f686462779c87c2dc",
+        "original_input_sha256": "02227d66cf84f3f13d2596feedaafe75aadb96609bbaf78f686462779c87c2dc",
+        "hypit_build_id": "bld_20261203T065130020Z_807C419AA9",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "31f0097128cc80b6060c10c788ebefee5c59cb2a45e99c4bbe4de54a84d32bed"
+    },
+    {
+      "asset_id": "frozen_lake",
+      "original_site": {
+        "asset_id": "frozen_lake",
+        "asset_url": "https://polyhaven.com/a/frozen_lake",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/frozen_lake_2k.hdr",
+        "official_md5": "f454f2925bc3cc20c9cd467fb76357d5",
+        "raw_sha256": "0501bf3165ef51afbb428eabb483a7ff3ebbef712cd1c3f138ccfc4c0a92d33e",
+        "raw_bytes": 6128451
+      },
+      "delivery": {
+        "file_sha256": "1a7b46cc372059076eea34481e397bc58f339e8de4aa1287c54482fe174fcfbe",
+        "hypit_picture_archive_sha256": "c138bf7d964d7de3d1bb66c0ac8b4fc504bd374916a91c62ec1dcf999e130614",
+        "decoded_rgb_frames_sha256": "97f9fdbb4983db603702d720f7f62e426fe92da89d50835c7390e332d2b64e03",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-frozen-lake",
+        "file": "pano-frozen-lake.mp4",
+        "source_sha256": "5368d57ca3eac1e77a8f6ab466565d47a27974831b5853c6c3dc61ebede85e3d",
+        "original_input_sha256": "5368d57ca3eac1e77a8f6ab466565d47a27974831b5853c6c3dc61ebede85e3d",
+        "hypit_build_id": "bld_20261203T065751176Z_93DA51E00E",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "5d457256766797a47939e266e398f6d59681cda0c2166e9f73d91859b3bd02d4"
+    },
+    {
+      "asset_id": "valley_of_desolation",
+      "original_site": {
+        "asset_id": "valley_of_desolation",
+        "asset_url": "https://polyhaven.com/a/valley_of_desolation",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/valley_of_desolation_2k.hdr",
+        "official_md5": "1a34472305cdb90823c995f0a7fb6884",
+        "raw_sha256": "12269ef35f6322beba150fe808a749341905462f241c04586493385d0a3e3351",
+        "raw_bytes": 6056715
+      },
+      "delivery": {
+        "file_sha256": "f778f121739ba31f9b31b19042736e7d95041080b30f93eb2d75c216f6891cac",
+        "hypit_picture_archive_sha256": "111f47feb77d100c37231a2b1ad66d3121bd0826d91c93a2a66fcb7cdf456b4e",
+        "decoded_rgb_frames_sha256": "d7af34359436f4b549f231389f317d9d480741e0c88606f475f0c61a1f69886d",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-valley-of-desolation",
+        "file": "pano-valley-of-desolation.mp4",
+        "source_sha256": "3e3090757273799f1f7f83fbf002f988eef1644c62ddeb1cbfa0e32de6d67550",
+        "original_input_sha256": "3e3090757273799f1f7f83fbf002f988eef1644c62ddeb1cbfa0e32de6d67550",
+        "hypit_build_id": "bld_20261203T065130020Z_807C419AA9",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "31f0097128cc80b6060c10c788ebefee5c59cb2a45e99c4bbe4de54a84d32bed"
+    },
+    {
+      "asset_id": "simons_town_road",
+      "original_site": {
+        "asset_id": "simons_town_road",
+        "asset_url": "https://polyhaven.com/a/simons_town_road",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/simons_town_road_2k.hdr",
+        "official_md5": "8ae91a2fd0a74140a1de7b5f6a878ca0",
+        "raw_sha256": "baa7461f4032701338339e892110ac3b3834d57d00f4cb8b565e74a7a4df107d",
+        "raw_bytes": 6186611
+      },
+      "delivery": {
+        "file_sha256": "10221c0273875a9e23443739ba4d823981c5e8d6aa99b03aa656ae7d64a31a89",
+        "hypit_picture_archive_sha256": "a541305beb85c472e08cbb095b24f1a40b7ad0f5b8501ef7d44fe4880f21a63d",
+        "decoded_rgb_frames_sha256": "4519a915b406eb1731c114691b65e23023bb396ea01ed37d08f89e6fe45edada",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-simons-town-road",
+        "file": "pano-simons-town-road.mp4",
+        "source_sha256": "495af54c2ef963600326faab2ae13e46dfb2402652106904db1e641891d2b9cd",
+        "original_input_sha256": "495af54c2ef963600326faab2ae13e46dfb2402652106904db1e641891d2b9cd",
+        "hypit_build_id": "bld_20261203T065751176Z_93DA51E00E",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "5d457256766797a47939e266e398f6d59681cda0c2166e9f73d91859b3bd02d4"
+    },
+    {
+      "asset_id": "small_harbour_morning",
+      "original_site": {
+        "asset_id": "small_harbour_morning",
+        "asset_url": "https://polyhaven.com/a/small_harbour_morning",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/small_harbour_morning_2k.hdr",
+        "official_md5": "24fbfb24b7a7453d0e750b0feaa24470",
+        "raw_sha256": "afe76dfc2968d9c76086c2015307a9377f01afd16495792b3e5ca3754427765f",
+        "raw_bytes": 6066806
+      },
+      "delivery": {
+        "file_sha256": "169401c9060fcd3c1bff272ea6b59d4c14e9f5e2f86bf13f45c9ba5fa3bca847",
+        "hypit_picture_archive_sha256": "7fd775a701a62d9c820d453ce08440bb28bb75e174461ae26b528eeb7fbb7e6f",
+        "decoded_rgb_frames_sha256": "b6435833bc6d948c9e338bc329eaba8fdda42058ad09970188952a950761c666",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-small-harbour-morning",
+        "file": "pano-small-harbour-morning.mp4",
+        "source_sha256": "3d204ecd294cdf4ae2fd10b7f5cbccdc13260ef4293f47b9b5ad9987378f2446",
+        "original_input_sha256": "3d204ecd294cdf4ae2fd10b7f5cbccdc13260ef4293f47b9b5ad9987378f2446",
+        "hypit_build_id": "bld_20261203T065130020Z_807C419AA9",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "31f0097128cc80b6060c10c788ebefee5c59cb2a45e99c4bbe4de54a84d32bed"
+    },
+    {
+      "asset_id": "fort_schanskop_morning",
+      "original_site": {
+        "asset_id": "fort_schanskop_morning",
+        "asset_url": "https://polyhaven.com/a/fort_schanskop_morning",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/fort_schanskop_morning_2k.hdr",
+        "official_md5": "2b3bc69216cf5efbf38ba68a9d968add",
+        "raw_sha256": "38a00f653f652e2f9bd585ac997ed785cbadbc01bc59e016d31bdfc589428fd9",
+        "raw_bytes": 6545777
+      },
+      "delivery": {
+        "file_sha256": "37bc6f3226348394aee2dcf80435316b390ed0ed48792e480a47dd1856d5ae98",
+        "hypit_picture_archive_sha256": "f3de79288959e7176ea7b698682114c47395f35bd6efaef05161fb211b02ab00",
+        "decoded_rgb_frames_sha256": "4f0cf8de8df8d7a92b597263e24e8dc6bbe34057d42b06353ff77ccd4d9d1966",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-fort-schanskop-morning",
+        "file": "pano-fort-schanskop-morning.mp4",
+        "source_sha256": "942f202f3880223157c1f29c74620466b0500f6802fe7c785f34cd4ebb020fe8",
+        "original_input_sha256": "942f202f3880223157c1f29c74620466b0500f6802fe7c785f34cd4ebb020fe8",
+        "hypit_build_id": "bld_20261203T070205679Z_C91985F910",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "5d457256766797a47939e266e398f6d59681cda0c2166e9f73d91859b3bd02d4"
+    },
+    {
+      "asset_id": "reichstag_1",
+      "original_site": {
+        "asset_id": "reichstag_1",
+        "asset_url": "https://polyhaven.com/a/reichstag_1",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/reichstag_1_2k.hdr",
+        "official_md5": "3cad8bee55d0dafc1df8c367daa5ebd9",
+        "raw_sha256": "54db0ad52398245c0f309c6c4539356ff9625c15478bde73a8fabecc0c23f572",
+        "raw_bytes": 6389523
+      },
+      "delivery": {
+        "file_sha256": "465285825bc255a136e9e96ef3896dd292fd9e1de73bb1bb491ba028d54ff53d",
+        "hypit_picture_archive_sha256": "73e1c882af9a610767496e1e54ee0677efd35625bbb5770c8be18a11c3313f93",
+        "decoded_rgb_frames_sha256": "e592f32199ca74f89fc9f293ee986829c2a54b7cde230e2b3e5807a6ce389e5c",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-reichstag-1",
+        "file": "pano-reichstag-1.mp4",
+        "source_sha256": "5b55b889d1e2dae6fdc54d07abe39bc8439c7233544d26563934682905eb8dba",
+        "original_input_sha256": "5b55b889d1e2dae6fdc54d07abe39bc8439c7233544d26563934682905eb8dba",
+        "hypit_build_id": "bld_20261203T065521053Z_E8471BEA69",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "31f0097128cc80b6060c10c788ebefee5c59cb2a45e99c4bbe4de54a84d32bed"
+    },
+    {
+      "asset_id": "snow_field_2",
+      "original_site": {
+        "asset_id": "snow_field_2",
+        "asset_url": "https://polyhaven.com/a/snow_field_2",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/snow_field_2_2k.hdr",
+        "official_md5": "4c0bf113bb81c9f0676a448a2231e1db",
+        "raw_sha256": "45ba018cf6017fe6033246bec78b8a32f422ef93f5b45932ffa7156a4a3f6e86",
+        "raw_bytes": 5691846
+      },
+      "delivery": {
+        "file_sha256": "c1970e4774a2244a4f7416e80246b15927eb5bb52db76eeab603ede8049a93a8",
+        "hypit_picture_archive_sha256": "19c1289501112f4a64a7b430297b19641f3f3352f8a0ece80628ce3a2e97a9ef",
+        "decoded_rgb_frames_sha256": "9598a168f26e8d3b6bf4927e482d202a6e52c0fa0c3efd0040b517e03addf481",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-snow-field-2",
+        "file": "pano-snow-field-2.mp4",
+        "source_sha256": "dec24278495ee9cc0e7448a2df005c183870138f497ccdbd82d946a25a6dc42a",
+        "original_input_sha256": "dec24278495ee9cc0e7448a2df005c183870138f497ccdbd82d946a25a6dc42a",
+        "hypit_build_id": "bld_20261203T070205679Z_C91985F910",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "5d457256766797a47939e266e398f6d59681cda0c2166e9f73d91859b3bd02d4"
+    },
+    {
+      "asset_id": "suburban_field_01",
+      "original_site": {
+        "asset_id": "suburban_field_01",
+        "asset_url": "https://polyhaven.com/a/suburban_field_01",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/suburban_field_01_2k.hdr",
+        "official_md5": "e7416ec979aac8195e0d13b843471efa",
+        "raw_sha256": "e1e6ddf88a793491c179c9e1a8adbf1f3d242e2b1cd5cf4b7ecc68c35a6442b2",
+        "raw_bytes": 6477867
+      },
+      "delivery": {
+        "file_sha256": "f8b1391670a19f096f189f0eddea397ce2f05928a380b85b4a0cbabeaaee572d",
+        "hypit_picture_archive_sha256": "995c6c2db0c70f3d343d7d9e1017407d4453c19c7cce18cd26c3300ac39fff7f",
+        "decoded_rgb_frames_sha256": "097d2e1c4160b110abdb7f8298a19eaa5e1563732f7015adc68ca3248449679f",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-suburban-field-01",
+        "file": "pano-suburban-field-01.mp4",
+        "source_sha256": "e668db7d4c3d8ce02d12546cfa31fad6e61b9563234e93b3c8b8336592267171",
+        "original_input_sha256": "e668db7d4c3d8ce02d12546cfa31fad6e61b9563234e93b3c8b8336592267171",
+        "hypit_build_id": "bld_20261203T065521053Z_E8471BEA69",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "31f0097128cc80b6060c10c788ebefee5c59cb2a45e99c4bbe4de54a84d32bed"
+    },
+    {
+      "asset_id": "petit_port",
+      "original_site": {
+        "asset_id": "petit_port",
+        "asset_url": "https://polyhaven.com/a/petit_port",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/petit_port_2k.hdr",
+        "official_md5": "6c3df32b401a051527d4c377ee2fee7b",
+        "raw_sha256": "0aeb1832441afda5adaefd4ab9c1490495b26c71e091e5c65c15d4d1a0d4ae2e",
+        "raw_bytes": 6344068
+      },
+      "delivery": {
+        "file_sha256": "c7a2fb0cc8ce392305841f78f5c56b01aec4f469ac46300353831a9183b8a19b",
+        "hypit_picture_archive_sha256": "0256043cec82f58fe9928f7d4cfedc6ec918bad6362eb05d3a6d9faaaa5341ec",
+        "decoded_rgb_frames_sha256": "df1f6ca0218a6d2c7a39af946fb530441fb275137081ceabb5eacea569aa6c83",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-petit-port",
+        "file": "pano-petit-port.mp4",
+        "source_sha256": "704772c72de18bf746348dbca395f59c13eb205433c31555f2978cd7a55693e8",
+        "original_input_sha256": "704772c72de18bf746348dbca395f59c13eb205433c31555f2978cd7a55693e8",
+        "hypit_build_id": "bld_20261203T070205679Z_C91985F910",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "5d457256766797a47939e266e398f6d59681cda0c2166e9f73d91859b3bd02d4"
+    },
+    {
+      "asset_id": "air_museum_playground",
+      "original_site": {
+        "asset_id": "air_museum_playground",
+        "asset_url": "https://polyhaven.com/a/air_museum_playground",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/air_museum_playground_2k.hdr",
+        "official_md5": "dc3952394b9f9b000b9d9598c4e3d383",
+        "raw_sha256": "641a42a1038063ddc77fe3c81b11b86cb9fd4b3dd1923dbd763f8c04cffa8674",
+        "raw_bytes": 6582298
+      },
+      "delivery": {
+        "file_sha256": "05647b0bf985f99c0ea8752fa6e9ec1a5bf95a7524e2ecb32617e33d13455929",
+        "hypit_picture_archive_sha256": "bce60594f2657960bda97453daea88a7901cb8db5aaed2be6472b0cbc2aebf6d",
+        "decoded_rgb_frames_sha256": "6d56617f58ffa77da0061a561cf49cada75544fa32645f82aca915b060fe7d5d",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-air-museum-playground",
+        "file": "pano-air-museum-playground.mp4",
+        "source_sha256": "973ac3209027b7bbaa73417c355c4f884500c57708e8e2bdd3bc608c897b85d5",
+        "original_input_sha256": "973ac3209027b7bbaa73417c355c4f884500c57708e8e2bdd3bc608c897b85d5",
+        "hypit_build_id": "bld_20261203T065521053Z_E8471BEA69",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "31f0097128cc80b6060c10c788ebefee5c59cb2a45e99c4bbe4de54a84d32bed"
+    },
+    {
+      "asset_id": "derelict_overpass",
+      "original_site": {
+        "asset_id": "derelict_overpass",
+        "asset_url": "https://polyhaven.com/a/derelict_overpass",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/derelict_overpass_2k.hdr",
+        "official_md5": "324de3524e1ab7aac4d2f66e8933d6cb",
+        "raw_sha256": "126fafdfcbfdd003f224eb7d01389c31224d22aaabd91372156ba6b179d135c4",
+        "raw_bytes": 6203558
+      },
+      "delivery": {
+        "file_sha256": "79711329982e7cd841f60c3bbc108709a555d455a65c98911e292c30a5013eae",
+        "hypit_picture_archive_sha256": "5583878f4e7c544dd506c59772c1b6b970966b75121124dfc9c0358f78793fc1",
+        "decoded_rgb_frames_sha256": "edbf07f69b202e33bb32d12ff5d37f31f6946a6e39e2b8dcb0ec7770cb200025",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-derelict-overpass",
+        "file": "pano-derelict-overpass.mp4",
+        "source_sha256": "3e3b66960f3329ae3200815cd0c74d7de3c1d1d4fd805d56f8d8253deede3583",
+        "original_input_sha256": "3e3b66960f3329ae3200815cd0c74d7de3c1d1d4fd805d56f8d8253deede3583",
+        "hypit_build_id": "bld_20261203T070205679Z_C91985F910",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "5d457256766797a47939e266e398f6d59681cda0c2166e9f73d91859b3bd02d4"
+    },
+    {
+      "asset_id": "simons_town_rocks",
+      "original_site": {
+        "asset_id": "simons_town_rocks",
+        "asset_url": "https://polyhaven.com/a/simons_town_rocks",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/simons_town_rocks_2k.hdr",
+        "official_md5": "07d81ff9083b9a80eda8f036ca7570da",
+        "raw_sha256": "8e7d604613e13703dc17ec4185b9cf32aebfe88d7b061b6ae860fd6e792e4dd3",
+        "raw_bytes": 6186701
+      },
+      "delivery": {
+        "file_sha256": "392d6cccf392afab54e36a2b6faad3aa4c43db948808ae50b7e3c484fe752e07",
+        "hypit_picture_archive_sha256": "70c492832a8c076808bb791ac632bf63431e5622ffc7be2ad87b4630554345a8",
+        "decoded_rgb_frames_sha256": "e7ae9a7efb356fe194b71c6e9f2dd8cb893ba4d0059a3432f5d2b07a644d31f0",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-simons-town-rocks",
+        "file": "pano-simons-town-rocks.mp4",
+        "source_sha256": "814eaf8074ae4a82999fac83afe51c0f391ae8c7e1b0329184b01995e785dd42",
+        "original_input_sha256": "814eaf8074ae4a82999fac83afe51c0f391ae8c7e1b0329184b01995e785dd42",
+        "hypit_build_id": "bld_20261203T065521053Z_E8471BEA69",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "31f0097128cc80b6060c10c788ebefee5c59cb2a45e99c4bbe4de54a84d32bed"
+    },
+    {
+      "asset_id": "noon_grass",
+      "original_site": {
+        "asset_id": "noon_grass",
+        "asset_url": "https://polyhaven.com/a/noon_grass",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/noon_grass_2k.hdr",
+        "official_md5": "1e0908b14d868fccc9b024f87587cee4",
+        "raw_sha256": "cddea890d57b7af3a8fac35a06285d7efc810a12cac521a4e0f286fdcaaca87c",
+        "raw_bytes": 6367923
+      },
+      "delivery": {
+        "file_sha256": "2212bc6046d4afa8dfe8f5a37d066299797bd1e993828d6a280beab3e746f499",
+        "hypit_picture_archive_sha256": "d6e68b95006717f366680725797f851da28a90d952bf893b413c12ad1ce96a25",
+        "decoded_rgb_frames_sha256": "fe35280a1e7dd59648925a966636e330db3a4e060ba9f5f0b9dfcfbaebbf1710",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-noon-grass",
+        "file": "pano-noon-grass.mp4",
+        "source_sha256": "bdd7424dfa75655b9ba00edd41d72e1672dd9f3babc5b1cbdb791ed1e1cdeb8f",
+        "original_input_sha256": "bdd7424dfa75655b9ba00edd41d72e1672dd9f3babc5b1cbdb791ed1e1cdeb8f",
+        "hypit_build_id": "bld_20261203T070205679Z_C91985F910",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "5d457256766797a47939e266e398f6d59681cda0c2166e9f73d91859b3bd02d4"
+    },
+    {
+      "asset_id": "syferfontein_18d_clear",
+      "original_site": {
+        "asset_id": "syferfontein_18d_clear",
+        "asset_url": "https://polyhaven.com/a/syferfontein_18d_clear",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/syferfontein_18d_clear_2k.hdr",
+        "official_md5": "8f75ed0987e563026ec70c11fac10a24",
+        "raw_sha256": "428f19a2e86e8551ccdf73ff0c98c3365c1fca6a2e95fdfba5470ed56500750b",
+        "raw_bytes": 5881650
+      },
+      "delivery": {
+        "file_sha256": "69d892e38d455212e0ecaaa6d164003c3ea40229be37f5561fd84bf290887e49",
+        "hypit_picture_archive_sha256": "34d402acfb6a7048c03568e3753444c22dde020ec1d37a57817b5e99ed79aeb9",
+        "decoded_rgb_frames_sha256": "74c55416baa1d368c1a4fd0556653f1fb4d7ae42eff479d1c991746d23b94d4b",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-syferfontein-18d-clear",
+        "file": "pano-syferfontein-18d-clear.mp4",
+        "source_sha256": "29b47719a12663efc0525879c6f51357e5936b4a7f4b68a41c9b8096bb473f44",
+        "original_input_sha256": "29b47719a12663efc0525879c6f51357e5936b4a7f4b68a41c9b8096bb473f44",
+        "hypit_build_id": "bld_20261203T065521053Z_E8471BEA69",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "31f0097128cc80b6060c10c788ebefee5c59cb2a45e99c4bbe4de54a84d32bed"
+    },
+    {
+      "asset_id": "spiaggia_di_mondello",
+      "original_site": {
+        "asset_id": "spiaggia_di_mondello",
+        "asset_url": "https://polyhaven.com/a/spiaggia_di_mondello",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/spiaggia_di_mondello_2k.hdr",
+        "official_md5": "c73bdbbb5558c6c02114764b9260dcad",
+        "raw_sha256": "30421cdd4832ae3f362e9f4d4aac146fb096da5b15cdec65cba8eb44aa860dc3",
+        "raw_bytes": 6230981
+      },
+      "delivery": {
+        "file_sha256": "ff60269910bb4fb52a428f935bc7dd9d55a8f8fbd8223364b735330c3f22db09",
+        "hypit_picture_archive_sha256": "6894fbad646f9779ac8ea440ca538eaf1492789373e69aa8a1ba32d342536b3a",
+        "decoded_rgb_frames_sha256": "70a493a856ae036bea2bd8ee8af63478030da57e17efdbac5f00aa4886fe976a",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-spiaggia-di-mondello",
+        "file": "pano-spiaggia-di-mondello.mp4",
+        "source_sha256": "c31b0b6dd494ce208a702f099a6edcaca71060bb4c5e96202363c07cc4002d08",
+        "original_input_sha256": "c31b0b6dd494ce208a702f099a6edcaca71060bb4c5e96202363c07cc4002d08",
+        "hypit_build_id": "bld_20261203T070205679Z_C91985F910",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "5d457256766797a47939e266e398f6d59681cda0c2166e9f73d91859b3bd02d4"
+    },
+    {
+      "asset_id": "zwartkops_straight_afternoon",
+      "original_site": {
+        "asset_id": "zwartkops_straight_afternoon",
+        "asset_url": "https://polyhaven.com/a/zwartkops_straight_afternoon",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/zwartkops_straight_afternoon_2k.hdr",
+        "official_md5": "dd62961d7c38e165f398f4ec024e2e09",
+        "raw_sha256": "9ca474ac640f1d1443df43e709bdeb3eb956c20d7eaf403474ddb6ab7c3ae41d",
+        "raw_bytes": 6262351
+      },
+      "delivery": {
+        "file_sha256": "2743f07c978c074e7df59c6037ab7a898ca28a312e7e59bba1268c64fa15a032",
+        "hypit_picture_archive_sha256": "a5f6bc6b88d868f1a8c471b79cd25edf778925a1db822dca0aeedee76039711d",
+        "decoded_rgb_frames_sha256": "4c25f86168d0351a38aaa3e9017dbf5c5b5cbc8469ea97c294fe2b8beb20a23e",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-zwartkops-straight-afternoon",
+        "file": "pano-zwartkops-straight-afternoon.mp4",
+        "source_sha256": "6c19c52c6230f98c0aef6ed07088821687857c230faac7c514d7a57f7bbdfdc1",
+        "original_input_sha256": "6c19c52c6230f98c0aef6ed07088821687857c230faac7c514d7a57f7bbdfdc1",
+        "hypit_build_id": "bld_20261203T065521053Z_E8471BEA69",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "31f0097128cc80b6060c10c788ebefee5c59cb2a45e99c4bbe4de54a84d32bed"
+    },
+    {
+      "asset_id": "white_cliff_top",
+      "original_site": {
+        "asset_id": "white_cliff_top",
+        "asset_url": "https://polyhaven.com/a/white_cliff_top",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/white_cliff_top_2k.hdr",
+        "official_md5": "ededea05bdde7f0f1928c606bdd8fa83",
+        "raw_sha256": "7399ba3357d23b050ac3f927aeebf9109208b9ea048e609f95a6b8ce0d45323e",
+        "raw_bytes": 6267149
+      },
+      "delivery": {
+        "file_sha256": "8636caaa96fe7064ce2e3a3ddca106fdaaf96bc43218a6ed3d6a270737f3d4d5",
+        "hypit_picture_archive_sha256": "058ca9cfa0de1554a7e64b608785766959234087ecb2481ffea75e087729c72a",
+        "decoded_rgb_frames_sha256": "09877cb2ef58fd2c8b4be5fa405d079ea24dbe30e5414f683ee649d7b60baf85",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-white-cliff-top",
+        "file": "pano-white-cliff-top.mp4",
+        "source_sha256": "edb1edb49e3574d6bd99974db96ab2a4b8574d11eaf7373dbda459715c1d2f7f",
+        "original_input_sha256": "edb1edb49e3574d6bd99974db96ab2a4b8574d11eaf7373dbda459715c1d2f7f",
+        "hypit_build_id": "bld_20261203T070616604Z_E938C14A09",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "e3eca554353eb9ca4119aba93c0375968f1dd511a1918bdd2421dd7ed24d99ce"
+    },
+    {
+      "asset_id": "je_gray_park",
+      "original_site": {
+        "asset_id": "je_gray_park",
+        "asset_url": "https://polyhaven.com/a/je_gray_park",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/je_gray_park_2k.hdr",
+        "official_md5": "0693a38e8c00fc1ff7e1df0728da3160",
+        "raw_sha256": "de2505b17ecd79af84599fdd034b4abde8a604b4b52b6410918f6e7cb6192e53",
+        "raw_bytes": 6129780
+      },
+      "delivery": {
+        "file_sha256": "961800da0459730e3534bd5ebf8e650b97d77b625ccc1f6281e9f6516617560d",
+        "hypit_picture_archive_sha256": "51e58133c59dda6da2d05665d4558acdf816f13ebc595bfd4cab30869542edcc",
+        "decoded_rgb_frames_sha256": "5fe34fb2a0e91f35412c14ce140d9a313742f110b8b64d5244965b1e1640aa08",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-je-gray-park",
+        "file": "pano-je-gray-park.mp4",
+        "source_sha256": "9a4319d44c69c3fa919f26c2f8254566d56ebc72fe9c468f909a053f8cd66a92",
+        "original_input_sha256": "9a4319d44c69c3fa919f26c2f8254566d56ebc72fe9c468f909a053f8cd66a92",
+        "hypit_build_id": "bld_20261203T065955237Z_B6C804D020",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "c014ef89329214641726073234db1ebf9ab94bbce5d530d8a66b6ca5b82d2d43"
+    },
+    {
+      "asset_id": "oberer_kuhberg",
+      "original_site": {
+        "asset_id": "oberer_kuhberg",
+        "asset_url": "https://polyhaven.com/a/oberer_kuhberg",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/oberer_kuhberg_2k.hdr",
+        "official_md5": "60c2d108053a9543231af0ee0668c643",
+        "raw_sha256": "8db270bfbfbcc2961c3c156b39d08150c0c4055dece71dada926a8480f22e69c",
+        "raw_bytes": 6906470
+      },
+      "delivery": {
+        "file_sha256": "62dd5367e827d06e7d3b286974d2dff9491326cbe70bcd4698ead82dcc74fa8c",
+        "hypit_picture_archive_sha256": "673b29ea149c3b653e7f551a94ab3f0546f92a4db24c868beb3f6f2e8fb010b8",
+        "decoded_rgb_frames_sha256": "549baa140014f80600c416482090271538c4c19d5eb04b66b60869cfba8333da",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-oberer-kuhberg",
+        "file": "pano-oberer-kuhberg.mp4",
+        "source_sha256": "7166630fd4d8d83b6f0404d7f8d5e29a130d06fb1024b2f7aade4d9a1f3cc384",
+        "original_input_sha256": "7166630fd4d8d83b6f0404d7f8d5e29a130d06fb1024b2f7aade4d9a1f3cc384",
+        "hypit_build_id": "bld_20261203T070616604Z_E938C14A09",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "e3eca554353eb9ca4119aba93c0375968f1dd511a1918bdd2421dd7ed24d99ce"
+    },
+    {
+      "asset_id": "pretoria_gardens",
+      "original_site": {
+        "asset_id": "pretoria_gardens",
+        "asset_url": "https://polyhaven.com/a/pretoria_gardens",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/pretoria_gardens_2k.hdr",
+        "official_md5": "76d104bbe5b814a112e02ce8c0830306",
+        "raw_sha256": "dc76a645bbd10985171586e042c38ac09e013e59c4013e29eeb9e7e9419c3834",
+        "raw_bytes": 6778011
+      },
+      "delivery": {
+        "file_sha256": "82a1e08f0b1342da3f0e0ead073dae15411b8908fac4905216da61cf2aa718d9",
+        "hypit_picture_archive_sha256": "3647e4ff95642a7b2d07211a796a4f039f36fdc8f30529c748cdad9bad14a14a",
+        "decoded_rgb_frames_sha256": "bad746da671b0abb2dffd1b24fbba19c50669f8dd54744d420ed2e0ee6052c62",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-pretoria-gardens",
+        "file": "pano-pretoria-gardens.mp4",
+        "source_sha256": "b29e23a93f527822f7c3aab65d7c5033e6b321d226f93d721a38f7a4bc91d56f",
+        "original_input_sha256": "b29e23a93f527822f7c3aab65d7c5033e6b321d226f93d721a38f7a4bc91d56f",
+        "hypit_build_id": "bld_20261203T065955237Z_B6C804D020",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "c014ef89329214641726073234db1ebf9ab94bbce5d530d8a66b6ca5b82d2d43"
+    },
+    {
+      "asset_id": "dreifaltigkeitsberg",
+      "original_site": {
+        "asset_id": "dreifaltigkeitsberg",
+        "asset_url": "https://polyhaven.com/a/dreifaltigkeitsberg",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/dreifaltigkeitsberg_2k.hdr",
+        "official_md5": "cd09bf4c03c96291698775e197c04b72",
+        "raw_sha256": "d39970e203589459159b838f86ade45d46411a56ddf56a97110d0fd0de80efe6",
+        "raw_bytes": 6538154
+      },
+      "delivery": {
+        "file_sha256": "8e1300d5bfb5cafda8e7b5f2e10d42fa6fdeb3710be1db15a63f25e2f36571db",
+        "hypit_picture_archive_sha256": "889ce4a63ea0b5a4667b824f69fdef66cc1038aaf503bceeec65611070ddeab1",
+        "decoded_rgb_frames_sha256": "342abc84a4740cf1941ad4dcd21ec9699e4fa12e6fe7a7ae2d2dc0d1e04d0543",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-dreifaltigkeitsberg",
+        "file": "pano-dreifaltigkeitsberg.mp4",
+        "source_sha256": "3c1b3410a3991df4172e05f057afe34cc2e97946f0153ab77fc03060e5e733a3",
+        "original_input_sha256": "3c1b3410a3991df4172e05f057afe34cc2e97946f0153ab77fc03060e5e733a3",
+        "hypit_build_id": "bld_20261203T070616604Z_E938C14A09",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "e3eca554353eb9ca4119aba93c0375968f1dd511a1918bdd2421dd7ed24d99ce"
+    },
+    {
+      "asset_id": "spaichingen_hill",
+      "original_site": {
+        "asset_id": "spaichingen_hill",
+        "asset_url": "https://polyhaven.com/a/spaichingen_hill",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/spaichingen_hill_2k.hdr",
+        "official_md5": "56b771c361ca83093b5fd7aec5861980",
+        "raw_sha256": "4ec4dd9673ad205ba59605dfa3800094b39412af0e29d1189ba6ac3041d14336",
+        "raw_bytes": 6415111
+      },
+      "delivery": {
+        "file_sha256": "b298419288e669cf2af5de426f4d2b7afe219887a6686f362950620004accb84",
+        "hypit_picture_archive_sha256": "efe75d332a5fe3ade38af11f8b348f0fa7df5017c5ba64bafd4fa15c33f90216",
+        "decoded_rgb_frames_sha256": "ca01e83c143426e1fbee1c82581a96bce903fda7bb4a12c95636b75b1b62b837",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-spaichingen-hill",
+        "file": "pano-spaichingen-hill.mp4",
+        "source_sha256": "40636957175a9d127527168ee13921cd3d5e3b9902a7dd393505fe3b013aaf12",
+        "original_input_sha256": "40636957175a9d127527168ee13921cd3d5e3b9902a7dd393505fe3b013aaf12",
+        "hypit_build_id": "bld_20261203T065955237Z_B6C804D020",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "c014ef89329214641726073234db1ebf9ab94bbce5d530d8a66b6ca5b82d2d43"
+    },
+    {
+      "asset_id": "belvedere",
+      "original_site": {
+        "asset_id": "belvedere",
+        "asset_url": "https://polyhaven.com/a/belvedere",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/belvedere_2k.hdr",
+        "official_md5": "70d36a9631380ca0e7e25ad6308dd6e1",
+        "raw_sha256": "e789fea60977b0219eb562ba79a317646a963171e315761610c5bddd97e00c34",
+        "raw_bytes": 6289082
+      },
+      "delivery": {
+        "file_sha256": "6ed3c9294718cec8627e5eb688d8b3bd2da00f41ef709734de26a5ddbe874d3e",
+        "hypit_picture_archive_sha256": "cc84bcc9dcd2b0d7c4f27b77d5c75031a929da27f5c153b9630851382a783bde",
+        "decoded_rgb_frames_sha256": "744ddaf6b16747924922822991b19582a646ba51990aa6aaca93c90a118a78a8",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-belvedere",
+        "file": "pano-belvedere.mp4",
+        "source_sha256": "29a8f59e7aac4455660465985a5741ba097a5db3f526a459e93f080209130ea3",
+        "original_input_sha256": "29a8f59e7aac4455660465985a5741ba097a5db3f526a459e93f080209130ea3",
+        "hypit_build_id": "bld_20261203T070616604Z_E938C14A09",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "e3eca554353eb9ca4119aba93c0375968f1dd511a1918bdd2421dd7ed24d99ce"
+    },
+    {
+      "asset_id": "delta_2",
+      "original_site": {
+        "asset_id": "delta_2",
+        "asset_url": "https://polyhaven.com/a/delta_2",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/delta_2_2k.hdr",
+        "official_md5": "b93171ec54eec20965d533c9746b7256",
+        "raw_sha256": "a0676bab91c97cf892e34972bf7341356eac1364a64173153c1b234f825221ae",
+        "raw_bytes": 6587556
+      },
+      "delivery": {
+        "file_sha256": "b1fa40904103312ec12d30f0d8d90fd78252e78255f5d0338c761a1c17db052a",
+        "hypit_picture_archive_sha256": "734898f0c7fc9b788d36349e325592784b6ab95b27265c372b8bfb563a29124e",
+        "decoded_rgb_frames_sha256": "3e07f466c8ca5191ab159b51ccb7dfe89ebdbd5bb0774d2a8fc1e4b6755e9ef4",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-delta-2",
+        "file": "pano-delta-2.mp4",
+        "source_sha256": "6a6efd1f360c563c0d09e3ce12803620c93e7fdd4136d35fa4d45dbef5d479ca",
+        "original_input_sha256": "6a6efd1f360c563c0d09e3ce12803620c93e7fdd4136d35fa4d45dbef5d479ca",
+        "hypit_build_id": "bld_20261203T065955237Z_B6C804D020",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "c014ef89329214641726073234db1ebf9ab94bbce5d530d8a66b6ca5b82d2d43"
+    },
+    {
+      "asset_id": "snowy_field",
+      "original_site": {
+        "asset_id": "snowy_field",
+        "asset_url": "https://polyhaven.com/a/snowy_field",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/snowy_field_2k.hdr",
+        "official_md5": "989f46696ca624a5f8516cde45cf504c",
+        "raw_sha256": "e8bd4fcb544dd2aa799b53870d3e5998d88d821f5271a48ba643f2ab92e2adb5",
+        "raw_bytes": 5887999
+      },
+      "delivery": {
+        "file_sha256": "032d496a0ea0074ff7a00543436615ca49f32c500dc7425b543664a814926489",
+        "hypit_picture_archive_sha256": "a97c82669693ec775ca7b5a076e235ea0fc9963ac4e546868f8ba7c31ccb9660",
+        "decoded_rgb_frames_sha256": "346c75e4b660b7820ed12dbfc7d3b3bdeaff8fc303cff5b92aee024561f2e561",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-snowy-field",
+        "file": "pano-snowy-field.mp4",
+        "source_sha256": "f7b719ee227f7455b4d002adeb9a06c34c57d15b290d7d37563f84b8bdecb864",
+        "original_input_sha256": "f7b719ee227f7455b4d002adeb9a06c34c57d15b290d7d37563f84b8bdecb864",
+        "hypit_build_id": "bld_20261203T070616604Z_E938C14A09",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "e3eca554353eb9ca4119aba93c0375968f1dd511a1918bdd2421dd7ed24d99ce"
+    },
+    {
+      "asset_id": "sunny_rose_garden",
+      "original_site": {
+        "asset_id": "sunny_rose_garden",
+        "asset_url": "https://polyhaven.com/a/sunny_rose_garden",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/sunny_rose_garden_2k.hdr",
+        "official_md5": "fde646392cddd647954557b1579f439a",
+        "raw_sha256": "6c79c0e300a584179597b7dc1ec398aba3be1e84cf5367de60af4535ee85addd",
+        "raw_bytes": 6751399
+      },
+      "delivery": {
+        "file_sha256": "42bb016b608034eb5777e03eebdb70958e710103eebe1877350929206f8b5bc7",
+        "hypit_picture_archive_sha256": "ba1e313b03da2b27190be3a6fd3487b2636b703c540833cd1798f47ed75eb0e3",
+        "decoded_rgb_frames_sha256": "b7d58043c5991f715529d9008e6457ad3b435c58acb0b36b41f9ec1cf6509c42",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-sunny-rose-garden",
+        "file": "pano-sunny-rose-garden.mp4",
+        "source_sha256": "c556e3a7f7c9364d31d0e8e469ccd9ce8d7f3b88f4b7557b546b20683ddc2a09",
+        "original_input_sha256": "c556e3a7f7c9364d31d0e8e469ccd9ce8d7f3b88f4b7557b546b20683ddc2a09",
+        "hypit_build_id": "bld_20261203T065955237Z_B6C804D020",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "c014ef89329214641726073234db1ebf9ab94bbce5d530d8a66b6ca5b82d2d43"
+    },
+    {
+      "asset_id": "kloppenheim_05",
+      "original_site": {
+        "asset_id": "kloppenheim_05",
+        "asset_url": "https://polyhaven.com/a/kloppenheim_05",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloppenheim_05_2k.hdr",
+        "official_md5": "aa8299b35795078648f60b50518da28c",
+        "raw_sha256": "ede2de05f74b86b4d79495057fee55afb5f4e5a6898db3cb49c8ac00f4983ce4",
+        "raw_bytes": 5703514
+      },
+      "delivery": {
+        "file_sha256": "856c51d0f0f2987bbd1047fa89cec6c7b836622dfbda37f4608799384362d729",
+        "hypit_picture_archive_sha256": "76f3f9b123c21e94b95f96ee2d6a3c039a7185653773da8dd20c9ca02db1d8fc",
+        "decoded_rgb_frames_sha256": "0c846eaa73d0ef68cd13ff8920f457bc80a555dffc460437a2fce5759d034a91",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-kloppenheim-05",
+        "file": "pano-kloppenheim-05.mp4",
+        "source_sha256": "5bac156e417823cbcb8faaa262b7d5d7058fd19ef8c739b593ea10d820b79f7f",
+        "original_input_sha256": "5bac156e417823cbcb8faaa262b7d5d7058fd19ef8c739b593ea10d820b79f7f",
+        "hypit_build_id": "bld_20261203T070616604Z_E938C14A09",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "e3eca554353eb9ca4119aba93c0375968f1dd511a1918bdd2421dd7ed24d99ce"
+    },
+    {
+      "asset_id": "yellow_field",
+      "original_site": {
+        "asset_id": "yellow_field",
+        "asset_url": "https://polyhaven.com/a/yellow_field",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/yellow_field_2k.hdr",
+        "official_md5": "eb1f46e2efe91766c24c755bb75436cf",
+        "raw_sha256": "f3e782696da3df0cdb3cbd3f72edd099b5d3c7b7ce0ff035d69479e26c811a69",
+        "raw_bytes": 6776213
+      },
+      "delivery": {
+        "file_sha256": "a0ff5f091ee480c7bb618a207dae9ecee16b72db04011bea35a4570c29454e76",
+        "hypit_picture_archive_sha256": "1e2cc582ccbac08d834d6cf0168e5198d659335838e70273458dd5f0a8b5ad01",
+        "decoded_rgb_frames_sha256": "39c0654be31b0d06bdce979dd7a81ca45ee3d1e08f23c57569e12a2650f35526",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-yellow-field",
+        "file": "pano-yellow-field.mp4",
+        "source_sha256": "247299e2c3fd78d00a5b013feef75bfbcf1f91249e8ec946d61a6e2eec279fd5",
+        "original_input_sha256": "247299e2c3fd78d00a5b013feef75bfbcf1f91249e8ec946d61a6e2eec279fd5",
+        "hypit_build_id": "bld_20261203T065955237Z_B6C804D020",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "c014ef89329214641726073234db1ebf9ab94bbce5d530d8a66b6ca5b82d2d43"
+    },
+    {
+      "asset_id": "kloofendal_43d_clear",
+      "original_site": {
+        "asset_id": "kloofendal_43d_clear",
+        "asset_url": "https://polyhaven.com/a/kloofendal_43d_clear",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloofendal_43d_clear_2k.hdr",
+        "official_md5": "08e66ed8cd27ea7e0d5b1f6ea63a6e8d",
+        "raw_sha256": "46798c546452a3af86a3fa624eb01e34c325b31702383360600a35c617c908c5",
+        "raw_bytes": 6141844
+      },
+      "delivery": {
+        "file_sha256": "b6777c17e5a3a8fca20ea2651765f9dd041ae556931cb989ca4f0b2624a45280",
+        "hypit_picture_archive_sha256": "5d100b827be818eb7d5e2227107f9586d653a8a0b91e30bbff6222e3ef07c6ee",
+        "decoded_rgb_frames_sha256": "2c14ed2353980416930986dbe0c9ab7ff9afc3e12704197f7d453aae4e3213ad",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-kloofendal-43d-clear",
+        "file": "pano-kloofendal-43d-clear.mp4",
+        "source_sha256": "7de652a43b44363e4c8e13e755a0dfc2d4e613f52c9609e2d95827c694a0bea9",
+        "original_input_sha256": "7de652a43b44363e4c8e13e755a0dfc2d4e613f52c9609e2d95827c694a0bea9",
+        "hypit_build_id": "bld_20261203T070951950Z_D97C0CD530",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "e3eca554353eb9ca4119aba93c0375968f1dd511a1918bdd2421dd7ed24d99ce"
+    },
+    {
+      "asset_id": "rustig_koppie",
+      "original_site": {
+        "asset_id": "rustig_koppie",
+        "asset_url": "https://polyhaven.com/a/rustig_koppie",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/rustig_koppie_2k.hdr",
+        "official_md5": "2732381c8e5cd97da2dbc6c8d4a4384e",
+        "raw_sha256": "c2234cf8e6b52104f2c0f5b0719f2ea669db631ecfd9e4f8e7f42baf4534214d",
+        "raw_bytes": 5793109
+      },
+      "delivery": {
+        "file_sha256": "96b096abf8bd6fb7a633bb44508aa63c324149d8ae0001afb0f2f722db4c0920",
+        "hypit_picture_archive_sha256": "8355fe9aabec00343ec27b2de86bbe5d5af02124ea1eff7187dec928016e858d",
+        "decoded_rgb_frames_sha256": "5562bedfc9be0ad331effbe9992ac806527ad7a5f632c460cf8c8c6e109c8ced",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-rustig-koppie",
+        "file": "pano-rustig-koppie.mp4",
+        "source_sha256": "408ef22d328d1cc3715c4006b6b2b0f39f4fba11d983e1d938d4d1318c0d0b48",
+        "original_input_sha256": "408ef22d328d1cc3715c4006b6b2b0f39f4fba11d983e1d938d4d1318c0d0b48",
+        "hypit_build_id": "bld_20261203T070334292Z_538B7B79F5",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "c014ef89329214641726073234db1ebf9ab94bbce5d530d8a66b6ca5b82d2d43"
+    },
+    {
+      "asset_id": "aristea_wreck",
+      "original_site": {
+        "asset_id": "aristea_wreck",
+        "asset_url": "https://polyhaven.com/a/aristea_wreck",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/aristea_wreck_2k.hdr",
+        "official_md5": "b0e865402e58db0f18f24d3668018435",
+        "raw_sha256": "3f6da8995cc7885b7489ea40e3b0ef1e51e43ec439e7ff87e319358ac00e46a5",
+        "raw_bytes": 6549876
+      },
+      "delivery": {
+        "file_sha256": "5872fa19e5917aac5b33dffa0115d01386c1971fb8f0695bc3e7ae2d21553b39",
+        "hypit_picture_archive_sha256": "75428c4ae46c34e6ad22041f9a58dd02edccb7177511d7d3941dcb1242881391",
+        "decoded_rgb_frames_sha256": "d42ae6b8ae66064e359a551dae7820618c9ccbba480df7f7a0eb505ba9a2b3d4",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-aristea-wreck",
+        "file": "pano-aristea-wreck.mp4",
+        "source_sha256": "b262082009c302a8854c5b3663af228f6be88489257cf263e67aab07566babc9",
+        "original_input_sha256": "b262082009c302a8854c5b3663af228f6be88489257cf263e67aab07566babc9",
+        "hypit_build_id": "bld_20261203T070334292Z_538B7B79F5",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "c014ef89329214641726073234db1ebf9ab94bbce5d530d8a66b6ca5b82d2d43"
+    },
+    {
+      "asset_id": "skidpan",
+      "original_site": {
+        "asset_id": "skidpan",
+        "asset_url": "https://polyhaven.com/a/skidpan",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/skidpan_2k.hdr",
+        "official_md5": "cd01e317ac16840778c4a1fbbcf17820",
+        "raw_sha256": "64616d688dbe112d4e7c98f65081b823792e620f72aca7b4f9b4ac5e16f991ba",
+        "raw_bytes": 6392699
+      },
+      "delivery": {
+        "file_sha256": "e89c6e54798d3b7bea0ce9c405c4ca768b59fea42d9af80e8dc25a07918ffb4c",
+        "hypit_picture_archive_sha256": "92937a0ecc0a4fd07bd8a0767f78fc6e443ffbf09c9854375fbc0bae14a5f0c8",
+        "decoded_rgb_frames_sha256": "93d7082fba7f23ba9e7bdb1bfa01a958ec37632754d0737b91bf64934df00660",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-skidpan",
+        "file": "pano-skidpan.mp4",
+        "source_sha256": "fc5b322b21652aa8d384a7c48a2361385be6032df3abbbc3766afcee65a4ad28",
+        "original_input_sha256": "fc5b322b21652aa8d384a7c48a2361385be6032df3abbbc3766afcee65a4ad28",
+        "hypit_build_id": "bld_20261203T070951950Z_D97C0CD530",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "e3eca554353eb9ca4119aba93c0375968f1dd511a1918bdd2421dd7ed24d99ce"
+    },
+    {
+      "asset_id": "ouchy_pier",
+      "original_site": {
+        "asset_id": "ouchy_pier",
+        "asset_url": "https://polyhaven.com/a/ouchy_pier",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/ouchy_pier_2k.hdr",
+        "official_md5": "b4f3ac7a31f3874473368095131ef477",
+        "raw_sha256": "06993f1b669e24e6d8ffb0c6b063031ca059e83a638355045b6aca203cc74de6",
+        "raw_bytes": 6556744
+      },
+      "delivery": {
+        "file_sha256": "507571410100d14368f63bb2d8e9787b1e75a5019c52bf8f80a03a326b00ff55",
+        "hypit_picture_archive_sha256": "2c3ed43764144037f0f6d5ccb2f749ac804b2f3edae8c6ad8deebf4ca51dc58a",
+        "decoded_rgb_frames_sha256": "dc78a9fb278ff681350feb0a26886584d285c72015f34138d2bdb9aab26aa852",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-ouchy-pier",
+        "file": "pano-ouchy-pier.mp4",
+        "source_sha256": "26e4e71eac74432b3747dbf0fd32ee8952df281c48027270b0e4f40f4cdf07c7",
+        "original_input_sha256": "26e4e71eac74432b3747dbf0fd32ee8952df281c48027270b0e4f40f4cdf07c7",
+        "hypit_build_id": "bld_20261203T070334292Z_538B7B79F5",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "c014ef89329214641726073234db1ebf9ab94bbce5d530d8a66b6ca5b82d2d43"
+    },
+    {
+      "asset_id": "lago_disola",
+      "original_site": {
+        "asset_id": "lago_disola",
+        "asset_url": "https://polyhaven.com/a/lago_disola",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/lago_disola_2k.hdr",
+        "official_md5": "1056c05d3190be9cafaceaaf704f0e67",
+        "raw_sha256": "f50ab9a146a28cfff2d38486adb207a07d0fca66438efbc83eac241fa5327f50",
+        "raw_bytes": 6513848
+      },
+      "delivery": {
+        "file_sha256": "e55864068c8e13a0c89b91e27af76c87e53a99c94c53c8f8a4de5445d10668a4",
+        "hypit_picture_archive_sha256": "837a7005b0f07392684b473a2bf40b526f22e1e4562a8542268e65f31d1538b9",
+        "decoded_rgb_frames_sha256": "1a0c382358369bc561249a092986107e8d745ee9c948116eb947293a8e621f6c",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-lago-disola",
+        "file": "pano-lago-disola.mp4",
+        "source_sha256": "3d99f9ed2dd0989a672743117b5df70e3a653a074116419a0722e1ec5567b8de",
+        "original_input_sha256": "3d99f9ed2dd0989a672743117b5df70e3a653a074116419a0722e1ec5567b8de",
+        "hypit_build_id": "bld_20261203T070951950Z_D97C0CD530",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "e3eca554353eb9ca4119aba93c0375968f1dd511a1918bdd2421dd7ed24d99ce"
+    },
+    {
+      "asset_id": "hay_bales",
+      "original_site": {
+        "asset_id": "hay_bales",
+        "asset_url": "https://polyhaven.com/a/hay_bales",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/hay_bales_2k.hdr",
+        "official_md5": "488384f7a8ed59aa2ae69c09472e5432",
+        "raw_sha256": "c0c27cae2e501b38c1647c8e8474dc3a8d2f289c21ca9db6ff4f8f6ffcc0de8c",
+        "raw_bytes": 5715909
+      },
+      "delivery": {
+        "file_sha256": "7e75994ec3ad3241119c730a7384f099b7b9b9da3f4bd05674896a5af5ead330",
+        "hypit_picture_archive_sha256": "d86e9086f24448a507216fa10cf8bc77694fb7edc38fd4b7cb27eb7ca1ec87a2",
+        "decoded_rgb_frames_sha256": "6d3464e5af1f352492ee6e4a6b29cc7d9c6c625161edc34534bedfb11af7f152",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-hay-bales",
+        "file": "pano-hay-bales.mp4",
+        "source_sha256": "cfbdfc01474db050dabd85d4405eca09e5b31fcfda802239fce8033028d8d38f",
+        "original_input_sha256": "cfbdfc01474db050dabd85d4405eca09e5b31fcfda802239fce8033028d8d38f",
+        "hypit_build_id": "bld_20261203T070951950Z_D97C0CD530",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "e3eca554353eb9ca4119aba93c0375968f1dd511a1918bdd2421dd7ed24d99ce"
+    },
+    {
+      "asset_id": "monte_scherbelino",
+      "original_site": {
+        "asset_id": "monte_scherbelino",
+        "asset_url": "https://polyhaven.com/a/monte_scherbelino",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/monte_scherbelino_2k.hdr",
+        "official_md5": "6172dfdefcb4dda6b2f6e5637cc11c0a",
+        "raw_sha256": "ab708e16e33ad3b572837f1ad5ffcc7b1951d06f8518eb1748a5c595b79c1949",
+        "raw_bytes": 6622896
+      },
+      "delivery": {
+        "file_sha256": "1ec7c45fa3033c9894a4957dedcac473a2aa739c7eebf3d5970551baa8f2695e",
+        "hypit_picture_archive_sha256": "e369daa66a90ea3bd00623184d3784c7ff1ad41bfa116d045902a88d45854d35",
+        "decoded_rgb_frames_sha256": "ab0859f06cc12b78a1b2cab1ba53d91c8f8f338abacb849fa36806de2a7ed2ef",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-monte-scherbelino",
+        "file": "pano-monte-scherbelino.mp4",
+        "source_sha256": "165a136d979d3b97a34229211396c43ddcbc911707929a2c0c55b49e3eacdeb6",
+        "original_input_sha256": "165a136d979d3b97a34229211396c43ddcbc911707929a2c0c55b49e3eacdeb6",
+        "hypit_build_id": "bld_20261203T070334292Z_538B7B79F5",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "c014ef89329214641726073234db1ebf9ab94bbce5d530d8a66b6ca5b82d2d43"
+    },
+    {
+      "asset_id": "smelting_tower_01",
+      "original_site": {
+        "asset_id": "smelting_tower_01",
+        "asset_url": "https://polyhaven.com/a/smelting_tower_01",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/smelting_tower_01_2k.hdr",
+        "official_md5": "eea185a4566271e881147c760718bb6e",
+        "raw_sha256": "789f882eaa4fc102b61e1dc86ddb5c3b94048509cf21e23530e71ce0d362b51c",
+        "raw_bytes": 6531617
+      },
+      "delivery": {
+        "file_sha256": "29b681384cef7d18432e3e12f6c4196d67eb615bada26139063d46f3fadcc842",
+        "hypit_picture_archive_sha256": "9fcdecfe116abad47d7e67b0097a80267300ff322c40e7b6b738e56358349347",
+        "decoded_rgb_frames_sha256": "42b42ad200f445bbea34a3ecdb5b36c9234dac35d3a2afc82b501784343c8570",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-smelting-tower-01",
+        "file": "pano-smelting-tower-01.mp4",
+        "source_sha256": "92ae9f7d320ba55c3fe1e7a7f259e7e2a3f9cf37dbd96d552199a6b1eec1bd0e",
+        "original_input_sha256": "92ae9f7d320ba55c3fe1e7a7f259e7e2a3f9cf37dbd96d552199a6b1eec1bd0e",
+        "hypit_build_id": "bld_20261203T070951950Z_D97C0CD530",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "e3eca554353eb9ca4119aba93c0375968f1dd511a1918bdd2421dd7ed24d99ce"
+    },
+    {
+      "asset_id": "river_rocks",
+      "original_site": {
+        "asset_id": "river_rocks",
+        "asset_url": "https://polyhaven.com/a/river_rocks",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/river_rocks_2k.hdr",
+        "official_md5": "46e4cd843562cb144d2f411b72d1d2d9",
+        "raw_sha256": "b7956eef7b51f647140af71409577aba30194c9d3e30557ec1de929bd254b8dc",
+        "raw_bytes": 6947248
+      },
+      "delivery": {
+        "file_sha256": "9051f3feb079476456128bcd3940d1cdd46ea16a94d28acf8c28c97537dfc962",
+        "hypit_picture_archive_sha256": "14bc2e3ee6961e168e7f1d925e0a3ff6a774db88cf451e00548a8e325ab3320b",
+        "decoded_rgb_frames_sha256": "b1ac289dc0d67b8c86b95a15f8b7ccf855096b5ea0b888797c8151685a001636",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-river-rocks",
+        "file": "pano-river-rocks.mp4",
+        "source_sha256": "15f33a398ab568e3a5f05ecd0cffee192ada79b7a2258c85c35636e6f4b8059e",
+        "original_input_sha256": "15f33a398ab568e3a5f05ecd0cffee192ada79b7a2258c85c35636e6f4b8059e",
+        "hypit_build_id": "bld_20261203T070334292Z_538B7B79F5",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "c014ef89329214641726073234db1ebf9ab94bbce5d530d8a66b6ca5b82d2d43"
+    },
+    {
+      "asset_id": "radkow_lake",
+      "original_site": {
+        "asset_id": "radkow_lake",
+        "asset_url": "https://polyhaven.com/a/radkow_lake",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/radkow_lake_2k.hdr",
+        "official_md5": "546e4ce0dc79adac7df9b97599536f7a",
+        "raw_sha256": "97f748442ad4eb5e440e5fab587059c2d8fcb1e7ee069673d99604a2e86b6dd1",
+        "raw_bytes": 5756266
+      },
+      "delivery": {
+        "file_sha256": "aba7be36185550efd0f912347ae3e652e311f9dc6186be39ae0a2646959bb404",
+        "hypit_picture_archive_sha256": "57154063fc35f7ea2306e6e5e302b5f7b9660c0f255ca7da011d45ef599962b5",
+        "decoded_rgb_frames_sha256": "90f75e16263def42c83271fc70aa5be2d7eb1c8f8fcd505049e8765cef34e64e",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-radkow-lake",
+        "file": "pano-radkow-lake.mp4",
+        "source_sha256": "3f12a1e77dd3e329f108478da977d2b3481ed975f28cbc91b8dd0517db77be4d",
+        "original_input_sha256": "3f12a1e77dd3e329f108478da977d2b3481ed975f28cbc91b8dd0517db77be4d",
+        "hypit_build_id": "bld_20261203T071412360Z_70D4B823BB",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "bacda1ba26bd588f78289220b3aff729e20272e049e8c07521e2e2d92379bf9e"
+    },
+    {
+      "asset_id": "pisztyk",
+      "original_site": {
+        "asset_id": "pisztyk",
+        "asset_url": "https://polyhaven.com/a/pisztyk",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/pisztyk_2k.hdr",
+        "official_md5": "28874500e533e9fac6bfe35eada6a567",
+        "raw_sha256": "256b4670f68224083558b893d2389fcac69fdc5c86fd0ba60810d5061d509aef",
+        "raw_bytes": 6290579
+      },
+      "delivery": {
+        "file_sha256": "718d08e8527710a8092f31b6dd9662b7a104b766248aa7266d93a4b683a6d7e2",
+        "hypit_picture_archive_sha256": "4e260ff0fae293745de9ce336a665fc96ef37878eab7e588044ef66cd0938cce",
+        "decoded_rgb_frames_sha256": "861e3313ca3d6435ea64033995130496a90c1a6b17a05442d1a139cbb846c7ae",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-pisztyk",
+        "file": "pano-pisztyk.mp4",
+        "source_sha256": "fb8143eb3b9653c8b6a39a8855228d33ee75d40303fcc48a59ad3425992bc004",
+        "original_input_sha256": "fb8143eb3b9653c8b6a39a8855228d33ee75d40303fcc48a59ad3425992bc004",
+        "hypit_build_id": "bld_20261203T070719582Z_EF640E70E0",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "70884febf8d4d850f8a53d662f176fa9df8be6b44dcbe79ecfe59ee33a1a6c4a"
+    },
+    {
+      "asset_id": "farm_field",
+      "original_site": {
+        "asset_id": "farm_field",
+        "asset_url": "https://polyhaven.com/a/farm_field",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/farm_field_2k.hdr",
+        "official_md5": "582a8f86968e5df6066da8b689921def",
+        "raw_sha256": "d5d5ea57e929a3b938b44a9f7788d08d2ae85f1849ae0b4cd6eb538be1475b52",
+        "raw_bytes": 6459236
+      },
+      "delivery": {
+        "file_sha256": "ff006cc035c906f1ce550621c7309f4ae6d09b3272ddf451d62c5f6572f581a3",
+        "hypit_picture_archive_sha256": "19e607f4ea5b73d76c081e6d1ab4eb0d989231a04415db4680a07dc0ed8cdecb",
+        "decoded_rgb_frames_sha256": "7e9e47bcb9f868f99d3bced9852795f2a57123312aea6b8297aae4d878b0dd5b",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-farm-field",
+        "file": "pano-farm-field.mp4",
+        "source_sha256": "fa84474851d43216e4a6434c456712cfbd1592792b43a6736aa2b5b372095037",
+        "original_input_sha256": "fa84474851d43216e4a6434c456712cfbd1592792b43a6736aa2b5b372095037",
+        "hypit_build_id": "bld_20261203T071412360Z_70D4B823BB",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "bacda1ba26bd588f78289220b3aff729e20272e049e8c07521e2e2d92379bf9e"
+    },
+    {
+      "asset_id": "ox_bridge_morning",
+      "original_site": {
+        "asset_id": "ox_bridge_morning",
+        "asset_url": "https://polyhaven.com/a/ox_bridge_morning",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/ox_bridge_morning_2k.hdr",
+        "official_md5": "c8813910dbe7e78cd37065fe6a60bda5",
+        "raw_sha256": "101142581b8591b760b704d3102822bea2c78c357c51590607c8f5d1052856ec",
+        "raw_bytes": 6459058
+      },
+      "delivery": {
+        "file_sha256": "727de443fac8dddb3b49b9665cea5400d615c7df964d75a3f7fb2aa436f9f4e3",
+        "hypit_picture_archive_sha256": "b05a91f6256f0c4992a97be87b2b3a1fcb92529bd589d86fe38ff7ac49ae28fa",
+        "decoded_rgb_frames_sha256": "550e1ce9048b5f1d9443fea0b673f4aa663bfe5058eb65ff0a1156c428cb0cf9",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-ox-bridge-morning",
+        "file": "pano-ox-bridge-morning.mp4",
+        "source_sha256": "fc9d4208d6a6654128c7ed6140e9b0228a27d02f99a94c7ef062ad8df9feed25",
+        "original_input_sha256": "fc9d4208d6a6654128c7ed6140e9b0228a27d02f99a94c7ef062ad8df9feed25",
+        "hypit_build_id": "bld_20261203T070719582Z_EF640E70E0",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "70884febf8d4d850f8a53d662f176fa9df8be6b44dcbe79ecfe59ee33a1a6c4a"
+    },
+    {
+      "asset_id": "waterkloof_farm",
+      "original_site": {
+        "asset_id": "waterkloof_farm",
+        "asset_url": "https://polyhaven.com/a/waterkloof_farm",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/waterkloof_farm_2k.hdr",
+        "official_md5": "31a73a49db5801d69eb58a9d50e6dd25",
+        "raw_sha256": "0e6dd2bccb5eabf94e4c2a6033b5c496c15312ecc6a60a86eeef7199a663daf0",
+        "raw_bytes": 6546158
+      },
+      "delivery": {
+        "file_sha256": "0f55466874735deac20ef718d1ddaa7bc8830f38e4e55f0e37c94b16fc4e2279",
+        "hypit_picture_archive_sha256": "305df425f9b87e743e77bd4b7cf0fc93282714254ae2ae2999528c4a77755ef2",
+        "decoded_rgb_frames_sha256": "5e4d6f1039cd3dfb7214130734dfe4d4fc3fc3ce10d567a97836cf2e6f7eba7d",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-waterkloof-farm",
+        "file": "pano-waterkloof-farm.mp4",
+        "source_sha256": "dc899b9ad824853de60041078183e4ce0b05e1c46fa48cca002ec66291c6bc44",
+        "original_input_sha256": "dc899b9ad824853de60041078183e4ce0b05e1c46fa48cca002ec66291c6bc44",
+        "hypit_build_id": "bld_20261203T071412360Z_70D4B823BB",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "bacda1ba26bd588f78289220b3aff729e20272e049e8c07521e2e2d92379bf9e"
+    },
+    {
+      "asset_id": "ticknock_03",
+      "original_site": {
+        "asset_id": "ticknock_03",
+        "asset_url": "https://polyhaven.com/a/ticknock_03",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/ticknock_03_2k.hdr",
+        "official_md5": "719b493bb62c0f285e9b8fc72ca558d8",
+        "raw_sha256": "a6e7069f28ddbc34f0c286b07306a346023af96a560f4f87a4414429ee63dc7e",
+        "raw_bytes": 6456066
+      },
+      "delivery": {
+        "file_sha256": "c74ac2f636bd776ee439e696cfe902ed17a9f5d0cfb8d3cd8d1eae8d28c1d031",
+        "hypit_picture_archive_sha256": "46990457c7fd39cd5382fa25b3968c81a89f6b6e3a675d67e2134877e8c4f629",
+        "decoded_rgb_frames_sha256": "6c2bb261f3b01561d48ec52816246421e517c18e505a36e3ad6c667ab45ca106",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-ticknock-03",
+        "file": "pano-ticknock-03.mp4",
+        "source_sha256": "290128c5c5dad909d8641cc94aa9db1e266ba47cbe5a6cdcffd6dc755f80af6b",
+        "original_input_sha256": "290128c5c5dad909d8641cc94aa9db1e266ba47cbe5a6cdcffd6dc755f80af6b",
+        "hypit_build_id": "bld_20261203T070719582Z_EF640E70E0",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "70884febf8d4d850f8a53d662f176fa9df8be6b44dcbe79ecfe59ee33a1a6c4a"
+    },
+    {
+      "asset_id": "cloudy_cliffside_road",
+      "original_site": {
+        "asset_id": "cloudy_cliffside_road",
+        "asset_url": "https://polyhaven.com/a/cloudy_cliffside_road",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/cloudy_cliffside_road_2k.hdr",
+        "official_md5": "347ac49c3b5e2b793a98ad8802559b19",
+        "raw_sha256": "1a8e851d6dd955e713c00e425f81270fed8a59ec2696b138921782d6b11ad310",
+        "raw_bytes": 6719998
+      },
+      "delivery": {
+        "file_sha256": "d1d122c74a9dbbaa2df3e6afaddab1a5f54fb6d159abb9600e30c4e7c43102ce",
+        "hypit_picture_archive_sha256": "77fec30072a729eacb881bfe43f2c9521200fc3f779049a8339d9669f29a6ded",
+        "decoded_rgb_frames_sha256": "b76fd6d39936548e9c327ff286a4b0a37e845e98accac01e515410998d3e69e5",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-cloudy-cliffside-road",
+        "file": "pano-cloudy-cliffside-road.mp4",
+        "source_sha256": "2d3b5190282a4850b940af9d84246b679da5bd0804823a705ea8fb9c9cf012e1",
+        "original_input_sha256": "2d3b5190282a4850b940af9d84246b679da5bd0804823a705ea8fb9c9cf012e1",
+        "hypit_build_id": "bld_20261203T071412360Z_70D4B823BB",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "bacda1ba26bd588f78289220b3aff729e20272e049e8c07521e2e2d92379bf9e"
+    },
+    {
+      "asset_id": "tucker_wreck",
+      "original_site": {
+        "asset_id": "tucker_wreck",
+        "asset_url": "https://polyhaven.com/a/tucker_wreck",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/tucker_wreck_2k.hdr",
+        "official_md5": "a2d9141d7b81f1b810ce936bcf152450",
+        "raw_sha256": "2b5b1f64fa9b499bbbda57b6850ba5220b8711a55f00af401c24880810bdb98b",
+        "raw_bytes": 6533416
+      },
+      "delivery": {
+        "file_sha256": "365dea6ccb903dd115317b8bc8cb45dc2a6c35d609dfdce774d1bb0f15fc7897",
+        "hypit_picture_archive_sha256": "a39ad4ed59d86c8da0a80fa17a3a4ab097436a52cdcbd97b0c1ce185d51adc37",
+        "decoded_rgb_frames_sha256": "10adedd956855123c4e9c5b875addfe9277b11506178c6685a0e7b6c176aa166",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-tucker-wreck",
+        "file": "pano-tucker-wreck.mp4",
+        "source_sha256": "3dfe41dfc46a0fb33fec144566be2c3f7717f634e6da4c26a75791608db38423",
+        "original_input_sha256": "3dfe41dfc46a0fb33fec144566be2c3f7717f634e6da4c26a75791608db38423",
+        "hypit_build_id": "bld_20261203T070719582Z_EF640E70E0",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "70884febf8d4d850f8a53d662f176fa9df8be6b44dcbe79ecfe59ee33a1a6c4a"
+    },
+    {
+      "asset_id": "snow_field",
+      "original_site": {
+        "asset_id": "snow_field",
+        "asset_url": "https://polyhaven.com/a/snow_field",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/snow_field_2k.hdr",
+        "official_md5": "020cbb8aafeeb1504414b92d5c0e2ad7",
+        "raw_sha256": "b805424b9703b826cf86b9b35a3935ee1fcd824af0b15b50654df028fe68780d",
+        "raw_bytes": 5428008
+      },
+      "delivery": {
+        "file_sha256": "ea612f757f41d30fbda373976530a229ac56439857acb78e98c81f79df0cb29f",
+        "hypit_picture_archive_sha256": "a40ebf4c2d6d366ca93b1487ad2b95eee82e0ab24bb8fff009a85d301b608341",
+        "decoded_rgb_frames_sha256": "b6320e98b0eabd62ea9cace376ab3876a4565694f524a04ab3ad37facd0233dd",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-snow-field",
+        "file": "pano-snow-field.mp4",
+        "source_sha256": "93f5c8e3ba3193501f097c6a8f02c5929cef4390c69884a4af4f69912005c1bf",
+        "original_input_sha256": "93f5c8e3ba3193501f097c6a8f02c5929cef4390c69884a4af4f69912005c1bf",
+        "hypit_build_id": "bld_20261203T071412360Z_70D4B823BB",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "bacda1ba26bd588f78289220b3aff729e20272e049e8c07521e2e2d92379bf9e"
+    },
+    {
+      "asset_id": "malagas_ferry_road",
+      "original_site": {
+        "asset_id": "malagas_ferry_road",
+        "asset_url": "https://polyhaven.com/a/malagas_ferry_road",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/malagas_ferry_road_2k.hdr",
+        "official_md5": "16d3da51addba869ef30b50128d3be94",
+        "raw_sha256": "b731fa2e36098ecbad1a0a70911e39e17b89792ee9fb2a36b2185dbca319c76c",
+        "raw_bytes": 6245399
+      },
+      "delivery": {
+        "file_sha256": "a14aa2bdf3a65950051e2685f12d48e65f32941faaeed07af57a060f33d5d3df",
+        "hypit_picture_archive_sha256": "c40f271dfbf19817d97da7cf4ed3446af8f7055f76da60ba2465d9d1bcc3f016",
+        "decoded_rgb_frames_sha256": "70d4bacbb939dd8b37c6459a8b4d0cfcbbb83ef7100a605a1f0f454f3e58ad20",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-malagas-ferry-road",
+        "file": "pano-malagas-ferry-road.mp4",
+        "source_sha256": "0f1efff84131e1ccf370d7ff300cc192aa9b2c04325a632eff155fcde2a4b0ff",
+        "original_input_sha256": "0f1efff84131e1ccf370d7ff300cc192aa9b2c04325a632eff155fcde2a4b0ff",
+        "hypit_build_id": "bld_20261203T070719582Z_EF640E70E0",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "70884febf8d4d850f8a53d662f176fa9df8be6b44dcbe79ecfe59ee33a1a6c4a"
+    },
+    {
+      "asset_id": "hanger_exterior_cloudy",
+      "original_site": {
+        "asset_id": "hanger_exterior_cloudy",
+        "asset_url": "https://polyhaven.com/a/hanger_exterior_cloudy",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/hanger_exterior_cloudy_2k.hdr",
+        "official_md5": "9b59868119d0de4b44294ad479ddc34c",
+        "raw_sha256": "3ef7bd52d2f502266b3b24edd56d69fb7aaaaf2eed13625e1390ba985524d6fa",
+        "raw_bytes": 6463643
+      },
+      "delivery": {
+        "file_sha256": "a38bfa4f1a34c19e90084210718c4ef020b931065a009000195dac5b98851565",
+        "hypit_picture_archive_sha256": "3cd0f6e500dec9ea00614f4cb9b6944b478c64a9f7ff864d8d74aaf86d61f146",
+        "decoded_rgb_frames_sha256": "c54b08ccd903d92570e1864d91179023d954524706b1edb0f1d161bebdc99b57",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-hanger-exterior-cloudy",
+        "file": "pano-hanger-exterior-cloudy.mp4",
+        "source_sha256": "a1d2b55e679797ba3d0e18664f9263a05bbcf28c67edcf8fdb7af75220d0ce14",
+        "original_input_sha256": "a1d2b55e679797ba3d0e18664f9263a05bbcf28c67edcf8fdb7af75220d0ce14",
+        "hypit_build_id": "bld_20261203T071412360Z_70D4B823BB",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "bacda1ba26bd588f78289220b3aff729e20272e049e8c07521e2e2d92379bf9e"
+    },
+    {
+      "asset_id": "limpopo_golf_course",
+      "original_site": {
+        "asset_id": "limpopo_golf_course",
+        "asset_url": "https://polyhaven.com/a/limpopo_golf_course",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/limpopo_golf_course_2k.hdr",
+        "official_md5": "8485d6499ef5f0444deb6028ac2d6425",
+        "raw_sha256": "efaa5529cba9a291735fb56b8a93452054ef8cdc5df20236bf04204a3accb6dc",
+        "raw_bytes": 6564602
+      },
+      "delivery": {
+        "file_sha256": "58bd026d96e4c2899fe73c4bb84e8116ae5c88a46a4e855469aee1aac54a5155",
+        "hypit_picture_archive_sha256": "479729bb909766939c8e0fc2f8f872b07432d4e843a9a388604f88593b7778af",
+        "decoded_rgb_frames_sha256": "88f0b7b8796d78c1764c614ec8da95fc5c1e41bea8f76e4de43eb5e1f133d728",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-limpopo-golf-course",
+        "file": "pano-limpopo-golf-course.mp4",
+        "source_sha256": "71faf021c709f5df92f14f6474b5d8acf2c0da4e3d0a706af9bcc9f0a6f72ac6",
+        "original_input_sha256": "71faf021c709f5df92f14f6474b5d8acf2c0da4e3d0a706af9bcc9f0a6f72ac6",
+        "hypit_build_id": "bld_20261203T070719582Z_EF640E70E0",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "70884febf8d4d850f8a53d662f176fa9df8be6b44dcbe79ecfe59ee33a1a6c4a"
+    },
+    {
+      "asset_id": "symmetrical_garden_02",
+      "original_site": {
+        "asset_id": "symmetrical_garden_02",
+        "asset_url": "https://polyhaven.com/a/symmetrical_garden_02",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/symmetrical_garden_02_2k.hdr",
+        "official_md5": "400c2f8240064ac00ea1f1827f341997",
+        "raw_sha256": "f14afaeb4ddd5ed4624b459a87f44cfc8215d4346fac0bb72304348c9a15dec7",
+        "raw_bytes": 6782916
+      },
+      "delivery": {
+        "file_sha256": "0a2dca591d62ee8886ba57a536c73ee9fdf9ce9fa6dbde593420018ac7282363",
+        "hypit_picture_archive_sha256": "e55bb00401961deafdfe16523e773fe7840df7ef53f657dba453d81f16ecd3bc",
+        "decoded_rgb_frames_sha256": "3117ac4a855394dee699bdf87ef7c83c8c0d64c758a531fe7fb9e5b307f7f089",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-symmetrical-garden-02",
+        "file": "pano-symmetrical-garden-02.mp4",
+        "source_sha256": "dd8bdb58c7219171fa1943c23f71258ae0e29c98aaf4e5356def0f5737fb0d96",
+        "original_input_sha256": "dd8bdb58c7219171fa1943c23f71258ae0e29c98aaf4e5356def0f5737fb0d96",
+        "hypit_build_id": "bld_20261203T071739069Z_35ACA56E6E",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "bacda1ba26bd588f78289220b3aff729e20272e049e8c07521e2e2d92379bf9e"
+    },
+    {
+      "asset_id": "goegap",
+      "original_site": {
+        "asset_id": "goegap",
+        "asset_url": "https://polyhaven.com/a/goegap",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/goegap_2k.hdr",
+        "official_md5": "99549da700310e1ea12e7cdabe50841f",
+        "raw_sha256": "734bd0fa0ec0241a0fc08a2ffefd6f2f1180d53da51bb740c3bf70512e6679e0",
+        "raw_bytes": 5445362
+      },
+      "delivery": {
+        "file_sha256": "294404ee9b9855621504d767b69394511f513f3be1504ae5eec6c8255a9528f6",
+        "hypit_picture_archive_sha256": "f5cf9924d91f2f853f5717fe2f42ded3bdde3539f9ae600e2e3fa827074e8c04",
+        "decoded_rgb_frames_sha256": "a1b73d15bdb0fc3d3f91b315210935a4dde081d1f5448a4709400014085a47a4",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-goegap",
+        "file": "pano-goegap.mp4",
+        "source_sha256": "ad74b5b2c7f115cf857220130b78b4ee19a1d0b59846f95cde6c2ce0d79615bd",
+        "original_input_sha256": "ad74b5b2c7f115cf857220130b78b4ee19a1d0b59846f95cde6c2ce0d79615bd",
+        "hypit_build_id": "bld_20261203T071032633Z_19C84CC951",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "70884febf8d4d850f8a53d662f176fa9df8be6b44dcbe79ecfe59ee33a1a6c4a"
+    },
+    {
+      "asset_id": "buikslotermeerplein",
+      "original_site": {
+        "asset_id": "buikslotermeerplein",
+        "asset_url": "https://polyhaven.com/a/buikslotermeerplein",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/buikslotermeerplein_2k.hdr",
+        "official_md5": "f97777c0eea4906b0a6ae9096552891a",
+        "raw_sha256": "4ac0d4965d404f3e5744b9d2252411008b75f31ccb954a6af5780e59ccbbd1bb",
+        "raw_bytes": 6460786
+      },
+      "delivery": {
+        "file_sha256": "ec42fce2b68f1a78125b1f5d542240c690ab0ce73a88992ed43818a88a1cc2de",
+        "hypit_picture_archive_sha256": "d8394c4ddd4cf6bef5e1b3dc88bd20ba1e2e95c35f9a5e65b680c53c378fb8f8",
+        "decoded_rgb_frames_sha256": "02b734b747b051500e3294b4f5b6f66d41a03c42a8cadbfd4aa4a7ab2beacb77",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-buikslotermeerplein",
+        "file": "pano-buikslotermeerplein.mp4",
+        "source_sha256": "79d940da91dec0e5004f7557ff74df8ed6bbfa6ab52a243351aa3f68a5314d5a",
+        "original_input_sha256": "79d940da91dec0e5004f7557ff74df8ed6bbfa6ab52a243351aa3f68a5314d5a",
+        "hypit_build_id": "bld_20261203T071739069Z_35ACA56E6E",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "bacda1ba26bd588f78289220b3aff729e20272e049e8c07521e2e2d92379bf9e"
+    },
+    {
+      "asset_id": "kloofendal_48d_partly_cloudy",
+      "original_site": {
+        "asset_id": "kloofendal_48d_partly_cloudy",
+        "asset_url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloofendal_48d_partly_cloudy_2k.hdr",
+        "official_md5": "72b472b131798b3eb5fc67fce3ab672e",
+        "raw_sha256": "3fbd33f279f29bd64925c1dd3214fd46c627493d21f1100248b6b1098da4d06e",
+        "raw_bytes": 6480797
+      },
+      "delivery": {
+        "file_sha256": "5df3da7d0c401bd434de61459a85a0d0323f34bfccb0733449e88d2b21f02b0b",
+        "hypit_picture_archive_sha256": "f534e690d5f1c11f47bead921a9611787d1364ce475558a0ee8be07ca2955350",
+        "decoded_rgb_frames_sha256": "7ea7fb81a21ff74ea1cf0ae2408802eccd34b2ef15346c5460dd16e3beba94aa",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-kloofendal-48d-partly-cloudy",
+        "file": "pano-kloofendal-48d-partly-cloudy.mp4",
+        "source_sha256": "92b9b691c085d0a368663b061f1d4f33bbb6cc4f4444e3ca32e4dec17bae7c37",
+        "original_input_sha256": "92b9b691c085d0a368663b061f1d4f33bbb6cc4f4444e3ca32e4dec17bae7c37",
+        "hypit_build_id": "bld_20261203T071032633Z_19C84CC951",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "70884febf8d4d850f8a53d662f176fa9df8be6b44dcbe79ecfe59ee33a1a6c4a"
+    },
+    {
+      "asset_id": "rosendal_plains_2",
+      "original_site": {
+        "asset_id": "rosendal_plains_2",
+        "asset_url": "https://polyhaven.com/a/rosendal_plains_2",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/rosendal_plains_2_2k.hdr",
+        "official_md5": "e4d5325b9288d5f7b811b1af29c73e28",
+        "raw_sha256": "fb98aa0d9c8d80ef2648ae1bb4f96a1b948afbe1ad850df9ed3f53b20a855a24",
+        "raw_bytes": 6575760
+      },
+      "delivery": {
+        "file_sha256": "0b20160a4ceafec381093df4b5cf2e575d7b99c90cda56321b4e15a15fc56574",
+        "hypit_picture_archive_sha256": "e7a035c11d1be090e6129806dd462376fb518d7353dde57867f15758bedd899e",
+        "decoded_rgb_frames_sha256": "c42cadd92ac7902389861d2f7cf974d7e3ad7278a623c9dda44458a50ed6d50d",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-rosendal-plains-2",
+        "file": "pano-rosendal-plains-2.mp4",
+        "source_sha256": "80b0dcb0f0294717228a5823ee85df15755c96e09b69ff4ca6238816331ba8ef",
+        "original_input_sha256": "80b0dcb0f0294717228a5823ee85df15755c96e09b69ff4ca6238816331ba8ef",
+        "hypit_build_id": "bld_20261203T071739069Z_35ACA56E6E",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "bacda1ba26bd588f78289220b3aff729e20272e049e8c07521e2e2d92379bf9e"
+    },
+    {
+      "asset_id": "cloud_layers",
+      "original_site": {
+        "asset_id": "cloud_layers",
+        "asset_url": "https://polyhaven.com/a/cloud_layers",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/cloud_layers_2k.hdr",
+        "official_md5": "4f0d6e3d46dd31e8bff222ba3b9c9eed",
+        "raw_sha256": "66f8fbaf7452c332d05ce607e2c785a2f99578e2b3a095a11cfe9fde7e82c275",
+        "raw_bytes": 6985914
+      },
+      "delivery": {
+        "file_sha256": "9ca26f283e654744ab669d79b04ada9bacef84deb4099d26b6c13b663ec71641",
+        "hypit_picture_archive_sha256": "629b4bc3f264f6fe2a24120d70ff331a145eae7c6a14edde60114cd8688611a0",
+        "decoded_rgb_frames_sha256": "524da91940be8c8498fb13bd2d175734c4434c1e4b56f949d13c766dfe040736",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-cloud-layers",
+        "file": "pano-cloud-layers.mp4",
+        "source_sha256": "70977cfb1e6b7194eeb09da9c758a7ad0cbe945d815469b0403a4a4f0529a8d6",
+        "original_input_sha256": "70977cfb1e6b7194eeb09da9c758a7ad0cbe945d815469b0403a4a4f0529a8d6",
+        "hypit_build_id": "bld_20261203T071032633Z_19C84CC951",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "70884febf8d4d850f8a53d662f176fa9df8be6b44dcbe79ecfe59ee33a1a6c4a"
+    },
+    {
+      "asset_id": "ulmer_muenster",
+      "original_site": {
+        "asset_id": "ulmer_muenster",
+        "asset_url": "https://polyhaven.com/a/ulmer_muenster",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/ulmer_muenster_2k.hdr",
+        "official_md5": "5496452d84a3f6bd2fc252fe381f14ac",
+        "raw_sha256": "e954ed4620ddb972513304acb55605cd15ab5023614c880a1b39c836c32f31c5",
+        "raw_bytes": 6284512
+      },
+      "delivery": {
+        "file_sha256": "d3324e3c2c237d8a5b44791ea6fa6db8f6ffee2fff4253e163700e4e3198e617",
+        "hypit_picture_archive_sha256": "6b8ace3b33fe6075d81d8d74449555e69f4a0c93d6eb11d94fbdefffa6cf6d5a",
+        "decoded_rgb_frames_sha256": "3dda4cba5b4e83e5fac78252427d9f300a334d11540eea8423c41952d361c813",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-ulmer-muenster",
+        "file": "pano-ulmer-muenster.mp4",
+        "source_sha256": "1768c77901d39032c2d2431ecbd7abd06c6158f2a4025e54bba358f22b3dec29",
+        "original_input_sha256": "1768c77901d39032c2d2431ecbd7abd06c6158f2a4025e54bba358f22b3dec29",
+        "hypit_build_id": "bld_20261203T071739069Z_35ACA56E6E",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "bacda1ba26bd588f78289220b3aff729e20272e049e8c07521e2e2d92379bf9e"
+    },
+    {
+      "asset_id": "rhodes_memorial",
+      "original_site": {
+        "asset_id": "rhodes_memorial",
+        "asset_url": "https://polyhaven.com/a/rhodes_memorial",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/rhodes_memorial_2k.hdr",
+        "official_md5": "5eb010fce5d20f0b678133cc0f6de53b",
+        "raw_sha256": "c74aa90810095103a7a0307fe3661d349d271180b527c9acde5c2bdbbcc76c46",
+        "raw_bytes": 6551374
+      },
+      "delivery": {
+        "file_sha256": "0d07370662e1fc8a605a62e70fc40e00d493a0ee0ccdb4948ca4d56955e0f49e",
+        "hypit_picture_archive_sha256": "990e7855d69a7f63a5e72bbdbc1341b4bf0337c4bff13fbb1a4fcc4cb2dd82c7",
+        "decoded_rgb_frames_sha256": "5cc26d8d2ca1400e7df12be7f0508bfeaa7034ee58adf67d6f97e6c08bbe9c38",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-rhodes-memorial",
+        "file": "pano-rhodes-memorial.mp4",
+        "source_sha256": "0cdeb485f371db483e7cc1ef3232566d33fc986e4ae2e95c9aaee957aea72dc5",
+        "original_input_sha256": "0cdeb485f371db483e7cc1ef3232566d33fc986e4ae2e95c9aaee957aea72dc5",
+        "hypit_build_id": "bld_20261203T071032633Z_19C84CC951",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "70884febf8d4d850f8a53d662f176fa9df8be6b44dcbe79ecfe59ee33a1a6c4a"
+    },
+    {
+      "asset_id": "museumplein",
+      "original_site": {
+        "asset_id": "museumplein",
+        "asset_url": "https://polyhaven.com/a/museumplein",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/museumplein_2k.hdr",
+        "official_md5": "df7326e39694f37a212d9b0ee09a0cca",
+        "raw_sha256": "61619e00fad13bec445b40cd75d1406669796207778d6203955af0518bd18d42",
+        "raw_bytes": 6532758
+      },
+      "delivery": {
+        "file_sha256": "bc0b6c3511b6bc3ed6dec02ead34e9f151271e518bfb6439f33eee253532c0f4",
+        "hypit_picture_archive_sha256": "13eb5acf8ca1167073ed56a0f10d478a6a6cc70f947cbf306a5a1f3ebff994ff",
+        "decoded_rgb_frames_sha256": "7aba78bc7680cd103847bc58d398f9919b2f47ce87f33e919da61bb44862bb05",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-museumplein",
+        "file": "pano-museumplein.mp4",
+        "source_sha256": "68237668000f30de071256551bde09b6e0e96160465bf08cf95959fb11c67144",
+        "original_input_sha256": "68237668000f30de071256551bde09b6e0e96160465bf08cf95959fb11c67144",
+        "hypit_build_id": "bld_20261203T071739069Z_35ACA56E6E",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "bacda1ba26bd588f78289220b3aff729e20272e049e8c07521e2e2d92379bf9e"
+    },
+    {
+      "asset_id": "graveyard_pathways",
+      "original_site": {
+        "asset_id": "graveyard_pathways",
+        "asset_url": "https://polyhaven.com/a/graveyard_pathways",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/graveyard_pathways_2k.hdr",
+        "official_md5": "fc7da2478b6bf3e2da7d04b031e1b95c",
+        "raw_sha256": "6efe59bc1f6a2a75e1ec95df361b4a4c06fe6e89dea78a2f96e5bb596b24981b",
+        "raw_bytes": 6716655
+      },
+      "delivery": {
+        "file_sha256": "a216331dca0ea1423bb48a8baf2251ef02be91628aa5c24dd787685393789faf",
+        "hypit_picture_archive_sha256": "993549a2c181d4067ad2c1c241b7f9709e13ea0dd8292ea553d559d5cccb14d6",
+        "decoded_rgb_frames_sha256": "5dfa3e97c069daecd5d42e27a8d5f5f539d4372b6d0191b8f7d49867ae1b7c7e",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-graveyard-pathways",
+        "file": "pano-graveyard-pathways.mp4",
+        "source_sha256": "a6e4a439fb24ff157fd82d65483501c73a334649d0cd2f4fb454c884f663f691",
+        "original_input_sha256": "a6e4a439fb24ff157fd82d65483501c73a334649d0cd2f4fb454c884f663f691",
+        "hypit_build_id": "bld_20261203T071032633Z_19C84CC951",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "70884febf8d4d850f8a53d662f176fa9df8be6b44dcbe79ecfe59ee33a1a6c4a"
+    },
+    {
+      "asset_id": "dusseldorf_bridge",
+      "original_site": {
+        "asset_id": "dusseldorf_bridge",
+        "asset_url": "https://polyhaven.com/a/dusseldorf_bridge",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/dusseldorf_bridge_2k.hdr",
+        "official_md5": "0493fa1128fa26f917150c9f36fcc443",
+        "raw_sha256": "bea70d520a38ae2803b552a23f5e5e983da6774544b1276523df4e60d10b60eb",
+        "raw_bytes": 6200064
+      },
+      "delivery": {
+        "file_sha256": "5866eaa23df9a649fe87538463f3b96d36a97bda2c7ca76d4228fa8e6ff01b27",
+        "hypit_picture_archive_sha256": "d45d9c3365465a3be759d086d6d657692f5e2f76f24ef1ad9c941a92a7d412d6",
+        "decoded_rgb_frames_sha256": "94845bcac9a12f4e4025c3e962d5bb4c7e7c48df8bf7a18d591c0d9e1c1c7d10",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-dusseldorf-bridge",
+        "file": "pano-dusseldorf-bridge.mp4",
+        "source_sha256": "310566b78cb7702ebdf45fc6e840fdf8e011b125b26a0cba55931bc69c8d72de",
+        "original_input_sha256": "310566b78cb7702ebdf45fc6e840fdf8e011b125b26a0cba55931bc69c8d72de",
+        "hypit_build_id": "bld_20261203T071427703Z_E5FF80400A",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "2c5c936f78b4ef00218d620b7f1b73ede45a5bb81281846c836b9b5019ace88a"
+    },
+    {
+      "asset_id": "shanghai_riverside",
+      "original_site": {
+        "asset_id": "shanghai_riverside",
+        "asset_url": "https://polyhaven.com/a/shanghai_riverside",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/shanghai_riverside_2k.hdr",
+        "official_md5": "8ba399d225cea90bac35c29dee96a77f",
+        "raw_sha256": "2d555d8f0529a000ee9ebcb72b0b7b08d55aad05eff8f1c55e047ce3b9129cf0",
+        "raw_bytes": 6407854
+      },
+      "delivery": {
+        "file_sha256": "2293571656d35804c272ab53899184a6f955cd18ecc23fc8c4d590456a1737b4",
+        "hypit_picture_archive_sha256": "742b789ddefad97ec30567bafe817ba7588d0a472556de16d6f707f084819798",
+        "decoded_rgb_frames_sha256": "5baa5f7de0244e3fed168e30f0eb70bd47fbe2f3869d2fa4d5a74e91070370b4",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-shanghai-riverside",
+        "file": "pano-shanghai-riverside.mp4",
+        "source_sha256": "e22b0259b23ef6779622b4df73960f098a412b0929ce696de236d2ed3dbe6159",
+        "original_input_sha256": "e22b0259b23ef6779622b4df73960f098a412b0929ce696de236d2ed3dbe6159",
+        "hypit_build_id": "bld_20261203T071427703Z_E5FF80400A",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "2c5c936f78b4ef00218d620b7f1b73ede45a5bb81281846c836b9b5019ace88a"
+    },
+    {
+      "asset_id": "greenwich_park",
+      "original_site": {
+        "asset_id": "greenwich_park",
+        "asset_url": "https://polyhaven.com/a/greenwich_park",
+        "license_id": "CC0-1.0",
+        "license_url": "https://polyhaven.com/license",
+        "file_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/greenwich_park_2k.hdr",
+        "official_md5": "52f0001a47985a0032cc21ac5e16c766",
+        "raw_sha256": "033f10a0fe70348530cca93ece6f2ec5bae0a0aed6472d4d4d3104694ad04d87",
+        "raw_bytes": 7033336
+      },
+      "delivery": {
+        "file_sha256": "60212c7626713897d54fd82654be2e50062534e38a0b737ce3acbdfb0ac496dc",
+        "hypit_picture_archive_sha256": "2e45ae8214f5a0ce867f8ffc3046407b9a7b6432b19358e524fee7a432b98ff8",
+        "decoded_rgb_frames_sha256": "2c5fabb2efcefb9a21fd904f1f723467e616b780015a60b52c0d597f0297cf55",
+        "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+        "decoded_frames": 144,
+        "id": "pano-greenwich-park",
+        "file": "pano-greenwich-park.mp4",
+        "source_sha256": "d9b86a95294f82984ce32ca762323c9e0508495e9b0e06d0e566badc6df3e136",
+        "original_input_sha256": "d9b86a95294f82984ce32ca762323c9e0508495e9b0e06d0e566badc6df3e136",
+        "hypit_build_id": "bld_20261203T071427703Z_E5FF80400A",
+        "delivery_crf": 1,
+        "changed_frames_vs_master": 144
+      },
+      "source_result_sha256": "2c5c936f78b4ef00218d620b7f1b73ede45a5bb81281846c836b9b5019ace88a"
+    }
+  ],
+  "limitations": "distant static photographic reference, narrow protected vehicle and road, independent commercial visual review pending"
+}
