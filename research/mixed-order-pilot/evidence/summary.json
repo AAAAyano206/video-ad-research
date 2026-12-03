@@ -1,0 +1,1729 @@
+{
+  "scope": "One self-reviewed mixed engineering batch with four archived H3 masters.",
+  "categories": {
+    "model": {
+      "name": "车型",
+      "orders": 3,
+      "first_pass": 0,
+      "repairs": 1,
+      "final_pass": 0,
+      "first_operation_sum_s": 97.607,
+      "repair_operation_sum_s": 24.202,
+      "median_first_order_operation_s": 29.674,
+      "vae_encode_calls": 4,
+      "vae_decode_calls": 4,
+      "new_reference_still_calls": 2,
+      "new_text_to_video_calls": 0
+    },
+    "person": {
+      "name": "人物",
+      "orders": 3,
+      "first_pass": 1,
+      "repairs": 2,
+      "final_pass": 2,
+      "first_operation_sum_s": 63.307,
+      "repair_operation_sum_s": 48.188,
+      "median_first_order_operation_s": 20.95,
+      "vae_encode_calls": 5,
+      "vae_decode_calls": 5,
+      "new_reference_still_calls": 0,
+      "new_text_to_video_calls": 0
+    },
+    "time": {
+      "name": "时间",
+      "orders": 3,
+      "first_pass": 1,
+      "repairs": 2,
+      "final_pass": 1,
+      "first_operation_sum_s": 71.586,
+      "repair_operation_sum_s": 65.428,
+      "median_first_order_operation_s": 22.811,
+      "vae_encode_calls": 5,
+      "vae_decode_calls": 5,
+      "new_reference_still_calls": 0,
+      "new_text_to_video_calls": 0
+    },
+    "environment": {
+      "name": "环境",
+      "orders": 3,
+      "first_pass": 0,
+      "repairs": 3,
+      "final_pass": 0,
+      "first_operation_sum_s": 67.117,
+      "repair_operation_sum_s": 84.132,
+      "median_first_order_operation_s": 21.655,
+      "vae_encode_calls": 6,
+      "vae_decode_calls": 6,
+      "new_reference_still_calls": 0,
+      "new_text_to_video_calls": 0
+    }
+  },
+  "orders": {
+    "model-01": {
+      "category": "车型",
+      "source_master": "coast",
+      "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "target": "四门轿车，整段跟住原车轴、车道和运镜",
+      "first_visual_verdict": "fail",
+      "first_visual_note": "1.29 秒四门轿车前脸可见，路缘有源车残影，5.58 秒回到原跑车。",
+      "final_verdict": "fail",
+      "selected": "first",
+      "final_visual_note": "有效编辑只覆盖 23 帧，1.29 秒到 5.58 秒车型不连贯。",
+      "repair_note": null,
+      "first_conditioned_reference": null,
+      "repair_conditioned_reference": null,
+      "attempts": {
+        "first": {
+          "master": "coast",
+          "order": "model-01",
+          "attempt": "first",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.03372683234226905,
+            "activation_rmse_after": 0.03331423639996134,
+            "equivalent_error": 2.1495489312128857e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "7f9448e4e015b6a8521514d1f6a19cb37ee5487626438f06d5c368d42f1d6294",
+          "native_encoded_job": "644df71e-8357-4f3e-911c-04db11d3d35f",
+          "native_decoded_job": "0ea5cf9d-33cd-44a2-8464-eaf16b63466b",
+          "native_encoded_graph_s": 3.021,
+          "native_decoded_graph_s": 3.805,
+          "vae_local_encode_s": 20.131,
+          "vae_local_decode_s": 6.065,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 38.589,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/model-01-first.mp4",
+          "video_sha256": "18ba631a35b7b0dfb5b57a6dba4e8a79f6cd3abdf2d5e502dffaf8cccc928faf",
+          "audio_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "hypit_build_id": "bld_20261203T052150269Z_ED3C7DB721",
+          "hypit_build_s": 3.442,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 23,
+            "guidance_distance_source": {
+              "frames": 23,
+              "median": 49.073,
+              "p95": 50.951
+            },
+            "guidance_distance_output": {
+              "frames": 23,
+              "median": 8.178,
+              "p95": 11.712
+            },
+            "changed_where_editable": {
+              "frames": 23,
+              "median": 50.732,
+              "p95": 52.124
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.308,
+              "p95": 1.412
+            },
+            "semantic_guards": {
+              "guard_rims_and_contacts": {
+                "frames": 25,
+                "median": 2.442,
+                "p95": 2.738
+              }
+            },
+            "whole_frame_luma": {
+              "source": 121.148,
+              "edited": 120.935
+            }
+          },
+          "guide_preparation_s": 1.544,
+          "guide_control_sha256": "4a71fc6ab7b03dd86682d79b8de00e3d2728c8e5d1d8c386d76190b6b974c021",
+          "order_operation_sum_s": 43.575
+        }
+      }
+    },
+    "model-02": {
+      "category": "车型",
+      "source_master": "coast",
+      "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "target": "旅行跑车，整段保持长车顶与后侧窗外形",
+      "first_visual_verdict": "fail",
+      "first_visual_note": "早段仍是原跑车，后段只有车顶和后侧窗提高，车身未完整成为旅行跑车。",
+      "final_verdict": "fail",
+      "selected": "first",
+      "final_visual_note": "旅行跑车特征只在后段出现，轴距和前脸仍由原车占据。",
+      "repair_note": null,
+      "first_conditioned_reference": null,
+      "repair_conditioned_reference": null,
+      "attempts": {
+        "first": {
+          "master": "coast",
+          "order": "model-02",
+          "attempt": "first",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.013913153957610292,
+            "activation_rmse_after": 0.013606206498418262,
+            "equivalent_error": 2.1718152095305532e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "90cd50e5cea6143a71ab0a5ba26321c77e2533faea4f96e8dcfb4f1f18118ba0",
+          "native_encoded_job": "e5cbf00d-ced0-4eed-8ddd-449dbb63b65c",
+          "native_decoded_job": "e64c01de-1d2b-40ab-b736-22eb027b355d",
+          "native_encoded_graph_s": 3.016,
+          "native_decoded_graph_s": 2.819,
+          "vae_local_encode_s": 13.147,
+          "vae_local_decode_s": 4.683,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 19.149,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/model-02-first.mp4",
+          "video_sha256": "ea5e1c49a2c795c1b79d4a06154d67eee3bf296af067b1065b95606e0f51493c",
+          "audio_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "hypit_build_id": "bld_20261203T052155522Z_2B209008A1",
+          "hypit_build_s": 3.268,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 58,
+            "guidance_distance_source": {
+              "frames": 58,
+              "median": 32.253,
+              "p95": 33.502
+            },
+            "guidance_distance_output": {
+              "frames": 58,
+              "median": 6.1,
+              "p95": 6.715
+            },
+            "changed_where_editable": {
+              "frames": 58,
+              "median": 32.776,
+              "p95": 33.889
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.321,
+              "p95": 1.418
+            },
+            "semantic_guards": {
+              "guard_front": {
+                "frames": 144,
+                "median": 1.323,
+                "p95": 1.434
+              },
+              "guard_road": {
+                "frames": 144,
+                "median": 1.388,
+                "p95": 1.484
+              },
+              "guard_mirror": {
+                "frames": 144,
+                "median": 2.114,
+                "p95": 2.649
+              },
+              "guard_wheels": {
+                "frames": 144,
+                "median": 1.923,
+                "p95": 2.16
+              },
+              "guard_driver": {
+                "frames": 144,
+                "median": 1.34,
+                "p95": 1.437
+              }
+            },
+            "whole_frame_luma": {
+              "source": 121.148,
+              "edited": 120.72
+            }
+          },
+          "guide_preparation_s": 1.941,
+          "guide_control_sha256": "8adecb2ebca1e95a8689d9f65ec660a204c0f76505923653643b8f820b0f6189",
+          "order_operation_sum_s": 24.358
+        }
+      }
+    },
+    "model-03": {
+      "category": "车型",
+      "source_master": "coast",
+      "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "target": "银色紧凑 SUV，前后轮落地且整段车型一致",
+      "first_visual_verdict": "fail",
+      "first_visual_note": "0.75 至 1.29 秒仍是跑车，2 秒附近旧车车头出现暗残影，后段 SUV 可辨。",
+      "final_verdict": "fail",
+      "selected": "repair",
+      "final_visual_note": "后段 SUV 识别更清楚，车头残影减弱。前段仍是原跑车，早晚视角过渡未通过。",
+      "repair_note": "复跑一张同车早段 H3 参考，后轮被画框切掉，弃用。真正出片用晚段原参考和同帧路面重建补掉暴露区域。",
+      "first_conditioned_reference": {
+        "prompt_id": "52a335ee-f6bf-401e-b715-3caf198f8ba7",
+        "reference_image_sha256": "91f380f4a6921e2e6bf2c8057a470c290d588ef6553afba5c41d4bcda5411724",
+        "graph_s": null,
+        "client_wall_s": 20.155,
+        "kind": "Ref2VA still reference",
+        "frame": 134
+      },
+      "repair_conditioned_reference": {
+        "prompt_id": "6be850c2-30d9-43a0-abd6-70ccaa703820",
+        "reference_image_sha256": "4aa98ab29e0b6befce7cb2d37736ebcb12e9c2f1a65970af2ef244237bb45181",
+        "graph_s": null,
+        "client_wall_s": 20.346,
+        "kind": "Ref2VA still reference",
+        "frame": 31
+      },
+      "attempts": {
+        "first": {
+          "master": "coast",
+          "order": "model-03",
+          "attempt": "first",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.03825076630076258,
+            "activation_rmse_after": 0.03686484739719027,
+            "equivalent_error": 2.4584405929409248e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "ab6bd141d9fb93d94c0c913ea8629236819eac5e4d738ab54621541cc2645cc5",
+          "native_encoded_job": "b493b4b6-d2ff-4e04-9ea3-ac7f89cf7824",
+          "native_decoded_job": "54cad544-6b56-4834-a04f-f33b10514e2b",
+          "native_encoded_graph_s": 3.018,
+          "native_decoded_graph_s": 3.807,
+          "vae_local_encode_s": 10.922,
+          "vae_local_decode_s": 5.801,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 24.965,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/model-03-first.mp4",
+          "video_sha256": "22723998730a5cdfa6cecfa78cc4a1f3c5a96af9a3e22b34f07ddd043d9ac0f9",
+          "audio_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "hypit_build_id": "bld_20261203T052159972Z_3CE6226D62",
+          "hypit_build_s": 3.107,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 103,
+            "guidance_distance_source": {
+              "frames": 103,
+              "median": 51.499,
+              "p95": 54.43
+            },
+            "guidance_distance_output": {
+              "frames": 103,
+              "median": 6.896,
+              "p95": 13.013
+            },
+            "changed_where_editable": {
+              "frames": 103,
+              "median": 52.921,
+              "p95": 54.254
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.129,
+              "p95": 1.286
+            },
+            "semantic_guards": {},
+            "whole_frame_luma": {
+              "source": 121.148,
+              "edited": 116.981
+            }
+          },
+          "guide_preparation_s": 1.602,
+          "guide_control_sha256": "46d63492d301a6bb7fcb1cd0d70f2150d37f4ba8b489fdeeddebfa0334096400",
+          "order_operation_sum_s": 29.674
+        },
+        "repair": {
+          "master": "coast",
+          "order": "model-03",
+          "attempt": "repair",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.03579928851014955,
+            "activation_rmse_after": 0.03449123769314044,
+            "equivalent_error": 2.5708341067076645e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "c0f83fb9c82b09bf31f759ed43251a2061fd2100941f40811e9888c357360dff",
+          "native_encoded_job": "e47a779a-8f81-43d0-9e81-5a4a9c90cb4b",
+          "native_decoded_job": "d2547063-bcf9-45d3-85f0-61db3cdcc8ef",
+          "native_encoded_graph_s": 3.008,
+          "native_decoded_graph_s": 3.744,
+          "vae_local_encode_s": 9.6,
+          "vae_local_decode_s": 5.348,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 17.309,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/model-03-repair.mp4",
+          "video_sha256": "24a2de36ddc92c0ce6f339b080e751cc192209fc6b31fec1ea5fef74b1604f25",
+          "audio_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "hypit_build_id": "bld_20261203T052624187Z_76855E496A",
+          "hypit_build_s": 4.508,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 108,
+            "guidance_distance_source": {
+              "frames": 108,
+              "median": 52.545,
+              "p95": 55.189
+            },
+            "guidance_distance_output": {
+              "frames": 108,
+              "median": 6.541,
+              "p95": 19.713
+            },
+            "changed_where_editable": {
+              "frames": 108,
+              "median": 53.641,
+              "p95": 55.369
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.13,
+              "p95": 1.262
+            },
+            "semantic_guards": {},
+            "whole_frame_luma": {
+              "source": 121.148,
+              "edited": 116.822
+            }
+          },
+          "guide_preparation_s": 2.385,
+          "guide_control_sha256": "b756bb264fe99b87a2445580a11058130ddbcdcbf93e68badc36b12889bc6db7",
+          "order_operation_sum_s": 24.202
+        }
+      }
+    },
+    "person-01": {
+      "category": "人物",
+      "source_master": "cabin-a",
+      "source_sha256": "1e07c15725dfc4a958a086fc33025a678b4f9b68ac15bc92cfa6bc4409ea3f13",
+      "target": "右驾座舱 A 插入归档虚构女副驾，并保留驾驶员",
+      "first_visual_verdict": "pass",
+      "first_visual_note": "车窗遮挡之后虚构女副驾脸、肩及坐姿全段连贯，保住原司机。",
+      "final_verdict": "pass",
+      "selected": "first",
+      "final_visual_note": "固定座舱的同姿态女副驾通过本轮技术自审。跨角度与跨镜头身份不在本单范围。",
+      "repair_note": null,
+      "first_conditioned_reference": null,
+      "repair_conditioned_reference": null,
+      "attempts": {
+        "first": {
+          "master": "cabin-a",
+          "order": "person-01",
+          "attempt": "first",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.023173561208212977,
+            "activation_rmse_after": 0.022431803798881052,
+            "equivalent_error": 1.9112147225941456e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "86802399c43a27e59a1311580fe924ddafa98cb036c555adf06133812ecdf94d",
+          "native_encoded_job": "bd8a1cec-abaf-47e8-8bb1-7924e3cbf9ab",
+          "native_decoded_job": "80344dc9-e469-4a8d-b79f-807dba56a0a1",
+          "native_encoded_graph_s": 2.736,
+          "native_decoded_graph_s": 2.767,
+          "vae_local_encode_s": 7.974,
+          "vae_local_decode_s": 7.326,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 16.469,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/person-01-first.mp4",
+          "video_sha256": "33eb998e66d0496742a5a3203d59d0c079efe9da8129a369ed26f4cf47f882c9",
+          "audio_pcm_sha256": "2c198ff4009f08f2a7a42f363932f27756157ad938bbe64059374ffa2a53f64f",
+          "hypit_build_id": "bld_20261203T052150080Z_30CB04553F",
+          "hypit_build_s": 3.239,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 58.152,
+              "p95": 64.865
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 8.69,
+              "p95": 8.9
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 61.578,
+              "p95": 68.551
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.489,
+              "p95": 1.593
+            },
+            "semantic_guards": {
+              "guard_primary_driver": {
+                "frames": 144,
+                "median": 1.545,
+                "p95": 1.65
+              },
+              "guard_glass": {
+                "frames": 144,
+                "median": 1.675,
+                "p95": 1.756
+              },
+              "guard_door_trim": {
+                "frames": 144,
+                "median": 1.466,
+                "p95": 1.627
+              },
+              "guard_dashboard": {
+                "frames": 144,
+                "median": 1.202,
+                "p95": 1.286
+              }
+            },
+            "whole_frame_luma": {
+              "source": 115.587,
+              "edited": 110.915
+            }
+          },
+          "guide_preparation_s": 3.115,
+          "guide_control_sha256": "a1b2329abbcfd7861300889b846b2be75dcbd46362903a11135472f8b84b4acb",
+          "order_operation_sum_s": 22.823
+        }
+      }
+    },
+    "person-02": {
+      "category": "人物",
+      "source_master": "cabin-b",
+      "source_sha256": "282ce775bd3c825b78405179137ab277018326ce3c9c10880e9e407411d61a09",
+      "target": "右驾座舱 B 插入归档虚构男副驾，并保留驾驶员",
+      "first_visual_verdict": "fail",
+      "first_visual_note": "虚构男副驾持续在座，头顶在 1.29、5.58 秒都有水平亮带裁切。",
+      "final_verdict": "pass",
+      "selected": "repair",
+      "final_visual_note": "发顶水平白边缩小，男副驾身份可辨，原司机与方向盘动作保留。按固定机位研究样片通过。",
+      "repair_note": "按车窗上沿重新约束发顶遮罩，并收紧过渡宽度。",
+      "first_conditioned_reference": null,
+      "repair_conditioned_reference": null,
+      "attempts": {
+        "first": {
+          "master": "cabin-b",
+          "order": "person-02",
+          "attempt": "first",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.03931377151191639,
+            "activation_rmse_after": 0.038294232208197894,
+            "equivalent_error": 2.7272486838314514e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "a79ac6a32cc9b865659e0cc4e8fad42f38bc6f54a179864a45eace88f755eff5",
+          "native_encoded_job": "bf655d07-ffd1-4521-b073-6b4ecf06199c",
+          "native_decoded_job": "55845b27-2075-4c5c-b4d7-9ce38f174d15",
+          "native_encoded_graph_s": 2.737,
+          "native_decoded_graph_s": 3.73,
+          "vae_local_encode_s": 9.248,
+          "vae_local_decode_s": 5.359,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 15.781,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/person-02-first.mp4",
+          "video_sha256": "d43becb1e4a36aaeff29e68848557b779322b2b3083d7d59194f020302879cd6",
+          "audio_pcm_sha256": "38bdce74b9bde3153ae731575a5ce0bc49f25b7f09af772078eda9a5f1a5910d",
+          "hypit_build_id": "bld_20261203T052204938Z_30EB46800E",
+          "hypit_build_s": 3.274,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 66.208,
+              "p95": 66.588
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 9.757,
+              "p95": 9.94
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 68.154,
+              "p95": 68.506
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.739,
+              "p95": 1.87
+            },
+            "semantic_guards": {
+              "guard_driver_and_glass": {
+                "frames": 144,
+                "median": 1.717,
+                "p95": 1.84
+              }
+            },
+            "whole_frame_luma": {
+              "source": 112.278,
+              "edited": 110.775
+            }
+          },
+          "guide_preparation_s": 1.895,
+          "guide_control_sha256": "0426fffdc48f1e31447ba9ed95b0818eb5f64f9a8dba4c49fb6c16fcede9ae08",
+          "order_operation_sum_s": 20.95
+        },
+        "repair": {
+          "master": "cabin-b",
+          "order": "person-02",
+          "attempt": "repair",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.035984677001786036,
+            "activation_rmse_after": 0.03495736343883314,
+            "equivalent_error": 2.849426637696606e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "00938e9cec51792500e0dd5feed1a1e308d2f4aa0ede67045df380d7250c7915",
+          "native_encoded_job": "59ca2896-05be-4c87-b708-72beeda03f6a",
+          "native_decoded_job": "5cced240-ffda-46ba-affe-92f98c2e7475",
+          "native_encoded_graph_s": 2.726,
+          "native_decoded_graph_s": 2.746,
+          "vae_local_encode_s": 7.243,
+          "vae_local_decode_s": 4.77,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 13.396,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/person-02-repair.mp4",
+          "video_sha256": "3d9d56137d27e9e62e23658cf82881cf3c933982937d1e7ce5c8817ecb3e5b53",
+          "audio_pcm_sha256": "38bdce74b9bde3153ae731575a5ce0bc49f25b7f09af772078eda9a5f1a5910d",
+          "hypit_build_id": "bld_20261203T052626420Z_82EC83DF5A",
+          "hypit_build_s": 4.127,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 65.662,
+              "p95": 66.075
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 8.848,
+              "p95": 9.005
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 68.226,
+              "p95": 68.601
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.729,
+              "p95": 1.867
+            },
+            "semantic_guards": {
+              "guard_driver_and_glass": {
+                "frames": 144,
+                "median": 1.688,
+                "p95": 1.837
+              }
+            },
+            "whole_frame_luma": {
+              "source": 112.278,
+              "edited": 110.698
+            }
+          },
+          "guide_preparation_s": 1.748,
+          "guide_control_sha256": "22c81650b5da5c0a9b7fc00502bea4ed9c3109c714a59b49a118ab61e643d88d",
+          "order_operation_sum_s": 19.271
+        }
+      }
+    },
+    "person-03": {
+      "category": "人物",
+      "source_master": "cabin-a",
+      "source_sha256": "1e07c15725dfc4a958a086fc33025a678b4f9b68ac15bc92cfa6bc4409ea3f13",
+      "target": "在座舱 A 交付第三位可辨的虚构身份，发际线、下颌和肩线连续",
+      "first_visual_verdict": "fail",
+      "first_visual_note": "身份 C 的脸与颈肩边缘松动，近尾段下颌偏移。",
+      "final_verdict": "fail",
+      "selected": "first",
+      "final_visual_note": "重新制作后仍有明显白色领口边、面部模糊。首轮片用于对照，第三位身份未过。",
+      "repair_note": "用同一位归档角色的头颈轮廓与新配准引导重新编解码交付。",
+      "first_conditioned_reference": null,
+      "repair_conditioned_reference": null,
+      "attempts": {
+        "first": {
+          "master": "cabin-a",
+          "order": "person-03",
+          "attempt": "first",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.03716758105670331,
+            "activation_rmse_after": 0.036009402378719954,
+            "equivalent_error": 2.350257870611938e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "3deab9229ba259c1ace787955172d9783d82c821efa946b681c936b7561a5e6c",
+          "native_encoded_job": "ba9ddb2e-e704-4a29-b4d1-8cf459603924",
+          "native_decoded_job": "57f491c6-2f08-49e7-ae0a-eb77112aa1a0",
+          "native_encoded_graph_s": 2.766,
+          "native_decoded_graph_s": 2.771,
+          "vae_local_encode_s": 7.339,
+          "vae_local_decode_s": 5.153,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 13.699,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/person-03-first.mp4",
+          "video_sha256": "84c6aed9ce13e7b954cbf4b3f1e2411997f38946bd1ccec92783b4e79aba1c47",
+          "audio_pcm_sha256": "2c198ff4009f08f2a7a42f363932f27756157ad938bbe64059374ffa2a53f64f",
+          "hypit_build_id": "bld_20261203T052155122Z_6997F50954",
+          "hypit_build_s": 3.268,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 83.676,
+              "p95": 92.285
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 9.831,
+              "p95": 10.156
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 87.778,
+              "p95": 96.797
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.508,
+              "p95": 1.59
+            },
+            "semantic_guards": {
+              "guard_driver": {
+                "frames": 144,
+                "median": 1.529,
+                "p95": 1.602
+              },
+              "guard_dashboard": {
+                "frames": 144,
+                "median": 1.04,
+                "p95": 1.112
+              },
+              "guard_glass_trim": {
+                "frames": 144,
+                "median": 1.545,
+                "p95": 1.624
+              }
+            },
+            "whole_frame_luma": {
+              "source": 115.587,
+              "edited": 110.253
+            }
+          },
+          "guide_preparation_s": 2.567,
+          "guide_control_sha256": "0a599c92196d79fddfd45447f864e1236af2c81f1b9c87774fac78a13324276d",
+          "order_operation_sum_s": 19.534
+        },
+        "repair": {
+          "master": "cabin-a",
+          "order": "person-03",
+          "attempt": "repair",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.03558543169614059,
+            "activation_rmse_after": 0.03448404886367471,
+            "equivalent_error": 2.254937384038591e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "e163b714b193f6c307b03da50e0fd29befe2c1378ef6eec6caa5ed27ab35d891",
+          "native_encoded_job": "7b48c420-e202-4ac5-a3d5-eabdcd5c601f",
+          "native_decoded_job": "c997dc87-d7bf-41c9-b53d-aff477a5a237",
+          "native_encoded_graph_s": 2.779,
+          "native_decoded_graph_s": 3.77,
+          "vae_local_encode_s": 14.7,
+          "vae_local_decode_s": 5.441,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 22.92,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/person-03-repair.mp4",
+          "video_sha256": "32b27642d13e26af8fe9b0faf40858db21a4b47c580374b58d9baef14b2df68a",
+          "audio_pcm_sha256": "2c198ff4009f08f2a7a42f363932f27756157ad938bbe64059374ffa2a53f64f",
+          "hypit_build_id": "bld_20261203T052556426Z_252893DF56",
+          "hypit_build_s": 4.062,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 82.933,
+              "p95": 92.328
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 9.533,
+              "p95": 10.032
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 86.611,
+              "p95": 96.04
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.513,
+              "p95": 1.577
+            },
+            "semantic_guards": {
+              "guard_driver": {
+                "frames": 144,
+                "median": 1.531,
+                "p95": 1.596
+              },
+              "guard_dashboard": {
+                "frames": 144,
+                "median": 1.042,
+                "p95": 1.112
+              },
+              "guard_glass_trim": {
+                "frames": 144,
+                "median": 1.545,
+                "p95": 1.615
+              }
+            },
+            "whole_frame_luma": {
+              "source": 115.587,
+              "edited": 110.735
+            }
+          },
+          "guide_preparation_s": 1.935,
+          "guide_control_sha256": "acea0ab5cd828ef31852456a443c204e7344a6421edfb94038021ce9d12570a8",
+          "order_operation_sum_s": 28.917
+        }
+      }
+    },
+    "time-01": {
+      "category": "时间",
+      "source_master": "coast",
+      "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "target": "海岸白天转蓝调傍晚，海面、车漆和天空亮度协调",
+      "first_visual_verdict": "pass",
+      "first_visual_note": "天空、海面、车漆和路面亮度协调进入蓝调傍晚，未出现显眼的新阴影跳动。",
+      "final_verdict": "pass",
+      "selected": "first",
+      "final_visual_note": "蓝调傍晚画面达到这条海岸镜头的技术自审。地理时刻和精确太阳位置未验证。",
+      "repair_note": null,
+      "first_conditioned_reference": null,
+      "repair_conditioned_reference": null,
+      "attempts": {
+        "first": {
+          "master": "coast",
+          "order": "time-01",
+          "attempt": "first",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.018803662032343446,
+            "activation_rmse_after": 0.017181934178634714,
+            "equivalent_error": 3.1155517052523785e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "4d6253802cc3e8ce597ccba64ae23e6ca1a14ed747b85b6c6ab08d0dd24f5480",
+          "native_encoded_job": "e98531ad-6f3e-4453-97eb-6f7a4ea51e60",
+          "native_decoded_job": "5ef9405b-3a44-4fea-b805-91fedae3bec7",
+          "native_encoded_graph_s": 2.822,
+          "native_decoded_graph_s": 3.76,
+          "vae_local_encode_s": 8.82,
+          "vae_local_decode_s": 5.779,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 15.306,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/time-01-first.mp4",
+          "video_sha256": "2c4b0cb67e9e01e7ba1ba2bccd36609815e28747060f5078c31ff278db2d307c",
+          "audio_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "hypit_build_id": "bld_20261203T052204489Z_5B9B5A9283",
+          "hypit_build_s": 3.819,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 35.156,
+              "p95": 35.757
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 3.131,
+              "p95": 3.215
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 37.034,
+              "p95": 37.739
+            },
+            "protected_outside": {
+              "frames": 0,
+              "median": null,
+              "p95": null
+            },
+            "semantic_guards": {},
+            "whole_frame_luma": {
+              "source": 121.148,
+              "edited": 82.469
+            }
+          },
+          "guide_preparation_s": 3.686,
+          "guide_control_sha256": "fb38988f175c87add913fcc5b0906694471ccf14bb6f1f6bd59d994bd6946209",
+          "order_operation_sum_s": 22.811
+        }
+      }
+    },
+    "time-02": {
+      "category": "时间",
+      "source_master": "coast",
+      "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "target": "海岸白天转日出方向暖光，投影、地平线和车漆同向",
+      "first_visual_verdict": "fail",
+      "first_visual_note": "右侧暖天际线可辨，路面和车身仍像同一白天，日出方向缺少光影证据。",
+      "final_verdict": "fail",
+      "selected": "repair",
+      "final_visual_note": "接地附近有了方向变化，日出仍不够明确，原白天光向和车身反射没有完整协调。",
+      "repair_note": "按原车轮接地位置加入受控方向阴影并加强低位暖天际线。",
+      "first_conditioned_reference": null,
+      "repair_conditioned_reference": null,
+      "attempts": {
+        "first": {
+          "master": "coast",
+          "order": "time-02",
+          "attempt": "first",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.007526153723208671,
+            "activation_rmse_after": 0.006911438464792333,
+            "equivalent_error": 2.8020122059407848e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "f2cfa83fb4d564a206e3fb31a320a7f1d124af71920eb24d6b590c16aa1ec01c",
+          "native_encoded_job": "e48fb418-8dea-4778-a986-0d6f91c7fb42",
+          "native_decoded_job": "cc974d3a-3943-451f-af88-d89900e8299a",
+          "native_encoded_graph_s": 2.998,
+          "native_decoded_graph_s": 2.815,
+          "vae_local_encode_s": 9.402,
+          "vae_local_decode_s": 4.766,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 14.963,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/time-02-first.mp4",
+          "video_sha256": "208c8a81edf29d5591cb2b3123163ecb13bc816b15d731bb0473b5e7b9608261",
+          "audio_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "hypit_build_id": "bld_20261203T052209613Z_CA0FEA0A44",
+          "hypit_build_s": 3.753,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 9.477,
+              "p95": 9.58
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 2.238,
+              "p95": 2.416
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 10.157,
+              "p95": 10.271
+            },
+            "protected_outside": {
+              "frames": 0,
+              "median": null,
+              "p95": null
+            },
+            "semantic_guards": {},
+            "whole_frame_luma": {
+              "source": 121.148,
+              "edited": 114.049
+            }
+          },
+          "guide_preparation_s": 3.937,
+          "guide_control_sha256": "a5e02e296414844c873c7384092b88b7cb20d0755aeffdfcee5151df6404e430",
+          "order_operation_sum_s": 22.653
+        },
+        "repair": {
+          "master": "coast",
+          "order": "time-02",
+          "attempt": "repair",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.0078179267179449,
+            "activation_rmse_after": 0.007245969139851432,
+            "equivalent_error": 2.796567590782756e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "5e5f358283b78e337285d4486d58fcbab8eef6f7b0df7eee6826e05300f5914c",
+          "native_encoded_job": "28479e89-37d0-4552-be0b-73cc30b5b1cc",
+          "native_decoded_job": "a8faf1a5-6ead-44d5-824a-a85bdea51b55",
+          "native_encoded_graph_s": 3.01,
+          "native_decoded_graph_s": 2.819,
+          "vae_local_encode_s": 15.329,
+          "vae_local_decode_s": 7.588,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 24.209,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/time-02-repair.mp4",
+          "video_sha256": "6033bade55625505bfa6bb295e478a3cb8b65e3a12df04e18b7184f8bb36a26f",
+          "audio_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "hypit_build_id": "bld_20261203T052556486Z_AC0EEEF3BB",
+          "hypit_build_s": 4.963,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 10.167,
+              "p95": 10.312
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 2.259,
+              "p95": 2.333
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 10.87,
+              "p95": 11.047
+            },
+            "protected_outside": {
+              "frames": 0,
+              "median": null,
+              "p95": null
+            },
+            "semantic_guards": {},
+            "whole_frame_luma": {
+              "source": 121.148,
+              "edited": 114.433
+            }
+          },
+          "guide_preparation_s": 3.057,
+          "guide_control_sha256": "c29e8907e286e92e1fb0fdf7db92f63c878b3bcdd30d6570c059414cad9b79a0",
+          "order_operation_sum_s": 32.229
+        }
+      }
+    },
+    "time-03": {
+      "category": "时间",
+      "source_master": "forest",
+      "source_sha256": "26baa1e294d6fc2e72f27667a0bec58ace26831fd14773b825d5cd94d2804741",
+      "target": "林间小屋转入夜，窗灯照亮邻近路面，人物和原车运动保留",
+      "first_visual_verdict": "fail",
+      "first_visual_note": "画面已明显变暗，但林间车前有硬边圆形光斑，蓝色溢光影响夜间真实性。",
+      "final_verdict": "fail",
+      "selected": "repair",
+      "final_visual_note": "圆斑变弱但边缘与明显蓝色闪光仍在，未达到自然入夜的整片标准。",
+      "repair_note": "压低过曝砂石光斑和蓝色溢光，保留木屋暖窗灯与原车运动。",
+      "first_conditioned_reference": null,
+      "repair_conditioned_reference": null,
+      "attempts": {
+        "first": {
+          "master": "forest",
+          "order": "time-03",
+          "attempt": "first",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.020632129981211184,
+            "activation_rmse_after": 0.01932722027934553,
+            "equivalent_error": 2.918000093984907e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "2436f553209c0147564acd72eb8abdd86d103fbe05b04940c99a2ab857ce2297",
+          "native_encoded_job": "e44d97f6-12ec-4aac-a01a-5cb15f92e74e",
+          "native_decoded_job": "d4aeb896-f834-4c7a-9b04-9db37be5fb33",
+          "native_encoded_graph_s": 3.123,
+          "native_decoded_graph_s": 3.799,
+          "vae_local_encode_s": 11.42,
+          "vae_local_decode_s": 6.675,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 18.883,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/time-03-first.mp4",
+          "video_sha256": "12b546f2240d9eb7ffb9f264d96e4ff5fcd09ca8dbb41d36b6780d2a071500ae",
+          "audio_pcm_sha256": "81692135f61162beb825446f4052d61eda5423dbdd72676034afa7aee973d8c0",
+          "hypit_build_id": "bld_20261203T052215044Z_5CFB579A7B",
+          "hypit_build_s": 3.986,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 45.663,
+              "p95": 51.258
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 4.821,
+              "p95": 5.432
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 47.908,
+              "p95": 53.853
+            },
+            "protected_outside": {
+              "frames": 0,
+              "median": null,
+              "p95": null
+            },
+            "semantic_guards": {},
+            "whole_frame_luma": {
+              "source": 86.969,
+              "edited": 36.46
+            }
+          },
+          "guide_preparation_s": 3.253,
+          "guide_control_sha256": "3bf931e9b8bd04b899916fe4a772919974c2fc1609041ad6e4900e8b766b4c7b",
+          "order_operation_sum_s": 26.122
+        },
+        "repair": {
+          "master": "forest",
+          "order": "time-03",
+          "attempt": "repair",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.02320952813956799,
+            "activation_rmse_after": 0.021732479248590265,
+            "equivalent_error": 2.697866148537731e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "492aa04729fffdb4ae2633455bf23efac3d9fd9e43f6c11243cdf86e9598be9d",
+          "native_encoded_job": "7bb56988-de97-44b6-ab9f-f3fe9e72e2b3",
+          "native_decoded_job": "6371e7da-11e4-41eb-b528-29ba0f8e57b3",
+          "native_encoded_graph_s": 2.973,
+          "native_decoded_graph_s": 3.8,
+          "vae_local_encode_s": 14.355,
+          "vae_local_decode_s": 5.488,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 22.299,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/time-03-repair.mp4",
+          "video_sha256": "1fabd473759658fd7d4a2740a712970d4b454ffecd99b5ba8569ea2b9d22b75b",
+          "audio_pcm_sha256": "81692135f61162beb825446f4052d61eda5423dbdd72676034afa7aee973d8c0",
+          "hypit_build_id": "bld_20261203T052610558Z_E9F20B6CD4",
+          "hypit_build_s": 6.483,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 51.713,
+              "p95": 59.637
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 4.893,
+              "p95": 5.529
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 53.903,
+              "p95": 62.319
+            },
+            "protected_outside": {
+              "frames": 0,
+              "median": null,
+              "p95": null
+            },
+            "semantic_guards": {},
+            "whole_frame_luma": {
+              "source": 86.969,
+              "edited": 30.658
+            }
+          },
+          "guide_preparation_s": 4.417,
+          "guide_control_sha256": "401f926283da0ca438f28ad7efce67d2d696e3144992d97281114b590f2f7d7f",
+          "order_operation_sum_s": 33.199
+        }
+      }
+    },
+    "environment-01": {
+      "category": "环境",
+      "source_master": "coast",
+      "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "target": "远景换雾河桥梁，遮挡与车窗反光协调",
+      "first_visual_verdict": "fail",
+      "first_visual_note": "远景换成河岸色调，但桥梁结构太细，护栏上仍露原海岸颜色。",
+      "final_verdict": "fail",
+      "selected": "repair",
+      "final_visual_note": "反射方向有细微变化，目标桥梁的地点特征依旧太弱，护栏附近仍有色带。",
+      "repair_note": "增补与供体对应的玻璃、漆面色彩响应，按原护栏约束。",
+      "first_conditioned_reference": null,
+      "repair_conditioned_reference": null,
+      "attempts": {
+        "first": {
+          "master": "coast",
+          "order": "environment-01",
+          "attempt": "first",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.03071038562578441,
+            "activation_rmse_after": 0.028652888804924805,
+            "equivalent_error": 2.480136065963201e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "0f70fbce2a4799b24fac7feb65a64ccd143a62aac87d94701274d506e390b128",
+          "native_encoded_job": "05fcfe99-91be-4c9f-b3a5-02907d4e0cac",
+          "native_decoded_job": "f9debe0f-6f4c-4fb7-9a5c-d4df5a1d8741",
+          "native_encoded_graph_s": 2.912,
+          "native_decoded_graph_s": 2.825,
+          "vae_local_encode_s": 9.281,
+          "vae_local_decode_s": 4.764,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 15.1,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/environment-01-first.mp4",
+          "video_sha256": "87aae17f1ccecab24586558c7f7cb45150e3b054ab06aa64c238b9a6630d1aae",
+          "audio_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "hypit_build_id": "bld_20261203T052214862Z_3C58AE7B37",
+          "hypit_build_s": 3.491,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 32.011,
+              "p95": 52.489
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 3.331,
+              "p95": 4.184
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 34.091,
+              "p95": 55.639
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.51,
+              "p95": 1.623
+            },
+            "semantic_guards": {
+              "guard_vehicle": {
+                "frames": 144,
+                "median": 2.021,
+                "p95": 2.182
+              },
+              "guard_road_barrier": {
+                "frames": 144,
+                "median": 1.493,
+                "p95": 1.609
+              }
+            },
+            "whole_frame_luma": {
+              "source": 121.148,
+              "edited": 124.269
+            }
+          },
+          "guide_preparation_s": 2.776,
+          "guide_control_sha256": "39edc3711b2fbe5fd94a6c74fe309777218ea524901b250909d9b10574906a65",
+          "order_operation_sum_s": 21.367
+        },
+        "repair": {
+          "master": "coast",
+          "order": "environment-01",
+          "attempt": "repair",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.023964458965930156,
+            "activation_rmse_after": 0.022484129821353407,
+            "equivalent_error": 2.40958005805203e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "a8e15712ef871d4aef0663ff04fed655cd8ff742fd1b08d301d9b9f948710ce0",
+          "native_encoded_job": "4d5ffb02-39c7-4bca-b55e-f20f91541d3c",
+          "native_decoded_job": "c3e37f64-2098-4997-959a-d92d90304fa5",
+          "native_encoded_graph_s": 2.918,
+          "native_decoded_graph_s": 2.825,
+          "vae_local_encode_s": 13.971,
+          "vae_local_decode_s": 4.686,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 22.577,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/environment-01-repair.mp4",
+          "video_sha256": "f97783185b4b24566870f88fe62a2e63e7e913df05db37665a04d36bec475197",
+          "audio_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "hypit_build_id": "bld_20261203T052603194Z_DA4F02EB73",
+          "hypit_build_s": 4.503,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 30.877,
+              "p95": 52.342
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 3.237,
+              "p95": 4.081
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 32.914,
+              "p95": 55.468
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.538,
+              "p95": 1.627
+            },
+            "semantic_guards": {
+              "guard_vehicle": {
+                "frames": 144,
+                "median": 2.063,
+                "p95": 2.248
+              },
+              "guard_road_barrier": {
+                "frames": 144,
+                "median": 1.278,
+                "p95": 1.345
+              },
+              "guard_driver": {
+                "frames": 144,
+                "median": 2.04,
+                "p95": 2.295
+              },
+              "guard_lamps": {
+                "frames": 144,
+                "median": 2.515,
+                "p95": 2.927
+              }
+            },
+            "whole_frame_luma": {
+              "source": 121.148,
+              "edited": 124.235
+            }
+          },
+          "guide_preparation_s": 2.412,
+          "guide_control_sha256": "7baf5536c36a31b50e74ac2198137bd1e44ea54bf68b5abc55477ff51dd0cec0",
+          "order_operation_sum_s": 29.492
+        }
+      }
+    },
+    "environment-02": {
+      "category": "环境",
+      "source_master": "coast",
+      "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "target": "远景换折板博物馆，建筑、护栏接缝和环境响应连贯",
+      "first_visual_verdict": "fail",
+      "first_visual_note": "折板博物馆能独立识别，建筑与护栏之间仍有蓝绿色的海面条带。",
+      "final_verdict": "fail",
+      "selected": "repair",
+      "final_visual_note": "建筑主体清楚，护栏上方异色接缝仍可见，建筑和车窗反光还没连起来。",
+      "repair_note": "缩小并柔化过渡区，针对边缘残留的青色做局部中和。",
+      "first_conditioned_reference": null,
+      "repair_conditioned_reference": null,
+      "attempts": {
+        "first": {
+          "master": "coast",
+          "order": "environment-02",
+          "attempt": "first",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.034183872529522104,
+            "activation_rmse_after": 0.03256725217966688,
+            "equivalent_error": 2.9397866141422924e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "103620e8f4af469b723afd3f6bbcefdc43aca32309a08884a91ea641aa52d7a7",
+          "native_encoded_job": "1b3bc538-1def-4e2a-ac18-31337426adb7",
+          "native_decoded_job": "728c1802-664d-4aea-8ff8-5feb9dd170e5",
+          "native_encoded_graph_s": 2.96,
+          "native_decoded_graph_s": 3.734,
+          "vae_local_encode_s": 8.918,
+          "vae_local_decode_s": 5.778,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 15.756,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/environment-02-first.mp4",
+          "video_sha256": "1b44a05581c4f5c0c3fa2c72c9c3d3eced20ed61e8669c605d2d9acc13e23f62",
+          "audio_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "hypit_build_id": "bld_20261203T052219705Z_66BAF6026E",
+          "hypit_build_s": 3.101,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 47.548,
+              "p95": 48.495
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 4.604,
+              "p95": 4.792
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 51.134,
+              "p95": 52.222
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.51,
+              "p95": 1.602
+            },
+            "semantic_guards": {
+              "guard_vehicle": {
+                "frames": 144,
+                "median": 2.016,
+                "p95": 2.257
+              },
+              "guard_road_barrier": {
+                "frames": 144,
+                "median": 1.487,
+                "p95": 1.587
+              }
+            },
+            "whole_frame_luma": {
+              "source": 121.148,
+              "edited": 106.279
+            }
+          },
+          "guide_preparation_s": 2.798,
+          "guide_control_sha256": "a430d8fb1f1b2ffa8da198d6d3a8ec1dc8d2ddf34b3b86bf18793aa282e4449f",
+          "order_operation_sum_s": 21.655
+        },
+        "repair": {
+          "master": "coast",
+          "order": "environment-02",
+          "attempt": "repair",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.034086460234535966,
+            "activation_rmse_after": 0.0324773599082218,
+            "equivalent_error": 2.8465638568508922e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "023ea2c31848f7e080fb62b08d5e080d0da7816e17dfe6a62c359d1452bcfd81",
+          "native_encoded_job": "7a0956ac-04ea-49c6-94af-c576c93b1e04",
+          "native_decoded_job": "5e6ea683-8df4-487b-9ff2-449f4e834ae1",
+          "native_encoded_graph_s": 2.959,
+          "native_decoded_graph_s": 3.73,
+          "vae_local_encode_s": 8.812,
+          "vae_local_decode_s": 5.986,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 16.721,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/environment-02-repair.mp4",
+          "video_sha256": "76c8c41000c96fe0a86d83428de3121d761cd90f9be387b60418c79195dc237c",
+          "audio_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "hypit_build_id": "bld_20261203T052609578Z_CAC5AEC0B5",
+          "hypit_build_s": 5.412,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 47.459,
+              "p95": 48.404
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 4.539,
+              "p95": 4.722
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 51.015,
+              "p95": 52.04
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.564,
+              "p95": 1.656
+            },
+            "semantic_guards": {
+              "guard_vehicle": {
+                "frames": 144,
+                "median": 2.066,
+                "p95": 2.23
+              },
+              "guard_road_barrier": {
+                "frames": 144,
+                "median": 1.544,
+                "p95": 1.64
+              }
+            },
+            "whole_frame_luma": {
+              "source": 121.148,
+              "edited": 106.343
+            }
+          },
+          "guide_preparation_s": 2.901,
+          "guide_control_sha256": "cba45d594923165d85bebe3889d4d70be7d2d64e0358cc85ba33364546c5a291",
+          "order_operation_sum_s": 25.034
+        }
+      }
+    },
+    "environment-03": {
+      "category": "环境",
+      "source_master": "coast",
+      "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "target": "远景换渡轮出口，车辆仍沿用原轨迹且舱口和反光连贯",
+      "first_visual_verdict": "fail",
+      "first_visual_note": "渡轮舱体清楚可辨，护栏近景和车身蓝窗仍像原海岸光照。",
+      "final_verdict": "fail",
+      "selected": "repair",
+      "final_visual_note": "增加了玻璃和肩线反射响应，舱口与海岸护栏同框仍像分层叠放，未过空间一致性。",
+      "repair_note": "使用带车窗和肩线环境色响应的受控引导重新交付。",
+      "first_conditioned_reference": null,
+      "repair_conditioned_reference": null,
+      "attempts": {
+        "first": {
+          "master": "coast",
+          "order": "environment-03",
+          "attempt": "first",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.034600361350721344,
+            "activation_rmse_after": 0.03354600866730055,
+            "equivalent_error": 2.4133036041762423e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "5cecd37569a413466665237be0641763732c3f9b7a64065ec0b68cb0ec991c8f",
+          "native_encoded_job": "fb300526-e993-4ef1-a29e-bacc4a657a60",
+          "native_decoded_job": "e2b38f82-8279-4ba7-a7ad-89b2ea539ace",
+          "native_encoded_graph_s": 3.104,
+          "native_decoded_graph_s": 2.835,
+          "vae_local_encode_s": 12.06,
+          "vae_local_decode_s": 4.678,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 17.825,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/environment-03-first.mp4",
+          "video_sha256": "0a02c53fd253cb54003aaf8b64296b372df63cc43479f3ddc2425ab307b57093",
+          "audio_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "hypit_build_id": "bld_20261203T052223996Z_6572410269",
+          "hypit_build_s": 3.382,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 46.466,
+              "p95": 84.665
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 4.769,
+              "p95": 6.882
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 50.05,
+              "p95": 90.343
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.572,
+              "p95": 1.668
+            },
+            "semantic_guards": {
+              "guard_vehicle": {
+                "frames": 144,
+                "median": 2.107,
+                "p95": 2.336
+              },
+              "guard_road_barrier": {
+                "frames": 144,
+                "median": 1.554,
+                "p95": 1.65
+              }
+            },
+            "whole_frame_luma": {
+              "source": 121.148,
+              "edited": 107.548
+            }
+          },
+          "guide_preparation_s": 2.888,
+          "guide_control_sha256": "2dd64a810423755984996274b333ac1e377887065c481a4db5ba686739090ff5",
+          "order_operation_sum_s": 24.095
+        },
+        "repair": {
+          "master": "coast",
+          "order": "environment-03",
+          "attempt": "repair",
+          "weight": {
+            "applied_rank": 3,
+            "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+            "activation_rmse_before": 0.028809758862968306,
+            "activation_rmse_after": 0.028091982255020836,
+            "equivalent_error": 2.600470962871304e-08,
+            "production_weights_written": false
+          },
+          "raw_candidate_sha256": "bdc9236a0581ffcc765f122a0c730680c40897e687ec3bda235425088584897e",
+          "native_encoded_job": "53338344-de96-4d35-b1b0-c57717c10f16",
+          "native_decoded_job": "c0507d27-46b5-48ab-b48a-84931e8a118d",
+          "native_encoded_graph_s": 3.158,
+          "native_decoded_graph_s": 2.824,
+          "vae_local_encode_s": 14.773,
+          "vae_local_decode_s": 4.68,
+          "encode_cache_hit": false,
+          "decode_cache_hit": false,
+          "draw_ready_wall_s": 21.637,
+          "pre_hypit_guards_exact": true,
+          "preview_file": "media/environment-03-repair.mp4",
+          "video_sha256": "7db0bd532e0e255757767c913880e7c1f04071ad5659c522a8530831dc6f06cc",
+          "audio_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+          "hypit_build_id": "bld_20261203T052617298Z_361960824D",
+          "hypit_build_s": 4.667,
+          "technical": {
+            "frames": 144,
+            "audio_matches": true,
+            "native_support_frames": 144,
+            "guidance_distance_source": {
+              "frames": 144,
+              "median": 44.549,
+              "p95": 83.974
+            },
+            "guidance_distance_output": {
+              "frames": 144,
+              "median": 4.453,
+              "p95": 6.548
+            },
+            "changed_where_editable": {
+              "frames": 144,
+              "median": 47.931,
+              "p95": 89.521
+            },
+            "protected_outside": {
+              "frames": 144,
+              "median": 1.544,
+              "p95": 1.644
+            },
+            "semantic_guards": {
+              "guard_vehicle": {
+                "frames": 144,
+                "median": 2.052,
+                "p95": 2.235
+              },
+              "guard_driver": {
+                "frames": 144,
+                "median": 2.048,
+                "p95": 2.252
+              },
+              "guard_lamps": {
+                "frames": 144,
+                "median": 2.52,
+                "p95": 2.821
+              },
+              "guard_road_barrier": {
+                "frames": 144,
+                "median": 1.28,
+                "p95": 1.342
+              }
+            },
+            "whole_frame_luma": {
+              "source": 121.148,
+              "edited": 107.57
+            }
+          },
+          "guide_preparation_s": 3.302,
+          "guide_control_sha256": "b500d19d8ec06bf7a3673772fd87bbee31552698e09c9ffd7a894f1d1aeb2851",
+          "order_operation_sum_s": 29.606
+        }
+      }
+    }
+  },
+  "shared_masters": {
+    "coast": {
+      "src_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "prepares_vae_encode": "1d311ee1-bb3a-45ec-bf58-8aefdecb4361",
+      "prepares_vae_decode": "b850be75-bbe8-4e71-bcd7-b5bfbddd4f01",
+      "encode_client_s": 13.573,
+      "decode_client_s": 4.64
+    },
+    "cabin-a": {
+      "src_sha256": "1e07c15725dfc4a958a086fc33025a678b4f9b68ac15bc92cfa6bc4409ea3f13",
+      "prepares_vae_encode": "8307ca72-d53a-4252-a159-c09ff3e3bab7",
+      "prepares_vae_decode": "c34b1f51-d9b0-43b0-bc0c-ce75a5eb611b",
+      "encode_client_s": 9.463,
+      "decode_client_s": 5.658
+    },
+    "cabin-b": {
+      "src_sha256": "282ce775bd3c825b78405179137ab277018326ce3c9c10880e9e407411d61a09",
+      "prepares_vae_encode": "520a0f04-430e-4abc-9201-9452803b08dd",
+      "prepares_vae_decode": "422fdfcd-302a-4504-9d03-44fdcbe02cfa",
+      "encode_client_s": 8.855,
+      "decode_client_s": 4.999
+    },
+    "forest": {
+      "src_sha256": "26baa1e294d6fc2e72f27667a0bec58ace26831fd14773b825d5cd94d2804741",
+      "prepares_vae_encode": "7dc58f5b-6e85-4888-9abb-f364d8fd0996",
+      "prepares_vae_decode": "3a692d89-3c6a-40be-a8fb-f0977e6de1a2",
+      "encode_client_s": 15.943,
+      "decode_client_s": 5.635
+    }
+  },
+  "by_category_stage_s_definition": "sum of each order planning guide render, H3 VAE client and compose wall, and Hypit build. It excludes separate reference jobs and shared master preparation. Concurrent tasks do not sum to batch wall.",
+  "time_exclusions": "Head/person/environment historic donor creation, independent human or business approval not timed.",
+  "batch_first_render_and_hypit_wall_s": 161.355,
+  "batch_repair_render_and_hypit_wall_s": 124.815,
+  "original_100_files_written": 0,
+  "review_method": "Agent visual review scans nine equidistant/focal chronological source/guide/actual frames per attempt, plus 144-frame decoded comparison and sound-track checks. One reviewer and one pilot batch.",
+  "acceptance_is_business_delivery": false
+}

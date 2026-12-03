@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四母版混合订单审片</title>
+<style>
+body{margin:0 auto;padding:24px;max-width:1320px;background:#132334;color:#e9f3fa;font:16px/1.5 system-ui,sans-serif}
+a{color:#b1dbff} h3{margin:0}span{font-size:13px;color:#d6eaff}
+table{width:100%;border-collapse:collapse}td,th{padding:.45em;text-align:left;border-bottom:1px solid #47627e}
+img,video{width:100%;border-radius:6px;display:block}.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:12px;margin:16px 0}
+article{padding:12px;background:#1c3248;border-radius:8px}section{margin-top:28px}
+</style><h1>四母版混合订单审片</h1>
+<p>每类 3 个订单。单条片长 6 秒。页内视频为真实 Hypit 输出，按订单标注审看结论。</p>
+<table><tr><th>订单</th><th>首过</th><th>返工</th><th>最终通过</th><th>首轮／返工工序秒</th><th>VAE 作业</th><th>H3 参考</th></tr><tr><td>车型</td><td>0/3</td><td>1</td><td>0/3</td><td>97.6 / 24.2</td><td>4 编＋4 解</td><td>2</td></tr><tr><td>人物</td><td>1/3</td><td>2</td><td>2/3</td><td>63.3 / 48.2</td><td>5 编＋5 解</td><td>0</td></tr><tr><td>时间</td><td>1/3</td><td>2</td><td>1/3</td><td>71.6 / 65.4</td><td>5 编＋5 解</td><td>0</td></tr><tr><td>环境</td><td>0/3</td><td>3</td><td>0/3</td><td>67.1 / 84.1</td><td>6 编＋6 解</td><td>0</td></tr></table>
+<p>各类工序秒是逐单加总，公共母版准备和两次车型参考另计。<a href="evidence/summary.json">逐单回执与首审记录</a></p>
+<section><h2>车型</h2><a href="evidence/model-same-time.jpg">
+<img src="evidence/model-same-time.jpg" loading="lazy" alt="车型的1.29秒和5.58秒同秒对照"></a>
+<div class="clips"><article><h3>model-01 <span>未通过 · 研究对照</span></h3>
+<p>四门轿车，整段跟住原车轴、车道和运镜</p><video controls playsinline preload="none" src="media/model-01-first.mp4"></video>
+<p>有效编辑只覆盖 23 帧，1.29 秒到 5.58 秒车型不连贯。</p><p><a href="media/master-coast.mp4">海岸银灰车原片</a></p></article><article><h3>model-02 <span>未通过 · 研究对照</span></h3>
+<p>旅行跑车，整段保持长车顶与后侧窗外形</p><video controls playsinline preload="none" src="media/model-02-first.mp4"></video>
+<p>旅行跑车特征只在后段出现，轴距和前脸仍由原车占据。</p><p><a href="media/master-coast.mp4">海岸银灰车原片</a></p></article><article><h3>model-03 <span>未通过 · 研究对照</span></h3>
+<p>银色紧凑 SUV，前后轮落地且整段车型一致</p><video controls playsinline preload="none" src="media/model-03-repair.mp4"></video>
+<p>后段 SUV 识别更清楚，车头残影减弱。前段仍是原跑车，早晚视角过渡未通过。</p><p><a href="media/master-coast.mp4">海岸银灰车原片</a> · <a href="media/model-03-first.mp4">首轮 MP4</a> · <a href="media/model-03-repair.mp4">返工 MP4</a></p></article></div></section><section><h2>人物</h2><a href="evidence/person-same-time.jpg">
+<img src="evidence/person-same-time.jpg" loading="lazy" alt="人物的1.29秒和5.58秒同秒对照"></a>
+<div class="clips"><article><h3>person-01 <span>本轮审看通过</span></h3>
+<p>右驾座舱 A 插入归档虚构女副驾，并保留驾驶员</p><video controls playsinline preload="none" src="media/person-01-first.mp4"></video>
+<p>固定座舱的同姿态女副驾通过本轮技术自审。跨角度与跨镜头身份不在本单范围。</p><p><a href="media/master-cabin-a.mp4">右驾座舱 A原片</a></p></article><article><h3>person-02 <span>本轮审看通过</span></h3>
+<p>右驾座舱 B 插入归档虚构男副驾，并保留驾驶员</p><video controls playsinline preload="none" src="media/person-02-repair.mp4"></video>
+<p>发顶水平白边缩小，男副驾身份可辨，原司机与方向盘动作保留。按固定机位研究样片通过。</p><p><a href="media/master-cabin-b.mp4">右驾座舱 B原片</a> · <a href="media/person-02-first.mp4">首轮 MP4</a> · <a href="media/person-02-repair.mp4">返工 MP4</a></p></article><article><h3>person-03 <span>未通过 · 研究对照</span></h3>
+<p>在座舱 A 交付第三位可辨的虚构身份，发际线、下颌和肩线连续</p><video controls playsinline preload="none" src="media/person-03-first.mp4"></video>
+<p>重新制作后仍有明显白色领口边、面部模糊。首轮片用于对照，第三位身份未过。</p><p><a href="media/master-cabin-a.mp4">右驾座舱 A原片</a> · <a href="media/person-03-first.mp4">首轮 MP4</a> · <a href="media/person-03-repair.mp4">返工 MP4</a></p></article></div></section><section><h2>时间</h2><a href="evidence/time-same-time.jpg">
+<img src="evidence/time-same-time.jpg" loading="lazy" alt="时间的1.29秒和5.58秒同秒对照"></a>
+<div class="clips"><article><h3>time-01 <span>本轮审看通过</span></h3>
+<p>海岸白天转蓝调傍晚，海面、车漆和天空亮度协调</p><video controls playsinline preload="none" src="media/time-01-first.mp4"></video>
+<p>蓝调傍晚画面达到这条海岸镜头的技术自审。地理时刻和精确太阳位置未验证。</p><p><a href="media/master-coast.mp4">海岸银灰车原片</a></p></article><article><h3>time-02 <span>未通过 · 研究对照</span></h3>
+<p>海岸白天转日出方向暖光，投影、地平线和车漆同向</p><video controls playsinline preload="none" src="media/time-02-repair.mp4"></video>
+<p>接地附近有了方向变化，日出仍不够明确，原白天光向和车身反射没有完整协调。</p><p><a href="media/master-coast.mp4">海岸银灰车原片</a> · <a href="media/time-02-first.mp4">首轮 MP4</a> · <a href="media/time-02-repair.mp4">返工 MP4</a></p></article><article><h3>time-03 <span>未通过 · 研究对照</span></h3>
+<p>林间小屋转入夜，窗灯照亮邻近路面，人物和原车运动保留</p><video controls playsinline preload="none" src="media/time-03-repair.mp4"></video>
+<p>圆斑变弱但边缘与明显蓝色闪光仍在，未达到自然入夜的整片标准。</p><p><a href="media/master-forest.mp4">林间红车原片</a> · <a href="media/time-03-first.mp4">首轮 MP4</a> · <a href="media/time-03-repair.mp4">返工 MP4</a></p></article></div></section><section><h2>环境</h2><a href="evidence/environment-same-time.jpg">
+<img src="evidence/environment-same-time.jpg" loading="lazy" alt="环境的1.29秒和5.58秒同秒对照"></a>
+<div class="clips"><article><h3>environment-01 <span>未通过 · 研究对照</span></h3>
+<p>远景换雾河桥梁，遮挡与车窗反光协调</p><video controls playsinline preload="none" src="media/environment-01-repair.mp4"></video>
+<p>反射方向有细微变化，目标桥梁的地点特征依旧太弱，护栏附近仍有色带。</p><p><a href="media/master-coast.mp4">海岸银灰车原片</a> · <a href="media/environment-01-first.mp4">首轮 MP4</a> · <a href="media/environment-01-repair.mp4">返工 MP4</a></p></article><article><h3>environment-02 <span>未通过 · 研究对照</span></h3>
+<p>远景换折板博物馆，建筑、护栏接缝和环境响应连贯</p><video controls playsinline preload="none" src="media/environment-02-repair.mp4"></video>
+<p>建筑主体清楚，护栏上方异色接缝仍可见，建筑和车窗反光还没连起来。</p><p><a href="media/master-coast.mp4">海岸银灰车原片</a> · <a href="media/environment-02-first.mp4">首轮 MP4</a> · <a href="media/environment-02-repair.mp4">返工 MP4</a></p></article><article><h3>environment-03 <span>未通过 · 研究对照</span></h3>
+<p>远景换渡轮出口，车辆仍沿用原轨迹且舱口和反光连贯</p><video controls playsinline preload="none" src="media/environment-03-repair.mp4"></video>
+<p>增加了玻璃和肩线反射响应，舱口与海岸护栏同框仍像分层叠放，未过空间一致性。</p><p><a href="media/master-coast.mp4">海岸银灰车原片</a> · <a href="media/environment-03-first.mp4">首轮 MP4</a> · <a href="media/environment-03-repair.mp4">返工 MP4</a></p></article></div></section>
