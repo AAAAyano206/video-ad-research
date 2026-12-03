@@ -1,0 +1,52 @@
+{
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "anchor_sha256": "b5c76159fbae11a7ed6b1bc445e28ab5e9ccf7781453c8af35a5d19f6fa29e6b",
+  "anchor_frame": 134,
+  "anchor_seconds": 5.583333333333333,
+  "extract_frame": 48,
+  "seed": 2012134,
+  "mode": "png",
+  "prompt": "Photographic car lighting test matching <Picture 1>, same viewpoint, size, silver coupe body, fixed seaside environment, dry ground and the same ambient daylight. Put an out-of-frame very broad, softly diffused white reflector to camera left to add visibly brighter soft white light to the dark silver driver-side door and shoulder. Preserve local chrome detail, neutral silver paint, clear glass, tire contact and the shape of the car. Keep light on the original sky, horizon, asphalt and road barrier unchanged. Automotive photography reference, show both wheels completely, no color grade, no moving camera.",
+  "worker": 2,
+  "frames": 158,
+  "width": 384,
+  "height": 256,
+  "steps": 4,
+  "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+  "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+  "decoded_output": "png",
+  "reference_input": "one mother PNG, no reference video",
+  "task": "1db4331ab920587b8e964f90a53684e3",
+  "prompt_id": "98ad8fe4-f86d-405e-8000-36fbf78b8e0a",
+  "provider": "ModelArts",
+  "completed": true,
+  "graph_count": 1,
+  "graph_sha256": "de2327c33a553dbaca031af1cd2743dd6468ba0394c8fb5b6a81295dca5467db",
+  "output_sha256": "c3749ae60f112bee10a9d092c1f55bd19ec8711c72e07ede51bbaed8eeac1dfa",
+  "graph_execution_seconds": 17.308,
+  "elapsed_seconds_including_queue_and_transfer": 18.123,
+  "preflight": {
+    "physical_devices": [
+      2,
+      3
+    ],
+    "physical_free_bytes": [
+      60008955904,
+      64545095680
+    ],
+    "minimum_free_bytes_per_device": 59055800320,
+    "api_free_bytes": [
+      60906248192,
+      64548207104
+    ],
+    "queue_running": 0,
+    "queue_pending": 0,
+    "service_process_identity_verified": true
+  },
+  "production_processes_unchanged": true,
+  "reference_png_sha256": "c3749ae60f112bee10a9d092c1f55bd19ec8711c72e07ede51bbaed8eeac1dfa",
+  "local_transfer_wall_seconds": 20.062,
+  "source_kind": "original H3 Ref2VA image-conditioned video-model frame",
+  "new_reference_model_calls": 1,
+  "isolated_weights_modified": false
+}
