@@ -24,7 +24,7 @@ python research/fresh100/edit_batch.py pilot --masks "$WORK/structure/structure-
 python research/fresh100/edit_batch.py full --masks "$WORK/structure/structure-masks.npz" --workers 2 3
 python research/fresh100/delivery.py --master "$WORK/sources/master.mp4" --decoded "$WORK/decoded" --output "$WORK/delivery" --work "$WORK/hypit-work" --count 100
 python research/fresh100/review.py delivery --out "$WORK/review-delivery"
-python research/fresh100/package.py "$WORK" automotive-ad-early100-demo --quality "$WORK/review-delivery/review.json"
+python research/fresh100/package.py "$WORK" .research-archive/legacy-demos/automotive-ad-early100-demo --quality "$WORK/review-delivery/review.json"
 ```
 
 结构脚本为未能辨识的骨架或脸向留空。四单消融评估同一潜变量修改在加入结构与隔离权重后的变化。合成座舱的真实 VAE 对照用于测保护能力。原 H3 ControlNet 的真实视频画质及换人效果各需独立检验。

@@ -1,6 +1,8 @@
 # H3 潜空间编辑与 Hypit 工作台
 
-**当前演示是 1 条母版和 50 条潜空间变体。** 可按车型、车漆和环境筛选，在同一时点对比。派生订单由参数选取原 H3 视频 VAE 的潜变量，改完只解码车镜，Hypit 负责组片和原声绑定。[工作台](../automotive-ad-demo/index.html) · [可单独分享的离线演示](../automotive-ad-latent-demo/index.html) · [批量技术回执](../automotive-ad-latent-demo/batch-evidence.json)
+[当前离线工作台](../automotive-ad-offline-demo/index.html) 汇集各类实际样片。[九项质量复验](../research/quality-round/index.html) 提供代表成片和校验回执。
+
+下面的批量实验记录的是早期 **1 条母版和 50 条潜空间变体**。按原 H3 VAE 的潜变量选择供体，改完只解码车镜，Hypit 负责组片和原声绑定。[早期工作台](../automotive-ad-latent-demo/index.html) · [批量技术回执](../automotive-ad-latent-demo/batch-evidence.json)
 
 ## 批量实验怎样运行
 
@@ -11,7 +13,7 @@
 
 [批量代码](engine/latent_ad_batch.py) · [VAE 节点图](engine/latent_vae_remote.py) · [50 条同秒图](../automotive-ad-latent-demo/batch-comparison.jpg) · [耗时核算](evidence/latent-cost-audit/metrics.json)
 
-双击本目录的打开工作台命令会先打开潜空间样片。命令传入 --live 可启动已有的本地研究服务。历史真车、三维和提示语样批的链接需有原实验电脑上的媒体归档。服务保留已有任务入口和回执。本机缓存位于 `.runtime/jobs/` 和 `.runtime/archive/`，不进入 Git。旧的提示语对照素材及完整演示包已归档到根目录的 `.research-archive/`。
+双击本目录的打开工作台命令可查看离线样片。命令传入 --live 可启动已有的本地研究服务。历史真车、三维和提示语样批的链接需有原实验电脑上的媒体归档。服务保留已有任务入口和回执。本机缓存位于 `.runtime/jobs/` 和 `.runtime/archive/`，不进入 Git。旧的提示语对照素材及完整演示包已归档到根目录的 `.research-archive/`。
 
 ## 从旧母版替换一个镜头
 

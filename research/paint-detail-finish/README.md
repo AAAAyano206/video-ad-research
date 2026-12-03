@@ -4,7 +4,7 @@
 
 ## 审片入口
 
-本机仓库根目录 `automotive-ad-paint-detail-demo/index.html` 可同步播放共同母版、修前、修后和独立 H3 直出。逐色有反光、近侧灯缘、近侧镜壳、窗线的同秒放大图，也有一镜三色展示。离线 ZIP 位于 `.runtime/paint-detail-finish/publish/final/automotive-ad-paint-material-demo细节精修.zip`。
+本机归档 `.research-archive/legacy-demos/automotive-ad-paint-detail-demo/index.html` 可同步播放共同母版、修前、修后和独立 H3 直出。逐色有反光、近侧灯缘、近侧镜壳、窗线的同秒放大图，也有一镜三色展示。离线 ZIP 位于 `.runtime/paint-detail-finish/publish/final/automotive-ad-paint-material-demo细节精修.zip`。
 
 [红车四处放大](evidence/red-four-details.jpg) · [蓝车四处放大](evidence/blue-four-details.jpg) · [绿车四处放大](evidence/green-four-details.jpg) · [母版描边示意](evidence/masks.jpg)
 

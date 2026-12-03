@@ -8,7 +8,7 @@
 
 ## 固定输入和方法
 
-- 归档：工程根目录 `h3_phase1_1_96pct_reproduction_v2.tar.gz`，SHA-256 为 `7b82d7b5990e3c1023eee8e7442635eeab5e124acc41b0579db9a337d88eb69c`。
+- 归档：工程根目录下的 `.research-archive/collaborator-inputs/h3_phase1_1_96pct_reproduction_v2.tar.gz`，SHA-256 为 `7b82d7b5990e3c1023eee8e7442635eeab5e124acc41b0579db9a337d88eb69c`。
 - 图像供体：包内 `figures/phase1_1_l49_s1_g15.png`，SHA-256 为 `2c9df5da07a1a5e11ed44ea97ab7c422b218b3ba2342c7936a13f40955e66327`。
 - 取色区：1024×1024 图像上的固定后侧围漆面多边形 `[(720,430),(780,420),(790,460),(750,485),(715,475)]`。该区域位于后轮上方、车内开口之后、尾灯左侧，并避开白色高光。
 - 取色口径：在固定 ROI 内保留 HSV 饱和度至少 66、明度至少 24 的像素，沿用 R2 的饱和度平方加权色相直方图和 ±7 色相支持窗口。

@@ -1,0 +1,36 @@
+# 实验与证据目录
+
+[九项质量复验](quality-round/README.md) 汇总当前通过的代表成片、对应回执和适用条件。[进展账本](../PROJECT_PROGRESS.md) 按研究轮次登记结果。旧实验的数字按当时的母版和验收条件解读。
+
+## 按方向查证据
+
+| 方向 | 本轮复验 | 历史实验与批次 |
+| --- | --- | --- |
+| 车漆 | [百条严格复验](quality-round/body-paint/README.md) | [首批百条](fresh100/README.md) · [漆色和光色组合](paint-grid/README.md) · [同母版材质预演](paint-showcase/README.md) |
+| 人物 | [整段头颈及上身](quality-round/person/README.md) | [车内百条与遮挡](replacement-cabin-transfer/README.md) |
+| 轮毂 | [跟踪、接地与金属反光](quality-round/wheel-badge/README.md) | [同母版百条](replacement-wheel-batch/README.md) · [第二母版](replacement-wheel-transfer/README.md) |
+| 车标 | [盾形浮雕与反光](quality-round/wheel-badge/README.md) | [盾形车标百条](replacement-badge-batch/README.md) · [近景跟踪](replacement-badge-closeup/README.md) |
+| 车型 | [同侧视旅行车](quality-round/body-paint/README.md) | [多视角探索和整车样片](replacement-model-multiview/REPROJECTION.md) |
+| 环境 | [车窗与远景联动](quality-round/scene-weather/README.md) | [实景远景素材库](replacement-environment-library/README.md) |
+| 天气 | [雨后浅湿路](quality-round/scene-weather/README.md) | [海岸远雾百条](replacement-weather-batch/README.md) |
+| 光照 | [黄昏和定向路影](quality-round/light-lamp/README.md) | [车身补光百条](replacement-light-batch/README.md) |
+| 车灯 | [尾灯编解码及落地溢光](quality-round/light-lamp/README.md) | [隔离 CPU 编解码回执](quality-round/cpu-vae/README.md) |
+
+## 按技术问题查复现
+
+| 研究问题 | 入口 |
+| --- | --- |
+| 如何编辑原 H3 潜变量及隔离权重 | [局部潜变量](latent-paint/README.md) · [潜变量迁移](latent-transport/README.md) · [权重探针](weight-probe/README.md) |
+| 如何让模型读取白模、骨架、面部朝向和其他结构条件 | [结构控制](structure-controls/README.md) · [ControlNet 实验](controlnet/README.md) |
+| Hypit 如何处理时间线和原声 | [原生 Hypit](hypit-native/README.md) · [转场与局部构建](../lienyu-h3-ad-workbench/research-cards/README.md) |
+| 如何核算真实调用、时间和费用 | [用量和成本](cost-audit/README.md) · [混合订单先导验证](mixed-order-pilot/index.html) |
+| 怎么组织历史的三色返工试验 | [首轮三色返工](paint-retake/README.md) · [蓝车机盖](blue-hood-fix/README.md) · [漆面材质](paint-material-refine/README.md) · [部件细节](paint-detail-finish/README.md) |
+| 怎么诊断门板上的亮带和色块 | [反射 A/B](paint-physics-ab/README.md) · [B 方案分层](paint-b-refinement/README.md) · [门板强度](paint-b-door/README.md) · [分别写入底色和反光](paint-b-door-directions/README.md) · [窄亮带连续性](paint-b-band/README.md) |
+| 如何对照图像分支的协作者实验 | [图像调色复现](../lienyu-h3-ad-workbench/paint-qualification/image-palette-pilot/README.md) |
+
+## 演示与本机归档
+
+- [2026 年 12 月 3 日离线发布包](https://github.com/AAAAyano206/video-ad-research/releases) 保留历史发版样片。查看最新车漆百条请使用 [离线工作台](../automotive-ad-offline-demo/index.html)。
+- [早期 50 条潜空间工作台](../automotive-ad-latent-demo/index.html) 保留了当时的成片、质检问题和批量回执。
+- 原实验电脑的早期百条、三色返工、蓝车机盖、车漆材质和部件细节演示在 `.research-archive/legacy-demos/`。协作者输入在 `.research-archive/collaborator-inputs/`。这两个本机目录用于重放和取证。
+- `.runtime/` 保存运行产物、模型回执和实验输入。各复现脚本会声明所需的本机素材。

@@ -241,7 +241,7 @@ def main() -> None:
     parser.add_argument("--before", type=Path, default=LAB / "material-retakes" / "delivery")
     parser.add_argument("--direct", type=Path, default=LAB / "sources")
     parser.add_argument("--work", type=Path, default=ROOT / ".runtime" / "paint-retake" / "presentation")
-    parser.add_argument("--bundle", type=Path, default=ROOT / "automotive-ad-paint-retake-demo")
+    parser.add_argument("--bundle", type=Path, default=ROOT / ".research-archive/legacy-demos/automotive-ad-paint-retake-demo")
     parser.add_argument("--receipt", type=Path)
     parser.add_argument("--hypit-crf", type=int, choices=range(0, 24), metavar="0..23",
                         help="Optional local provider CRF for Hypit Normalize/Transform only.")

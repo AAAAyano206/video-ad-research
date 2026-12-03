@@ -19,7 +19,7 @@ import quality as qa
 shared = delivery.shared
 MASTER = base.MASTER
 BEFORE = B2/'publish/delivery/variants/variant-001.mp4'
-DIRECT = ROOT/'automotive-ad-paint-retake-demo/media/red-direct.mp4'
+DIRECT = ROOT/'.research-archive/legacy-demos/automotive-ad-paint-retake-demo/media/red-direct.mp4'
 FOCUS = 134
 
 

@@ -1,6 +1,6 @@
 # 汽车广告的潜空间编辑与 Hypit 流水线
 
-更新于 2026 年 12 月 3 日。[Word 研究手册](automotive-ad-research-report.docx) · [同母版百条研究与复现](research/paint-grid/README.md)
+更新于 2026 年 12 月 3 日。[本轮 Word](automotive-ad-variant-quality-round.docx) · [研究目录](research/README.md) · [冻结版研究手册](automotive-ad-research-report.docx)
 
 **目标**　尽量减少文生视频主模型调用，验证每天精细制作 5 条广告样片、流水线快速生成 800 条变体。变体可指定车型、人物、时间和环境。分别记录实际导出、技术验收和独立整片过审。
 
@@ -17,7 +17,9 @@
 
 ## 此前八项研究的归档基线
 
-已有 **7 类**取得各自 **1 条母版＋100 条实际派生视频**。车型现有同母版两条整车技术样片。当前数量只登记实际样片。技术筛查、视觉测试和独立业务验收分别入账。
+以下是九项复验开始前的基线。车漆当时的 17 条时序告警已在本轮复验结案，最终状态见上节。
+
+当时已有 **7 类**取得各自 **1 条母版＋100 条实际派生视频**。车型现有同母版两条整车技术样片。当前数量只登记实际样片。技术筛查、视觉测试和独立业务验收分别入账。
 
 | 方向 | 实际已证明 | 仍需的证据 |
 | --- | --- | --- |
@@ -148,7 +150,7 @@
 | 光照 | 100 个完整引导共 50 种灯位组合，实际全时线可辨 **4,950/4,950 对**，最弱可辨 **92/144 帧**。相同灯位只缩放功率，在本机仍保 **4,950 对**，留出亮度 P95 **0.787/255** | 50 锚能否取代 100 次编码要看实际 H3 画面，整景主光和阴影保持部件试验边界 |
 | 轮毂 | 基于三个造型的实际编码，用通用材质向量预测的留出误差中位 **90.0%**，逐造型校准仍 **81.1%** | 形状与材料反光继续逐单配对编码；不将预测节省计入批次机时 |
 
-[早段整车配准](research/replacement-model-multiview/README.md) · [环境反光颜色](research/replacement-environment-batch/README.md) · [人物脸部和潜变量插值](research/replacement-cabin-transfer/README.md) · [天气共享编码](research/replacement-weather-batch/README.md) · [光照百条引导](research/replacement-light-batch/README.md) · [轮毂潜变量复用试验](research/replacement-wheel-batch/evidence/latent-factorization-probe.json)
+[早段整车配准](research/replacement-model-multiview/REPROJECTION.md) · [环境反光颜色](research/replacement-environment-batch/README.md) · [人物脸部和潜变量插值](research/replacement-cabin-transfer/README.md) · [天气共享编码](research/replacement-weather-batch/README.md) · [光照百条引导](research/replacement-light-batch/README.md) · [轮毂潜变量复用试验](research/replacement-wheel-batch/evidence/latent-factorization-probe.json)
 
 **实际补充。** 两条不同雾形同时做独立编码与共享潜变量的对照，真实经原 H3 VAE 与 Hypit 后 **2/2** 通过同门槛，两个订单的新模型任务时间 **30.145→16.056 秒**。复用编码参考还需更大批验证。渡轮远景也实出了带颜色响应的版本，车窗与肩线目标区相对新引导的均差 **5.690→3.226**。同车型第二视角用白模加同款 H3 图真实跑出，场景保留，后轮出框，仍需针对摄像机布局重建参考。[天气实片对照](research/replacement-weather-batch/evidence/shared-actual-pilot.json) · [渡轮实片 A/B](research/replacement-environment-batch/evidence/surface-actual-comparison.jpg) · [晚段真实车型参考](research/replacement-model-geometry/evidence/late-h3-reference-comparison.jpg)
 
@@ -287,6 +289,8 @@
 **本轮同母版预演**　以银灰母版做实际潜变量换漆和隔离秩三。原 H3 Ref2VA 用同母版连续参考局部采样，先做曲面反光，再将海岸全景光照的亮度起伏写回原 H3 VAE 潜变量，最后用 Hypit 交付。独立 H3 只作材质对照，整体等质尚未验证。曲面版保留作同源控制。[实际试片和离线入口](research/paint-showcase/README.md)
 
 ## 首页研究步骤
+
+下表对应冻结版 Word 的历史数值。本轮报告的独立流程见 [九项质量复验流程](research/quality-round/report-flow.md)。
 
 第 2 页证据索引
 

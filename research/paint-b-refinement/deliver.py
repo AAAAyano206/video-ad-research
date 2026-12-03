@@ -20,7 +20,7 @@ WORK = ROOT/'.runtime/paint-b-refinement'
 MASTER = prior_delivery.MASTER
 OLD = prior_delivery.WORK/'publish/delivery/variants/variant-002.mp4'
 OLD_PROOF = HERE.parent/'paint-physics-ab/evidence/summary.json'
-DIRECT = ROOT/'automotive-ad-paint-retake-demo/media/red-direct.mp4'
+DIRECT = ROOT/'.research-archive/legacy-demos/automotive-ad-paint-retake-demo/media/red-direct.mp4'
 
 
 def verify(source, old, new):

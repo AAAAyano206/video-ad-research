@@ -4,7 +4,7 @@
 
 ## 本机完整审片
 
-仓库根目录「automotive-ad-blue-hood-demo」内有同步播放的 index.html。六秒完整四路 MP4 和机盖及轮毂、玻璃局部图在该目录。离线 ZIP 留在本机运行归档。仓库保留最新图证、代码和回执。
+本机归档 `.research-archive/legacy-demos/automotive-ad-blue-hood-demo/index.html` 支持同步播放。六秒完整四路 MP4 和机盖及轮毂、玻璃局部图在该目录。离线 ZIP 留在本机运行归档。仓库保留最新图证、代码和回执。
 
 [机盖五时点同秒图](evidence/closeup.jpg) · [共同母版、修前、修后和 H3 直生全帧](evidence/full-frame.jpg) · [玻璃和轮毂同秒局部](evidence/protection.jpg)
 

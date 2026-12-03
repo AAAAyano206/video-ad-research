@@ -219,7 +219,7 @@ def main() -> None:
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--raw", type=Path, default=WORK / "selected/blue.mp4")
     cli.add_argument("--work", type=Path, default=WORK / "presentation")
-    cli.add_argument("--bundle", type=Path, default=ROOT / "automotive-ad-blue-hood-demo")
+    cli.add_argument("--bundle", type=Path, default=ROOT / ".research-archive/legacy-demos/automotive-ad-blue-hood-demo")
     cli.add_argument("--receipt", type=Path)
     args = cli.parse_args()
     raw, work, bundle = [value.expanduser().resolve() for value in (args.raw, args.work, args.bundle)]

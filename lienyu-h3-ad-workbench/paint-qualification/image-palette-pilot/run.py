@@ -141,7 +141,7 @@ def make_triptych(donor: np.ndarray, archived: np.ndarray, candidate: np.ndarray
 
 
 def main() -> None:
-    archive = PROJECT / "h3_phase1_1_96pct_reproduction_v2.tar.gz"
+    archive = PROJECT / ".research-archive" / "collaborator-inputs" / "h3_phase1_1_96pct_reproduction_v2.tar.gz"
     runs = R2 / "results" / "runs"
     source = runs / f"{CASE}--base" / "video.mp4"
     archived_dir = runs / f"{CASE}--annotated"

@@ -291,7 +291,7 @@ def main() -> None:
     parser.add_argument(
         "--archive",
         type=Path,
-        default=repository_root / f"{PACKAGE_NAME}.tar.gz",
+        default=repository_root / ".research-archive" / "collaborator-inputs" / f"{PACKAGE_NAME}.tar.gz",
         help="Path to the supplied donor archive.",
     )
     parser.add_argument(
