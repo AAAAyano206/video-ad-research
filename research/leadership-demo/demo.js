@@ -211,6 +211,13 @@ function initialize() {
     }));
     find('cost-note').textContent = manifest.cost.note;
   }
+  if (manifest.reference) {
+    const {files, elapsed} = manifest.reference;
+    find('h3-example-source').src = `assets/${files.source}`;
+    find('h3-example-result').src = `assets/${files.reference}`;
+    find('h3-example-receipt').textContent = `ModelArts 原 H3 Ref2VA · 4 步 · 384 × 256 PNG · 本次端到端取图 ${elapsed.toFixed(3)} 秒。`;
+    find('h3-example').hidden = false;
+  }
   switchSequence('wheel');
 }
 

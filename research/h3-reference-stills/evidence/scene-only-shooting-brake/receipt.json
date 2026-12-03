@@ -1,0 +1,54 @@
+{
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "anchor_sha256": "1d8452c8e535e5d97b3d806618e744ab0e3689555b0f5993414c89cb3e39e1e1",
+  "anchor_frame": 134,
+  "anchor_seconds": 5.583333333333333,
+  "extract_frame": 48,
+  "seed": 2012134,
+  "mode": "png",
+  "prompt": "Create a photorealistic premium automotive advertisement still. Match the road plane, barrier, level ocean horizon, sky, lighting and front three-quarter camera angle of <Picture 1>. Show a complete elegant silver two-door shooting brake moving towards camera right, with a low LONG fastback wagon roof extending to the rear wheel and a clear rear quarter window separated from the front window by one pillar. The car faces right. Center the entire car in the wide landscape frame with visible road margins at both ends. Keep the front bumper, rear bumper, and both near-side wheels fully visible: car from about x=34 to x=328 on a 384-wide frame, horizon y=94 on a 256-high frame. Real glass and specular metal, single consistent C-pillar, believable road contact. Fixed camera and still composition for the duration.",
+  "worker": 2,
+  "anchor_kind": "source-f134 scene-only layout after tracked car removal",
+  "source_frame_sha256": "b5c76159fbae11a7ed6b1bc445e28ab5e9ccf7781453c8af35a5d19f6fa29e6b",
+  "frames": 158,
+  "width": 384,
+  "height": 256,
+  "steps": 4,
+  "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+  "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+  "decoded_output": "png",
+  "reference_input": "source-f134 scene-only layout after tracked car removal",
+  "task": "af3a02d3f7a45a44a8540ce488fd15e5",
+  "prompt_id": "2b52cb7e-2eab-42a2-a563-52c0438719da",
+  "provider": "ModelArts",
+  "completed": true,
+  "graph_count": 1,
+  "graph_sha256": "d6182e9437b620de7723c62a0b1b832536d1687bfd66b1095b44858a42b8a600",
+  "output_sha256": "fc180355d952b9d552f7ccbabc837e930bf2b78f7238b2f3a5d76272d25cb99a",
+  "graph_execution_seconds": 17.109,
+  "elapsed_seconds_including_queue_and_transfer": 17.495,
+  "preflight": {
+    "physical_devices": [
+      2,
+      3
+    ],
+    "physical_free_bytes": [
+      60774416384,
+      64545095680
+    ],
+    "minimum_free_bytes_per_device": 59055800320,
+    "api_free_bytes": [
+      61605996032,
+      64548207104
+    ],
+    "queue_running": 0,
+    "queue_pending": 0,
+    "service_process_identity_verified": true
+  },
+  "production_processes_unchanged": true,
+  "reference_png_sha256": "fc180355d952b9d552f7ccbabc837e930bf2b78f7238b2f3a5d76272d25cb99a",
+  "local_transfer_wall_seconds": 19.45,
+  "source_kind": "original H3 Ref2VA image-conditioned video-model frame",
+  "new_reference_model_calls": 1,
+  "isolated_weights_modified": false
+}

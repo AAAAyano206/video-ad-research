@@ -1,0 +1,38 @@
+{
+  "estimated_pixels": {
+    "method": "manual visual wheel-center and visible car extent on native 384x256 stills",
+    "mother": {
+      "front_x": 192,
+      "rear_x": 52,
+      "left_x": 33
+    },
+    "a": {
+      "front_x": 150,
+      "rear_x": null,
+      "left_x": 0
+    },
+    "b": {
+      "front_x": 189,
+      "rear_x": 34,
+      "left_x": 4
+    }
+  },
+  "a": {
+    "graph_execution_s": 16.076,
+    "png_sha256": "f41332f9204bcea6416a93c86e3b13910d6cb09ba2a891713b3ad5e398c4355c",
+    "both_wheels_in_frame": false,
+    "front_wheel_x_shift_px_estimate": -42,
+    "observed": "silver vehicle and coast recognizable; tail and rear wheel clipped; proposed roof geometry unresolved",
+    "status": "reject for current geometry donor"
+  },
+  "b": {
+    "graph_execution_s": 17.109,
+    "png_sha256": "fc180355d952b9d552f7ccbabc837e930bf2b78f7238b2f3a5d76272d25cb99a",
+    "both_wheels_in_frame": true,
+    "front_wheel_x_shift_px_estimate": -3,
+    "rear_wheel_x_shift_px_estimate": -18,
+    "observed": "full plausible alternative fastback silhouette and rear side glass, with tight left margin and displaced rear wheel",
+    "status": "usable styling reference; direct source alignment unverified"
+  },
+  "comparison_scope": "Each arm is a single image, with measured input and prompt changes and matching nominal model, steps and seed; workers differ. No derived variant video was produced in this experiment."
+}

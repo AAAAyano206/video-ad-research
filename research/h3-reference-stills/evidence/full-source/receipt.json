@@ -1,0 +1,53 @@
+{
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "anchor_sha256": "b5c76159fbae11a7ed6b1bc445e28ab5e9ccf7781453c8af35a5d19f6fa29e6b",
+  "anchor_frame": 134,
+  "anchor_seconds": 5.583333333333333,
+  "extract_frame": 48,
+  "seed": 2012134,
+  "mode": "png",
+  "prompt": "Photorealistic premium car commercial frame that closely matches the camera angle, exact size, framing and seaside road of <Picture 1>. Keep the same silver front hood, headlamps, bumper, wheelbase, wheels, tires, side mirror, driver, glass reflections, coastal barrier, blue sea, road and light. Change only the rear cabin above the rear wheel into an elegant low two-door silver shooting brake. Extend the roof smoothly rearward to form a single clean silhouette and smaller rear quarter pane, with one coherent C-pillar and realistic black trim. The elongated roof tapers into the existing silver rear fender. Cabin shape remains attractive, in perspective and structurally credible. Fixed viewpoint, no camera or vehicle movement, one unbroken image.",
+  "preceding_replay_receipt_sha256": "957b77b49f8869a2687344d7480c210c7c002a725ca4818d9e9abfa276be1afa",
+  "frames": 158,
+  "width": 384,
+  "height": 256,
+  "steps": 4,
+  "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+  "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+  "decoded_output": "png",
+  "reference_input": "one mother PNG, no reference video",
+  "worker": 4,
+  "task": "891aa30fecd0583f8dae1c2cad8c6cb3",
+  "prompt_id": "715bcec1-3fe0-45aa-8a8f-b2fad3824f7f",
+  "provider": "ModelArts",
+  "completed": true,
+  "graph_count": 1,
+  "graph_sha256": "2a3b7c286e765e10cbceb166975d3151452c1b10132637b07e99ba54eb60baa0",
+  "output_sha256": "f41332f9204bcea6416a93c86e3b13910d6cb09ba2a891713b3ad5e398c4355c",
+  "graph_execution_seconds": 16.076,
+  "elapsed_seconds_including_queue_and_transfer": 16.447,
+  "preflight": {
+    "physical_devices": [
+      6,
+      7
+    ],
+    "physical_free_bytes": [
+      59842232320,
+      64470646784
+    ],
+    "minimum_free_bytes_per_device": 59055800320,
+    "api_free_bytes": [
+      61699721216,
+      64473713152
+    ],
+    "queue_running": 0,
+    "queue_pending": 0,
+    "service_process_identity_verified": true
+  },
+  "production_processes_unchanged": true,
+  "reference_png_sha256": "f41332f9204bcea6416a93c86e3b13910d6cb09ba2a891713b3ad5e398c4355c",
+  "local_transfer_wall_seconds": 18.362,
+  "source_kind": "original H3 Ref2VA image-conditioned video-model frame",
+  "new_reference_model_calls": 1,
+  "isolated_weights_modified": false
+}

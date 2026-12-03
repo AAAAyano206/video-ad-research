@@ -6,6 +6,7 @@ from hashlib import file_digest
 import json
 from pathlib import Path
 from shutil import copyfile
+from struct import unpack
 import subprocess
 import tempfile
 import zipfile
@@ -18,6 +19,11 @@ WHEEL = HERE.parent / "replacement-wheel" / "evidence"
 WHEEL_RUN = RUNTIME / "replacement-wheel" / "refined"
 PAINT = HERE.parent / "paint-grid" / "evidence"
 PAINT_RUN = RUNTIME / "paint-grid" / "final-grid" / "delivery"
+REFERENCE_JOB = "scene-only-shooting-brake"
+REFERENCE_FOLDERS = (
+    HERE.parent / "h3-reference-stills" / "evidence" / REFERENCE_JOB,
+    RUNTIME / "h3-reference-stills" / REFERENCE_JOB,
+)
 PACKAGE_NAME = "汽车广告-领导演示"
 UI_FILES = ("index.html", "style.css", "demo.js", "presenter.md")
 
@@ -133,6 +139,31 @@ def paint_snapshot(out: Path) -> tuple[dict, list[dict]]:
     }, clips)
 
 
+def reference_snapshot(out: Path, master_sha: str) -> dict | None:
+    required = ("receipt.json", "source-f134.png", "reference.png")
+    folder = next((path for path in REFERENCE_FOLDERS if all((path / file).is_file() for file in required)), None)
+    if folder is None:
+        return None
+    receipt = load(folder / "receipt.json")
+    if (receipt["master_sha256"] != master_sha or receipt["anchor_frame"] != 134
+            or receipt["provider"] != "ModelArts" or not receipt["completed"]
+            or receipt["model"] != "minimax_h3_ref2va_pruned_int8_convrot.safetensors"
+            or (receipt["width"], receipt["height"], receipt["steps"], receipt["decoded_output"]) != (384, 256, 4, "png")
+            or receipt["output_sha256"] != receipt["reference_png_sha256"]):
+        raise ValueError("The optional reference does not match the selected original H3 job.")
+    files = {"source": "h3-example-master.png", "reference": "h3-example-reference.png"}
+    for kind, original, field in (("source", "source-f134.png", "source_frame_sha256"),
+                                  ("reference", "reference.png", "reference_png_sha256")):
+        path = folder / original
+        with path.open("rb") as stream:
+            header = stream.read(24)
+        if len(header) != 24 or header[:8] != b"\x89PNG\r\n\x1a\n" or unpack(">II", header[16:]) != (384, 256):
+            raise ValueError(f"Reference PNG dimensions do not match the H3 output record: {path}")
+        stage(path, out / files[kind], receipt[field])
+    stage(folder / "receipt.json", out / "h3-example-receipt.json")
+    return {"files": files, "elapsed": receipt["local_transfer_wall_seconds"]}
+
+
 def build(destination: Path, cost_path: Path | None) -> None:
     destination.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="build-", dir=destination) as work:
@@ -146,6 +177,9 @@ def build(destination: Path, cost_path: Path | None) -> None:
         if wheel["原母版 SHA-256"] != paint["原母版 SHA-256"]:
             raise ValueError("Wheel and paint are not derived from the same frozen H3 master.")
         data = {"receipts": {"wheel": wheel, "paint": paint}, "paints": clips}
+        reference = reference_snapshot(assets, wheel["原母版 SHA-256"])
+        if reference:
+            data["reference"] = reference
         if cost_path:
             data["cost"] = load(cost_path)
         (package / "snapshot.js").write_text("window.DEMO_SNAPSHOT = " + json.dumps(data, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")

@@ -88,6 +88,12 @@ th, td { text-align: left; border-bottom: 1px solid var(--line); padding: 7px 9p
 thead th { color: var(--accent); background: var(--raised); }
 tbody td { color: var(--subtext); }
 th:first-child { min-width: 65px; }
+.reference-example { margin: 12px 0 8px; border: 1px solid var(--line); padding: 11px 12px; border-radius: 9px; }
+.reference-example summary { font-weight: 650; }
+.reference-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 850px; margin-top: 9px; }
+.reference-pair figure { margin: 0; }
+.reference-pair img { display: block; width: 100%; aspect-ratio: 3 / 2; border-radius: 7px; }
+.reference-pair figcaption { margin-top: 4px; color: var(--subtext); }
 .cost-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .cost-cards article { background: var(--raised); border: 1px solid var(--line); padding: 10px 12px; border-radius: 8px; }
 .cost-cards h3 { font-size: 16px; }
