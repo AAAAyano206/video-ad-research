@@ -18,7 +18,7 @@ from review_door import delivery, qa, shared, three_way
 
 MASTER = base.MASTER
 BEFORE = ROOT/'.runtime/paint-b-band/publish-v2/red-after.mp4'
-DIRECT = ROOT/'汽车广告演示-三色精修/media/red-direct.mp4'
+DIRECT = ROOT/'automotive-ad-paint-retake-demo/media/red-direct.mp4'
 ORIGINAL = ROOT/'research/paint-b-band/evidence/summary.json'
 TRACK = ROOT/'research/fresh100/structure-evidence/master-structure.json'
 SAMPLES = (20,64,104,134)

@@ -219,7 +219,7 @@ def main() -> None:
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--raw", type=Path, default=WORK / "selected/blue.mp4")
     cli.add_argument("--work", type=Path, default=WORK / "presentation")
-    cli.add_argument("--bundle", type=Path, default=ROOT / "汽车广告演示-蓝车机盖精修")
+    cli.add_argument("--bundle", type=Path, default=ROOT / "automotive-ad-blue-hood-demo")
     cli.add_argument("--receipt", type=Path)
     args = cli.parse_args()
     raw, work, bundle = [value.expanduser().resolve() for value in (args.raw, args.work, args.bundle)]
@@ -236,7 +236,7 @@ def main() -> None:
     staging = Path(tempfile.mkdtemp(prefix=".blue-hood-stage-", dir=bundle.parent))
     try:
         payload = assemble(staging, work, manifest)
-        payload["offline_zip"] = zip_bundle(staging, work / "汽车广告演示-蓝车机盖精修.zip")
+        payload["offline_zip"] = zip_bundle(staging, work / "automotive-ad-blue-hood-demo.zip")
         staging.rename(bundle)
     finally:
         if staging.exists():

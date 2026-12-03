@@ -1,6 +1,6 @@
 # 汽车广告的潜空间编辑与 Hypit 流水线
 
-更新于 2026 年 12 月 3 日。[Word 研究手册](汽车视频广告技术验证报告.docx) · [同母版百条研究与复现](research/paint-grid/README.md)
+更新于 2026 年 12 月 3 日。[Word 研究手册](automotive-ad-research-report.docx) · [同母版百条研究与复现](research/paint-grid/README.md)
 
 **目标**　尽量减少文生视频主模型调用，验证每天精细制作 5 条广告样片、流水线快速生成 800 条变体。变体可指定车型、人物、时间和环境。分别记录实际导出、技术验收和独立整片过审。
 

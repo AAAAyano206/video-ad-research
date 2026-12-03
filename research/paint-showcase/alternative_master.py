@@ -27,8 +27,8 @@ WORK = ROOT/'.runtime/paint-showcase/alternative'
 SOURCE = ROOT/'.runtime/paint-realism-review/red-reference/hero.mp4'
 SOURCE_RECEIPT = HERE.parent/'paint-realism-review/evidence/native-reference.json'
 ANCHORS = HERE.parent/'paint-realism-review/red-anchors.json'
-DIRECT = ROOT/'汽车广告演示-三色精修/media/red-direct.mp4'
-DIRECT_BLUE = ROOT/'汽车广告演示-三色精修/media/blue-direct.mp4'
+DIRECT = ROOT/'automotive-ad-paint-retake-demo/media/red-direct.mp4'
+DIRECT_BLUE = ROOT/'automotive-ad-paint-retake-demo/media/blue-direct.mp4'
 LUMA = np.array([.2126,.7152,.0722],np.float32)
 
 

@@ -25,7 +25,7 @@ def dump(path, data):
 def source(name, start=None, end=None, role="vehicle"):
     asset = HERE / "references" / f"{name}.jpg"
     if name == "master":
-        asset = HERE.parents[1] / ".research-archive/汽车广告演示-中间段是提示语生成的/media/red-red.mp4"
+        asset = HERE.parents[1] / ".research-archive/automotive-ad-prompt-demo/media/red-red.mp4"
     shot = {"asset": asset, "role": role}
     if start is not None:
         shot.update(start_frame=start, end_frame=end)

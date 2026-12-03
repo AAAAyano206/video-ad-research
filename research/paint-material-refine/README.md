@@ -4,7 +4,7 @@
 
 ## 完整审片
 
-本机仓库根目录 `汽车广告演示-三色车漆/index.html` 收录一镜三色展示视频，红、蓝、绿各有完整四路、可跳到同一帧的工作台，以及停帧后看门板、肩线和机盖的放大图。离线包在 `.runtime/paint-material-refine/publish/final/汽车广告演示-三色车漆.zip`。
+本机仓库根目录 `automotive-ad-paint-material-demo/index.html` 收录一镜三色展示视频，红、蓝、绿各有完整四路、可跳到同一帧的工作台，以及停帧后看门板、肩线和机盖的放大图。离线包在 `.runtime/paint-material-refine/publish/final/汽车广告演示-三色车漆.zip`。
 
 [一镜三色同秒图](evidence/showcase.jpg) · [红车对照](evidence/red-review.jpg) · [蓝车对照](evidence/blue-review.jpg) · [绿车对照](evidence/green-review.jpg)
 

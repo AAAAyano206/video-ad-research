@@ -23,7 +23,7 @@ WORK = RUNTIME / "paint-material-refine/publish"
 PRIOR = RUNTIME / "paint-retake/hq-presentation/delivery/variants"
 PRIOR_BLUE = RUNTIME / "blue-hood-fix/presentation/delivery/variants/variant-001.mp4"
 DETAIL_FRAMES = (24, 64, 104, 113, 134)
-TITLE = "汽车广告演示-三色车漆"
+BUNDLE_NAME = "automotive-ad-paint-material-demo"
 
 sys.path.insert(0, str(PAINT))
 import present as shared
@@ -192,7 +192,7 @@ def deliver(candidates, work, bundle, crf):
         payload["showcase"] = showcase(staging, work, payload)
         write_page(staging, payload)
         shared.save(staging / "presentation.json", payload)
-        package = offline_zip(staging, work / f"{TITLE}.zip")
+        package = offline_zip(staging, work / f"{BUNDLE_NAME}.zip")
         staging.rename(bundle)
     payload["offline_zip"] = package
     shared.save(work / "presentation-receipt.json", payload)

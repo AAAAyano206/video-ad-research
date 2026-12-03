@@ -11,7 +11,7 @@
       --hypit-crf 8 \
       --receipt research/paint-retake/present-receipt.json
 
-默认生成项目根目录的「汽车广告演示-三色精修」，双击 index.html 即可使用。运行中间文件在 .runtime/paint-retake/presentation。复跑时可通过 --work 和 --bundle 指定新的空路径。脚本需要 Pillow、FFmpeg、ffprobe、可运行的本地 Hypit 和一款简体中文字体。
+默认生成项目根目录的「automotive-ad-paint-retake-demo」，双击 index.html 即可使用。运行中间文件在 .runtime/paint-retake/presentation。复跑时可通过 --work 和 --bundle 指定新的空路径。脚本需要 Pillow、FFmpeg、ffprobe、可运行的本地 Hypit 和一款简体中文字体。
 
 本轮离线成片采用 Hypit 本地媒体 Provider 的高保真配置。脚本在隔离 Runtime 的 FFmpeg 入口，只为 Normalize 和 Transform 的原生 H.264 编码加 CRF 8。其他编码和音频保持原有路径。正式运行归档了四次 Normalize 和四次 Transform 的实际配置回执。原设定仍可省去 --hypit-crf 复跑。
 

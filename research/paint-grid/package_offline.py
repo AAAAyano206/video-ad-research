@@ -13,7 +13,7 @@ from pathlib import Path, PurePosixPath
 from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile, ZipInfo
 
 
-PACKAGE = "汽车广告演示-100条同母版离线工作台"
+PACKAGE = "automotive-ad-paint-100-workbench"
 IDS = [f"variant-{number:03}" for number in range(1, 101)]
 OPEN = "打开工作台.html"
 PRIVATE_TEXT = ("/Users/", "\\\\Users\\\\", "/.runtime/", "file://", "Bearer ", "ssh://", "modelarts.")

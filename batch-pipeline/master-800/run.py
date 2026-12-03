@@ -13,7 +13,7 @@ from time import perf_counter
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
-MEDIA = HERE.parents[1] / ".research-archive/汽车广告演示-中间段是提示语生成的/media"
+MEDIA = HERE.parents[1] / ".research-archive/automotive-ad-prompt-demo/media"
 MASTER = MEDIA / "red-red.mp4"
 ORCHARD = MEDIA / "body-original.mp4"
 THEMES = ["沿途好风景", "周末向外走", "换个节奏出发", "今天去兜风"]

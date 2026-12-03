@@ -14,4 +14,4 @@
       --raw .runtime/blue-hood-fix/selected/blue.mp4 \
       --receipt research/blue-hood-fix/present-receipt.json
 
-默认在仓库根目录创建「汽车广告演示-蓝车机盖精修」，双击其中 index.html 打开。Hypit 运行、输出、回执和已验 ZIP 位于 .runtime/blue-hood-fix/presentation。复跑可以通过 --work 和 --bundle 指定未使用的目录。母版、上轮蓝车及独立直出都沿用准备好的冻结文件。
+默认在仓库根目录创建「automotive-ad-blue-hood-demo」，双击其中 index.html 打开。Hypit 运行、输出、回执和已验 ZIP 位于 .runtime/blue-hood-fix/presentation。复跑可以通过 --work 和 --bundle 指定未使用的目录。母版、上轮蓝车及独立直出都沿用准备好的冻结文件。

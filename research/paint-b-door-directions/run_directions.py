@@ -22,7 +22,7 @@ OLD_CASE = HERE.parent/'paint-b-door/evidence/trials/gain-0.850.json'
 ORIGINAL_REFERENCE = prior.B2/'reference/red-reference.mp4'
 MASTER = base.MASTER
 BEFORE = PUBLISHED/'red-after.mp4'
-DIRECT = ROOT/'汽车广告演示-三色精修/media/red-direct.mp4'
+DIRECT = ROOT/'automotive-ad-paint-retake-demo/media/red-direct.mp4'
 CASES = {'control':(0.,0.),'pigment':(1.30,0.),'reflection':(0.,1.15),
          'combined':(1.30,1.15),'balanced':(1.65,.85),'softer':(1.65,.45),'restrained':(1.65,.25)}
 

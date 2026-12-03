@@ -24,7 +24,7 @@ TRACK = ROOT / 'research/fresh100/structure-evidence/master-structure.json'
 PRIOR = RUNTIME / 'paint-material-refine/publish/final/delivery'
 PARTS = RUNTIME / 'fresh100/paint-retake/edge-masks.npz'
 WORK = RUNTIME / 'paint-detail-finish/publish'
-TITLE = '汽车广告演示-三色车漆细节精修'
+BUNDLE_NAME = "automotive-ad-paint-detail-demo"
 
 sys.path.insert(0, str(PAINT))
 import present as shared
@@ -280,7 +280,7 @@ def deliver(candidates, work, bundle, crf, matte_paths):
         payload['showcase'] = material_delivery.showcase(stage, work, payload)
         write_page(stage, payload)
         shared.save(stage / 'presentation.json', payload)
-        package = material_delivery.offline_zip(stage, work / f'{TITLE}.zip')
+        package = material_delivery.offline_zip(stage, work / f'{BUNDLE_NAME}.zip')
         stage.rename(bundle)
     payload['offline_zip'] = package
     shared.save(work / 'presentation-receipt.json', payload)

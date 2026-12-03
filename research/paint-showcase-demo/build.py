@@ -28,7 +28,7 @@ REFERENCE_FOLDERS = (
     HERE.parent / "h3-reference-stills" / "evidence" / REFERENCE_JOB,
     RUNTIME / "h3-reference-stills" / REFERENCE_JOB,
 )
-PACKAGE_NAME = "汽车广告换漆演示"
+PACKAGE_NAME = "paint-showcase-demo"
 UI_FILES = ("style.css", "demo.js")
 COST_SLOT = "<!-- PAINT_COST_DATA -->"
 

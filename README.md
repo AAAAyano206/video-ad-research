@@ -32,7 +32,7 @@
 
 逐帧主检查通过 **100/100**，检查 **900** 组同漆不同光、同光不同漆的成片差异，全部通过。每条查看八个时刻，并复看额外颜色压测标出的连续帧。以红车校准的跨漆色色度压测通过 **75/100**，保留在报告中。实际车型、人物、天气和光照方向的替换属于后续验证。
 
-[本轮方法、图片和实测回执](research/paint-grid/README.md) · [Word 研究报告](汽车视频广告技术验证报告.docx) · [100 条离线工作台](https://github.com/AAAAyano206/video-ad-research/releases/tag/paint-grid-20261203)
+[本轮方法、图片和实测回执](research/paint-grid/README.md) · [Word 研究报告](automotive-ad-research-report.docx) · [100 条离线工作台](https://github.com/AAAAyano206/video-ad-research/releases/tag/paint-grid-20261203)
 
 ## 同母版车漆预演
 
@@ -90,13 +90,13 @@
 
 ## 蓝车机盖反光精修
 
-只修同一母版派生的蓝车，提供完整六秒四路对照和五个同秒局部。第 4.71–4.75 秒局部反光波动收敛，预设五项逐帧检查通过。另一固定框的整段诊断上升，仍等待完整审片才返工 100 条。原实验电脑打开「汽车广告演示-蓝车机盖精修」可看实际交付。
+只修同一母版派生的蓝车，提供完整六秒四路对照和五个同秒局部。第 4.71–4.75 秒局部反光波动收敛，预设五项逐帧检查通过。另一固定框的整段诊断上升，仍等待完整审片才返工 100 条。原实验电脑打开「automotive-ad-blue-hood-demo」可看实际交付。
 
 [最新结果和本机入口](research/blue-hood-fix/README.md)
 
 ## 红蓝绿三色精修
 
-只对红、蓝、绿三条做局部返工。修前、修后和独立 H3 直生都有六秒全片与同秒图，原实验电脑打开「汽车广告演示-三色精修」即可查看。此次的 100 条仍等待整段确认。H3 可补可复用的参考图或短段。车型、轮毂、车标、环境和人物按素材约束分流。
+只对红、蓝、绿三条做局部返工。修前、修后和独立 H3 直生都有六秒全片与同秒图，原实验电脑打开「automotive-ad-paint-retake-demo」即可查看。此次的 100 条仍等待整段确认。H3 可补可复用的参考图或短段。车型、轮毂、车标、环境和人物按素材约束分流。
 
 [三色试验与入口](research/paint-retake/README.md) · [参考资产与成本口径](research/paint-retake/reference-routing.md)
 
@@ -106,7 +106,7 @@
 
 [本轮生成与核验入口](research/fresh100/README.md) · [新母版与 100 单同秒图](research/fresh100/evidence/catalog-overview.jpg) · [独立直生与潜空间对照](research/fresh100/review-evidence/direct-vs-latent.jpg)
 
-这一批归档了首次完成 100 条潜变量和音画交付的结果，以及当时发现的门板色块、银灰漏色和深浅色板问题。完整早期审片包在原实验电脑的「汽车广告演示-新100」。
+这一批归档了首次完成 100 条潜变量和音画交付的结果，以及当时发现的门板色块、银灰漏色和深浅色板问题。完整早期审片包在原实验电脑的「automotive-ad-early100-demo」。
 
 ## 看实验和证据
 
@@ -116,7 +116,7 @@
 | Hypit 怎样定位受影响的时间段与声音 | [Hypit 时间线试验](research/hypit-native/) · [半秒叠化的逐帧对照](lienyu-h3-ad-workbench/research-cards/README.md) · [旧母版的在线改单镜](h3-live-studio/README.md) |
 | 白模、骨架与面朝向怎样提供结构条件 | [结构控制实验](research/structure-controls/) · [ControlNet 分支实测](research/controlnet/) |
 | 哪些模型内部干预可复用 | [原 H3 VAE 权重探针](research/weight-probe/) · [H3 条件包跨进程重放](batch-pipeline/README.md) · [注意力探针与真实写回](lienyu-h3-ad-workbench/attention-pilot/writeback/README.md) |
-| 如何定位当前证据、通过条件与下一轮实验 | [图文研究手册](汽车视频广告技术验证报告.docx) · [研究方向和首页索引](PROJECT_PROGRESS.md) |
+| 如何定位当前证据、通过条件与下一轮实验 | [图文研究手册](automotive-ad-research-report.docx) · [研究方向和首页索引](PROJECT_PROGRESS.md) · [研究学习路线](RESEARCH_LEARNING_ROADMAP.md) |
 
 ## 本机运行与研究归档
 

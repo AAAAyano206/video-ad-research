@@ -12,6 +12,6 @@
 python3 research/paint-showcase-demo/build.py
 ```
 
-构建后的目录在 `.runtime/paint-showcase-demo/汽车广告换漆演示/`。成本明细覆盖三条直生对照、100 条解码和 15 批 Hypit 构建。离线演示中的 75/100 对应原发布批次，后续独立复核达到 83/100。整批原发布 MP4 从百条工作台查看。[100 条工作台发布页](https://github.com/AAAAyano206/video-ad-research/releases/tag/paint-grid-20261203) · [后续复核](../paint-grid-format/README.md)
+构建后的目录在 `.runtime/paint-showcase-demo/paint-showcase-demo/`。成本明细覆盖三条直生对照、100 条解码和 15 批 Hypit 构建。离线演示中的 75/100 对应原发布批次，后续独立复核达到 83/100。整批原发布 MP4 从百条工作台查看。[100 条工作台发布页](https://github.com/AAAAyano206/video-ad-research/releases/tag/paint-grid-20261203) · [后续复核](../paint-grid-format/README.md)
 
 可取得已验明指纹的车型参考 PNG 时，设计部分会附母版同秒原图和实际 H3 参考作业回执。没有此份资料的构建仍可正常回放换轮毂和换漆证据。
