@@ -24,3 +24,7 @@
 uv run --offline --python 3.12 --with scipy --with numpy --with opencv-python-headless --with pillow \
   python research/replacement-model-geometry/fit_camera.py --out research/replacement-model-geometry/evidence
 ```
+
+## 用地面约束白模跑出的原 H3 参考
+
+以 1.29 秒的四门轿车白模和原构图作为条件，实际在 ModelArts 用原 H3 Ref2VA 生成一张 384×256 PNG，本机取回 **19.528 秒**。新轿车前后都入画，进气格栅及四门车身可见。前后轮中心离白模目标仍有 **10.34、28.32 像素**，原山崖构图有变化。轮心由原尺寸生成图人工定位，估计误差 ±2.5 像素。该参考暂未用于整车成片。后续需要同一目标的第二个可用角度，及按接地、轮廓和部件位置重新配准。 [原片、白模、实际输出](evidence/early-h3-reference-comparison.jpg) · [定位回执](evidence/early-reference-review.json) · [原 H3 作业](evidence/early-reference-receipt.json)

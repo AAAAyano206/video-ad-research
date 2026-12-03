@@ -1,0 +1,54 @@
+{
+  "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "anchor_sha256": "b1bb71fdb4bf28dbeb76a995d5be7123ee51f9778ffcba87c057d04f02ef2f0d",
+  "anchor_frame": 31,
+  "anchor_seconds": 1.2916666666666667,
+  "extract_frame": 48,
+  "seed": 2012134,
+  "mode": "png",
+  "prompt": "Convert the exact unbranded four-door white silhouette of <Picture 1> into a faithful high-end photoreal silver sedan photographed in the same frame. Keep the car pixel-aligned, identical dimensions, two visible wheels, tire-to-road contact, all edges fully within the frame. Keep the same coastal rocky road, concrete barrier, sea horizon, daylight, vehicle camera yaw and focal length. Real silver automotive clearcoat, studio-quality reflection, genuine road shadow, natural windows, realistic rubber and lights. The vehicle is fully visible and occupies the identical small image area. Single fixed frame, no reframing, zoom, pan, added car or text.",
+  "anchor_kind": "same original H3 background with contact-fitted unbranded four-door sedan white body",
+  "source_frame_sha256": "4351ccff035ced51626831ffed5e75ed8017c56ab8c77be2c683d040a835b3fd",
+  "frames": 158,
+  "width": 384,
+  "height": 256,
+  "steps": 4,
+  "lora": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+  "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+  "decoded_output": "png",
+  "reference_input": "same original H3 background with contact-fitted unbranded four-door sedan white body",
+  "worker": 4,
+  "task": "ab89cac159615e14916d16dcbd95c150",
+  "prompt_id": "fa108119-d387-4a20-aae1-5d66fd90bc91",
+  "provider": "ModelArts",
+  "completed": true,
+  "graph_count": 1,
+  "graph_sha256": "9cdd7bc581185702ffffa855ab5a9b234768e98a1e1841d4aa8f003bee716b4e",
+  "output_sha256": "b6d1e98370416ab7ca12b4375837a6b140c4f543db5032dad46be19bfdda369b",
+  "graph_execution_seconds": 16.128,
+  "elapsed_seconds_including_queue_and_transfer": 17.067,
+  "preflight": {
+    "physical_devices": [
+      6,
+      7
+    ],
+    "physical_free_bytes": [
+      60304654336,
+      64470646784
+    ],
+    "minimum_free_bytes_per_device": 59055800320,
+    "api_free_bytes": [
+      61206515712,
+      64473455104
+    ],
+    "queue_running": 0,
+    "queue_pending": 0,
+    "service_process_identity_verified": true
+  },
+  "production_processes_unchanged": true,
+  "reference_png_sha256": "b6d1e98370416ab7ca12b4375837a6b140c4f543db5032dad46be19bfdda369b",
+  "local_transfer_wall_seconds": 19.528,
+  "source_kind": "original H3 Ref2VA image-conditioned video-model frame",
+  "new_reference_model_calls": 1,
+  "isolated_weights_modified": false
+}

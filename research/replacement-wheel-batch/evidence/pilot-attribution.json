@@ -1,0 +1,246 @@
+{
+  "method": "Local paired ablation using the same fully verified original ModelArts decode; zero new inference calls. Measurements on actual pre-Hypit images, inside both visible rims. RMS values describe amplitudes, not percentages of attribution.",
+  "high_frequency_guide_share_in_highpass_term": 0.84,
+  "orders": {
+    "wheel-012": {
+      "source_versus_guide_rms_rgb": 43.17470932006836,
+      "vae_only_versus_guide_rms_rgb": 16.903377532958984,
+      "restored_versus_guide_rms_rgb": 8.618492126464844,
+      "intact_vae_only_change_rms_rgb": 46.00743103027344,
+      "added_high_frequency_change_rms_rgb": 10.61024284362793,
+      "vae_only_roll": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 55,
+          "direction_agreement": 0.8181818181818182,
+          "median_step_error_degrees": 1.4019867737415836,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.5442562697775728,
+          "rest_drift_p95_degrees": 0.6060126695364438,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        },
+        "rear": {
+          "guide_clear_frames": 123,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 34,
+          "direction_agreement": 0.9705882352941176,
+          "median_step_error_degrees": 0.7107945788140029,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.6601796406734424,
+          "rest_drift_p95_degrees": 0.7147166021297082,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        }
+      },
+      "restored_roll": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 55,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.7156702565949971,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.4283393744504338,
+          "rest_drift_p95_degrees": 0.468700775303606,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        },
+        "rear": {
+          "guide_clear_frames": 123,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 34,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.4070678500177891,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.47920009983180467,
+          "rest_drift_p95_degrees": 0.5265756683291019,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        }
+      },
+      "visual_frame_count": 144
+    },
+    "wheel-027": {
+      "source_versus_guide_rms_rgb": 42.23193359375,
+      "vae_only_versus_guide_rms_rgb": 17.781465530395508,
+      "restored_versus_guide_rms_rgb": 8.918575286865234,
+      "intact_vae_only_change_rms_rgb": 44.75969314575195,
+      "added_high_frequency_change_rms_rgb": 11.175040245056152,
+      "vae_only_roll": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 55,
+          "direction_agreement": 0.8363636363636363,
+          "median_step_error_degrees": 1.1059573466006825,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.625594344490996,
+          "rest_drift_p95_degrees": 0.7001291455923383,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        },
+        "rear": {
+          "guide_clear_frames": 123,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 33,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.9126041855135014,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.6483777583495168,
+          "rest_drift_p95_degrees": 0.7097963185357217,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        }
+      },
+      "restored_roll": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 55,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.7211888712308081,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.5086027325481354,
+          "rest_drift_p95_degrees": 0.5441578837857496,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        },
+        "rear": {
+          "guide_clear_frames": 123,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 33,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.5518413556042034,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.4421541726323499,
+          "rest_drift_p95_degrees": 0.5639559217039776,
+          "moving_harmonic": 5,
+          "rest_harmonic": 5
+        }
+      },
+      "visual_frame_count": 144
+    },
+    "wheel-046": {
+      "source_versus_guide_rms_rgb": 62.44850158691406,
+      "vae_only_versus_guide_rms_rgb": 22.52867889404297,
+      "restored_versus_guide_rms_rgb": 12.405435562133789,
+      "intact_vae_only_change_rms_rgb": 69.2976303100586,
+      "added_high_frequency_change_rms_rgb": 13.553226470947266,
+      "vae_only_roll": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 57,
+          "direction_agreement": 0.7192982456140351,
+          "median_step_error_degrees": 1.1829661958971087,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.4093695134230274,
+          "rest_drift_p95_degrees": 0.32563835153113346,
+          "moving_harmonic": 6,
+          "rest_harmonic": 6
+        },
+        "rear": {
+          "guide_clear_frames": 123,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 36,
+          "direction_agreement": 0.9444444444444444,
+          "median_step_error_degrees": 0.6756862912364721,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.3627272813525217,
+          "rest_drift_p95_degrees": 0.31268337808982744,
+          "moving_harmonic": 6,
+          "rest_harmonic": 6
+        }
+      },
+      "restored_roll": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 57,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.6782679565681207,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.31891467966566656,
+          "rest_drift_p95_degrees": 0.2518035942484908,
+          "moving_harmonic": 6,
+          "rest_harmonic": 6
+        },
+        "rear": {
+          "guide_clear_frames": 123,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 36,
+          "direction_agreement": 1.0,
+          "median_step_error_degrees": 0.36176555072323424,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 0.2571586548454889,
+          "rest_drift_p95_degrees": 0.24608360859585907,
+          "moving_harmonic": 6,
+          "rest_harmonic": 6
+        }
+      },
+      "visual_frame_count": 144
+    },
+    "wheel-073": {
+      "source_versus_guide_rms_rgb": 29.321014404296875,
+      "vae_only_versus_guide_rms_rgb": 13.916971206665039,
+      "restored_versus_guide_rms_rgb": 6.443628787994385,
+      "intact_vae_only_change_rms_rgb": 29.314571380615234,
+      "added_high_frequency_change_rms_rgb": 8.978578567504883,
+      "vae_only_roll": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 130,
+          "resolved_moving_intervals": 39,
+          "direction_agreement": 0.5897435897435898,
+          "median_step_error_degrees": 2.1287952137730706,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 1.748898765879245,
+          "rest_drift_p95_degrees": 1.607803509763313,
+          "moving_harmonic": 8,
+          "rest_harmonic": 8
+        },
+        "rear": {
+          "guide_clear_frames": 123,
+          "final_clear_frames": 117,
+          "resolved_moving_intervals": 19,
+          "direction_agreement": 0.5263157894736842,
+          "median_step_error_degrees": 1.9907023276342173,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 2.156725453057925,
+          "rest_drift_p95_degrees": 1.9197073609468398,
+          "moving_harmonic": 8,
+          "rest_harmonic": 8
+        }
+      },
+      "restored_roll": {
+        "front": {
+          "guide_clear_frames": 144,
+          "final_clear_frames": 144,
+          "resolved_moving_intervals": 56,
+          "direction_agreement": 0.9642857142857143,
+          "median_step_error_degrees": 1.1567645186298758,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 1.424910279175427,
+          "rest_drift_p95_degrees": 1.258356140585659,
+          "moving_harmonic": 8,
+          "rest_harmonic": 8
+        },
+        "rear": {
+          "guide_clear_frames": 123,
+          "final_clear_frames": 123,
+          "resolved_moving_intervals": 30,
+          "direction_agreement": 0.9333333333333333,
+          "median_step_error_degrees": 0.8431766333909128,
+          "resolved_rest_intervals": 77,
+          "rest_step_p95_degrees": 1.2210329155132558,
+          "rest_drift_p95_degrees": 1.0933695476981045,
+          "moving_harmonic": 8,
+          "rest_harmonic": 8
+        }
+      },
+      "visual_frame_count": 144
+    }
+  }
+}

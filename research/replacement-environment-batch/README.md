@@ -30,3 +30,7 @@ uv run --offline --python 3.12 --with numpy --with opencv-python-headless --with
 ```
 
 可把精修的 `flow/ferry/controls.npz` 交给现有的 [VAE 与 Hypit 样片入口](../replacement-wheel/scene.py) 跑第一条多帧环境成片。三个试验使用同一母版和同一个遮挡规则。设计引导用于判别是否值得继续派生和逐条审看。
+
+## 渡轮远景的实际交付
+
+用插帧后的渡轮引导实际运行原 H3 VAE、隔离秩三和 Hypit。**144 帧、6 秒**，端到端本机记录 **77.404 秒**，原声逐样本精确。远景区域对引导的 RGB 均差帧中位数从 **46.40 降为 4.01**。原车、路面护栏保护区的成片 RGB 均差 P95 各为 **1.327、0.906/255**。开头可见少量旧蓝边，车窗、漆面反光仍是海岸母版。船体作为远景平面，本轮照片证据没有核实新场地的多层深度转换或新的环境光。 [完整六秒](evidence/ferry-motion.mp4) · [实际同秒图](evidence/actual-comparison.jpg) · [完整作业回执](evidence/actual-delivery.json)

@@ -1,0 +1,63 @@
+{
+  "slope_test_frames": 24,
+  "new_modelarts_jobs": 0,
+  "slope_rgb_highpass_mae_original_refined": [
+    2.767893075942993,
+    1.890340268611908
+  ],
+  "technical_checks": {
+    "scope": "frozen quantitative comparison of finished media; no independent visual or business sign-off",
+    "frames_measured": 144,
+    "original_rgb_mae_vs_reference": 19.051864349620935,
+    "actual_rgb_mae_vs_reference": 2.0659916982003903,
+    "actual_edit_rgb_mae": 19.363376698010605,
+    "protected_rgb_mae_p95": {
+      "guard_vehicle": 1.309788369114128,
+      "guard_road_shadow": 0.8698046531394378,
+      "guard_barrier": 0.8872919954879422,
+      "guard_outside": 0.901933590727708
+    },
+    "p95_target_color_residual_second_difference": 0.8068607963892875,
+    "technical_checks": {
+      "target_area_in_every_frame": true,
+      "real_change_in_target": true,
+      "matches_guide_better_than_mother": true,
+      "protected_vehicle_and_shot": true,
+      "residual_no_abrupt_brightness_jump": true
+    },
+    "technical_pass": true
+  },
+  "before_file_sha256": "b0b6b4ae4c1d53a2bb18b64cae03d3e8d86516bd4138b65bbbed02a5c4eeefc5",
+  "refined_file_sha256": "6d24f35998048410d18b0f00822808ff82ebc01ea0d1ea9f528570699c6e0728",
+  "hypit_build": {
+    "name": "fog-detail",
+    "build_id": "bld_20261203T030527443Z_8024912CEA",
+    "targets": [
+      "mist-refined"
+    ],
+    "local_operations": 3,
+    "external_provider_requests": 0,
+    "build_wall_s": 4.168,
+    "capabilities": [
+      "inspect-media",
+      "normalize-media",
+      "transform-media"
+    ]
+  },
+  "refined_hypit": {
+    "file_sha256": "6d24f35998048410d18b0f00822808ff82ebc01ea0d1ea9f528570699c6e0728",
+    "hypit_picture_archive_sha256": "bf4706f45ebd982c33ce8f4ff524506cd10b72c932b8f5b9196cf775e246016a",
+    "decoded_rgb_frames_sha256": "fe7cbc31bc4d3373ead5c0b11a63e061295da6dd6fc7ada1ced559ba68919a91",
+    "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+    "decoded_frames": 144,
+    "id": "mist-refined",
+    "file": "mist-refined.mp4",
+    "source_sha256": "a4893c4b7e7390f9143f69a13eab9606cd6fbb32420341ae8a118fde95fd2729",
+    "original_input_sha256": "a4893c4b7e7390f9143f69a13eab9606cd6fbb32420341ae8a118fde95fd2729",
+    "hypit_build_id": "bld_20261203T030527443Z_8024912CEA",
+    "delivery_crf": 1,
+    "changed_frames_vs_master": 144
+  },
+  "frozen_pilot_result_sha256": "58460b3077adee03d6844944001f3b265a5f01c145ebdc7c11c833357b662491",
+  "scope": "Refines the same mist order after original H3 VAE reconstruction. Measured only on the high veiling area."
+}

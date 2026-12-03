@@ -52,3 +52,7 @@ uv run --offline --python 3.12 --with numpy --with opencv-python-headless --with
 先比较实际成片的亮度方向、参数差别、全帧亮带、光学保护、接地和音轨。保留两个原有对照，即同一银车母版和已通过模型交付的单门板柔光。模型与 Hypit 各阶段按实际回执记录。
 
 [已有单门板柔光研究](../replacement-light/README.md)
+
+## 低位侧光实际成片
+
+已用本页低位侧光入口实际跑完原 H3 VAE、隔离秩三与 Hypit。成片 **144 帧、6 秒**、原声逐样本一致。墙钟 **77.215 秒**，目标区域对引导的逐帧 RGB 均差中位数由 **11.805 降为 2.747**。光学件及轮胎、接地区的成片 RGB 均差 P95 分别 **1.370、1.320/255**。放大能看到门板偏暗处提亮和肩线的过渡，太阳方向及路面投影仍沿用母版。 [低位侧光成片](evidence/side-soft.mp4) · [同秒对照](evidence/actual-comparison.jpg) · [实际回执](evidence/actual-delivery.json)

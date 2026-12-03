@@ -30,3 +30,7 @@ uv run --offline --python 3.12 --with numpy --with opencv-python-headless --with
   --master-receipt .runtime/replacement-cabin-transfer/master-receipt.json \
   --name passenger-b --frames 12 48 84 120 --crop 48 40 322 325 --strength 1.07 --detail .32
 ```
+
+## 同一座舱的第二位副驾实际出片
+
+原 H3 VAE 在 ModelArts 编解码，配合隔离秩三，Hypit 实际交付 **144 帧、6 秒**。端到端 **64.882 秒**，原声逐样本一致。主驾、仪表台和玻璃边框保护区逐帧 RGB 均差 P95 分别 **0.810、0.505、0.843/255**。副驾 B 的脸和衣服可见，放大仍有 H3 呈现的轻微面部纹理偏差。这条和已有的副驾 A 共用同一空座母版，两位均为虚构角色、开场已坐稳。行走、大动作、身份跨镜使用仍需单独试验。 [副驾 B 完整成片](evidence/passenger-b.mp4) · [同秒成片图](evidence/actual-comparison.jpg) · [交付回执](evidence/actual-delivery.json)
