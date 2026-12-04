@@ -1,0 +1,222 @@
+{
+  "local_hypit_runs": {
+    "status": "complete",
+    "format": "Hypit local source normalization and authored trim, then stream-copy one continuous audio track",
+    "hypit_version": "0.3.3",
+    "master": {
+      "file_sha256": "9d8813b646dc0cc455f1983b19c7546aa544856038df9ceaa04f3965e3ce45a4",
+      "hypit_picture_archive_sha256": "18fe4a292699bb39914a379278c10b56b4fa0a84e67963d7cfdde8b83530eb5b",
+      "decoded_rgb_frames_sha256": "b4e389999015ef9ca8593ea2f11c2c71fc8d4145cb6581c9b8a14fff3ffcdf05",
+      "decoded_pcm_sha256": "38bdce74b9bde3153ae731575a5ce0bc49f25b7f09af772078eda9a5f1a5910d",
+      "decoded_frames": 144,
+      "source_sha256": "282ce775bd3c825b78405179137ab277018326ce3c9c10880e9e407411d61a09",
+      "hypit_build_id": "bld_20261204T032100938Z_ADDA127472",
+      "file": "master.mp4"
+    },
+    "variants": [
+      {
+        "file_sha256": "9983ba79c8e35b533be22efcb85cddeb8bca5aa237934f12a13c09a38804b27c",
+        "hypit_picture_archive_sha256": "0e9ab3d33563bab96a0448422325c929ad4e605881c4016c3c1fa44b3a64c3c1",
+        "decoded_rgb_frames_sha256": "26e0d1e428da2d6c541e9c18a4292a46ced77c3705bd0177ec15e9411c9a9215",
+        "decoded_pcm_sha256": "38bdce74b9bde3153ae731575a5ce0bc49f25b7f09af772078eda9a5f1a5910d",
+        "decoded_frames": 144,
+        "id": "variant-001",
+        "file": "variants/variant-001.mp4",
+        "source_sha256": "e99f8cad2dd8442cb9ffec19272da38ec8ba670acbf6f3344f08b03fa50d4b42",
+        "hypit_build_id": "bld_20261204T032105446Z_3ABA73E777",
+        "changed_frames_vs_master": 144
+      },
+      {
+        "file_sha256": "b65144b7c9fac6ed253a1742a5723aedb719d25c360626b1562310f18765fd96",
+        "hypit_picture_archive_sha256": "d7505339851f90e3ccf613c3413b98a44d3b0ab6093af06afcf108fc9e7306b1",
+        "decoded_rgb_frames_sha256": "902c8b7256b26fef2f8adf348c9f4f020466622927a291377dc77feade6fa781",
+        "decoded_pcm_sha256": "38bdce74b9bde3153ae731575a5ce0bc49f25b7f09af772078eda9a5f1a5910d",
+        "decoded_frames": 144,
+        "id": "variant-002",
+        "file": "variants/variant-002.mp4",
+        "source_sha256": "a55628eadd53d20f93e5adf389ae9be596a3e29857ab819643dfbe134ef6a7b1",
+        "hypit_build_id": "bld_20261204T032109229Z_235D4398E1",
+        "changed_frames_vs_master": 144
+      }
+    ],
+    "video": {
+      "frames": 144,
+      "fps": 24,
+      "duration_s": 6.0,
+      "width": 384,
+      "height": 256
+    },
+    "audio": {
+      "source_decoded_pcm_sha256": "38bdce74b9bde3153ae731575a5ce0bc49f25b7f09af772078eda9a5f1a5910d",
+      "delivery_decoded_pcm_sha256": "38bdce74b9bde3153ae731575a5ce0bc49f25b7f09af772078eda9a5f1a5910d",
+      "pcm_identical_to_source": true,
+      "source_samples_per_channel": 288000,
+      "delivery_decode_samples_per_channel": 288000,
+      "timeline_samples_per_channel": 288000,
+      "verification_pcm_sample_rate": 48000,
+      "delivery_aac_sample_rate": 32000,
+      "audio_mode": "copy original AAC packets"
+    },
+    "hypit_local_operations": 9,
+    "hypit_external_provider_requests": 0,
+    "local_wall_s": 13.521
+  },
+  "lineage": {
+    "source_A": "30bc5dd7abe342cf78e7ebaee53a003eb47e4db934224818abd0346e50f2f593",
+    "original_empty_A": "1e07c15725dfc4a958a086fc33025a678b4f9b68ac15bc92cfa6bc4409ea3f13",
+    "target_empty_B": "282ce775bd3c825b78405179137ab277018326ce3c9c10880e9e407411d61a09",
+    "target_original_donor_B": "6837503c2ac4a4ce8b3cb2cf6ca0e8cf2540aa524f5d8e5894c070a5b4c2225b",
+    "native_A_changed_latent": "c5c121ca1b9762eb699a80ae35f4928b7bc9689728fe56ab4f44c5205b7b86f5",
+    "native_A_isolated_rgb": "8648c76c02a41e3f91446922a94e773e4e3e2a186ea5b336db3b674cfadce32d",
+    "native_A_neutral_rgb": "4267cd35d5f9a476ea9dbfe11cc326eeb046413d04c3bc0eb3e324a566d3c788",
+    "native_B_neutral_rgb": "41bb61e629e701b07b18c9d4547f929e1886b096874793c58f0e58870de073e1",
+    "A_archived_decode": {
+      "operation": "decode",
+      "prompt_id": "f8aa1cfb-8896-410b-9ef6-059e94f90c57",
+      "output_sha256": "8648c76c02a41e3f91446922a94e773e4e3e2a186ea5b336db3b674cfadce32d",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "input_sha256": "c5c121ca1b9762eb699a80ae35f4928b7bc9689728fe56ab4f44c5205b7b86f5"
+    },
+    "A_archived_rank": 3,
+    "A_archived_production_write": false,
+    "target_B_previous_qualified_delivery": "f64600c051f4c2088975dd838277f7b2f4f152f0cb19616bb4dc108a6da08de7",
+    "new_H3_jobs": 0,
+    "new_VAE_jobs": 0,
+    "new_weight_edits": 0,
+    "scope": "Complete visible head, neck, shoulders and torso. Hands below source frame occlusion unavailable; no synthesis of hands, expression, or moving action. A on a second similar fixed camera.",
+    "transfer_geometry": {
+      "x_shift": -4.031257629394531,
+      "source_eyes_center": [
+        121.44188690185547,
+        63.21234130859375
+      ],
+      "target_seat_origin_B_eyes_center": [
+        121.41062927246094,
+        67.92557525634766
+      ],
+      "A_passenger_eye_height_offset": 13.0,
+      "target_y_mapping": [
+        0.0,
+        56.0,
+        80.92557525634766,
+        122.0,
+        155.0,
+        198.0,
+        245.0,
+        255.0
+      ],
+      "source_y_mapping": [
+        -4.0,
+        37.0,
+        63.21234130859375,
+        105.0,
+        136.0,
+        168.0,
+        210.0,
+        217.0
+      ],
+      "head_x_scale": 0.985,
+      "torso_x_scale": 1.04
+    },
+    "opaque_pixel_counts_min_max": [
+      16270,
+      16931
+    ],
+    "archived_isolated_plate_weight_opaque_core": 0.71,
+    "hair_recovery": "Direct continuous reference supplies observed upper hair above the legacy A native matte. Destination glass guard untouched."
+  },
+  "frozen_thresholds": {
+    "scope": "A's contiguous original head, neck, shoulders and visibly available coat on 25202 empty. Two H3 similar static cabins, no new ModelArts or H3 job, no external identity.",
+    "picture": [
+      384,
+      256,
+      144,
+      24
+    ],
+    "pcm_exact": true,
+    "pre_delivery_pixels_outside_support_differing": 0,
+    "maximum_after_Hypit_protected_RGB_MAE_P95_8bit": 2.5,
+    "minimum_full_frame_valid_single_side_faces": 141,
+    "maximum_registered_donor_eye_center_distance_P95_px": 4.0,
+    "minimum_relative_donor_shoulder_RGB_MAE_improvement_vs_A_face_on_B_torso": 0.5,
+    "maximum_opaque_head_neck_foreground_pixel_area_drop_fraction_P95": 0.2,
+    "heldout_frame_ids": [
+      13,
+      29,
+      63,
+      71,
+      84,
+      111,
+      125,
+      143
+    ],
+    "human_review": "Non-blind inspect both real Hypit complete cuts, sampled every three frames and check 2.625/3.5 s. Face and neck believable together, destination trim on top, jacket silhouette doesn't vanish or flicker, outside no spontaneous visual changes. Human review is a separate stop criterion."
+  },
+  "measurements": {
+    "media_envelopes": {
+      "a-on-b": {
+        "width": 384,
+        "height": 256,
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "6.000000",
+        "nb_frames": "144"
+      },
+      "ab-face-on-b": {
+        "width": 384,
+        "height": 256,
+        "avg_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "6.000000",
+        "nb_frames": "144"
+      }
+    },
+    "checks": {
+      "picture_and_PCM_identity": true,
+      "zero_pre_Hypit_outside_protected_changes": true,
+      "protected_RGB_MAE": true,
+      "single_detectable_face": true,
+      "same_time_eye_agreement": true,
+      "clean_coherent_shoulders": true,
+      "no_head_neck_coverage_jumps": true
+    },
+    "all_measured_pass": true,
+    "guard_max_mae_p95": 1.87436,
+    "exact_outside_preclip_changes": 0,
+    "valid_same_time_face_pairs": 144,
+    "eye_center_agreement_p95": 0.7113,
+    "adjacent_eye_motion_p95": 0.79077,
+    "same_time_shoulder_rgb_mae": {
+      "whole_person": 6.506590883018777,
+      "only_face_A_on_B": 69.08946962625835,
+      "relative_improvement": 0.9058236961693817
+    },
+    "head_neck_opaque_mask_frame_to_frame_area_change_fraction_p95": 0.00672,
+    "foreground_shoulder_metric_valid_frames": 144,
+    "fidelity_scope": "Compared on a common registered A RGB donor. RGB distance measures retained appearance including colour, not independent identity recognition or approval."
+  },
+  "visual_review": {
+    "decision": "bounded technical pilot evidence",
+    "coverage": "Non-blind operator looked at adjacent 0.125 s samples across all 6 s on both actual encodes and full-shot reference inset. Evaluated the hard times at 2.625 and 3.500 s.",
+    "earlier_attempt": "First actual export candidate 2.05 s, bld_20261204T031825758Z_A2C2B126C8. Flat crop from source A's archived matte produced perceived large visor cutoff.",
+    "observations": [
+      "Approximately y=50 in source A a flat archive mask cutoff suppressed visible donor hair; the destination mask is retained.",
+      "Only visible scalp hair is recovered from the same donor A across time. Some visually tight clearance near the adjacent roof/window structure remains.",
+      "A's face, neck and coat form a consistent continuous person relative to the face-only control. Residual 384x256 focus softness and the source's absence of visible hands bound the evidence."
+    ],
+    "not_evaluated": [
+      "unseen identities",
+      "talking/lip sync",
+      "entrance and exit",
+      "new moving camera or drastically different cabin/light",
+      "business sign-off"
+    ]
+  },
+  "published_artifact_sha256": {
+    "target-master.mp4": "9d8813b646dc0cc455f1983b19c7546aa544856038df9ceaa04f3965e3ce45a4",
+    "whole-person-a.mp4": "9983ba79c8e35b533be22efcb85cddeb8bca5aa237934f12a13c09a38804b27c",
+    "face-only-control.mp4": "b65144b7c9fac6ed253a1742a5723aedb719d25c360626b1562310f18765fd96",
+    "same-time.jpg": "ea786e1246166aef506e51ce9e81398b3b1139861f04e073e977c0642efe768f",
+    "motion-closeup.jpg": "c0988bda991679af80a1800ea32a49fe9570b620daae25d9b317df25f443853f"
+  }
+}

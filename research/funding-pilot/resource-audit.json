@@ -1,0 +1,92 @@
+{
+  "new_h3_video_jobs": 0,
+  "new_h3_reference_main_jobs": 0,
+  "new_npu_jobs": 0,
+  "npu_read_only_observation": [
+    {
+      "worker": 2,
+      "free_gib": [
+        7.77,
+        7.46
+      ],
+      "pending": 0,
+      "running": 0
+    },
+    {
+      "worker": 4,
+      "free_gib": [
+        7.73,
+        7.44
+      ],
+      "pending": 0,
+      "running": 0
+    }
+  ],
+  "existing_guard_for_native_h3_reference_min_gib_per_card": 55,
+  "model_cpu": {
+    "moving_wet_brake": {
+      "count": 4,
+      "sum_remote_task_wall_seconds": 486.659,
+      "sampled_peak_rss_gib_max": 22.154,
+      "source": "lamp/evidence/transfer.json"
+    },
+    "viaduct_light": {
+      "count": 4,
+      "sum_remote_task_wall_seconds": 234.13,
+      "sampled_peak_rss_gib_max": 14.587,
+      "source": "scene/evidence/review.json"
+    },
+    "authorized_stock_wheel": {
+      "count": 4,
+      "sum_remote_task_wall_seconds": 245.366,
+      "source": "wheel/stock-wheel-native.json"
+    }
+  },
+  "after_preparation_local": {
+    "moving_wet_brake_two_hypit_arms_s": 4.147,
+    "viaduct_hypit_four_derivative_and_control_arms_s": 5.143,
+    "wheel_two_hypit_arms_s": 8.698,
+    "lamp_reuse_two_new_orders_hypit_s": 4.143,
+    "lamp_reuse_two_new_orders_verified_local_wall_s": 18.049,
+    "lamp_reuse_two_new_orders_new_model_calls": 0,
+    "person_hypit_three_builds_verified_local_wall_s": 13.521,
+    "person_transfer_reused_native_new_model_calls": 0,
+    "wheel_refined_one_arm_hypit_s": 14.401,
+    "wheel_refined_new_model_calls": 0
+  },
+  "observability": {
+    "archived_h3_generated_mother_clip_passes": 0,
+    "archived_h3_generated_mothers_screened_for_rolling": 19,
+    "archive_scope": "original mother observability; authorized stock measured separately"
+  },
+  "receipt_sha256": {
+    "lamp": "0f92175df8b4a1316096a654e6c8cf2bf22d91543fc9a9ca6cf2241f566af966",
+    "lamp_reuse": "79891eeebfb6014780b94f50333515b5bb6b45c2c0152a8a53cb74fac44e03dc",
+    "viaduct": "a12da62d2f873d737ceb9c81fbd5ff0a3fd4410bb267bc3fdb4ca4eca6b61ba0",
+    "person": "aaf4c16710ae79a5e1dea27c55f5b6e886170b13eec80d4be0d269b8f77e3c21",
+    "wheel": "10af46af32ba9bfc17026d853d60a712afeb3795b48d606488de36044ee3f435"
+  },
+  "cost_boundary": "ModelArts CPU summed task times are setup observations, not same-quality cost benchmarks or invoice amounts. Staged H3 and VAE tasks already used by reused routes are outside each reuse wall clock.",
+  "total_model_cpu_jobs": 12,
+  "total_model_cpu_task_wall_s": 966.155,
+  "npu_final_read_only_observation": [
+    {
+      "worker": 2,
+      "free_gib": [
+        7.78,
+        7.46
+      ],
+      "pending": 0,
+      "running": 0
+    },
+    {
+      "worker": 4,
+      "free_gib": [
+        7.73,
+        7.44
+      ],
+      "pending": 0,
+      "running": 0
+    }
+  ]
+}
