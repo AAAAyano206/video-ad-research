@@ -1,0 +1,6065 @@
+{
+  "scope": "observe native rolling in raw, archived H3 masters",
+  "storyboards_reviewed": 53,
+  "screened_source_count": 9,
+  "both_screens_passed": 0,
+  "new_modelarts_jobs": 0,
+  "new_hypit_builds": 0,
+  "new_variants": 0,
+  "checkpoints": {
+    "archival_control_receipt": "research/transfer-validation/wheels/evidence/hypit-motion-controls.json",
+    "archival_control_checks": {
+      "coast-roll": {
+        "archive_sha256": "fec9800de3f61711507d1fa87a89f6827b5e1a919e0b4cee51875099b64f7c4d",
+        "file_sha256": "2ef47a7359cb0bd3cc6c5d85b9ea06b21fa440a79cdbe3437216cc1f3048b20a",
+        "passing_gates": 8,
+        "gates": 8,
+        "failed_gates": [],
+        "frames": 144
+      },
+      "coast-frozen": {
+        "archive_sha256": "fec9800de3f61711507d1fa87a89f6827b5e1a919e0b4cee51875099b64f7c4d",
+        "file_sha256": "5e7a7d204457a248ccd89c147b1c91b0cb20ac056b28ef6dfe2631aaa27df590",
+        "passing_gates": 6,
+        "gates": 8,
+        "failed_gates": [
+          "front_rolling_phase",
+          "rear_rolling_phase"
+        ],
+        "frames": 144
+      },
+      "coast-reversed": {
+        "archive_sha256": "fec9800de3f61711507d1fa87a89f6827b5e1a919e0b4cee51875099b64f7c4d",
+        "file_sha256": "c0985cc4a46a8bf138a092c2253bc0c2a952849b2a76b1bbda8bee582977d031",
+        "passing_gates": 6,
+        "gates": 8,
+        "failed_gates": [
+          "front_rolling_phase",
+          "rear_rolling_phase"
+        ],
+        "frames": 144
+      },
+      "tram-hold": {
+        "archive_sha256": "fec9800de3f61711507d1fa87a89f6827b5e1a919e0b4cee51875099b64f7c4d",
+        "file_sha256": "279858c0f666f5bbd95ddf2adf7281cdee54cb79e07e0b24e70ab818e21b6be7",
+        "passing_gates": 6,
+        "gates": 6,
+        "failed_gates": [],
+        "frames": 144
+      },
+      "tram-false-spin": {
+        "archive_sha256": "fec9800de3f61711507d1fa87a89f6827b5e1a919e0b4cee51875099b64f7c4d",
+        "file_sha256": "6ad030ac8a403e44c8a5832025ecd315c8a22a279d7c0960614f3e257537676f",
+        "passing_gates": 4,
+        "gates": 6,
+        "failed_gates": [
+          "low_step_when_held",
+          "low_drift_when_held"
+        ],
+        "frames": 144
+      }
+    }
+  },
+  "cases": [
+    {
+      "case": "forward-locked-24101",
+      "lineage": {
+        "source": "lienyu-h3-ad-workbench/camera-vehicle-pilot/results/native/results/runs/forward-locked-24101/video.mp4",
+        "source_sha256": "3a1e20ec1be58934535b48dcf9f379fdb74f8e5f3f525df79dcc51104c628e1d",
+        "receipt_sha256": "a59d71ba07fca105098b7aa8d9815f7965cbf7bcf62fc42de24c4e10dad5bb40",
+        "history_sha256": "916b6f93c3bc30832c4a8ec43ee7c1af5a00da51e136fd92016a33ee047f9d2c",
+        "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "annotations_sha256": "abc3e4eb3ec093bb63a21334a9a9b3d296f9c5355bb1c97ea785c838239a013c",
+        "screen_sha256": "1e9c05d6e58b99e0003c05b0b4f22ff518f301fb108ae3ece97f74b8ce8ddd6f",
+        "four_frame_screen_sha256": "50757381d9f797d739e246d0b00900807514ed2c0a0a4dc3c5eca7f8f9787436",
+        "anchors": "anchors-first.json"
+      },
+      "adjacent": {
+        "frame_pairs": 143,
+        "rear_rim_visible_frames": 120,
+        "front_rim_visible_frames": 129,
+        "rear_rim_median_x_radius_px": 23.001649181535832,
+        "road_transform_pairs": 100,
+        "two_wheel_road_motion_pairs": 5,
+        "nonzero_stock_spoke_pairs": 0,
+        "joint_pairs": 0,
+        "joint_same_direction_pairs": 0,
+        "joint_same_direction_fraction": null,
+        "passed_observability": false,
+        "gates": {
+          "rear_face_coverage_at_least_96": true,
+          "at_least_20_two_wheel_road_motion_pairs": false,
+          "at_least_12_nonzero_stock_spoke_pairs": false,
+          "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+        },
+        "motion_step_ground_p50_abs_rad": 0.08268776984929538,
+        "stock_direction_counts": [
+          0,
+          0
+        ]
+      },
+      "adjacent_frames": {
+        "rear_visible": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143
+        ],
+        "front_visible": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          91,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143
+        ],
+        "road_transforms": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          27,
+          28,
+          29,
+          30,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          45,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          65,
+          66,
+          68,
+          69,
+          72,
+          74,
+          75,
+          77,
+          78,
+          81,
+          86,
+          95,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          117,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          132,
+          133,
+          134,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "road_motion": [
+          [
+            18,
+            0.056866199005969176,
+            0.05201033003453729
+          ],
+          [
+            62,
+            0.08268776984929538,
+            0.060061206769125686
+          ],
+          [
+            75,
+            -0.07779778736888059,
+            -0.00776558783888703
+          ],
+          [
+            106,
+            -0.08965805272332096,
+            -0.003205831024641344
+          ],
+          [
+            107,
+            -0.08775157193071165,
+            -0.004923647597272401
+          ]
+        ],
+        "stock_motion": []
+      },
+      "four_frame": {
+        "case": "forward-locked-24101",
+        "road_windows": 0,
+        "stock_windows": 0,
+        "joint_windows": 0,
+        "matching_direction": 0,
+        "gates": {
+          "road_windows": false,
+          "stock_windows": false,
+          "common_motion": false
+        },
+        "pass": false,
+        "measured": [
+          {
+            "frames": [
+              20,
+              24
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.27671658992767334,
+            "road_inliers": 29
+          },
+          {
+            "frames": [
+              24,
+              28
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6518890857696533,
+            "road_inliers": 22
+          },
+          {
+            "frames": [
+              28,
+              32
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8177099823951721,
+            "road_inliers": 26
+          },
+          {
+            "frames": [
+              32,
+              36
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4995172619819641,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              36,
+              40
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6534526348114014,
+            "road_inliers": 19
+          },
+          {
+            "frames": [
+              40,
+              44
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7416707277297974,
+            "road_inliers": 30
+          },
+          {
+            "frames": [
+              44,
+              48
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9383972883224487,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              48,
+              52
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8071794509887695,
+            "road_inliers": 19
+          },
+          {
+            "frames": [
+              64,
+              68
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9441202282905579,
+            "road_inliers": 12
+          },
+          {
+            "frames": [
+              68,
+              72
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8111215829849243,
+            "road_inliers": 11
+          },
+          {
+            "frames": [
+              72,
+              76
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.944780707359314,
+            "road_inliers": 27
+          },
+          {
+            "frames": [
+              76,
+              80
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9372797608375549,
+            "road_inliers": 16
+          },
+          {
+            "frames": [
+              108,
+              112
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9143358469009399,
+            "road_inliers": 15
+          },
+          {
+            "frames": [
+              112,
+              116
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7211698293685913,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              116,
+              120
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8725932836532593,
+            "road_inliers": 6
+          },
+          {
+            "frames": [
+              120,
+              124
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6477084159851074,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              124,
+              128
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6817690134048462,
+            "road_inliers": 27
+          },
+          {
+            "frames": [
+              128,
+              132
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8083264827728271,
+            "road_inliers": 11
+          },
+          {
+            "frames": [
+              132,
+              136
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7549763917922974,
+            "road_inliers": 10
+          },
+          {
+            "frames": [
+              136,
+              140
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5452592372894287,
+            "road_inliers": 14
+          }
+        ]
+      }
+    },
+    {
+      "case": "forward-locked-24103",
+      "lineage": {
+        "source": "lienyu-h3-ad-workbench/camera-vehicle-pilot/results/native/results/runs/forward-locked-24103/video.mp4",
+        "source_sha256": "55e076523b862bb62ae5e2330ed47a2ee32d5a3550833ef60441b10d84c8099d",
+        "receipt_sha256": "7e21e24c77400e3c498cf472fb079ead5c1283cf2540502cffcb1e56f8d8dad9",
+        "history_sha256": "47573f6176b7bccbe44114969a8f5ca3cd5fd015069d1e5cd4bbe8a91b46b60f",
+        "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "annotations_sha256": "abc3e4eb3ec093bb63a21334a9a9b3d296f9c5355bb1c97ea785c838239a013c",
+        "screen_sha256": "1e9c05d6e58b99e0003c05b0b4f22ff518f301fb108ae3ece97f74b8ce8ddd6f",
+        "four_frame_screen_sha256": "50757381d9f797d739e246d0b00900807514ed2c0a0a4dc3c5eca7f8f9787436",
+        "anchors": "anchors-first.json"
+      },
+      "adjacent": {
+        "frame_pairs": 143,
+        "rear_rim_visible_frames": 77,
+        "front_rim_visible_frames": 144,
+        "rear_rim_median_x_radius_px": 18.15610511343614,
+        "road_transform_pairs": 122,
+        "two_wheel_road_motion_pairs": 4,
+        "nonzero_stock_spoke_pairs": 0,
+        "joint_pairs": 0,
+        "joint_same_direction_pairs": 0,
+        "joint_same_direction_fraction": null,
+        "passed_observability": false,
+        "gates": {
+          "rear_face_coverage_at_least_96": false,
+          "at_least_20_two_wheel_road_motion_pairs": false,
+          "at_least_12_nonzero_stock_spoke_pairs": false,
+          "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+        },
+        "motion_step_ground_p50_abs_rad": 0.05909224471275308,
+        "stock_direction_counts": [
+          0,
+          0
+        ]
+      },
+      "adjacent_frames": {
+        "rear_visible": [
+          39,
+          40,
+          41,
+          42,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          70,
+          71,
+          72,
+          73,
+          74,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143
+        ],
+        "front_visible": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143
+        ],
+        "road_transforms": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          35,
+          37,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          103,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "road_motion": [
+          [
+            41,
+            -0.06391934444875534,
+            -0.02502982812802776
+          ],
+          [
+            111,
+            0.04597046035012061,
+            0.019161894773034864
+          ],
+          [
+            126,
+            -0.05439624934877071,
+            -0.01573686309773572
+          ],
+          [
+            128,
+            -0.06378824007673546,
+            -0.009662238038819522
+          ]
+        ],
+        "stock_motion": []
+      },
+      "four_frame": {
+        "case": "forward-locked-24103",
+        "road_windows": 0,
+        "stock_windows": 0,
+        "joint_windows": 0,
+        "matching_direction": 0,
+        "gates": {
+          "road_windows": false,
+          "stock_windows": false,
+          "common_motion": false
+        },
+        "pass": false,
+        "measured": [
+          {
+            "frames": [
+              48,
+              52
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.19343838095664978,
+            "road_inliers": 20
+          },
+          {
+            "frames": [
+              72,
+              76
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8908907771110535,
+            "road_inliers": 15
+          },
+          {
+            "frames": [
+              76,
+              80
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.726394772529602,
+            "road_inliers": 20
+          },
+          {
+            "frames": [
+              92,
+              96
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6116386651992798,
+            "road_inliers": 25
+          },
+          {
+            "frames": [
+              96,
+              100
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8126735687255859,
+            "road_inliers": 20
+          },
+          {
+            "frames": [
+              100,
+              104
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7484772205352783,
+            "road_inliers": 10
+          },
+          {
+            "frames": [
+              104,
+              108
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5039032697677612,
+            "road_inliers": 9
+          },
+          {
+            "frames": [
+              108,
+              112
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5922695398330688,
+            "road_inliers": 13
+          },
+          {
+            "frames": [
+              112,
+              116
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7867990732192993,
+            "road_inliers": 26
+          },
+          {
+            "frames": [
+              116,
+              120
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7264567613601685,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              120,
+              124
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6318869590759277,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              124,
+              128
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8159842491149902,
+            "road_inliers": 47
+          },
+          {
+            "frames": [
+              128,
+              132
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6251406073570251,
+            "road_inliers": 96
+          },
+          {
+            "frames": [
+              132,
+              136
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8687265515327454,
+            "road_inliers": 35
+          },
+          {
+            "frames": [
+              136,
+              140
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6146882772445679,
+            "road_inliers": 40
+          }
+        ]
+      }
+    },
+    {
+      "case": "reverse-locked-24101",
+      "lineage": {
+        "source": "lienyu-h3-ad-workbench/camera-vehicle-pilot/results/native/results/runs/reverse-locked-24101/video.mp4",
+        "source_sha256": "57f289110039e2c4be3d94c131a1f536227554ab019969784cc3a12850d78bb0",
+        "receipt_sha256": "9c6c5de2a5112e494cbbcf51722bb78b517bb7c7a5033333dc0f68d4a7473e31",
+        "history_sha256": "a09b006efd687021f772c4f87ee33c16a374e3a3f88d4f24fe4aa68270ff011c",
+        "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "annotations_sha256": "abc3e4eb3ec093bb63a21334a9a9b3d296f9c5355bb1c97ea785c838239a013c",
+        "screen_sha256": "1e9c05d6e58b99e0003c05b0b4f22ff518f301fb108ae3ece97f74b8ce8ddd6f",
+        "four_frame_screen_sha256": "50757381d9f797d739e246d0b00900807514ed2c0a0a4dc3c5eca7f8f9787436",
+        "anchors": "anchors-first.json"
+      },
+      "adjacent": {
+        "frame_pairs": 143,
+        "rear_rim_visible_frames": 138,
+        "front_rim_visible_frames": 140,
+        "rear_rim_median_x_radius_px": 31.297877038439967,
+        "road_transform_pairs": 90,
+        "two_wheel_road_motion_pairs": 2,
+        "nonzero_stock_spoke_pairs": 0,
+        "joint_pairs": 0,
+        "joint_same_direction_pairs": 0,
+        "joint_same_direction_fraction": null,
+        "passed_observability": false,
+        "gates": {
+          "rear_face_coverage_at_least_96": true,
+          "at_least_20_two_wheel_road_motion_pairs": false,
+          "at_least_12_nonzero_stock_spoke_pairs": false,
+          "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+        },
+        "motion_step_ground_p50_abs_rad": 0.050128836120501105,
+        "stock_direction_counts": [
+          0,
+          0
+        ]
+      },
+      "adjacent_frames": {
+        "rear_visible": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143
+        ],
+        "front_visible": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143
+        ],
+        "road_transforms": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          30,
+          31,
+          32,
+          40,
+          44,
+          47,
+          48,
+          50,
+          52,
+          53,
+          57,
+          61,
+          64,
+          65,
+          66,
+          70,
+          72,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          84,
+          85,
+          87,
+          91,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          107,
+          108,
+          110,
+          113,
+          120,
+          121,
+          125,
+          126,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "road_motion": [
+          [
+            16,
+            0.04792495841618121,
+            0.02190131428966471
+          ],
+          [
+            128,
+            0.05233271382482099,
+            0.11290635520385493
+          ]
+        ],
+        "stock_motion": []
+      },
+      "four_frame": {
+        "case": "reverse-locked-24101",
+        "road_windows": 1,
+        "stock_windows": 0,
+        "joint_windows": 0,
+        "matching_direction": 0,
+        "gates": {
+          "road_windows": false,
+          "stock_windows": false,
+          "common_motion": false
+        },
+        "pass": false,
+        "measured": [
+          {
+            "frames": [
+              0,
+              4
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.37037086486816406,
+            "road_inliers": 33
+          },
+          {
+            "frames": [
+              4,
+              8
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4338928461074829,
+            "road_inliers": 26
+          },
+          {
+            "frames": [
+              8,
+              12
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5405263304710388,
+            "road_inliers": 23
+          },
+          {
+            "frames": [
+              12,
+              16
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8035930395126343,
+            "road_inliers": 19
+          },
+          {
+            "frames": [
+              16,
+              20
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4394124746322632,
+            "road_inliers": 20
+          },
+          {
+            "frames": [
+              32,
+              36
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5780307650566101,
+            "road_inliers": 23
+          },
+          {
+            "frames": [
+              36,
+              40
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7082931995391846,
+            "road_inliers": 20
+          },
+          {
+            "frames": [
+              40,
+              44
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.2649919390678406,
+            "road_inliers": 29
+          },
+          {
+            "frames": [
+              44,
+              48
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8352634310722351,
+            "road_inliers": 24
+          },
+          {
+            "frames": [
+              48,
+              52
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8673923015594482,
+            "road_inliers": 17
+          },
+          {
+            "frames": [
+              52,
+              56
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.28014084696769714,
+            "road_inliers": 18
+          },
+          {
+            "frames": [
+              56,
+              60
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7199506759643555,
+            "road_inliers": 12
+          },
+          {
+            "frames": [
+              60,
+              64
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4898793399333954,
+            "road_inliers": 14
+          },
+          {
+            "frames": [
+              64,
+              68
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6397438645362854,
+            "road_inliers": 19
+          },
+          {
+            "frames": [
+              68,
+              72
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7461963891983032,
+            "road_inliers": 14
+          },
+          {
+            "frames": [
+              72,
+              76
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7036519050598145,
+            "road_inliers": 10
+          },
+          {
+            "frames": [
+              76,
+              80
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5894425511360168,
+            "road_inliers": 15
+          },
+          {
+            "frames": [
+              80,
+              84
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.47665897011756897,
+            "road_inliers": 22
+          },
+          {
+            "frames": [
+              84,
+              88
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5360150933265686,
+            "road_inliers": 15
+          },
+          {
+            "frames": [
+              88,
+              92
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.31822019815444946,
+            "road_inliers": 6
+          },
+          {
+            "frames": [
+              92,
+              96
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.2907951772212982,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              96,
+              100
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8125491142272949,
+            "road_inliers": 32
+          },
+          {
+            "frames": [
+              100,
+              104
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4666174054145813,
+            "road_inliers": 41
+          },
+          {
+            "frames": [
+              104,
+              108
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4783872365951538,
+            "road_inliers": 15
+          },
+          {
+            "frames": [
+              108,
+              112
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6930311918258667,
+            "road_inliers": 8
+          },
+          {
+            "frames": [
+              112,
+              116
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5403685569763184,
+            "road_inliers": 10
+          },
+          {
+            "frames": [
+              116,
+              120
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6424022912979126,
+            "road_inliers": 11
+          },
+          {
+            "frames": [
+              120,
+              124
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6191042065620422,
+            "road_inliers": 11
+          },
+          {
+            "frames": [
+              124,
+              128
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": 0.14661369618303519,
+            "maximum_polar_correlation": 0.6961792707443237,
+            "road_inliers": 33
+          },
+          {
+            "frames": [
+              128,
+              132
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.28391075134277344,
+            "road_inliers": 22
+          },
+          {
+            "frames": [
+              132,
+              136
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.42406511306762695,
+            "road_inliers": 20
+          },
+          {
+            "frames": [
+              136,
+              140
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.48401761054992676,
+            "road_inliers": 15
+          }
+        ]
+      }
+    },
+    {
+      "case": "orchard-lane--seed-9221--T0",
+      "lineage": {
+        "source": "lienyu-h3-localized-edit/results/runs/holdout--vehicle.body_class--orchard-lane--seed-9221--T0/video.mp4",
+        "source_sha256": "32b4938e4238b0055382ef6fcf58ce9e66c7e66050504ad99029484ae765c4df",
+        "receipt_sha256": "2b32d5b727639ec978bf118cb14669b516694683b94b1e57ad49e24860b3ffe6",
+        "history_sha256": "037313f303de6fe9197ca52960e5407786d6523075967b0961eb081b181fa375",
+        "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "annotations_sha256": "abc3e4eb3ec093bb63a21334a9a9b3d296f9c5355bb1c97ea785c838239a013c",
+        "screen_sha256": "1e9c05d6e58b99e0003c05b0b4f22ff518f301fb108ae3ece97f74b8ce8ddd6f",
+        "four_frame_screen_sha256": "50757381d9f797d739e246d0b00900807514ed2c0a0a4dc3c5eca7f8f9787436",
+        "anchors": "anchors-first.json"
+      },
+      "adjacent": {
+        "frame_pairs": 143,
+        "rear_rim_visible_frames": 115,
+        "front_rim_visible_frames": 144,
+        "rear_rim_median_x_radius_px": 34.26708617610461,
+        "road_transform_pairs": 17,
+        "two_wheel_road_motion_pairs": 12,
+        "nonzero_stock_spoke_pairs": 0,
+        "joint_pairs": 0,
+        "joint_same_direction_pairs": 0,
+        "joint_same_direction_fraction": null,
+        "passed_observability": false,
+        "gates": {
+          "rear_face_coverage_at_least_96": true,
+          "at_least_20_two_wheel_road_motion_pairs": false,
+          "at_least_12_nonzero_stock_spoke_pairs": false,
+          "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+        },
+        "motion_step_ground_p50_abs_rad": 0.19358266227719345,
+        "stock_direction_counts": [
+          0,
+          0
+        ]
+      },
+      "adjacent_frames": {
+        "rear_visible": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117
+        ],
+        "front_visible": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143
+        ],
+        "road_transforms": [
+          6,
+          12,
+          14,
+          15,
+          27,
+          49,
+          53,
+          58,
+          60,
+          61,
+          63,
+          65,
+          103,
+          104,
+          117,
+          126,
+          138
+        ],
+        "road_motion": [
+          [
+            12,
+            0.2259931093450344,
+            0.23874024435063176
+          ],
+          [
+            15,
+            0.1493354770053438,
+            0.19478992075891266
+          ],
+          [
+            27,
+            0.14413357002748,
+            0.14025638889607772
+          ],
+          [
+            49,
+            0.1798267708572202,
+            0.15896149573390864
+          ],
+          [
+            53,
+            0.22679679374200026,
+            0.1766651207433515
+          ],
+          [
+            58,
+            0.2073385536971667,
+            0.1938689473820103
+          ],
+          [
+            60,
+            0.21001425873324983,
+            0.19878513603376538
+          ],
+          [
+            61,
+            0.17491117390479816,
+            0.21394552011347567
+          ],
+          [
+            63,
+            0.14944235529934147,
+            0.20791268724674739
+          ],
+          [
+            65,
+            -0.07980812535996828,
+            -0.005500724397528997
+          ],
+          [
+            103,
+            0.26927882550833665,
+            0.22952344908226952
+          ],
+          [
+            104,
+            0.2750159674322921,
+            0.22752608157749513
+          ]
+        ],
+        "stock_motion": []
+      },
+      "four_frame": {
+        "case": "orchard-lane--seed-9221--T0",
+        "road_windows": 0,
+        "stock_windows": 0,
+        "joint_windows": 0,
+        "matching_direction": 0,
+        "gates": {
+          "road_windows": false,
+          "stock_windows": false,
+          "common_motion": false
+        },
+        "pass": false,
+        "measured": [
+          {
+            "frames": [
+              0,
+              4
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7475430965423584,
+            "road_inliers": 10
+          },
+          {
+            "frames": [
+              4,
+              8
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4779187738895416,
+            "road_inliers": 20
+          },
+          {
+            "frames": [
+              8,
+              12
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6697458028793335,
+            "road_inliers": 15
+          },
+          {
+            "frames": [
+              12,
+              16
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.2139701098203659,
+            "road_inliers": 12
+          },
+          {
+            "frames": [
+              16,
+              20
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.3240812420845032,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              20,
+              24
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7566025257110596,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              24,
+              28
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8026336431503296,
+            "road_inliers": 8
+          },
+          {
+            "frames": [
+              28,
+              32
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5253674983978271,
+            "road_inliers": 20
+          },
+          {
+            "frames": [
+              32,
+              36
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5358918905258179,
+            "road_inliers": 7
+          },
+          {
+            "frames": [
+              36,
+              40
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4847797155380249,
+            "road_inliers": 6
+          },
+          {
+            "frames": [
+              40,
+              44
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.740996778011322,
+            "road_inliers": 29
+          },
+          {
+            "frames": [
+              44,
+              48
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8262306451797485,
+            "road_inliers": 6
+          },
+          {
+            "frames": [
+              48,
+              52
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6452634930610657,
+            "road_inliers": 9
+          },
+          {
+            "frames": [
+              52,
+              56
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6172144412994385,
+            "road_inliers": 18
+          },
+          {
+            "frames": [
+              56,
+              60
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8501607775688171,
+            "road_inliers": 19
+          },
+          {
+            "frames": [
+              60,
+              64
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4680033028125763,
+            "road_inliers": 9
+          },
+          {
+            "frames": [
+              64,
+              68
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.38720616698265076,
+            "road_inliers": 11
+          },
+          {
+            "frames": [
+              68,
+              72
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.390485942363739,
+            "road_inliers": 11
+          },
+          {
+            "frames": [
+              72,
+              76
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5947754383087158,
+            "road_inliers": 9
+          },
+          {
+            "frames": [
+              76,
+              80
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.3065474033355713,
+            "road_inliers": 15
+          },
+          {
+            "frames": [
+              80,
+              84
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7287202477455139,
+            "road_inliers": 8
+          },
+          {
+            "frames": [
+              92,
+              96
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7572809457778931,
+            "road_inliers": 5
+          },
+          {
+            "frames": [
+              96,
+              100
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7337886095046997,
+            "road_inliers": 5
+          },
+          {
+            "frames": [
+              100,
+              104
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.2610315680503845,
+            "road_inliers": 7
+          },
+          {
+            "frames": [
+              104,
+              108
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.16036957502365112,
+            "road_inliers": 12
+          },
+          {
+            "frames": [
+              108,
+              112
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7887983322143555,
+            "road_inliers": 13
+          },
+          {
+            "frames": [
+              112,
+              116
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7089016437530518,
+            "road_inliers": 12
+          }
+        ]
+      }
+    },
+    {
+      "case": "orchard-lane--seed-9223--T0",
+      "lineage": {
+        "source": "lienyu-h3-localized-edit/results/runs/holdout--vehicle.body_class--orchard-lane--seed-9223--T0/video.mp4",
+        "source_sha256": "846b41c89f88a8fce0b8ed07ed7b939e551b4cf65406b67e8995da06ee6b1820",
+        "receipt_sha256": "29a33afdaf595871cd34f0755e0192700f73c8d6f29baa8058bb0e36f24ca83b",
+        "history_sha256": "e07eaf6a0b19739cd4b2aa38313aca9aa1db8b0973da8a8fcad7f20c1cc7ed2c",
+        "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "annotations_sha256": "abc3e4eb3ec093bb63a21334a9a9b3d296f9c5355bb1c97ea785c838239a013c",
+        "screen_sha256": "1e9c05d6e58b99e0003c05b0b4f22ff518f301fb108ae3ece97f74b8ce8ddd6f",
+        "four_frame_screen_sha256": "50757381d9f797d739e246d0b00900807514ed2c0a0a4dc3c5eca7f8f9787436",
+        "anchors": "anchors-first.json"
+      },
+      "adjacent": {
+        "frame_pairs": 143,
+        "rear_rim_visible_frames": 111,
+        "front_rim_visible_frames": 125,
+        "rear_rim_median_x_radius_px": 34.81569688011645,
+        "road_transform_pairs": 126,
+        "two_wheel_road_motion_pairs": 1,
+        "nonzero_stock_spoke_pairs": 0,
+        "joint_pairs": 0,
+        "joint_same_direction_pairs": 0,
+        "joint_same_direction_fraction": null,
+        "passed_observability": false,
+        "gates": {
+          "rear_face_coverage_at_least_96": true,
+          "at_least_20_two_wheel_road_motion_pairs": false,
+          "at_least_12_nonzero_stock_spoke_pairs": false,
+          "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+        },
+        "motion_step_ground_p50_abs_rad": 0.06028698743249287,
+        "stock_direction_counts": [
+          0,
+          0
+        ]
+      },
+      "adjacent_frames": {
+        "rear_visible": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          70,
+          71,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          96,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136
+        ],
+        "front_visible": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124
+        ],
+        "road_transforms": [
+          2,
+          6,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          122,
+          123,
+          124,
+          125,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          136,
+          137,
+          140,
+          141
+        ],
+        "road_motion": [
+          [
+            113,
+            -0.06028698743249287,
+            -0.03241209596960905
+          ]
+        ],
+        "stock_motion": []
+      },
+      "four_frame": {
+        "case": "orchard-lane--seed-9223--T0",
+        "road_windows": 0,
+        "stock_windows": 0,
+        "joint_windows": 0,
+        "matching_direction": 0,
+        "gates": {
+          "road_windows": false,
+          "stock_windows": false,
+          "common_motion": false
+        },
+        "pass": false,
+        "measured": [
+          {
+            "frames": [
+              0,
+              4
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7281994819641113,
+            "road_inliers": 31
+          },
+          {
+            "frames": [
+              4,
+              8
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.708372950553894,
+            "road_inliers": 52
+          },
+          {
+            "frames": [
+              8,
+              12
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.73981773853302,
+            "road_inliers": 38
+          },
+          {
+            "frames": [
+              12,
+              16
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6355305910110474,
+            "road_inliers": 17
+          },
+          {
+            "frames": [
+              16,
+              20
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.596810519695282,
+            "road_inliers": 21
+          },
+          {
+            "frames": [
+              20,
+              24
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7435555458068848,
+            "road_inliers": 21
+          },
+          {
+            "frames": [
+              24,
+              28
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7650495171546936,
+            "road_inliers": 27
+          },
+          {
+            "frames": [
+              28,
+              32
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7804926633834839,
+            "road_inliers": 30
+          },
+          {
+            "frames": [
+              32,
+              36
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8829681873321533,
+            "road_inliers": 29
+          },
+          {
+            "frames": [
+              36,
+              40
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7812800407409668,
+            "road_inliers": 44
+          },
+          {
+            "frames": [
+              40,
+              44
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6912770867347717,
+            "road_inliers": 32
+          },
+          {
+            "frames": [
+              44,
+              48
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6056135892868042,
+            "road_inliers": 21
+          },
+          {
+            "frames": [
+              48,
+              52
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.19985724985599518,
+            "road_inliers": 20
+          },
+          {
+            "frames": [
+              52,
+              56
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8828266263008118,
+            "road_inliers": 27
+          },
+          {
+            "frames": [
+              80,
+              84
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7355365753173828,
+            "road_inliers": 37
+          },
+          {
+            "frames": [
+              84,
+              88
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5874037146568298,
+            "road_inliers": 45
+          },
+          {
+            "frames": [
+              88,
+              92
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4007836580276489,
+            "road_inliers": 47
+          },
+          {
+            "frames": [
+              92,
+              96
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.15584108233451843,
+            "road_inliers": 51
+          },
+          {
+            "frames": [
+              96,
+              100
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9556673765182495,
+            "road_inliers": 52
+          },
+          {
+            "frames": [
+              100,
+              104
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9274098873138428,
+            "road_inliers": 31
+          },
+          {
+            "frames": [
+              104,
+              108
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.1209464967250824,
+            "road_inliers": 23
+          },
+          {
+            "frames": [
+              108,
+              112
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.2118745893239975,
+            "road_inliers": 37
+          },
+          {
+            "frames": [
+              112,
+              116
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5037641525268555,
+            "road_inliers": 21
+          },
+          {
+            "frames": [
+              116,
+              120
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.643845796585083,
+            "road_inliers": 19
+          },
+          {
+            "frames": [
+              120,
+              124
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4795352518558502,
+            "road_inliers": 18
+          }
+        ]
+      }
+    },
+    {
+      "case": "service-tunnel-11104--base",
+      "lineage": {
+        "source": "lienyu-h3-ad-workbench/results/runs/service-tunnel-11104--base/video.mp4",
+        "source_sha256": "cb88773504f42d72f433706f0ac01ca77c2e831589ab78254dd90d6de209e7b8",
+        "receipt_sha256": "7eb0a1f87f80d21ab9feea5362892c1175136fcd789fed1094ee92c152cb10a2",
+        "history_sha256": "0682bd76fb994e614a7ea651de9994999226c0a90e0e44495e0fd8b96ab2f4fe",
+        "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "annotations_sha256": "75614daeb50cbb941587a39f2cb19bbe5b97db9b9e4ad21884bcd11ae4ae6925",
+        "screen_sha256": "1e9c05d6e58b99e0003c05b0b4f22ff518f301fb108ae3ece97f74b8ce8ddd6f",
+        "four_frame_screen_sha256": "50757381d9f797d739e246d0b00900807514ed2c0a0a4dc3c5eca7f8f9787436",
+        "anchors": "anchors-second.json"
+      },
+      "adjacent": {
+        "frame_pairs": 143,
+        "rear_rim_visible_frames": 124,
+        "front_rim_visible_frames": 106,
+        "rear_rim_median_x_radius_px": 34.58614118646501,
+        "road_transform_pairs": 41,
+        "two_wheel_road_motion_pairs": 0,
+        "nonzero_stock_spoke_pairs": 2,
+        "joint_pairs": 0,
+        "joint_same_direction_pairs": 0,
+        "joint_same_direction_fraction": null,
+        "passed_observability": false,
+        "gates": {
+          "rear_face_coverage_at_least_96": true,
+          "at_least_20_two_wheel_road_motion_pairs": false,
+          "at_least_12_nonzero_stock_spoke_pairs": false,
+          "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+        },
+        "motion_step_ground_p50_abs_rad": null,
+        "stock_direction_counts": [
+          1,
+          1
+        ]
+      },
+      "adjacent_frames": {
+        "rear_visible": [
+          3,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143
+        ],
+        "front_visible": [
+          6,
+          7,
+          9,
+          10,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143
+        ],
+        "road_transforms": [
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          31,
+          32,
+          33,
+          34,
+          46,
+          53,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          69,
+          73,
+          86,
+          87,
+          88,
+          103,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          118,
+          119,
+          132,
+          133,
+          139
+        ],
+        "road_motion": [],
+        "stock_motion": [
+          [
+            49,
+            0.087266
+          ],
+          [
+            52,
+            -0.087266
+          ]
+        ]
+      },
+      "four_frame": {
+        "case": "service-tunnel-11104--base",
+        "road_windows": 0,
+        "stock_windows": 0,
+        "joint_windows": 0,
+        "matching_direction": 0,
+        "gates": {
+          "road_windows": false,
+          "stock_windows": false,
+          "common_motion": false
+        },
+        "pass": false,
+        "measured": [
+          {
+            "frames": [
+              16,
+              20
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8901805281639099,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              20,
+              24
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8879942893981934,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              24,
+              28
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7787474393844604,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              28,
+              32
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.37071701884269714,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              32,
+              36
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4661845862865448,
+            "road_inliers": 14
+          },
+          {
+            "frames": [
+              36,
+              40
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6079699993133545,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              40,
+              44
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9570901393890381,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              44,
+              48
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9343078136444092,
+            "road_inliers": 7
+          },
+          {
+            "frames": [
+              48,
+              52
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4665750563144684,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              68,
+              72
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6596869230270386,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              72,
+              76
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4731164276599884,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              76,
+              80
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8455343246459961,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              80,
+              84
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4322303533554077,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              84,
+              88
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7458780407905579,
+            "road_inliers": 10
+          },
+          {
+            "frames": [
+              88,
+              92
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6545785665512085,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              92,
+              96
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9620829820632935,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              96,
+              100
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5640460252761841,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              100,
+              104
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8650125861167908,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              128,
+              132
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7218908071517944,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              132,
+              136
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.21401827037334442,
+            "road_inliers": 9
+          },
+          {
+            "frames": [
+              136,
+              140
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.620547354221344,
+            "road_inliers": 10
+          }
+        ]
+      }
+    },
+    {
+      "case": "dusk-service-bay-12104--base",
+      "lineage": {
+        "source": "lienyu-h3-ad-workbench/r2/results/runs/dusk-service-bay-12104--base/video.mp4",
+        "source_sha256": "856c28efe6018b5155e1c290461103c047dabf48d1216b3425110dd8c8d53b35",
+        "receipt_sha256": "dbfe1d999971d090165ed38551c31720c78c5f14480e1192e16f723f8559af07",
+        "history_sha256": "a41467f98412bd3779c57f63a1f97f4b0cf25ca21fff03a58e509fe7a014d56a",
+        "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "annotations_sha256": "75614daeb50cbb941587a39f2cb19bbe5b97db9b9e4ad21884bcd11ae4ae6925",
+        "screen_sha256": "1e9c05d6e58b99e0003c05b0b4f22ff518f301fb108ae3ece97f74b8ce8ddd6f",
+        "four_frame_screen_sha256": "50757381d9f797d739e246d0b00900807514ed2c0a0a4dc3c5eca7f8f9787436",
+        "anchors": "anchors-second.json"
+      },
+      "adjacent": {
+        "frame_pairs": 143,
+        "rear_rim_visible_frames": 104,
+        "front_rim_visible_frames": 67,
+        "rear_rim_median_x_radius_px": 31.211530680029185,
+        "road_transform_pairs": 106,
+        "two_wheel_road_motion_pairs": 0,
+        "nonzero_stock_spoke_pairs": 0,
+        "joint_pairs": 0,
+        "joint_same_direction_pairs": 0,
+        "joint_same_direction_fraction": null,
+        "passed_observability": false,
+        "gates": {
+          "rear_face_coverage_at_least_96": true,
+          "at_least_20_two_wheel_road_motion_pairs": false,
+          "at_least_12_nonzero_stock_spoke_pairs": false,
+          "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+        },
+        "motion_step_ground_p50_abs_rad": null,
+        "stock_direction_counts": [
+          0,
+          0
+        ]
+      },
+      "adjacent_frames": {
+        "rear_visible": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          55,
+          56,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          140,
+          141
+        ],
+        "front_visible": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66
+        ],
+        "road_transforms": [
+          0,
+          1,
+          2,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          63,
+          65,
+          72,
+          73,
+          78,
+          81,
+          82,
+          83,
+          85,
+          86,
+          87,
+          89,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          101,
+          102,
+          103,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          114,
+          115,
+          118,
+          120,
+          123,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "road_motion": [],
+        "stock_motion": []
+      },
+      "four_frame": {
+        "case": "dusk-service-bay-12104--base",
+        "road_windows": 0,
+        "stock_windows": 0,
+        "joint_windows": 0,
+        "matching_direction": 0,
+        "gates": {
+          "road_windows": false,
+          "stock_windows": false,
+          "common_motion": false
+        },
+        "pass": false,
+        "measured": [
+          {
+            "frames": [
+              0,
+              4
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6835536360740662,
+            "road_inliers": 90
+          },
+          {
+            "frames": [
+              4,
+              8
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6756422519683838,
+            "road_inliers": 92
+          },
+          {
+            "frames": [
+              8,
+              12
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7517601847648621,
+            "road_inliers": 89
+          },
+          {
+            "frames": [
+              12,
+              16
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8933659195899963,
+            "road_inliers": 110
+          },
+          {
+            "frames": [
+              16,
+              20
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9214807152748108,
+            "road_inliers": 104
+          },
+          {
+            "frames": [
+              20,
+              24
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9117158055305481,
+            "road_inliers": 85
+          },
+          {
+            "frames": [
+              24,
+              28
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9365851879119873,
+            "road_inliers": 103
+          },
+          {
+            "frames": [
+              28,
+              32
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9508656859397888,
+            "road_inliers": 116
+          },
+          {
+            "frames": [
+              32,
+              36
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9526461958885193,
+            "road_inliers": 88
+          },
+          {
+            "frames": [
+              36,
+              40
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.913818895816803,
+            "road_inliers": 86
+          },
+          {
+            "frames": [
+              40,
+              44
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9643594622612,
+            "road_inliers": 86
+          },
+          {
+            "frames": [
+              44,
+              48
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.9494084119796753,
+            "road_inliers": 63
+          }
+        ]
+      }
+    },
+    {
+      "case": "brick-paddock-11108--base",
+      "lineage": {
+        "source": "lienyu-h3-ad-workbench/results/runs/brick-paddock-11108--base/video.mp4",
+        "source_sha256": "d99d01029017fc72078a7e102eb1086885d9c85c48cebe5b7ff3090352e80467",
+        "receipt_sha256": "6567fce65845f24a6fd3da39d91d8c701cc14501e2899db469efe046969cbf82",
+        "history_sha256": "b21bf3208271b2b2196c24a3998a4faecfa7850ad96b211002c5bfe2019464a7",
+        "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "annotations_sha256": "75614daeb50cbb941587a39f2cb19bbe5b97db9b9e4ad21884bcd11ae4ae6925",
+        "screen_sha256": "1e9c05d6e58b99e0003c05b0b4f22ff518f301fb108ae3ece97f74b8ce8ddd6f",
+        "four_frame_screen_sha256": "50757381d9f797d739e246d0b00900807514ed2c0a0a4dc3c5eca7f8f9787436",
+        "anchors": "anchors-second.json"
+      },
+      "adjacent": {
+        "frame_pairs": 143,
+        "rear_rim_visible_frames": 131,
+        "front_rim_visible_frames": 130,
+        "rear_rim_median_x_radius_px": 29.19373080211622,
+        "road_transform_pairs": 110,
+        "two_wheel_road_motion_pairs": 5,
+        "nonzero_stock_spoke_pairs": 0,
+        "joint_pairs": 0,
+        "joint_same_direction_pairs": 0,
+        "joint_same_direction_fraction": null,
+        "passed_observability": false,
+        "gates": {
+          "rear_face_coverage_at_least_96": true,
+          "at_least_20_two_wheel_road_motion_pairs": false,
+          "at_least_12_nonzero_stock_spoke_pairs": false,
+          "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+        },
+        "motion_step_ground_p50_abs_rad": 0.09472243007917625,
+        "stock_direction_counts": [
+          0,
+          0
+        ]
+      },
+      "adjacent_frames": {
+        "rear_visible": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143
+        ],
+        "front_visible": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143
+        ],
+        "road_transforms": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          16,
+          17,
+          20,
+          22,
+          23,
+          24,
+          25,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          65,
+          66,
+          67,
+          68,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          105,
+          106,
+          107,
+          108,
+          109,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "road_motion": [
+          [
+            39,
+            -0.05074422048592378,
+            -0.0051065576589326015
+          ],
+          [
+            68,
+            -0.09565564490922425,
+            -0.008725054394555419
+          ],
+          [
+            90,
+            0.09472243007917625,
+            0.016084672531075078
+          ],
+          [
+            91,
+            -0.10269038958054523,
+            -0.031831422839571695
+          ],
+          [
+            136,
+            0.05607578919563441,
+            0.029271403029802943
+          ]
+        ],
+        "stock_motion": []
+      },
+      "four_frame": {
+        "case": "brick-paddock-11108--base",
+        "road_windows": 0,
+        "stock_windows": 0,
+        "joint_windows": 0,
+        "matching_direction": 0,
+        "gates": {
+          "road_windows": false,
+          "stock_windows": false,
+          "common_motion": false
+        },
+        "pass": false,
+        "measured": [
+          {
+            "frames": [
+              16,
+              20
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5091784000396729,
+            "road_inliers": 45
+          },
+          {
+            "frames": [
+              20,
+              24
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5835838317871094,
+            "road_inliers": 33
+          },
+          {
+            "frames": [
+              24,
+              28
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.3522147834300995,
+            "road_inliers": 24
+          },
+          {
+            "frames": [
+              28,
+              32
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6483508348464966,
+            "road_inliers": 55
+          },
+          {
+            "frames": [
+              32,
+              36
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5338553190231323,
+            "road_inliers": 34
+          },
+          {
+            "frames": [
+              36,
+              40
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6259039640426636,
+            "road_inliers": 24
+          },
+          {
+            "frames": [
+              40,
+              44
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8099430799484253,
+            "road_inliers": 52
+          },
+          {
+            "frames": [
+              44,
+              48
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.43865343928337097,
+            "road_inliers": 23
+          },
+          {
+            "frames": [
+              48,
+              52
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5507760047912598,
+            "road_inliers": 27
+          },
+          {
+            "frames": [
+              52,
+              56
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6646463871002197,
+            "road_inliers": 64
+          },
+          {
+            "frames": [
+              56,
+              60
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8343857526779175,
+            "road_inliers": 72
+          },
+          {
+            "frames": [
+              60,
+              64
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8209932446479797,
+            "road_inliers": 35
+          },
+          {
+            "frames": [
+              64,
+              68
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8257366418838501,
+            "road_inliers": 40
+          },
+          {
+            "frames": [
+              68,
+              72
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.47840285301208496,
+            "road_inliers": 7
+          },
+          {
+            "frames": [
+              72,
+              76
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6516743302345276,
+            "road_inliers": 9
+          },
+          {
+            "frames": [
+              76,
+              80
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7683320045471191,
+            "road_inliers": 17
+          },
+          {
+            "frames": [
+              80,
+              84
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6440213918685913,
+            "road_inliers": 34
+          },
+          {
+            "frames": [
+              84,
+              88
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7515861988067627,
+            "road_inliers": 60
+          },
+          {
+            "frames": [
+              88,
+              92
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7406370043754578,
+            "road_inliers": 21
+          },
+          {
+            "frames": [
+              92,
+              96
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8140983581542969,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              96,
+              100
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7410911321640015,
+            "road_inliers": 0
+          },
+          {
+            "frames": [
+              100,
+              104
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.713901937007904,
+            "road_inliers": 61
+          },
+          {
+            "frames": [
+              104,
+              108
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6401431560516357,
+            "road_inliers": 22
+          },
+          {
+            "frames": [
+              108,
+              112
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7556425333023071,
+            "road_inliers": 23
+          },
+          {
+            "frames": [
+              112,
+              116
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7308930158615112,
+            "road_inliers": 33
+          },
+          {
+            "frames": [
+              116,
+              120
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6053649187088013,
+            "road_inliers": 38
+          },
+          {
+            "frames": [
+              120,
+              124
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4952149987220764,
+            "road_inliers": 31
+          },
+          {
+            "frames": [
+              124,
+              128
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6361499428749084,
+            "road_inliers": 40
+          },
+          {
+            "frames": [
+              128,
+              132
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8671969771385193,
+            "road_inliers": 56
+          },
+          {
+            "frames": [
+              132,
+              136
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7346645593643188,
+            "road_inliers": 20
+          },
+          {
+            "frames": [
+              136,
+              140
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4169952869415283,
+            "road_inliers": 23
+          }
+        ]
+      }
+    },
+    {
+      "case": "ferry-ramp-11102--base",
+      "lineage": {
+        "source": "lienyu-h3-ad-workbench/results/runs/ferry-ramp-11102--base/video.mp4",
+        "source_sha256": "dedcc1763213b013ccf38d09b783e802f3c9fc80782967bf6fc0e43dcc039a1d",
+        "receipt_sha256": "862ae530eb70b13bde1cd761e9545c86e692b22643602411ce5e1bfe7376edc0",
+        "history_sha256": "f2b6e61c13f2f99122ae7d5e09991cbfe8eb02d9f438ceb55a76da554694a5d9",
+        "checkpoint": "minimax_h3_fl2va_int8_convrot.safetensors",
+        "annotations_sha256": "75614daeb50cbb941587a39f2cb19bbe5b97db9b9e4ad21884bcd11ae4ae6925",
+        "screen_sha256": "1e9c05d6e58b99e0003c05b0b4f22ff518f301fb108ae3ece97f74b8ce8ddd6f",
+        "four_frame_screen_sha256": "50757381d9f797d739e246d0b00900807514ed2c0a0a4dc3c5eca7f8f9787436",
+        "anchors": "anchors-second.json"
+      },
+      "adjacent": {
+        "frame_pairs": 143,
+        "rear_rim_visible_frames": 144,
+        "front_rim_visible_frames": 144,
+        "rear_rim_median_x_radius_px": 39.53068353712571,
+        "road_transform_pairs": 132,
+        "two_wheel_road_motion_pairs": 11,
+        "nonzero_stock_spoke_pairs": 0,
+        "joint_pairs": 0,
+        "joint_same_direction_pairs": 0,
+        "joint_same_direction_fraction": null,
+        "passed_observability": false,
+        "gates": {
+          "rear_face_coverage_at_least_96": true,
+          "at_least_20_two_wheel_road_motion_pairs": false,
+          "at_least_12_nonzero_stock_spoke_pairs": false,
+          "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+        },
+        "motion_step_ground_p50_abs_rad": 0.06542193132569067,
+        "stock_direction_counts": [
+          0,
+          0
+        ]
+      },
+      "adjacent_frames": {
+        "rear_visible": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143
+        ],
+        "front_visible": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143
+        ],
+        "road_transforms": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          34,
+          35,
+          36,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          67,
+          68,
+          69,
+          70,
+          71,
+          73,
+          74,
+          75,
+          76,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          86,
+          87,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        "road_motion": [
+          [
+            9,
+            -0.05931853239633191,
+            -0.0007842901090626433
+          ],
+          [
+            10,
+            -0.07557192249269239,
+            -0.00011928784447685772
+          ],
+          [
+            12,
+            -0.08212835533472011,
+            -0.0027341862985918505
+          ],
+          [
+            13,
+            -0.0626375445057747,
+            -0.0044899710611384066
+          ],
+          [
+            16,
+            -0.07922383125181563,
+            -0.008877327411558389
+          ],
+          [
+            21,
+            -0.083784145158748,
+            -0.010739684133843824
+          ],
+          [
+            22,
+            -0.06143319454407361,
+            -0.01153234826648671
+          ],
+          [
+            25,
+            -0.05907241937355496,
+            -0.003976181451361764
+          ],
+          [
+            26,
+            -0.07780156897033612,
+            -0.013148265473251194
+          ],
+          [
+            32,
+            -0.04540563137279722,
+            -0.0006700303135302135
+          ],
+          [
+            35,
+            -0.06542193132569067,
+            -0.003472225984164707
+          ]
+        ],
+        "stock_motion": []
+      },
+      "four_frame": {
+        "case": "ferry-ramp-11102--base",
+        "road_windows": 0,
+        "stock_windows": 0,
+        "joint_windows": 0,
+        "matching_direction": 0,
+        "gates": {
+          "road_windows": false,
+          "stock_windows": false,
+          "common_motion": false
+        },
+        "pass": false,
+        "measured": [
+          {
+            "frames": [
+              0,
+              4
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.45843201875686646,
+            "road_inliers": 52
+          },
+          {
+            "frames": [
+              4,
+              8
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6700610518455505,
+            "road_inliers": 52
+          },
+          {
+            "frames": [
+              8,
+              12
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.533341646194458,
+            "road_inliers": 37
+          },
+          {
+            "frames": [
+              12,
+              16
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6198440790176392,
+            "road_inliers": 38
+          },
+          {
+            "frames": [
+              16,
+              20
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.44105520844459534,
+            "road_inliers": 26
+          },
+          {
+            "frames": [
+              20,
+              24
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4587700366973877,
+            "road_inliers": 26
+          },
+          {
+            "frames": [
+              24,
+              28
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5992670059204102,
+            "road_inliers": 27
+          },
+          {
+            "frames": [
+              28,
+              32
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7352408170700073,
+            "road_inliers": 22
+          },
+          {
+            "frames": [
+              32,
+              36
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.10874761641025543,
+            "road_inliers": 15
+          },
+          {
+            "frames": [
+              36,
+              40
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.35392460227012634,
+            "road_inliers": 35
+          },
+          {
+            "frames": [
+              40,
+              44
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.42343926429748535,
+            "road_inliers": 21
+          },
+          {
+            "frames": [
+              44,
+              48
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6196571588516235,
+            "road_inliers": 51
+          },
+          {
+            "frames": [
+              48,
+              52
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6380751132965088,
+            "road_inliers": 56
+          },
+          {
+            "frames": [
+              52,
+              56
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.47133955359458923,
+            "road_inliers": 31
+          },
+          {
+            "frames": [
+              56,
+              60
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8512865900993347,
+            "road_inliers": 60
+          },
+          {
+            "frames": [
+              60,
+              64
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6541731357574463,
+            "road_inliers": 53
+          },
+          {
+            "frames": [
+              64,
+              68
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5423789620399475,
+            "road_inliers": 24
+          },
+          {
+            "frames": [
+              68,
+              72
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.4986475706100464,
+            "road_inliers": 27
+          },
+          {
+            "frames": [
+              72,
+              76
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5440950989723206,
+            "road_inliers": 16
+          },
+          {
+            "frames": [
+              76,
+              80
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6383527517318726,
+            "road_inliers": 37
+          },
+          {
+            "frames": [
+              80,
+              84
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6275442838668823,
+            "road_inliers": 43
+          },
+          {
+            "frames": [
+              84,
+              88
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.37255674600601196,
+            "road_inliers": 29
+          },
+          {
+            "frames": [
+              88,
+              92
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.3739274740219116,
+            "road_inliers": 29
+          },
+          {
+            "frames": [
+              92,
+              96
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.5134112238883972,
+            "road_inliers": 25
+          },
+          {
+            "frames": [
+              96,
+              100
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6354827880859375,
+            "road_inliers": 16
+          },
+          {
+            "frames": [
+              100,
+              104
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.691389262676239,
+            "road_inliers": 32
+          },
+          {
+            "frames": [
+              104,
+              108
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6411013603210449,
+            "road_inliers": 40
+          },
+          {
+            "frames": [
+              108,
+              112
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.6732624769210815,
+            "road_inliers": 56
+          },
+          {
+            "frames": [
+              112,
+              116
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7791961431503296,
+            "road_inliers": 63
+          },
+          {
+            "frames": [
+              116,
+              120
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8373206257820129,
+            "road_inliers": 45
+          },
+          {
+            "frames": [
+              120,
+              124
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8209431171417236,
+            "road_inliers": 33
+          },
+          {
+            "frames": [
+              124,
+              128
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7335589528083801,
+            "road_inliers": 61
+          },
+          {
+            "frames": [
+              128,
+              132
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7839726209640503,
+            "road_inliers": 65
+          },
+          {
+            "frames": [
+              132,
+              136
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.8409513235092163,
+            "road_inliers": 58
+          },
+          {
+            "frames": [
+              136,
+              140
+            ],
+            "stock_rotation_rad": null,
+            "road_rotation_rad": null,
+            "maximum_polar_correlation": 0.7806415557861328,
+            "road_inliers": 32
+          }
+        ]
+      }
+    }
+  ]
+}
