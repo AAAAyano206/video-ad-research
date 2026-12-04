@@ -6,18 +6,17 @@
 
 | 场景 | 入口 |
 | --- | --- |
-| 看跨母版和同单组合的最新试验 | [最新完整视频](research/transfer-validation/index.html) · [本轮 Word](automotive-ad-transfer-validation.docx) |
+| 阅读技术架构、九个方向和费用核算 | [汽车广告变体研究与验证](automotive-ad-research-and-validation.docx) |
+| 看最近三项跨母版实片和回执 | [行驶车型、遮挡轮毂与窗光座舱](research/cross-master-followup/README.md) |
 | 看九项已有完整样片、同秒图和校验回执 | [九项质量复验](research/quality-round/index.html) |
 | 浏览各类别的实际成片 | [汽车广告离线工作台](automotive-ad-offline-demo/index.html) |
-| 看本轮流程图、技术方法和中间图证 | [九项质量复验 Word](automotive-ad-variant-quality-round.docx) |
-| 查研究进展、实验和历史复现 | [进展账本](PROJECT_PROGRESS.md) · [研究目录](research/README.md) |
-| 按方向快速理解项目，再看工程实现与费用口径 | [图文研究手册](automotive-ad-research-report.docx) · [技术详版](automotive-ad-technical-briefing-detailed.docx) |
+| 查历史实验、复现和原有分卷 | [进展账本](PROJECT_PROGRESS.md) · [研究目录](research/README.md) · [Word 归档](research/report-archive/README.md) |
 
 **已验证基线**　九个方向各有整段代表样片通过相应技术校验。车漆在同一条六秒母版上完成 **100/100** 全量严格校验，返工 **17** 条，原 **83** 条文件保持一致。人物的新方法已验证同一机位下的两个身份。各例的验证边界见 [九项质量复验记录](research/quality-round/README.md)。
 
 ## Word 字体
 
-四份报告都内嵌了 **Noto Sans SC** 的常规和粗体。若另一台电脑的 Word 仍提示缺失字体，请先退出 Word，安装仓库提供的同版字体，再重新打开文档。macOS 双击字体文件后点「安装字体」。Windows 右键字体文件后点「安装」。[常规字体](research/report-fonts/NotoSansSC-Regular.ttf) · [粗体字体](research/report-fonts/NotoSansSC-Bold.ttf) · [开源许可](research/report-fonts/OFL.txt)
+统一文档内嵌了 **Noto Sans SC** 的常规和粗体。若另一台电脑的 Word 仍提示缺失字体，请先退出 Word，安装仓库提供的同版字体，再重新打开文档。macOS 双击字体文件后点「安装字体」。Windows 右键字体文件后点「安装」。[常规字体](research/report-fonts/NotoSansSC-Regular.ttf) · [粗体字体](research/report-fonts/NotoSansSC-Bold.ttf) · [开源许可](research/report-fonts/OFL.txt)
 
 ## 离线播放
 

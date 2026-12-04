@@ -4,7 +4,7 @@
 
 - [离线原片与实际输出](index.html)
 - [独立媒体与回执核验](verified.json) · [Chrome 本地实播](browser-playback.json)
-- [本轮 Word](../../automotive-ad-transfer-validation.docx)
+- [统一研究 Word](../../automotive-ad-research-and-validation.docx)
 
 | 试验 | 方法和回执 |
 | --- | --- |

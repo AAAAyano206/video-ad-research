@@ -1,5 +1,7 @@
 # 实验与证据目录
 
+[统一研究 Word](../automotive-ad-research-and-validation.docx) 按主题串起方法、完整样片和核验结论。[原四份分卷归档](report-archive/README.md) 可按旧页码查阅。
+
 [三项跨母版复验](cross-master-followup/README.md) 收录行驶车型、变速遮挡轮毂和窗光座舱。[三项连续镜头复验](three-case-followup/README.md) 收录同一真车多角度、原 H3 双轮母版和第二座舱的基线。[完整成片与边界复测](production-proof/README.md) 收录真实车标、人物连续性、动态小雨、中近景和运动准入的实片及反例。[四项技术试点依据](funding-pilot/README.md) 汇总湿路尾灯、高架桥补光、副驾迁移和授权实拍轮毂的实验。[双段尾灯和海岸日出](breakthrough-dec04/README.md) 提供上一轮的实片与对照。[跨母版与同单组合验证](transfer-validation/README.md) 记录迁移和同单实验。[进展账本](../PROJECT_PROGRESS.md) 按研究轮次登记结果。旧实验的数字按当时的母版和验收条件解读。
 
 ## 按方向查证据

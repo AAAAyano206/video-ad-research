@@ -16,6 +16,7 @@ HEADING = "## 首页研究步骤"
 COLUMNS = ["研究步骤", "出发点", "实验与对照", "结论与适用范围", "报告页"]
 FONT_DIR = Path(__file__).resolve().parents[1] / "research" / "report-fonts"
 EVIDENCE_INTRO = "按首页流程图的步骤编号查找。表中每一行都指向有关的基础说明和实测页。"
+UNIFIED_CAPTION = "研究流程。沿四个阶段阅读，框内的「问」「验」「得」分别说明研究问题、试验和结果。"
 
 
 def read_rows(markdown):
@@ -34,9 +35,14 @@ def read_rows(markdown):
 
 
 def build_figure(rows):
-    labels = ("确定母版与路径", "验证局部与远景", "验证光影与形体", "验证组合与交付")
     names = [row[0] for row in rows]
-    first = [0, names.index("车漆与材料"), names.index("天气与光照"), names.index("同单组合")]
+    if names[0] == "母版与三层路线":
+        labels = ("确定路径与材料", "验证零件与人物", "验证场景与光学", "组合、成本与验收")
+        boundaries = ("轮毂与滚动", "环境与视差", "同单组合")
+    else:
+        labels = ("确定母版与路径", "验证局部与远景", "验证光影与形体", "验证组合与交付")
+        boundaries = ("车漆与材料", "天气与光照", "同单组合")
+    first = [0, *(names.index(label) for label in boundaries)]
     sizes = [end - start for start, end in zip(first, first[1:] + [len(rows)])]
     stages = list(zip(labels, sizes, strict=True))
     return draw_overview(rows, stages, FONT_DIR)
@@ -159,6 +165,11 @@ def sync_flow(document, markdown):
         "descr",
         f"沿横向主线读研究阶段，顺分支查看 {len(rows)} 项研究。{steps}。第 {evidence_page} 页列出各步骤的实验、结论及证据页码。",
     )
+    unified = next((p for p in document.paragraphs if UNIFIED_CAPTION in p.text), None)
+    if unified is not None:
+        unified.runs[0].text = f"图 01　{UNIFIED_CAPTION}第 {evidence_page} 页可直达对应章节。"
+        shape.docPr.set("descr", f"{UNIFIED_CAPTION}{steps}。第 {evidence_page} 页可直达对应章节。")
+        return
     caption = next(p for p in document.paragraphs if p.text.startswith("图 1　"))
     caption.runs[
         0

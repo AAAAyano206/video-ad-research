@@ -12,7 +12,7 @@ if [ "$#" -eq 0 ]; then
       exec open "$page"
     fi
   done
-  exec open "$PWD/../automotive-ad-research-report.docx"
+  exec open "$PWD/../automotive-ad-research-and-validation.docx"
 fi
 if [ "$1" = "--live" ]; then
   shift
