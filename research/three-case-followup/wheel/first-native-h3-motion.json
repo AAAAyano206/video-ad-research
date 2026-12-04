@@ -1,0 +1,5633 @@
+{
+  "scope": "First completed original H3 generated dual-wheel mother. Actual localized wheel replacement was not run because source motion failed.",
+  "signed_generation": {
+    "reference_sha256": "21d4ecb5059bbd3d79a7293540ed9c899e91f2cb1c6a908f36babce0258c77aa",
+    "video_sha256": "569f2b11a2edad46e95806e3271191e4e1b19a4d86461d04d02ec9c4cdf84120",
+    "conditioned_sha256": "aed84c315a3e46d3d5a3654b67235af4e4cc3c202de9b82799530942b12faecc",
+    "conditioned_duration_s": 6.0,
+    "compute": "isolated original H3 on capped NPU with CPU VAE and text encoder",
+    "devices": [
+      "npu"
+    ],
+    "npu_fraction": 0.125,
+    "production_queue_submissions": 0,
+    "model": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "output_probe": {
+      "width": 384,
+      "height": 256,
+      "r_frame_rate": "24/1",
+      "duration": "6.000000",
+      "nb_frames": "144"
+    },
+    "video_vae_matrix": "dequant",
+    "video_latent_sha256": "20dd44376cfc7e48dd7b35e4091b6433a74427b1a0b457aa38d01a74a9c2db18",
+    "audio_latent_sha256": "ef48a9ef3c3b4f219da15b3ebebc9879a682274c00ce377a5019a7ba36dc7c92",
+    "native_video_packet_hash": "SHA256=a7fa2aaa8a754a79f7d40f9cc2889f484ef442143ad9cce14445cb96bd9256b0",
+    "original_audio_recovered": "original H3 same generation latent decoded in an isolated CPU process",
+    "native_audio_sample_rate": 32000,
+    "steps": 4,
+    "seed": 42107,
+    "graph_count": 1,
+    "elapsed_s": 1188.336,
+    "production_processes_unchanged": true,
+    "production_weights_unchanged": true
+  },
+  "original_generation_receipt_sha256": "d58e31518aae11e99b234a7c7024ab3e5705be35a96c39e1bc2e264bbb88fe2c",
+  "native_source_enrollment_report_sha256": "8f68dd62739d01cfe30024e7f8a7f1e8080bb5fc7ba11e10e320cade8d4ccd6a",
+  "native_source_anchors": {
+    "generated_video_sha256": "569f2b11a2edad46e95806e3271191e4e1b19a4d86461d04d02ec9c4cdf84120",
+    "facing": "left",
+    "method": "Outer tire anchor estimates made directly in the emitted H3 frames before motion scoring. At seven predetermined times, the visible tire edge and the road contact junction were independently marked in native 384x256 coordinates.",
+    "raw_frame_grid_sha256": "a470976098a2316bc96d09bb45921dbdd79b262a05978722205a0ac8423babe7",
+    "anchor_frames": [
+      0,
+      12,
+      24,
+      36,
+      48,
+      60,
+      72,
+      84,
+      96,
+      108,
+      120,
+      132,
+      143
+    ],
+    "rear_then_front_outer_tire_ellipses": [
+      [
+        [
+          277,
+          148,
+          16,
+          20
+        ],
+        [
+          158,
+          157,
+          21,
+          23
+        ]
+      ],
+      [
+        [
+          280,
+          149,
+          16,
+          20
+        ],
+        [
+          148,
+          158,
+          22,
+          23
+        ]
+      ],
+      [
+        [
+          279,
+          150,
+          16,
+          21
+        ],
+        [
+          139,
+          158,
+          23,
+          24
+        ]
+      ],
+      [
+        [
+          282,
+          151,
+          17,
+          21
+        ],
+        [
+          130,
+          159,
+          24,
+          24
+        ]
+      ],
+      [
+        [
+          281,
+          154,
+          19,
+          23
+        ],
+        [
+          120,
+          159,
+          26,
+          25
+        ]
+      ],
+      [
+        [
+          281,
+          156,
+          20,
+          24
+        ],
+        [
+          117,
+          159,
+          26,
+          25
+        ]
+      ],
+      [
+        [
+          279,
+          158,
+          21,
+          24
+        ],
+        [
+          102,
+          160,
+          27,
+          26
+        ]
+      ],
+      [
+        [
+          277,
+          160,
+          23,
+          25
+        ],
+        [
+          96,
+          159,
+          28,
+          27
+        ]
+      ],
+      [
+        [
+          274,
+          161,
+          23,
+          26
+        ],
+        [
+          89,
+          158,
+          28,
+          27
+        ]
+      ],
+      [
+        [
+          273,
+          163,
+          24,
+          26
+        ],
+        [
+          82,
+          157,
+          27,
+          27
+        ]
+      ],
+      [
+        [
+          269,
+          165,
+          25,
+          26
+        ],
+        [
+          78,
+          155,
+          27,
+          26
+        ]
+      ],
+      [
+        [
+          268,
+          167,
+          25,
+          27
+        ],
+        [
+          77,
+          156,
+          26,
+          26
+        ]
+      ],
+      [
+        [
+          260,
+          168,
+          24,
+          26
+        ],
+        [
+          78,
+          155,
+          25,
+          25
+        ]
+      ]
+    ],
+    "frames_without_both_tire_outlines": [],
+    "same_frame_contact_audit": [
+      {
+        "frame": 0,
+        "rear": {
+          "both_tire_and_pavement_visible": true,
+          "tire_bottom_native_xy": [
+            277,
+            168
+          ],
+          "tire_road_join_native_xy": [
+            277,
+            169
+          ]
+        },
+        "front": {
+          "both_tire_and_pavement_visible": true,
+          "tire_bottom_native_xy": [
+            158,
+            180
+          ],
+          "tire_road_join_native_xy": [
+            158,
+            181
+          ]
+        }
+      },
+      {
+        "frame": 24,
+        "rear": {
+          "both_tire_and_pavement_visible": true,
+          "tire_bottom_native_xy": [
+            279,
+            171
+          ],
+          "tire_road_join_native_xy": [
+            279,
+            172
+          ]
+        },
+        "front": {
+          "both_tire_and_pavement_visible": true,
+          "tire_bottom_native_xy": [
+            139,
+            182
+          ],
+          "tire_road_join_native_xy": [
+            139,
+            183
+          ]
+        }
+      },
+      {
+        "frame": 48,
+        "rear": {
+          "both_tire_and_pavement_visible": true,
+          "tire_bottom_native_xy": [
+            281,
+            177
+          ],
+          "tire_road_join_native_xy": [
+            281,
+            178
+          ]
+        },
+        "front": {
+          "both_tire_and_pavement_visible": true,
+          "tire_bottom_native_xy": [
+            120,
+            184
+          ],
+          "tire_road_join_native_xy": [
+            121,
+            184
+          ]
+        }
+      },
+      {
+        "frame": 72,
+        "rear": {
+          "both_tire_and_pavement_visible": true,
+          "tire_bottom_native_xy": [
+            279,
+            182
+          ],
+          "tire_road_join_native_xy": [
+            279,
+            183
+          ]
+        },
+        "front": {
+          "both_tire_and_pavement_visible": true,
+          "tire_bottom_native_xy": [
+            102,
+            186
+          ],
+          "tire_road_join_native_xy": [
+            102,
+            186
+          ]
+        }
+      },
+      {
+        "frame": 96,
+        "rear": {
+          "both_tire_and_pavement_visible": true,
+          "tire_bottom_native_xy": [
+            274,
+            187
+          ],
+          "tire_road_join_native_xy": [
+            274,
+            188
+          ]
+        },
+        "front": {
+          "both_tire_and_pavement_visible": true,
+          "tire_bottom_native_xy": [
+            89,
+            185
+          ],
+          "tire_road_join_native_xy": [
+            89,
+            186
+          ]
+        }
+      },
+      {
+        "frame": 120,
+        "rear": {
+          "both_tire_and_pavement_visible": true,
+          "tire_bottom_native_xy": [
+            269,
+            191
+          ],
+          "tire_road_join_native_xy": [
+            270,
+            192
+          ]
+        },
+        "front": {
+          "both_tire_and_pavement_visible": true,
+          "tire_bottom_native_xy": [
+            78,
+            181
+          ],
+          "tire_road_join_native_xy": [
+            78,
+            182
+          ]
+        }
+      },
+      {
+        "frame": 143,
+        "rear": {
+          "both_tire_and_pavement_visible": true,
+          "tire_bottom_native_xy": [
+            260,
+            194
+          ],
+          "tire_road_join_native_xy": [
+            260,
+            195
+          ]
+        },
+        "front": {
+          "both_tire_and_pavement_visible": true,
+          "tire_bottom_native_xy": [
+            78,
+            180
+          ],
+          "tire_road_join_native_xy": [
+            78,
+            181
+          ]
+        }
+      }
+    ]
+  },
+  "frame_evidence_sha256": "7e269c6c1dc2b0430d7c284053fc70a91bdb4a225a3a76ac9427c80b90885d09",
+  "native_full_length_source_retained_locally": true,
+  "qualifies_for_replacement": false,
+  "source_checks": {
+    "generated_native_h3_source_receipt_sha256": "d58e31518aae11e99b234a7c7024ab3e5705be35a96c39e1bc2e264bbb88fe2c",
+    "h3_output_sha256": "569f2b11a2edad46e95806e3271191e4e1b19a4d86461d04d02ec9c4cdf84120",
+    "reference_sha256": "21d4ecb5059bbd3d79a7293540ed9c899e91f2cb1c6a908f36babce0258c77aa",
+    "compute": "isolated original H3 on capped NPU with CPU VAE and text encoder",
+    "anchor_sha256": "166a069c3c465b15c23ea89f61316659566bd2f7a1913f815a5226e98f9fc704",
+    "native_picture_count": 144,
+    "source_audio_streams": 1,
+    "exact_adjacent_duplicate_sources": [],
+    "all_144_frames_are_distinct": true,
+    "frozen_adjacent": {
+      "frame_pairs": 143,
+      "rear_rim_visible_frames": 142,
+      "front_rim_visible_frames": 134,
+      "rear_rim_median_x_radius_px": 21.60643707802391,
+      "road_transform_pairs": 93,
+      "two_wheel_road_motion_pairs": 64,
+      "nonzero_stock_spoke_pairs": 0,
+      "joint_pairs": 0,
+      "joint_same_direction_pairs": 0,
+      "joint_same_direction_fraction": null,
+      "passed_observability": false,
+      "gates": {
+        "rear_face_coverage_at_least_96": true,
+        "at_least_20_two_wheel_road_motion_pairs": true,
+        "at_least_12_nonzero_stock_spoke_pairs": false,
+        "independent_same_direction_at_least_75pct_in_8_joint_pairs": false
+      },
+      "motion_step_ground_p50_abs_rad": 0.10309843837051096,
+      "stock_direction_counts": [
+        0,
+        0
+      ]
+    },
+    "frozen_four_frame": {
+      "case": "protected-generated-mother-384",
+      "road_windows": 24,
+      "stock_windows": 0,
+      "joint_windows": 0,
+      "matching_direction": 0,
+      "gates": {
+        "road_windows": true,
+        "stock_windows": false,
+        "common_motion": false
+      },
+      "pass": false,
+      "measured": [
+        {
+          "frames": [
+            4,
+            8
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.27210792993416255,
+          "maximum_polar_correlation": 0.8456979990005493,
+          "road_inliers": 46
+        },
+        {
+          "frames": [
+            8,
+            12
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.39065420788609484,
+          "maximum_polar_correlation": 0.7753939032554626,
+          "road_inliers": 42
+        },
+        {
+          "frames": [
+            12,
+            16
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.367823507236978,
+          "maximum_polar_correlation": 0.9066709876060486,
+          "road_inliers": 58
+        },
+        {
+          "frames": [
+            16,
+            20
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.8217567801475525,
+          "road_inliers": 44
+        },
+        {
+          "frames": [
+            20,
+            24
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.5197546950982673,
+          "maximum_polar_correlation": 0.8494971394538879,
+          "road_inliers": 71
+        },
+        {
+          "frames": [
+            24,
+            28
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.43796346155327787,
+          "maximum_polar_correlation": 0.8902735710144043,
+          "road_inliers": 70
+        },
+        {
+          "frames": [
+            28,
+            32
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.33316555352964905,
+          "maximum_polar_correlation": 0.8466761112213135,
+          "road_inliers": 83
+        },
+        {
+          "frames": [
+            32,
+            36
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5480725765228271,
+          "road_inliers": 71
+        },
+        {
+          "frames": [
+            36,
+            40
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.4931436777114868,
+          "road_inliers": 42
+        },
+        {
+          "frames": [
+            40,
+            44
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.41264695216569014,
+          "maximum_polar_correlation": 0.6631069779396057,
+          "road_inliers": 71
+        },
+        {
+          "frames": [
+            44,
+            48
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.24498795581330887,
+          "maximum_polar_correlation": 0.606702983379364,
+          "road_inliers": 96
+        },
+        {
+          "frames": [
+            48,
+            52
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.4407585018528777,
+          "maximum_polar_correlation": 0.7689014673233032,
+          "road_inliers": 109
+        },
+        {
+          "frames": [
+            68,
+            72
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.5321047306060791,
+          "road_inliers": 48
+        },
+        {
+          "frames": [
+            72,
+            76
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.41783926710556685,
+          "maximum_polar_correlation": 0.4335797131061554,
+          "road_inliers": 102
+        },
+        {
+          "frames": [
+            76,
+            80
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.42130578652610634,
+          "maximum_polar_correlation": 0.4399057924747467,
+          "road_inliers": 75
+        },
+        {
+          "frames": [
+            80,
+            84
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.3104873937285892,
+          "maximum_polar_correlation": 0.39680397510528564,
+          "road_inliers": 95
+        },
+        {
+          "frames": [
+            84,
+            88
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.2047826051712036,
+          "road_inliers": 54
+        },
+        {
+          "frames": [
+            88,
+            92
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.44267590927389217,
+          "maximum_polar_correlation": 0.6145248413085938,
+          "road_inliers": 70
+        },
+        {
+          "frames": [
+            92,
+            96
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.49700050223795866,
+          "maximum_polar_correlation": 0.578131914138794,
+          "road_inliers": 88
+        },
+        {
+          "frames": [
+            96,
+            100
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.34935750645820535,
+          "maximum_polar_correlation": 0.371320903301239,
+          "road_inliers": 114
+        },
+        {
+          "frames": [
+            100,
+            104
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.3849836575019434,
+          "maximum_polar_correlation": 0.3619902729988098,
+          "road_inliers": 63
+        },
+        {
+          "frames": [
+            104,
+            108
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.4616456477036561,
+          "maximum_polar_correlation": 0.3922852873802185,
+          "road_inliers": 83
+        },
+        {
+          "frames": [
+            108,
+            112
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": null,
+          "maximum_polar_correlation": 0.30839550495147705,
+          "road_inliers": 67
+        },
+        {
+          "frames": [
+            112,
+            116
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.45905149396823464,
+          "maximum_polar_correlation": 0.20053760707378387,
+          "road_inliers": 110
+        },
+        {
+          "frames": [
+            116,
+            120
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.42106620055785693,
+          "maximum_polar_correlation": 0.323036789894104,
+          "road_inliers": 73
+        },
+        {
+          "frames": [
+            120,
+            124
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.438266422363519,
+          "maximum_polar_correlation": 0.3920097351074219,
+          "road_inliers": 57
+        },
+        {
+          "frames": [
+            124,
+            128
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.39195893426880535,
+          "maximum_polar_correlation": 0.6572350263595581,
+          "road_inliers": 72
+        },
+        {
+          "frames": [
+            128,
+            132
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.4537167417336424,
+          "maximum_polar_correlation": 0.5715228319168091,
+          "road_inliers": 90
+        },
+        {
+          "frames": [
+            132,
+            136
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.3157927995733079,
+          "maximum_polar_correlation": 0.23521959781646729,
+          "road_inliers": 74
+        },
+        {
+          "frames": [
+            136,
+            140
+          ],
+          "stock_rotation_rad": null,
+          "road_rotation_rad": -0.4972047275433007,
+          "maximum_polar_correlation": 0.3283305764198303,
+          "road_inliers": 52
+        }
+      ]
+    },
+    "independent_road_and_original_spokes": {
+      "road_speed_units": "Pixels per source frame at 576x384. Physical speed requires a calibrated scene scale.",
+      "summary": {
+        "rear": {
+          "road_speed_median_abs_px_per_frame": 3.0757861549931373,
+          "road_speed_p90_abs_px_per_frame": 4.783375941480435,
+          "independent_spoke_and_road_pairs": 0,
+          "independent_same_direction_pairs": 0
+        },
+        "front": {
+          "road_speed_median_abs_px_per_frame": 4.061140616260148,
+          "road_speed_p90_abs_px_per_frame": 5.133175681259674,
+          "independent_spoke_and_road_pairs": 0,
+          "independent_same_direction_pairs": 0
+        }
+      },
+      "events": [
+        {
+          "source_pair_start": 5,
+          "motion_fit_endpoints": [
+            4,
+            7
+          ],
+          "road_inliers": 44,
+          "road_point_tracks": 89,
+          "median_road_reprojection_error_px": 0.5035606622695923,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                417.0000305175781,
+                252.5
+              ],
+              "end_contact_xy": [
+                418.1250305175781,
+                252.875
+              ],
+              "road_relative_px_per_frame": -1.4184962460809283,
+              "road_implied_rotation_rad_per_frame": -0.07072528530108199,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                232.0,
+                270.5
+              ],
+              "end_contact_xy": [
+                228.25001525878906,
+                270.875
+              ],
+              "road_relative_px_per_frame": -3.1791641259523664,
+              "road_implied_rotation_rad_per_frame": -0.11009618896253465,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 8,
+          "motion_fit_endpoints": [
+            7,
+            10
+          ],
+          "road_inliers": 42,
+          "road_point_tracks": 98,
+          "median_road_reprojection_error_px": 0.4095623195171356,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                418.1250305175781,
+                252.875
+              ],
+              "end_contact_xy": [
+                419.2500305175781,
+                253.25
+              ],
+              "road_relative_px_per_frame": -2.104095628292428,
+              "road_implied_rotation_rad_per_frame": -0.10327006001577622,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                228.25001525878906,
+                270.875
+              ],
+              "end_contact_xy": [
+                224.5,
+                271.25
+              ],
+              "road_relative_px_per_frame": -4.22025570680418,
+              "road_implied_rotation_rad_per_frame": -0.144777824942924,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 9,
+          "motion_fit_endpoints": [
+            8,
+            11
+          ],
+          "road_inliers": 44,
+          "road_point_tracks": 92,
+          "median_road_reprojection_error_px": 0.5063557624816895,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                418.5000305175781,
+                253.0
+              ],
+              "end_contact_xy": [
+                419.6250305175781,
+                253.375
+              ],
+              "road_relative_px_per_frame": -1.6864034557328085,
+              "road_implied_rotation_rad_per_frame": -0.08293822252838373,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                227.0,
+                271.0
+              ],
+              "end_contact_xy": [
+                223.25,
+                271.375
+              ],
+              "road_relative_px_per_frame": -0.4365372279101271,
+              "road_implied_rotation_rad_per_frame": -0.01445651733887345,
+              "measured_spoke_rotation_rad": -0.043633,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 11,
+          "motion_fit_endpoints": [
+            10,
+            13
+          ],
+          "road_inliers": 44,
+          "road_point_tracks": 88,
+          "median_road_reprojection_error_px": 0.29867303371429443,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                419.2500305175781,
+                253.25
+              ],
+              "end_contact_xy": [
+                419.8750305175781,
+                253.75
+              ],
+              "road_relative_px_per_frame": -1.4812773870548182,
+              "road_implied_rotation_rad_per_frame": -0.07347883963991324,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                224.5,
+                271.25
+              ],
+              "end_contact_xy": [
+                220.87498474121094,
+                271.625
+              ],
+              "road_relative_px_per_frame": -2.933309323947464,
+              "road_implied_rotation_rad_per_frame": -0.10222208783236397,
+              "measured_spoke_rotation_rad": -0.043633,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 13,
+          "motion_fit_endpoints": [
+            12,
+            15
+          ],
+          "road_inliers": 48,
+          "road_point_tracks": 107,
+          "median_road_reprojection_error_px": 0.24501118063926697,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.0000305175781,
+                253.5
+              ],
+              "end_contact_xy": [
+                419.6250305175781,
+                254.25
+              ],
+              "road_relative_px_per_frame": -2.2163197792722555,
+              "road_implied_rotation_rad_per_frame": -0.10799355672219009,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                222.0,
+                271.5
+              ],
+              "end_contact_xy": [
+                218.625,
+                271.875
+              ],
+              "road_relative_px_per_frame": -3.2094823665529133,
+              "road_implied_rotation_rad_per_frame": -0.11298391730078709,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 15,
+          "motion_fit_endpoints": [
+            14,
+            17
+          ],
+          "road_inliers": 50,
+          "road_point_tracks": 111,
+          "median_road_reprojection_error_px": 0.49525535106658936,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                419.7500305175781,
+                254.0
+              ],
+              "end_contact_xy": [
+                419.3750305175781,
+                254.75
+              ],
+              "road_relative_px_per_frame": -2.18931866784862,
+              "road_implied_rotation_rad_per_frame": -0.10427452170882483,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                219.75,
+                271.75
+              ],
+              "end_contact_xy": [
+                216.375,
+                272.125
+              ],
+              "road_relative_px_per_frame": -1.2432142216550142,
+              "road_implied_rotation_rad_per_frame": -0.039824166124728035,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 17,
+          "motion_fit_endpoints": [
+            16,
+            19
+          ],
+          "road_inliers": 45,
+          "road_point_tracks": 116,
+          "median_road_reprojection_error_px": 0.28995925188064575,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                419.5000305175781,
+                254.5
+              ],
+              "end_contact_xy": [
+                419.1250305175781,
+                255.25
+              ],
+              "road_relative_px_per_frame": -2.7821823637094756,
+              "road_implied_rotation_rad_per_frame": -0.13115599796515473,
+              "measured_spoke_rotation_rad": 0.043633,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                217.49998474121094,
+                272.0
+              ],
+              "end_contact_xy": [
+                214.125,
+                272.375
+              ],
+              "road_relative_px_per_frame": -1.9883939644053916,
+              "road_implied_rotation_rad_per_frame": -0.060472281147608505,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 21,
+          "motion_fit_endpoints": [
+            20,
+            23
+          ],
+          "road_inliers": 61,
+          "road_point_tracks": 142,
+          "median_road_reprojection_error_px": 0.3633870780467987,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                419.0000305175781,
+                255.5
+              ],
+              "end_contact_xy": [
+                418.6250305175781,
+                256.25
+              ],
+              "road_relative_px_per_frame": -2.8009214649605005,
+              "road_implied_rotation_rad_per_frame": -0.12731369600332962,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                213.0,
+                272.5
+              ],
+              "end_contact_xy": [
+                209.62498474121094,
+                272.875
+              ],
+              "road_relative_px_per_frame": -3.69017904255997,
+              "road_implied_rotation_rad_per_frame": -0.1198818128006834,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 23,
+          "motion_fit_endpoints": [
+            22,
+            25
+          ],
+          "road_inliers": 99,
+          "road_point_tracks": 216,
+          "median_road_reprojection_error_px": 0.416045218706131,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                418.7500305175781,
+                256.0
+              ],
+              "end_contact_xy": [
+                418.875,
+                256.625
+              ],
+              "road_relative_px_per_frame": -1.6613081905256557,
+              "road_implied_rotation_rad_per_frame": -0.07338685001793463,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                210.75,
+                272.75
+              ],
+              "end_contact_xy": [
+                207.375,
+                273.125
+              ],
+              "road_relative_px_per_frame": -2.6944117408108426,
+              "road_implied_rotation_rad_per_frame": -0.08053070477187879,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 24,
+          "motion_fit_endpoints": [
+            23,
+            26
+          ],
+          "road_inliers": 65,
+          "road_point_tracks": 159,
+          "median_road_reprojection_error_px": 0.3920862078666687,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                418.6250305175781,
+                256.25
+              ],
+              "end_contact_xy": [
+                419.25,
+                256.75
+              ],
+              "road_relative_px_per_frame": -1.1614814974553067,
+              "road_implied_rotation_rad_per_frame": -0.0507606574767363,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                209.62498474121094,
+                272.875
+              ],
+              "end_contact_xy": [
+                206.25,
+                273.25
+              ],
+              "road_relative_px_per_frame": -3.0562181228136676,
+              "road_implied_rotation_rad_per_frame": -0.09187455123321757,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 25,
+          "motion_fit_endpoints": [
+            24,
+            27
+          ],
+          "road_inliers": 51,
+          "road_point_tracks": 130,
+          "median_road_reprojection_error_px": 0.523368775844574,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                418.5000305175781,
+                256.5
+              ],
+              "end_contact_xy": [
+                419.625,
+                256.875
+              ],
+              "road_relative_px_per_frame": -2.856476433014254,
+              "road_implied_rotation_rad_per_frame": -0.12480322048588649,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                208.5,
+                273.0
+              ],
+              "end_contact_xy": [
+                205.125,
+                273.375
+              ],
+              "road_relative_px_per_frame": -4.479555470649465,
+              "road_implied_rotation_rad_per_frame": -0.13616291367368413,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 32,
+          "motion_fit_endpoints": [
+            31,
+            34
+          ],
+          "road_inliers": 75,
+          "road_point_tracks": 197,
+          "median_road_reprojection_error_px": 0.28250250220298767,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                421.1250305175781,
+                257.375
+              ],
+              "end_contact_xy": [
+                422.25,
+                257.75
+              ],
+              "road_relative_px_per_frame": -1.9434209532309186,
+              "road_implied_rotation_rad_per_frame": -0.08075563862046421,
+              "measured_spoke_rotation_rad": 0.043633,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                200.62498474121094,
+                273.875
+              ],
+              "end_contact_xy": [
+                197.25,
+                274.25
+              ],
+              "road_relative_px_per_frame": -4.004146340647439,
+              "road_implied_rotation_rad_per_frame": -0.11012345660124749,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 37,
+          "motion_fit_endpoints": [
+            36,
+            39
+          ],
+          "road_inliers": 46,
+          "road_point_tracks": 118,
+          "median_road_reprojection_error_px": 0.5322175025939941,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                423.0,
+                258.0
+              ],
+              "end_contact_xy": [
+                422.625,
+                259.875
+              ],
+              "road_relative_px_per_frame": -3.736875174826706,
+              "road_implied_rotation_rad_per_frame": -0.1513617135419747,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                194.99998474121094,
+                274.5
+              ],
+              "end_contact_xy": [
+                191.25,
+                274.875
+              ],
+              "road_relative_px_per_frame": -4.550671705001991,
+              "road_implied_rotation_rad_per_frame": -0.11659865667492031,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 38,
+          "motion_fit_endpoints": [
+            37,
+            40
+          ],
+          "road_inliers": 31,
+          "road_point_tracks": 76,
+          "median_road_reprojection_error_px": 0.49240535497665405,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                422.8750305175781,
+                258.625
+              ],
+              "end_contact_xy": [
+                422.5,
+                260.5
+              ],
+              "road_relative_px_per_frame": -2.676820923062044,
+              "road_implied_rotation_rad_per_frame": -0.10887819201887412,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                193.75,
+                274.625
+              ],
+              "end_contact_xy": [
+                190.0,
+                275.0
+              ],
+              "road_relative_px_per_frame": -3.9108069787278574,
+              "road_implied_rotation_rad_per_frame": -0.09882865731104191,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 40,
+          "motion_fit_endpoints": [
+            39,
+            42
+          ],
+          "road_inliers": 64,
+          "road_point_tracks": 109,
+          "median_road_reprojection_error_px": 0.3497922718524933,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                422.625,
+                259.875
+              ],
+              "end_contact_xy": [
+                422.25,
+                261.75
+              ],
+              "road_relative_px_per_frame": -1.736421846854304,
+              "road_implied_rotation_rad_per_frame": -0.07084483987423627,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                191.25,
+                274.875
+              ],
+              "end_contact_xy": [
+                187.5,
+                275.25
+              ],
+              "road_relative_px_per_frame": -1.2243336807894811,
+              "road_implied_rotation_rad_per_frame": -0.030097840158176386,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 41,
+          "motion_fit_endpoints": [
+            40,
+            43
+          ],
+          "road_inliers": 55,
+          "road_point_tracks": 131,
+          "median_road_reprojection_error_px": 0.42525941133499146,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                422.5,
+                260.5
+              ],
+              "end_contact_xy": [
+                422.125,
+                262.375
+              ],
+              "road_relative_px_per_frame": -2.9957165979659455,
+              "road_implied_rotation_rad_per_frame": -0.11981587159162939,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                190.0,
+                275.0
+              ],
+              "end_contact_xy": [
+                186.25,
+                275.375
+              ],
+              "road_relative_px_per_frame": -4.31884415197099,
+              "road_implied_rotation_rad_per_frame": -0.1055080704492845,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 42,
+          "motion_fit_endpoints": [
+            41,
+            44
+          ],
+          "road_inliers": 64,
+          "road_point_tracks": 133,
+          "median_road_reprojection_error_px": 0.41080307960510254,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                422.375,
+                261.125
+              ],
+              "end_contact_xy": [
+                422.0,
+                263.0
+              ],
+              "road_relative_px_per_frame": -2.4504854679310113,
+              "road_implied_rotation_rad_per_frame": -0.09339769487991796,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                188.75001525878906,
+                275.125
+              ],
+              "end_contact_xy": [
+                184.99998474121094,
+                275.5
+              ],
+              "road_relative_px_per_frame": -4.226691256853928,
+              "road_implied_rotation_rad_per_frame": -0.1032263475868727,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 43,
+          "motion_fit_endpoints": [
+            42,
+            45
+          ],
+          "road_inliers": 46,
+          "road_point_tracks": 104,
+          "median_road_reprojection_error_px": 0.3553595542907715,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                422.25,
+                261.75
+              ],
+              "end_contact_xy": [
+                421.875,
+                263.625
+              ],
+              "road_relative_px_per_frame": -3.965376885507107,
+              "road_implied_rotation_rad_per_frame": -0.1435493307127704,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                187.5,
+                275.25
+              ],
+              "end_contact_xy": [
+                183.75,
+                275.625
+              ],
+              "road_relative_px_per_frame": -5.239818742831807,
+              "road_implied_rotation_rad_per_frame": -0.1285204343151083,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 44,
+          "motion_fit_endpoints": [
+            43,
+            46
+          ],
+          "road_inliers": 89,
+          "road_point_tracks": 203,
+          "median_road_reprojection_error_px": 0.40649357438087463,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                422.125,
+                262.375
+              ],
+              "end_contact_xy": [
+                421.7499694824219,
+                264.25
+              ],
+              "road_relative_px_per_frame": -2.6832449788387183,
+              "road_implied_rotation_rad_per_frame": -0.095327144910919,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                186.25,
+                275.375
+              ],
+              "end_contact_xy": [
+                182.5,
+                275.75
+              ],
+              "road_relative_px_per_frame": -3.649577696170502,
+              "road_implied_rotation_rad_per_frame": -0.09007929445906936,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 45,
+          "motion_fit_endpoints": [
+            44,
+            47
+          ],
+          "road_inliers": 89,
+          "road_point_tracks": 184,
+          "median_road_reprojection_error_px": 0.46193727850914,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                422.0,
+                263.0
+              ],
+              "end_contact_xy": [
+                421.6250305175781,
+                264.875
+              ],
+              "road_relative_px_per_frame": -2.856105010136435,
+              "road_implied_rotation_rad_per_frame": -0.10292681672524569,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                184.99998474121094,
+                275.5
+              ],
+              "end_contact_xy": [
+                181.25,
+                275.875
+              ],
+              "road_relative_px_per_frame": -2.029365455219996,
+              "road_implied_rotation_rad_per_frame": -0.05034045284131944,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 46,
+          "motion_fit_endpoints": [
+            45,
+            48
+          ],
+          "road_inliers": 119,
+          "road_point_tracks": 212,
+          "median_road_reprojection_error_px": 0.4668155908584595,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                421.875,
+                263.625
+              ],
+              "end_contact_xy": [
+                421.5,
+                265.5
+              ],
+              "road_relative_px_per_frame": -2.5683515368240397,
+              "road_implied_rotation_rad_per_frame": -0.0939519918195368,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                183.75,
+                275.625
+              ],
+              "end_contact_xy": [
+                179.99998474121094,
+                276.0
+              ],
+              "road_relative_px_per_frame": -3.2778015029495187,
+              "road_implied_rotation_rad_per_frame": -0.08154505735013348,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 47,
+          "motion_fit_endpoints": [
+            46,
+            49
+          ],
+          "road_inliers": 93,
+          "road_point_tracks": 188,
+          "median_road_reprojection_error_px": 0.4169539213180542,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                421.7499694824219,
+                264.25
+              ],
+              "end_contact_xy": [
+                421.5,
+                265.875
+              ],
+              "road_relative_px_per_frame": -1.7968312256443808,
+              "road_implied_rotation_rad_per_frame": -0.06595022761989694,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                182.5,
+                275.75
+              ],
+              "end_contact_xy": [
+                179.625,
+                276.0
+              ],
+              "road_relative_px_per_frame": -2.816331486219807,
+              "road_implied_rotation_rad_per_frame": -0.07044351105754572,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 49,
+          "motion_fit_endpoints": [
+            48,
+            51
+          ],
+          "road_inliers": 79,
+          "road_point_tracks": 186,
+          "median_road_reprojection_error_px": 0.3743618428707123,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                421.5,
+                265.5
+              ],
+              "end_contact_xy": [
+                421.4999694824219,
+                266.625
+              ],
+              "road_relative_px_per_frame": -2.055724165991563,
+              "road_implied_rotation_rad_per_frame": -0.07633653676374955,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                179.99998474121094,
+                276.0
+              ],
+              "end_contact_xy": [
+                178.87498474121094,
+                276.0
+              ],
+              "road_relative_px_per_frame": -2.1918325842116104,
+              "road_implied_rotation_rad_per_frame": -0.05776454957099699,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 51,
+          "motion_fit_endpoints": [
+            50,
+            53
+          ],
+          "road_inliers": 77,
+          "road_point_tracks": 172,
+          "median_road_reprojection_error_px": 0.36336562037467957,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                421.5,
+                266.25
+              ],
+              "end_contact_xy": [
+                421.5,
+                267.375
+              ],
+              "road_relative_px_per_frame": -2.5449001025103883,
+              "road_implied_rotation_rad_per_frame": -0.0928799242846965,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                179.25,
+                276.0
+              ],
+              "end_contact_xy": [
+                178.125,
+                276.0
+              ],
+              "road_relative_px_per_frame": -2.7788523619103054,
+              "road_implied_rotation_rad_per_frame": -0.07982631937803737,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 65,
+          "motion_fit_endpoints": [
+            64,
+            67
+          ],
+          "road_inliers": 44,
+          "road_point_tracks": 104,
+          "median_road_reprojection_error_px": 0.3384134769439697,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.5000305175781,
+                271.0
+              ],
+              "end_contact_xy": [
+                419.75,
+                271.75
+              ],
+              "road_relative_px_per_frame": -3.229520449293341,
+              "road_implied_rotation_rad_per_frame": -0.10798214393155159,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                168.0,
+                277.0
+              ],
+              "end_contact_xy": [
+                162.375,
+                277.75
+              ],
+              "road_relative_px_per_frame": -4.830442658045711,
+              "road_implied_rotation_rad_per_frame": -0.13201927611416234,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 66,
+          "motion_fit_endpoints": [
+            65,
+            68
+          ],
+          "road_inliers": 86,
+          "road_point_tracks": 198,
+          "median_road_reprojection_error_px": 0.41321009397506714,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.25,
+                271.25
+              ],
+              "end_contact_xy": [
+                419.4999694824219,
+                272.0
+              ],
+              "road_relative_px_per_frame": -2.7292185632251065,
+              "road_implied_rotation_rad_per_frame": -0.09145025673019469,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                166.12498474121094,
+                277.25
+              ],
+              "end_contact_xy": [
+                160.5,
+                278.0
+              ],
+              "road_relative_px_per_frame": -4.273716152838046,
+              "road_implied_rotation_rad_per_frame": -0.11742279307433999,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 67,
+          "motion_fit_endpoints": [
+            66,
+            69
+          ],
+          "road_inliers": 60,
+          "road_point_tracks": 139,
+          "median_road_reprojection_error_px": 0.5053385496139526,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.0,
+                271.5
+              ],
+              "end_contact_xy": [
+                419.25,
+                272.25
+              ],
+              "road_relative_px_per_frame": -4.0675336254474415,
+              "road_implied_rotation_rad_per_frame": -0.13768212621097417,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                164.24998474121094,
+                277.5
+              ],
+              "end_contact_xy": [
+                158.625,
+                278.25
+              ],
+              "road_relative_px_per_frame": -4.7818382942558495,
+              "road_implied_rotation_rad_per_frame": -0.13051927597054921,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 68,
+          "motion_fit_endpoints": [
+            67,
+            70
+          ],
+          "road_inliers": 71,
+          "road_point_tracks": 149,
+          "median_road_reprojection_error_px": 0.4520231783390045,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                419.75,
+                271.75
+              ],
+              "end_contact_xy": [
+                419.0,
+                272.5
+              ],
+              "road_relative_px_per_frame": -2.665519040443224,
+              "road_implied_rotation_rad_per_frame": -0.09104597018302041,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                162.375,
+                277.75
+              ],
+              "end_contact_xy": [
+                156.75,
+                278.5
+              ],
+              "road_relative_px_per_frame": -5.039567545363801,
+              "road_implied_rotation_rad_per_frame": -0.13654561247262761,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 69,
+          "motion_fit_endpoints": [
+            68,
+            71
+          ],
+          "road_inliers": 52,
+          "road_point_tracks": 123,
+          "median_road_reprojection_error_px": 0.3769072890281677,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                419.4999694824219,
+                272.0
+              ],
+              "end_contact_xy": [
+                418.75,
+                272.75
+              ],
+              "road_relative_px_per_frame": -5.148555316303553,
+              "road_implied_rotation_rad_per_frame": -0.1787810344182036,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                160.5,
+                278.0
+              ],
+              "end_contact_xy": [
+                154.87498474121094,
+                278.75
+              ],
+              "road_relative_px_per_frame": -5.861342427652585,
+              "road_implied_rotation_rad_per_frame": -0.15596927115621065,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 71,
+          "motion_fit_endpoints": [
+            70,
+            73
+          ],
+          "road_inliers": 61,
+          "road_point_tracks": 156,
+          "median_road_reprojection_error_px": 0.44711700081825256,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                419.0,
+                272.5
+              ],
+              "end_contact_xy": [
+                418.25,
+                273.375
+              ],
+              "road_relative_px_per_frame": -4.252226065572095,
+              "road_implied_rotation_rad_per_frame": -0.14994174021547346,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                156.75,
+                278.5
+              ],
+              "end_contact_xy": [
+                152.25,
+                279.0
+              ],
+              "road_relative_px_per_frame": -5.701558888425008,
+              "road_implied_rotation_rad_per_frame": -0.13897099731061446,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 73,
+          "motion_fit_endpoints": [
+            72,
+            75
+          ],
+          "road_inliers": 76,
+          "road_point_tracks": 151,
+          "median_road_reprojection_error_px": 0.4805898368358612,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                418.5,
+                273.0
+              ],
+              "end_contact_xy": [
+                417.75,
+                274.125
+              ],
+              "road_relative_px_per_frame": -4.4945835861832295,
+              "road_implied_rotation_rad_per_frame": -0.1518740986281962,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                153.0,
+                279.0
+              ],
+              "end_contact_xy": [
+                150.75,
+                279.0
+              ],
+              "road_relative_px_per_frame": -5.134860671873061,
+              "road_implied_rotation_rad_per_frame": -0.12173502277364784,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 74,
+          "motion_fit_endpoints": [
+            73,
+            76
+          ],
+          "road_inliers": 117,
+          "road_point_tracks": 224,
+          "median_road_reprojection_error_px": 0.3189154267311096,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                418.25,
+                273.375
+              ],
+              "end_contact_xy": [
+                417.5,
+                274.5
+              ],
+              "road_relative_px_per_frame": -2.2548982716469856,
+              "road_implied_rotation_rad_per_frame": -0.07446357422485432,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                152.25,
+                279.0
+              ],
+              "end_contact_xy": [
+                150.0,
+                279.0
+              ],
+              "road_relative_px_per_frame": -3.6703274417113114,
+              "road_implied_rotation_rad_per_frame": -0.08765323894381231,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 77,
+          "motion_fit_endpoints": [
+            76,
+            79
+          ],
+          "road_inliers": 69,
+          "road_point_tracks": 152,
+          "median_road_reprojection_error_px": 0.4241788685321808,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                417.5,
+                274.5
+              ],
+              "end_contact_xy": [
+                416.7499694824219,
+                275.625
+              ],
+              "road_relative_px_per_frame": -4.506374559721411,
+              "road_implied_rotation_rad_per_frame": -0.12851010027839604,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                150.0,
+                279.0
+              ],
+              "end_contact_xy": [
+                147.75,
+                279.0
+              ],
+              "road_relative_px_per_frame": -5.019065538840814,
+              "road_implied_rotation_rad_per_frame": -0.11527109362129234,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 82,
+          "motion_fit_endpoints": [
+            81,
+            84
+          ],
+          "road_inliers": 84,
+          "road_point_tracks": 197,
+          "median_road_reprojection_error_px": 0.5053362846374512,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                416.25,
+                276.375
+              ],
+              "end_contact_xy": [
+                415.4999694824219,
+                277.5
+              ],
+              "road_relative_px_per_frame": -3.146194658531251,
+              "road_implied_rotation_rad_per_frame": -0.0831619327283178,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                146.25001525878906,
+                279.0
+              ],
+              "end_contact_xy": [
+                144.0,
+                279.0
+              ],
+              "road_relative_px_per_frame": -4.112666420060262,
+              "road_implied_rotation_rad_per_frame": -0.08952085796027659,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 87,
+          "motion_fit_endpoints": [
+            86,
+            89
+          ],
+          "road_inliers": 72,
+          "road_point_tracks": 185,
+          "median_road_reprojection_error_px": 0.3998163938522339,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                414.7499694824219,
+                278.0
+              ],
+              "end_contact_xy": [
+                413.6249694824219,
+                278.75
+              ],
+              "road_relative_px_per_frame": -3.316833641447721,
+              "road_implied_rotation_rad_per_frame": -0.09682736376426511,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                142.25,
+                278.75
+              ],
+              "end_contact_xy": [
+                139.625,
+                278.375
+              ],
+              "road_relative_px_per_frame": -4.343483129430731,
+              "road_implied_rotation_rad_per_frame": -0.0909136023946618,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 89,
+          "motion_fit_endpoints": [
+            88,
+            91
+          ],
+          "road_inliers": 64,
+          "road_point_tracks": 147,
+          "median_road_reprojection_error_px": 0.5137325525283813,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                414.0,
+                278.5
+              ],
+              "end_contact_xy": [
+                412.875,
+                279.25
+              ],
+              "road_relative_px_per_frame": -5.114339676588738,
+              "road_implied_rotation_rad_per_frame": -0.14880799801601072,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                140.5,
+                278.5
+              ],
+              "end_contact_xy": [
+                137.875,
+                278.125
+              ],
+              "road_relative_px_per_frame": -5.86412610630259,
+              "road_implied_rotation_rad_per_frame": -0.12150238560619726,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 91,
+          "motion_fit_endpoints": [
+            90,
+            93
+          ],
+          "road_inliers": 129,
+          "road_point_tracks": 237,
+          "median_road_reprojection_error_px": 0.3469163477420807,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                413.2499694824219,
+                279.0
+              ],
+              "end_contact_xy": [
+                412.1249694824219,
+                279.75
+              ],
+              "road_relative_px_per_frame": -4.30225550976839,
+              "road_implied_rotation_rad_per_frame": -0.12298384209765033,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                138.75,
+                278.25
+              ],
+              "end_contact_xy": [
+                136.125,
+                277.875
+              ],
+              "road_relative_px_per_frame": -4.724883555714788,
+              "road_implied_rotation_rad_per_frame": -0.09815905096674933,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 92,
+          "motion_fit_endpoints": [
+            91,
+            94
+          ],
+          "road_inliers": 73,
+          "road_point_tracks": 188,
+          "median_road_reprojection_error_px": 0.5409501194953918,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                412.875,
+                279.25
+              ],
+              "end_contact_xy": [
+                411.75,
+                280.0
+              ],
+              "road_relative_px_per_frame": -3.219847049738147,
+              "road_implied_rotation_rad_per_frame": -0.09026284302833787,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                137.875,
+                278.125
+              ],
+              "end_contact_xy": [
+                135.25,
+                277.75
+              ],
+              "road_relative_px_per_frame": -4.538890697284379,
+              "road_implied_rotation_rad_per_frame": -0.09465862773540451,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 95,
+          "motion_fit_endpoints": [
+            94,
+            97
+          ],
+          "road_inliers": 84,
+          "road_point_tracks": 202,
+          "median_road_reprojection_error_px": 0.5101978182792664,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                411.75,
+                280.0
+              ],
+              "end_contact_xy": [
+                410.875,
+                280.75
+              ],
+              "road_relative_px_per_frame": -3.74767517581378,
+              "road_implied_rotation_rad_per_frame": -0.09771205281299712,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                135.25,
+                277.75
+              ],
+              "end_contact_xy": [
+                132.625,
+                277.375
+              ],
+              "road_relative_px_per_frame": -4.450836934090964,
+              "road_implied_rotation_rad_per_frame": -0.09587352983621034,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 97,
+          "motion_fit_endpoints": [
+            96,
+            99
+          ],
+          "road_inliers": 78,
+          "road_point_tracks": 203,
+          "median_road_reprojection_error_px": 0.47221219539642334,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                410.9999694824219,
+                280.5
+              ],
+              "end_contact_xy": [
+                410.625,
+                281.25
+              ],
+              "road_relative_px_per_frame": -4.334784128903803,
+              "road_implied_rotation_rad_per_frame": -0.1145209769454229,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                133.5,
+                277.5
+              ],
+              "end_contact_xy": [
+                130.87501525878906,
+                277.125
+              ],
+              "road_relative_px_per_frame": -4.526351062565413,
+              "road_implied_rotation_rad_per_frame": -0.09973803494274924,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 100,
+          "motion_fit_endpoints": [
+            99,
+            102
+          ],
+          "road_inliers": 80,
+          "road_point_tracks": 194,
+          "median_road_reprojection_error_px": 0.4448412358760834,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                410.625,
+                281.25
+              ],
+              "end_contact_xy": [
+                410.25,
+                282.0
+              ],
+              "road_relative_px_per_frame": -3.005377651455024,
+              "road_implied_rotation_rad_per_frame": -0.08050035505821687,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                130.87501525878906,
+                277.125
+              ],
+              "end_contact_xy": [
+                128.25,
+                276.75
+              ],
+              "road_relative_px_per_frame": -3.7232085423908785,
+              "road_implied_rotation_rad_per_frame": -0.08639037721236896,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 101,
+          "motion_fit_endpoints": [
+            100,
+            103
+          ],
+          "road_inliers": 81,
+          "road_point_tracks": 156,
+          "median_road_reprojection_error_px": 0.4309236407279968,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                410.5,
+                281.5
+              ],
+              "end_contact_xy": [
+                410.1249694824219,
+                282.25
+              ],
+              "road_relative_px_per_frame": -4.79272815129906,
+              "road_implied_rotation_rad_per_frame": -0.13177429702327895,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                130.00001525878906,
+                277.0
+              ],
+              "end_contact_xy": [
+                127.375,
+                276.625
+              ],
+              "road_relative_px_per_frame": -5.1292440364951055,
+              "road_implied_rotation_rad_per_frame": -0.1216295266696605,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 105,
+          "motion_fit_endpoints": [
+            104,
+            107
+          ],
+          "road_inliers": 65,
+          "road_point_tracks": 166,
+          "median_road_reprojection_error_px": 0.4576735198497772,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                410.0,
+                282.5
+              ],
+              "end_contact_xy": [
+                409.625,
+                283.25
+              ],
+              "road_relative_px_per_frame": -4.991635174697046,
+              "road_implied_rotation_rad_per_frame": -0.150990728000736,
+              "measured_spoke_rotation_rad": -0.043633,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                126.5,
+                276.5
+              ],
+              "end_contact_xy": [
+                123.875,
+                276.125
+              ],
+              "road_relative_px_per_frame": -5.860973384049381,
+              "road_implied_rotation_rad_per_frame": -0.14088350817635886,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 108,
+          "motion_fit_endpoints": [
+            107,
+            110
+          ],
+          "road_inliers": 110,
+          "road_point_tracks": 241,
+          "median_road_reprojection_error_px": 0.5386258363723755,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                409.625,
+                283.25
+              ],
+              "end_contact_xy": [
+                408.5,
+                284.0
+              ],
+              "road_relative_px_per_frame": -4.460724771566428,
+              "road_implied_rotation_rad_per_frame": -0.13794896679246482,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                123.875,
+                276.125
+              ],
+              "end_contact_xy": [
+                122.0,
+                275.25
+              ],
+              "road_relative_px_per_frame": -4.753408489674908,
+              "road_implied_rotation_rad_per_frame": -0.11593598515842977,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 113,
+          "motion_fit_endpoints": [
+            112,
+            115
+          ],
+          "road_inliers": 87,
+          "road_point_tracks": 211,
+          "median_road_reprojection_error_px": 0.4255395531654358,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                407.5,
+                284.5
+              ],
+              "end_contact_xy": [
+                406.0,
+                285.25
+              ],
+              "road_relative_px_per_frame": -4.985777031446948,
+              "road_implied_rotation_rad_per_frame": -0.1470982466277613,
+              "measured_spoke_rotation_rad": -0.043633,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                121.0,
+                274.5
+              ],
+              "end_contact_xy": [
+                119.5,
+                273.375
+              ],
+              "road_relative_px_per_frame": -4.956029133622432,
+              "road_implied_rotation_rad_per_frame": -0.12443112458016699,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 115,
+          "motion_fit_endpoints": [
+            114,
+            117
+          ],
+          "road_inliers": 79,
+          "road_point_tracks": 194,
+          "median_road_reprojection_error_px": 0.44981563091278076,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                406.5,
+                285.0
+              ],
+              "end_contact_xy": [
+                405.0,
+                285.75
+              ],
+              "road_relative_px_per_frame": -4.651188886798968,
+              "road_implied_rotation_rad_per_frame": -0.13664045612482198,
+              "measured_spoke_rotation_rad": -0.043633,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                120.0,
+                273.75
+              ],
+              "end_contact_xy": [
+                118.5,
+                272.625
+              ],
+              "road_relative_px_per_frame": -4.71102761781931,
+              "road_implied_rotation_rad_per_frame": -0.11800786964706157,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 116,
+          "motion_fit_endpoints": [
+            115,
+            118
+          ],
+          "road_inliers": 90,
+          "road_point_tracks": 226,
+          "median_road_reprojection_error_px": 0.4580375552177429,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                406.0,
+                285.25
+              ],
+              "end_contact_xy": [
+                404.5,
+                286.0
+              ],
+              "road_relative_px_per_frame": -2.3120473762859,
+              "road_implied_rotation_rad_per_frame": -0.06787437759029294,
+              "measured_spoke_rotation_rad": -0.043633,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                119.5,
+                273.375
+              ],
+              "end_contact_xy": [
+                118.0,
+                272.25
+              ],
+              "road_relative_px_per_frame": -3.169416785737802,
+              "road_implied_rotation_rad_per_frame": -0.07889745358027465,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 117,
+          "motion_fit_endpoints": [
+            116,
+            119
+          ],
+          "road_inliers": 65,
+          "road_point_tracks": 163,
+          "median_road_reprojection_error_px": 0.4192570447921753,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                405.5,
+                285.5
+              ],
+              "end_contact_xy": [
+                404.0,
+                286.25
+              ],
+              "road_relative_px_per_frame": -4.419035960646725,
+              "road_implied_rotation_rad_per_frame": -0.12893685158358617,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                119.0,
+                273.0
+              ],
+              "end_contact_xy": [
+                117.5,
+                271.875
+              ],
+              "road_relative_px_per_frame": -4.018150951067946,
+              "road_implied_rotation_rad_per_frame": -0.09927793174785791,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 118,
+          "motion_fit_endpoints": [
+            117,
+            120
+          ],
+          "road_inliers": 86,
+          "road_point_tracks": 187,
+          "median_road_reprojection_error_px": 0.4758891463279724,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                405.0,
+                285.75
+              ],
+              "end_contact_xy": [
+                403.5,
+                286.5
+              ],
+              "road_relative_px_per_frame": -1.8263956745523264,
+              "road_implied_rotation_rad_per_frame": -0.05273415829115358,
+              "measured_spoke_rotation_rad": -0.043633,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                118.5,
+                272.625
+              ],
+              "end_contact_xy": [
+                117.0,
+                271.5
+              ],
+              "road_relative_px_per_frame": -5.301254691958001,
+              "road_implied_rotation_rad_per_frame": -0.1305960656217683,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 122,
+          "motion_fit_endpoints": [
+            121,
+            124
+          ],
+          "road_inliers": 76,
+          "road_point_tracks": 190,
+          "median_road_reprojection_error_px": 0.3971773386001587,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                403.375,
+                286.875
+              ],
+              "end_contact_xy": [
+                402.9999694824219,
+                288.0
+              ],
+              "road_relative_px_per_frame": -2.6012722717044525,
+              "road_implied_rotation_rad_per_frame": -0.07529558645188149,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                116.875,
+                271.625
+              ],
+              "end_contact_xy": [
+                116.5,
+                272.0
+              ],
+              "road_relative_px_per_frame": -4.658787224374915,
+              "road_implied_rotation_rad_per_frame": -0.11876804179974093,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 128,
+          "motion_fit_endpoints": [
+            127,
+            130
+          ],
+          "road_inliers": 71,
+          "road_point_tracks": 175,
+          "median_road_reprojection_error_px": 0.4142930507659912,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                402.625,
+                289.125
+              ],
+              "end_contact_xy": [
+                402.25,
+                290.25
+              ],
+              "road_relative_px_per_frame": -4.931095277431189,
+              "road_implied_rotation_rad_per_frame": -0.133387189530253,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                116.12499237060547,
+                272.375
+              ],
+              "end_contact_xy": [
+                115.75,
+                272.75
+              ],
+              "road_relative_px_per_frame": -5.026879026087281,
+              "road_implied_rotation_rad_per_frame": -0.12265814967514277,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 129,
+          "motion_fit_endpoints": [
+            128,
+            131
+          ],
+          "road_inliers": 86,
+          "road_point_tracks": 202,
+          "median_road_reprojection_error_px": 0.4469285309314728,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                402.5,
+                289.5
+              ],
+              "end_contact_xy": [
+                402.125,
+                290.625
+              ],
+              "road_relative_px_per_frame": -1.920541603681502,
+              "road_implied_rotation_rad_per_frame": -0.05105096680936174,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                115.99999237060547,
+                272.5
+              ],
+              "end_contact_xy": [
+                115.625,
+                272.875
+              ],
+              "road_relative_px_per_frame": -3.8421241999328184,
+              "road_implied_rotation_rad_per_frame": -0.09193955506658885,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 130,
+          "motion_fit_endpoints": [
+            129,
+            132
+          ],
+          "road_inliers": 116,
+          "road_point_tracks": 205,
+          "median_road_reprojection_error_px": 0.468966543674469,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                402.375,
+                289.875
+              ],
+              "end_contact_xy": [
+                401.9999694824219,
+                291.0
+              ],
+              "road_relative_px_per_frame": -3.5205593086285174,
+              "road_implied_rotation_rad_per_frame": -0.09027521754216827,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                115.875,
+                272.625
+              ],
+              "end_contact_xy": [
+                115.5,
+                273.0
+              ],
+              "road_relative_px_per_frame": -4.10413028145235,
+              "road_implied_rotation_rad_per_frame": -0.09644342686828017,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 131,
+          "motion_fit_endpoints": [
+            130,
+            133
+          ],
+          "road_inliers": 77,
+          "road_point_tracks": 194,
+          "median_road_reprojection_error_px": 0.5408428311347961,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                402.25,
+                290.25
+              ],
+              "end_contact_xy": [
+                400.9090881347656,
+                291.0
+              ],
+              "road_relative_px_per_frame": -4.761554118570312,
+              "road_implied_rotation_rad_per_frame": -0.11920127579429185,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                115.75,
+                272.75
+              ],
+              "end_contact_xy": [
+                115.63636016845703,
+                272.7272644042969
+              ],
+              "road_relative_px_per_frame": -4.71678995144327,
+              "road_implied_rotation_rad_per_frame": -0.1098698266864357,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 133,
+          "motion_fit_endpoints": [
+            132,
+            135
+          ],
+          "road_inliers": 84,
+          "road_point_tracks": 187,
+          "median_road_reprojection_error_px": 0.45973795652389526,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                401.9999694824219,
+                291.0
+              ],
+              "end_contact_xy": [
+                398.7272644042969,
+                291.0
+              ],
+              "road_relative_px_per_frame": -3.813798728047887,
+              "road_implied_rotation_rad_per_frame": -0.09593457098709239,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                115.5,
+                273.0
+              ],
+              "end_contact_xy": [
+                115.90908813476562,
+                272.18182373046875
+              ],
+              "road_relative_px_per_frame": -2.953616868356742,
+              "road_implied_rotation_rad_per_frame": -0.06934204222391847,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 134,
+          "motion_fit_endpoints": [
+            133,
+            136
+          ],
+          "road_inliers": 110,
+          "road_point_tracks": 207,
+          "median_road_reprojection_error_px": 0.4734382629394531,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                400.9090881347656,
+                291.0
+              ],
+              "end_contact_xy": [
+                397.6363525390625,
+                291.0
+              ],
+              "road_relative_px_per_frame": -3.670503112339117,
+              "road_implied_rotation_rad_per_frame": -0.09484943627644031,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                115.63636016845703,
+                272.7272644042969
+              ],
+              "end_contact_xy": [
+                116.04545593261719,
+                271.9090881347656
+              ],
+              "road_relative_px_per_frame": -3.2967507286359345,
+              "road_implied_rotation_rad_per_frame": -0.07753953127431734,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 135,
+          "motion_fit_endpoints": [
+            134,
+            137
+          ],
+          "road_inliers": 54,
+          "road_point_tracks": 112,
+          "median_road_reprojection_error_px": 0.41573217511177063,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                399.81817626953125,
+                291.0
+              ],
+              "end_contact_xy": [
+                396.5454406738281,
+                291.0
+              ],
+              "road_relative_px_per_frame": -4.236047043557347,
+              "road_implied_rotation_rad_per_frame": -0.11406375959782217,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                115.7727279663086,
+                272.4545593261719
+              ],
+              "end_contact_xy": [
+                116.18183135986328,
+                271.6363525390625
+              ],
+              "road_relative_px_per_frame": -3.827181199557081,
+              "road_implied_rotation_rad_per_frame": -0.08969409918294186,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 136,
+          "motion_fit_endpoints": [
+            135,
+            138
+          ],
+          "road_inliers": 71,
+          "road_point_tracks": 142,
+          "median_road_reprojection_error_px": 0.4789106547832489,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                398.7272644042969,
+                291.0
+              ],
+              "end_contact_xy": [
+                395.4545593261719,
+                291.0
+              ],
+              "road_relative_px_per_frame": -4.132334650823129,
+              "road_implied_rotation_rad_per_frame": -0.11495451997826513,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                115.90908813476562,
+                272.18182373046875
+              ],
+              "end_contact_xy": [
+                116.31818389892578,
+                271.3636474609375
+              ],
+              "road_relative_px_per_frame": -3.677284558180158,
+              "road_implied_rotation_rad_per_frame": -0.08608194934634526,
+              "measured_spoke_rotation_rad": -0.043633,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 137,
+          "motion_fit_endpoints": [
+            136,
+            139
+          ],
+          "road_inliers": 59,
+          "road_point_tracks": 125,
+          "median_road_reprojection_error_px": 0.4509273171424866,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                397.6363525390625,
+                291.0
+              ],
+              "end_contact_xy": [
+                394.3636474609375,
+                291.0
+              ],
+              "road_relative_px_per_frame": -5.09916540674763,
+              "road_implied_rotation_rad_per_frame": -0.14419947311123107,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                116.04545593261719,
+                271.9090881347656
+              ],
+              "end_contact_xy": [
+                116.45454406738281,
+                271.0909118652344
+              ],
+              "road_relative_px_per_frame": -4.391321947187441,
+              "road_implied_rotation_rad_per_frame": -0.10337399734136732,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 138,
+          "motion_fit_endpoints": [
+            137,
+            140
+          ],
+          "road_inliers": 82,
+          "road_point_tracks": 144,
+          "median_road_reprojection_error_px": 0.38975250720977783,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                396.5454406738281,
+                291.0
+              ],
+              "end_contact_xy": [
+                393.2727355957031,
+                291.0
+              ],
+              "road_relative_px_per_frame": -2.3716311457604644,
+              "road_implied_rotation_rad_per_frame": -0.0672996341153122,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                116.18183135986328,
+                271.6363525390625
+              ],
+              "end_contact_xy": [
+                116.59091186523438,
+                270.81817626953125
+              ],
+              "road_relative_px_per_frame": -3.491189313543035,
+              "road_implied_rotation_rad_per_frame": -0.08302449973998562,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 139,
+          "motion_fit_endpoints": [
+            138,
+            141
+          ],
+          "road_inliers": 73,
+          "road_point_tracks": 145,
+          "median_road_reprojection_error_px": 0.3977190852165222,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                395.4545593261719,
+                291.0
+              ],
+              "end_contact_xy": [
+                392.18182373046875,
+                291.0
+              ],
+              "road_relative_px_per_frame": -4.409501688464617,
+              "road_implied_rotation_rad_per_frame": -0.12464108873582279,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                116.31818389892578,
+                271.3636474609375
+              ],
+              "end_contact_xy": [
+                116.7272720336914,
+                270.5454406738281
+              ],
+              "road_relative_px_per_frame": -3.9272098111264615,
+              "road_implied_rotation_rad_per_frame": -0.09394344861185898,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 140,
+          "motion_fit_endpoints": [
+            139,
+            142
+          ],
+          "road_inliers": 95,
+          "road_point_tracks": 157,
+          "median_road_reprojection_error_px": 0.3826095759868622,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                394.3636474609375,
+                291.0
+              ],
+              "end_contact_xy": [
+                391.0909118652344,
+                291.0
+              ],
+              "road_relative_px_per_frame": -2.183345516870514,
+              "road_implied_rotation_rad_per_frame": -0.06152310155880719,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                116.45454406738281,
+                271.0909118652344
+              ],
+              "end_contact_xy": [
+                116.8636474609375,
+                270.2727355957031
+              ],
+              "road_relative_px_per_frame": -3.250300843803084,
+              "road_implied_rotation_rad_per_frame": -0.0775036267954254,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 141,
+          "motion_fit_endpoints": [
+            140,
+            143
+          ],
+          "road_inliers": 109,
+          "road_point_tracks": 177,
+          "median_road_reprojection_error_px": 0.3812108635902405,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                393.2727355957031,
+                291.0
+              ],
+              "end_contact_xy": [
+                390.0,
+                291.0
+              ],
+              "road_relative_px_per_frame": -4.5530619420566,
+              "road_implied_rotation_rad_per_frame": -0.12866864986044782,
+              "measured_spoke_rotation_rad": -0.043633,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                116.59091186523438,
+                270.81817626953125
+              ],
+              "end_contact_xy": [
+                117.00000762939453,
+                270.0
+              ],
+              "road_relative_px_per_frame": -3.9980452055201656,
+              "road_implied_rotation_rad_per_frame": -0.09519018231113462,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 142,
+          "motion_fit_endpoints": [
+            141,
+            143
+          ],
+          "road_inliers": 132,
+          "road_point_tracks": 176,
+          "median_road_reprojection_error_px": 0.3340386748313904,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                392.18182373046875,
+                291.0
+              ],
+              "end_contact_xy": [
+                390.0,
+                291.0
+              ],
+              "road_relative_px_per_frame": -3.432306408613435,
+              "road_implied_rotation_rad_per_frame": -0.0972345926103293,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                116.7272720336914,
+                270.5454406738281
+              ],
+              "end_contact_xy": [
+                117.00000762939453,
+                270.0
+              ],
+              "road_relative_px_per_frame": -3.703749529710586,
+              "road_implied_rotation_rad_per_frame": -0.08936356899754244,
+              "measured_spoke_rotation_rad": 0.0,
+              "spoke_direction_matches": null
+            }
+          }
+        }
+      ]
+    },
+    "ground_registration_check": {
+      "frames": {
+        "0": {
+          "rear": 1.5,
+          "front": 1.5
+        },
+        "24": {
+          "rear": 1.5,
+          "front": 1.5
+        },
+        "48": {
+          "rear": 1.5,
+          "front": 1.5
+        },
+        "72": {
+          "rear": 1.5,
+          "front": 0.0
+        },
+        "96": {
+          "rear": 1.5,
+          "front": 1.5
+        },
+        "120": {
+          "rear": 2.121320343559643,
+          "front": 1.5
+        },
+        "143": {
+          "rear": 1.5,
+          "front": 1.5
+        }
+      },
+      "limit_px_at_576_width": 3.0,
+      "pass": true
+    },
+    "passes_motion_and_contacts_before_visual_qc": false,
+    "whole_shot_visual_qc_required_before_replacement": true
+  },
+  "independent_spoke_diagnostic": {
+    "source_sha256": "569f2b11a2edad46e95806e3271191e4e1b19a4d86461d04d02ec9c4cdf84120",
+    "fixed_stock_deadband_rad": 0.045,
+    "same_time_evidence_start_frame_selected_from_road_alone": 133,
+    "road_pair_count": 64,
+    "wheels": {
+      "front": {
+        "same_measurement_method_used_in_frozen_screen": true,
+        "adjacent_pairs_with_resolved_rim_phase": 103,
+        "resolved_pairs_with_both_wheel_views_visible": 99,
+        "nonzero_angular_pairs_above_fixed_deadband": 0,
+        "resolved_angles_rad": [
+          0.0,
+          -0.043633,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.043633,
+          -0.043633,
+          -0.043633,
+          0.0,
+          0.0,
+          0.0,
+          -0.043633,
+          -0.043633,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.043633,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.043633,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "p50_abs_rad": 0.0,
+        "p95_abs_rad": 0.043633,
+        "evidence": [
+          {
+            "start": 0,
+            "best_step_rad": 0.0,
+            "best_score": 0.766032,
+            "zero_offset_score": 0.766032,
+            "resolvable": false
+          },
+          {
+            "start": 1,
+            "best_step_rad": 0.0,
+            "best_score": 0.982479,
+            "zero_offset_score": 0.982479,
+            "resolvable": true
+          },
+          {
+            "start": 2,
+            "best_step_rad": -0.043633,
+            "best_score": 0.935695,
+            "zero_offset_score": 0.926163,
+            "resolvable": true
+          },
+          {
+            "start": 3,
+            "best_step_rad": 0.0,
+            "best_score": 0.894271,
+            "zero_offset_score": 0.894271,
+            "resolvable": true
+          },
+          {
+            "start": 4,
+            "best_step_rad": -0.043633,
+            "best_score": 0.629134,
+            "zero_offset_score": 0.583458,
+            "resolvable": false
+          },
+          {
+            "start": 5,
+            "best_step_rad": 0.0,
+            "best_score": 0.976129,
+            "zero_offset_score": 0.976129,
+            "resolvable": true
+          },
+          {
+            "start": 6,
+            "best_step_rad": 0.0,
+            "best_score": 0.948059,
+            "zero_offset_score": 0.948059,
+            "resolvable": true
+          },
+          {
+            "start": 7,
+            "best_step_rad": 0.0,
+            "best_score": 0.911561,
+            "zero_offset_score": 0.911561,
+            "resolvable": true
+          },
+          {
+            "start": 8,
+            "best_step_rad": -0.087266,
+            "best_score": 0.586473,
+            "zero_offset_score": 0.507299,
+            "resolvable": false
+          },
+          {
+            "start": 9,
+            "best_step_rad": -0.043633,
+            "best_score": 0.880194,
+            "zero_offset_score": 0.848863,
+            "resolvable": true
+          },
+          {
+            "start": 10,
+            "best_step_rad": -0.043633,
+            "best_score": 0.813902,
+            "zero_offset_score": 0.793272,
+            "resolvable": true
+          },
+          {
+            "start": 11,
+            "best_step_rad": -0.043633,
+            "best_score": 0.844934,
+            "zero_offset_score": 0.830019,
+            "resolvable": true
+          },
+          {
+            "start": 12,
+            "best_step_rad": -0.087266,
+            "best_score": 0.529201,
+            "zero_offset_score": 0.423766,
+            "resolvable": false
+          },
+          {
+            "start": 13,
+            "best_step_rad": 0.0,
+            "best_score": 0.931417,
+            "zero_offset_score": 0.931417,
+            "resolvable": true
+          },
+          {
+            "start": 14,
+            "best_step_rad": 0.0,
+            "best_score": 0.908987,
+            "zero_offset_score": 0.908987,
+            "resolvable": true
+          },
+          {
+            "start": 15,
+            "best_step_rad": 0.0,
+            "best_score": 0.900371,
+            "zero_offset_score": 0.900371,
+            "resolvable": true
+          },
+          {
+            "start": 16,
+            "best_step_rad": -0.043633,
+            "best_score": 0.843579,
+            "zero_offset_score": 0.821673,
+            "resolvable": true
+          },
+          {
+            "start": 17,
+            "best_step_rad": -0.1309,
+            "best_score": 0.578017,
+            "zero_offset_score": 0.400097,
+            "resolvable": false
+          },
+          {
+            "start": 18,
+            "best_step_rad": -0.043633,
+            "best_score": 0.815773,
+            "zero_offset_score": 0.800863,
+            "resolvable": true
+          },
+          {
+            "start": 19,
+            "best_step_rad": 0.0,
+            "best_score": 0.897268,
+            "zero_offset_score": 0.897268,
+            "resolvable": true
+          },
+          {
+            "start": 20,
+            "best_step_rad": 0.0,
+            "best_score": 0.912556,
+            "zero_offset_score": 0.912556,
+            "resolvable": true
+          },
+          {
+            "start": 21,
+            "best_step_rad": 0.043633,
+            "best_score": 0.3538,
+            "zero_offset_score": 0.351439,
+            "resolvable": false
+          },
+          {
+            "start": 22,
+            "best_step_rad": 0.0,
+            "best_score": 0.908759,
+            "zero_offset_score": 0.908759,
+            "resolvable": true
+          },
+          {
+            "start": 23,
+            "best_step_rad": 0.0,
+            "best_score": 0.985293,
+            "zero_offset_score": 0.985293,
+            "resolvable": true
+          },
+          {
+            "start": 24,
+            "best_step_rad": 0.0,
+            "best_score": 0.985218,
+            "zero_offset_score": 0.985218,
+            "resolvable": true
+          },
+          {
+            "start": 25,
+            "best_step_rad": 0.043633,
+            "best_score": 0.668651,
+            "zero_offset_score": 0.661522,
+            "resolvable": false
+          },
+          {
+            "start": 26,
+            "best_step_rad": 0.0,
+            "best_score": 0.914681,
+            "zero_offset_score": 0.914681,
+            "resolvable": true
+          },
+          {
+            "start": 27,
+            "best_step_rad": 0.0,
+            "best_score": 0.941354,
+            "zero_offset_score": 0.941354,
+            "resolvable": true
+          },
+          {
+            "start": 28,
+            "best_step_rad": 0.0,
+            "best_score": 0.907891,
+            "zero_offset_score": 0.907891,
+            "resolvable": true
+          },
+          {
+            "start": 29,
+            "best_step_rad": 0.0,
+            "best_score": 0.650491,
+            "zero_offset_score": 0.650491,
+            "resolvable": false
+          },
+          {
+            "start": 30,
+            "best_step_rad": 0.0,
+            "best_score": 0.96705,
+            "zero_offset_score": 0.96705,
+            "resolvable": true
+          },
+          {
+            "start": 31,
+            "best_step_rad": 0.0,
+            "best_score": 0.944208,
+            "zero_offset_score": 0.944208,
+            "resolvable": true
+          },
+          {
+            "start": 32,
+            "best_step_rad": 0.0,
+            "best_score": 0.942724,
+            "zero_offset_score": 0.942724,
+            "resolvable": true
+          },
+          {
+            "start": 33,
+            "best_step_rad": 0.0,
+            "best_score": 0.735548,
+            "zero_offset_score": 0.735548,
+            "resolvable": false
+          },
+          {
+            "start": 34,
+            "best_step_rad": -0.087266,
+            "best_score": 0.658632,
+            "zero_offset_score": 0.597366,
+            "resolvable": false
+          },
+          {
+            "start": 35,
+            "best_step_rad": 0.0,
+            "best_score": 0.950817,
+            "zero_offset_score": 0.950817,
+            "resolvable": true
+          },
+          {
+            "start": 36,
+            "best_step_rad": 0.0,
+            "best_score": 0.967805,
+            "zero_offset_score": 0.967805,
+            "resolvable": true
+          },
+          {
+            "start": 37,
+            "best_step_rad": 0.0,
+            "best_score": 0.954336,
+            "zero_offset_score": 0.954336,
+            "resolvable": true
+          },
+          {
+            "start": 38,
+            "best_step_rad": 0.0,
+            "best_score": 0.516434,
+            "zero_offset_score": 0.516434,
+            "resolvable": false
+          },
+          {
+            "start": 39,
+            "best_step_rad": 0.0,
+            "best_score": 0.968608,
+            "zero_offset_score": 0.968608,
+            "resolvable": true
+          },
+          {
+            "start": 40,
+            "best_step_rad": 0.0,
+            "best_score": 0.953395,
+            "zero_offset_score": 0.953395,
+            "resolvable": true
+          },
+          {
+            "start": 41,
+            "best_step_rad": 0.0,
+            "best_score": 0.963756,
+            "zero_offset_score": 0.963756,
+            "resolvable": true
+          },
+          {
+            "start": 42,
+            "best_step_rad": 0.043633,
+            "best_score": 0.395393,
+            "zero_offset_score": 0.375006,
+            "resolvable": false
+          },
+          {
+            "start": 43,
+            "best_step_rad": 0.0,
+            "best_score": 0.864954,
+            "zero_offset_score": 0.864954,
+            "resolvable": true
+          },
+          {
+            "start": 44,
+            "best_step_rad": 0.0,
+            "best_score": 0.935067,
+            "zero_offset_score": 0.935067,
+            "resolvable": true
+          },
+          {
+            "start": 45,
+            "best_step_rad": 0.0,
+            "best_score": 0.941117,
+            "zero_offset_score": 0.941117,
+            "resolvable": true
+          },
+          {
+            "start": 46,
+            "best_step_rad": -0.1309,
+            "best_score": 0.322503,
+            "zero_offset_score": 0.168324,
+            "resolvable": false
+          },
+          {
+            "start": 47,
+            "best_step_rad": 0.0,
+            "best_score": 0.957039,
+            "zero_offset_score": 0.957039,
+            "resolvable": true
+          },
+          {
+            "start": 48,
+            "best_step_rad": 0.0,
+            "best_score": 0.923454,
+            "zero_offset_score": 0.923454,
+            "resolvable": true
+          },
+          {
+            "start": 49,
+            "best_step_rad": 0.0,
+            "best_score": 0.914946,
+            "zero_offset_score": 0.914946,
+            "resolvable": true
+          },
+          {
+            "start": 50,
+            "best_step_rad": 0.0,
+            "best_score": 0.85228,
+            "zero_offset_score": 0.85228,
+            "resolvable": true
+          },
+          {
+            "start": 51,
+            "best_step_rad": 0.0,
+            "best_score": 0.594678,
+            "zero_offset_score": 0.594678,
+            "resolvable": false
+          },
+          {
+            "start": 52,
+            "best_step_rad": 0.0,
+            "best_score": 0.794288,
+            "zero_offset_score": 0.794288,
+            "resolvable": false
+          },
+          {
+            "start": 53,
+            "best_step_rad": 0.0,
+            "best_score": 0.779167,
+            "zero_offset_score": 0.779167,
+            "resolvable": false
+          },
+          {
+            "start": 54,
+            "best_step_rad": 0.0,
+            "best_score": 0.796673,
+            "zero_offset_score": 0.796673,
+            "resolvable": false
+          },
+          {
+            "start": 55,
+            "best_step_rad": 0.0,
+            "best_score": 0.372105,
+            "zero_offset_score": 0.372105,
+            "resolvable": false
+          },
+          {
+            "start": 56,
+            "best_step_rad": 0.0,
+            "best_score": 0.882886,
+            "zero_offset_score": 0.882886,
+            "resolvable": true
+          },
+          {
+            "start": 57,
+            "best_step_rad": 0.0,
+            "best_score": 0.896434,
+            "zero_offset_score": 0.896434,
+            "resolvable": true
+          },
+          {
+            "start": 58,
+            "best_step_rad": 0.0,
+            "best_score": 0.726816,
+            "zero_offset_score": 0.726816,
+            "resolvable": false
+          },
+          {
+            "start": 59,
+            "best_step_rad": 0.0,
+            "best_score": 0.507715,
+            "zero_offset_score": 0.507715,
+            "resolvable": false
+          },
+          {
+            "start": 60,
+            "best_step_rad": 0.0,
+            "best_score": 0.978155,
+            "zero_offset_score": 0.978155,
+            "resolvable": true
+          },
+          {
+            "start": 61,
+            "best_step_rad": 0.0,
+            "best_score": 0.877302,
+            "zero_offset_score": 0.877302,
+            "resolvable": true
+          },
+          {
+            "start": 62,
+            "best_step_rad": 0.0,
+            "best_score": 0.761714,
+            "zero_offset_score": 0.761714,
+            "resolvable": false
+          },
+          {
+            "start": 63,
+            "best_step_rad": 0.043633,
+            "best_score": 0.287245,
+            "zero_offset_score": 0.280423,
+            "resolvable": false
+          },
+          {
+            "start": 64,
+            "best_step_rad": 0.0,
+            "best_score": 0.740093,
+            "zero_offset_score": 0.740093,
+            "resolvable": false
+          },
+          {
+            "start": 65,
+            "best_step_rad": 0.0,
+            "best_score": 0.91436,
+            "zero_offset_score": 0.91436,
+            "resolvable": true
+          },
+          {
+            "start": 66,
+            "best_step_rad": 0.0,
+            "best_score": 0.951391,
+            "zero_offset_score": 0.951391,
+            "resolvable": true
+          },
+          {
+            "start": 67,
+            "best_step_rad": -0.087266,
+            "best_score": 0.508283,
+            "zero_offset_score": 0.468421,
+            "resolvable": false
+          },
+          {
+            "start": 68,
+            "best_step_rad": -0.043633,
+            "best_score": 0.373931,
+            "zero_offset_score": 0.367494,
+            "resolvable": false
+          },
+          {
+            "start": 69,
+            "best_step_rad": 0.0,
+            "best_score": 0.747832,
+            "zero_offset_score": 0.747832,
+            "resolvable": false
+          },
+          {
+            "start": 70,
+            "best_step_rad": 0.0,
+            "best_score": 0.807824,
+            "zero_offset_score": 0.807824,
+            "resolvable": true
+          },
+          {
+            "start": 71,
+            "best_step_rad": 0.0,
+            "best_score": 0.862592,
+            "zero_offset_score": 0.862592,
+            "resolvable": true
+          },
+          {
+            "start": 72,
+            "best_step_rad": 0.0,
+            "best_score": 0.407894,
+            "zero_offset_score": 0.407894,
+            "resolvable": false
+          },
+          {
+            "start": 73,
+            "best_step_rad": 0.0,
+            "best_score": 0.972932,
+            "zero_offset_score": 0.972932,
+            "resolvable": true
+          },
+          {
+            "start": 74,
+            "best_step_rad": 0.0,
+            "best_score": 0.983962,
+            "zero_offset_score": 0.983962,
+            "resolvable": true
+          },
+          {
+            "start": 75,
+            "best_step_rad": 0.0,
+            "best_score": 0.974941,
+            "zero_offset_score": 0.974941,
+            "resolvable": true
+          },
+          {
+            "start": 76,
+            "best_step_rad": 0.0,
+            "best_score": 0.558685,
+            "zero_offset_score": 0.558685,
+            "resolvable": false
+          },
+          {
+            "start": 77,
+            "best_step_rad": 0.0,
+            "best_score": 0.88591,
+            "zero_offset_score": 0.88591,
+            "resolvable": true
+          },
+          {
+            "start": 78,
+            "best_step_rad": 0.0,
+            "best_score": 0.922857,
+            "zero_offset_score": 0.922857,
+            "resolvable": true
+          },
+          {
+            "start": 79,
+            "best_step_rad": 0.0,
+            "best_score": 0.964668,
+            "zero_offset_score": 0.964668,
+            "resolvable": true
+          },
+          {
+            "start": 80,
+            "best_step_rad": -0.043633,
+            "best_score": 0.657569,
+            "zero_offset_score": 0.644753,
+            "resolvable": false
+          },
+          {
+            "start": 81,
+            "best_step_rad": 0.0,
+            "best_score": 0.973319,
+            "zero_offset_score": 0.973319,
+            "resolvable": true
+          },
+          {
+            "start": 82,
+            "best_step_rad": 0.0,
+            "best_score": 0.974714,
+            "zero_offset_score": 0.974714,
+            "resolvable": true
+          },
+          {
+            "start": 83,
+            "best_step_rad": 0.0,
+            "best_score": 0.985968,
+            "zero_offset_score": 0.985968,
+            "resolvable": true
+          },
+          {
+            "start": 84,
+            "best_step_rad": 0.0,
+            "best_score": 0.841238,
+            "zero_offset_score": 0.841238,
+            "resolvable": true
+          },
+          {
+            "start": 85,
+            "best_step_rad": -0.043633,
+            "best_score": 0.751681,
+            "zero_offset_score": 0.737019,
+            "resolvable": false
+          },
+          {
+            "start": 86,
+            "best_step_rad": 0.0,
+            "best_score": 0.963128,
+            "zero_offset_score": 0.963128,
+            "resolvable": true
+          },
+          {
+            "start": 87,
+            "best_step_rad": 0.0,
+            "best_score": 0.972716,
+            "zero_offset_score": 0.972716,
+            "resolvable": true
+          },
+          {
+            "start": 88,
+            "best_step_rad": 0.0,
+            "best_score": 0.97025,
+            "zero_offset_score": 0.97025,
+            "resolvable": true
+          },
+          {
+            "start": 89,
+            "best_step_rad": 0.043633,
+            "best_score": 0.772623,
+            "zero_offset_score": 0.742925,
+            "resolvable": false
+          },
+          {
+            "start": 90,
+            "best_step_rad": 0.0,
+            "best_score": 0.984782,
+            "zero_offset_score": 0.984782,
+            "resolvable": true
+          },
+          {
+            "start": 91,
+            "best_step_rad": 0.0,
+            "best_score": 0.988261,
+            "zero_offset_score": 0.988261,
+            "resolvable": true
+          },
+          {
+            "start": 92,
+            "best_step_rad": 0.0,
+            "best_score": 0.990901,
+            "zero_offset_score": 0.990901,
+            "resolvable": true
+          },
+          {
+            "start": 93,
+            "best_step_rad": 0.0,
+            "best_score": 0.84066,
+            "zero_offset_score": 0.84066,
+            "resolvable": true
+          },
+          {
+            "start": 94,
+            "best_step_rad": 0.0,
+            "best_score": 0.951799,
+            "zero_offset_score": 0.951799,
+            "resolvable": true
+          },
+          {
+            "start": 95,
+            "best_step_rad": 0.0,
+            "best_score": 0.97857,
+            "zero_offset_score": 0.97857,
+            "resolvable": true
+          },
+          {
+            "start": 96,
+            "best_step_rad": 0.0,
+            "best_score": 0.975433,
+            "zero_offset_score": 0.975433,
+            "resolvable": true
+          },
+          {
+            "start": 97,
+            "best_step_rad": 0.043633,
+            "best_score": 0.771094,
+            "zero_offset_score": 0.733666,
+            "resolvable": false
+          },
+          {
+            "start": 98,
+            "best_step_rad": 0.0,
+            "best_score": 0.920768,
+            "zero_offset_score": 0.920768,
+            "resolvable": true
+          },
+          {
+            "start": 99,
+            "best_step_rad": 0.0,
+            "best_score": 0.893139,
+            "zero_offset_score": 0.893139,
+            "resolvable": true
+          },
+          {
+            "start": 100,
+            "best_step_rad": 0.0,
+            "best_score": 0.884901,
+            "zero_offset_score": 0.884901,
+            "resolvable": true
+          },
+          {
+            "start": 101,
+            "best_step_rad": 0.0,
+            "best_score": 0.877227,
+            "zero_offset_score": 0.877227,
+            "resolvable": true
+          },
+          {
+            "start": 102,
+            "best_step_rad": -0.043633,
+            "best_score": 0.843684,
+            "zero_offset_score": 0.83775,
+            "resolvable": true
+          },
+          {
+            "start": 103,
+            "best_step_rad": 0.0,
+            "best_score": 0.984736,
+            "zero_offset_score": 0.984736,
+            "resolvable": true
+          },
+          {
+            "start": 104,
+            "best_step_rad": 0.0,
+            "best_score": 0.952014,
+            "zero_offset_score": 0.952014,
+            "resolvable": true
+          },
+          {
+            "start": 105,
+            "best_step_rad": 0.0,
+            "best_score": 0.958758,
+            "zero_offset_score": 0.958758,
+            "resolvable": true
+          },
+          {
+            "start": 106,
+            "best_step_rad": -0.043633,
+            "best_score": 0.511836,
+            "zero_offset_score": 0.496817,
+            "resolvable": false
+          },
+          {
+            "start": 107,
+            "best_step_rad": 0.0,
+            "best_score": 0.981116,
+            "zero_offset_score": 0.981116,
+            "resolvable": true
+          },
+          {
+            "start": 108,
+            "best_step_rad": 0.0,
+            "best_score": 0.961431,
+            "zero_offset_score": 0.961431,
+            "resolvable": true
+          },
+          {
+            "start": 109,
+            "best_step_rad": 0.0,
+            "best_score": 0.948267,
+            "zero_offset_score": 0.948267,
+            "resolvable": true
+          },
+          {
+            "start": 110,
+            "best_step_rad": -0.087266,
+            "best_score": 0.630291,
+            "zero_offset_score": 0.556585,
+            "resolvable": false
+          },
+          {
+            "start": 111,
+            "best_step_rad": 0.0,
+            "best_score": 0.932673,
+            "zero_offset_score": 0.932673,
+            "resolvable": true
+          },
+          {
+            "start": 112,
+            "best_step_rad": 0.0,
+            "best_score": 0.958095,
+            "zero_offset_score": 0.958095,
+            "resolvable": true
+          },
+          {
+            "start": 113,
+            "best_step_rad": 0.0,
+            "best_score": 0.965202,
+            "zero_offset_score": 0.965202,
+            "resolvable": true
+          },
+          {
+            "start": 114,
+            "best_step_rad": -0.043633,
+            "best_score": 0.683996,
+            "zero_offset_score": 0.673022,
+            "resolvable": false
+          },
+          {
+            "start": 115,
+            "best_step_rad": 0.0,
+            "best_score": 0.971525,
+            "zero_offset_score": 0.971525,
+            "resolvable": true
+          },
+          {
+            "start": 116,
+            "best_step_rad": 0.0,
+            "best_score": 0.978571,
+            "zero_offset_score": 0.978571,
+            "resolvable": true
+          },
+          {
+            "start": 117,
+            "best_step_rad": 0.0,
+            "best_score": 0.96943,
+            "zero_offset_score": 0.96943,
+            "resolvable": true
+          },
+          {
+            "start": 118,
+            "best_step_rad": 0.0,
+            "best_score": 0.898575,
+            "zero_offset_score": 0.898575,
+            "resolvable": true
+          },
+          {
+            "start": 119,
+            "best_step_rad": -0.043633,
+            "best_score": 0.785554,
+            "zero_offset_score": 0.756686,
+            "resolvable": false
+          },
+          {
+            "start": 120,
+            "best_step_rad": 0.0,
+            "best_score": 0.948096,
+            "zero_offset_score": 0.948096,
+            "resolvable": true
+          },
+          {
+            "start": 121,
+            "best_step_rad": 0.0,
+            "best_score": 0.954279,
+            "zero_offset_score": 0.954279,
+            "resolvable": true
+          },
+          {
+            "start": 122,
+            "best_step_rad": 0.0,
+            "best_score": 0.946636,
+            "zero_offset_score": 0.946636,
+            "resolvable": true
+          },
+          {
+            "start": 123,
+            "best_step_rad": -0.043633,
+            "best_score": 0.792115,
+            "zero_offset_score": 0.774333,
+            "resolvable": false
+          },
+          {
+            "start": 124,
+            "best_step_rad": 0.0,
+            "best_score": 0.986062,
+            "zero_offset_score": 0.986062,
+            "resolvable": true
+          },
+          {
+            "start": 125,
+            "best_step_rad": 0.0,
+            "best_score": 0.977925,
+            "zero_offset_score": 0.977925,
+            "resolvable": true
+          },
+          {
+            "start": 126,
+            "best_step_rad": 0.0,
+            "best_score": 0.984548,
+            "zero_offset_score": 0.984548,
+            "resolvable": true
+          },
+          {
+            "start": 127,
+            "best_step_rad": -0.043633,
+            "best_score": 0.7858,
+            "zero_offset_score": 0.722021,
+            "resolvable": false
+          },
+          {
+            "start": 128,
+            "best_step_rad": 0.0,
+            "best_score": 0.950781,
+            "zero_offset_score": 0.950781,
+            "resolvable": true
+          },
+          {
+            "start": 129,
+            "best_step_rad": 0.0,
+            "best_score": 0.950694,
+            "zero_offset_score": 0.950694,
+            "resolvable": true
+          },
+          {
+            "start": 130,
+            "best_step_rad": 0.0,
+            "best_score": 0.944777,
+            "zero_offset_score": 0.944777,
+            "resolvable": true
+          },
+          {
+            "start": 131,
+            "best_step_rad": 0.043633,
+            "best_score": 0.6929,
+            "zero_offset_score": 0.689938,
+            "resolvable": false
+          },
+          {
+            "start": 132,
+            "best_step_rad": 0.0,
+            "best_score": 0.978737,
+            "zero_offset_score": 0.978737,
+            "resolvable": true
+          },
+          {
+            "start": 133,
+            "best_step_rad": 0.0,
+            "best_score": 0.983211,
+            "zero_offset_score": 0.983211,
+            "resolvable": true
+          },
+          {
+            "start": 134,
+            "best_step_rad": 0.0,
+            "best_score": 0.988469,
+            "zero_offset_score": 0.988469,
+            "resolvable": true
+          },
+          {
+            "start": 135,
+            "best_step_rad": 0.0,
+            "best_score": 0.885525,
+            "zero_offset_score": 0.885525,
+            "resolvable": true
+          },
+          {
+            "start": 136,
+            "best_step_rad": -0.043633,
+            "best_score": 0.809312,
+            "zero_offset_score": 0.795168,
+            "resolvable": true
+          },
+          {
+            "start": 137,
+            "best_step_rad": 0.0,
+            "best_score": 0.959278,
+            "zero_offset_score": 0.959278,
+            "resolvable": true
+          },
+          {
+            "start": 138,
+            "best_step_rad": 0.0,
+            "best_score": 0.975057,
+            "zero_offset_score": 0.975057,
+            "resolvable": true
+          },
+          {
+            "start": 139,
+            "best_step_rad": 0.0,
+            "best_score": 0.973855,
+            "zero_offset_score": 0.973855,
+            "resolvable": true
+          },
+          {
+            "start": 140,
+            "best_step_rad": 0.0,
+            "best_score": 0.788347,
+            "zero_offset_score": 0.788347,
+            "resolvable": false
+          },
+          {
+            "start": 141,
+            "best_step_rad": 0.0,
+            "best_score": 0.992866,
+            "zero_offset_score": 0.992866,
+            "resolvable": true
+          },
+          {
+            "start": 142,
+            "best_step_rad": 0.0,
+            "best_score": 0.968796,
+            "zero_offset_score": 0.968796,
+            "resolvable": true
+          }
+        ]
+      },
+      "rear": {
+        "same_measurement_method_used_in_frozen_screen": true,
+        "adjacent_pairs_with_resolved_rim_phase": 115,
+        "resolved_pairs_with_both_wheel_views_visible": 112,
+        "nonzero_angular_pairs_above_fixed_deadband": 0,
+        "resolved_angles_rad": [
+          0.0,
+          0.043633,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.043633,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.043633,
+          0.043633,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.043633,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.043633,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.043633,
+          -0.043633,
+          -0.043633,
+          -0.043633,
+          0.0,
+          -0.043633,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.043633,
+          0.0
+        ],
+        "p50_abs_rad": 0.0,
+        "p95_abs_rad": 0.043633,
+        "evidence": [
+          {
+            "start": 0,
+            "best_step_rad": 0.0,
+            "best_score": 0.891875,
+            "zero_offset_score": 0.891875,
+            "resolvable": true
+          },
+          {
+            "start": 1,
+            "best_step_rad": 0.0,
+            "best_score": 0.951086,
+            "zero_offset_score": 0.951086,
+            "resolvable": true
+          },
+          {
+            "start": 2,
+            "best_step_rad": 0.0,
+            "best_score": 0.96825,
+            "zero_offset_score": 0.96825,
+            "resolvable": true
+          },
+          {
+            "start": 3,
+            "best_step_rad": 0.0,
+            "best_score": 0.983831,
+            "zero_offset_score": 0.983831,
+            "resolvable": true
+          },
+          {
+            "start": 4,
+            "best_step_rad": 0.043633,
+            "best_score": 0.86138,
+            "zero_offset_score": 0.848448,
+            "resolvable": true
+          },
+          {
+            "start": 5,
+            "best_step_rad": 0.0,
+            "best_score": 0.984897,
+            "zero_offset_score": 0.984897,
+            "resolvable": true
+          },
+          {
+            "start": 6,
+            "best_step_rad": 0.0,
+            "best_score": 0.983137,
+            "zero_offset_score": 0.983137,
+            "resolvable": true
+          },
+          {
+            "start": 7,
+            "best_step_rad": 0.0,
+            "best_score": 0.979002,
+            "zero_offset_score": 0.979002,
+            "resolvable": true
+          },
+          {
+            "start": 8,
+            "best_step_rad": 0.043633,
+            "best_score": 0.684842,
+            "zero_offset_score": 0.679473,
+            "resolvable": false
+          },
+          {
+            "start": 9,
+            "best_step_rad": 0.0,
+            "best_score": 0.973656,
+            "zero_offset_score": 0.973656,
+            "resolvable": true
+          },
+          {
+            "start": 10,
+            "best_step_rad": 0.0,
+            "best_score": 0.984389,
+            "zero_offset_score": 0.984389,
+            "resolvable": true
+          },
+          {
+            "start": 11,
+            "best_step_rad": 0.0,
+            "best_score": 0.990396,
+            "zero_offset_score": 0.990396,
+            "resolvable": true
+          },
+          {
+            "start": 12,
+            "best_step_rad": 0.0,
+            "best_score": 0.823824,
+            "zero_offset_score": 0.823824,
+            "resolvable": true
+          },
+          {
+            "start": 13,
+            "best_step_rad": 0.0,
+            "best_score": 0.96878,
+            "zero_offset_score": 0.96878,
+            "resolvable": true
+          },
+          {
+            "start": 14,
+            "best_step_rad": 0.0,
+            "best_score": 0.97816,
+            "zero_offset_score": 0.97816,
+            "resolvable": true
+          },
+          {
+            "start": 15,
+            "best_step_rad": 0.0,
+            "best_score": 0.976026,
+            "zero_offset_score": 0.976026,
+            "resolvable": true
+          },
+          {
+            "start": 16,
+            "best_step_rad": 0.0,
+            "best_score": 0.859123,
+            "zero_offset_score": 0.859123,
+            "resolvable": true
+          },
+          {
+            "start": 17,
+            "best_step_rad": 0.043633,
+            "best_score": 0.800868,
+            "zero_offset_score": 0.781376,
+            "resolvable": true
+          },
+          {
+            "start": 18,
+            "best_step_rad": 0.0,
+            "best_score": 0.960701,
+            "zero_offset_score": 0.960701,
+            "resolvable": true
+          },
+          {
+            "start": 19,
+            "best_step_rad": 0.0,
+            "best_score": 0.960966,
+            "zero_offset_score": 0.960966,
+            "resolvable": true
+          },
+          {
+            "start": 20,
+            "best_step_rad": 0.0,
+            "best_score": 0.97093,
+            "zero_offset_score": 0.97093,
+            "resolvable": true
+          },
+          {
+            "start": 21,
+            "best_step_rad": 0.0,
+            "best_score": 0.79327,
+            "zero_offset_score": 0.79327,
+            "resolvable": false
+          },
+          {
+            "start": 22,
+            "best_step_rad": 0.0,
+            "best_score": 0.928432,
+            "zero_offset_score": 0.928432,
+            "resolvable": true
+          },
+          {
+            "start": 23,
+            "best_step_rad": 0.0,
+            "best_score": 0.979262,
+            "zero_offset_score": 0.979262,
+            "resolvable": true
+          },
+          {
+            "start": 24,
+            "best_step_rad": 0.0,
+            "best_score": 0.980213,
+            "zero_offset_score": 0.980213,
+            "resolvable": true
+          },
+          {
+            "start": 25,
+            "best_step_rad": 0.043633,
+            "best_score": 0.773733,
+            "zero_offset_score": 0.760844,
+            "resolvable": false
+          },
+          {
+            "start": 26,
+            "best_step_rad": 0.0,
+            "best_score": 0.988305,
+            "zero_offset_score": 0.988305,
+            "resolvable": true
+          },
+          {
+            "start": 27,
+            "best_step_rad": 0.0,
+            "best_score": 0.990473,
+            "zero_offset_score": 0.990473,
+            "resolvable": true
+          },
+          {
+            "start": 28,
+            "best_step_rad": 0.0,
+            "best_score": 0.98978,
+            "zero_offset_score": 0.98978,
+            "resolvable": true
+          },
+          {
+            "start": 29,
+            "best_step_rad": 0.0,
+            "best_score": 0.841175,
+            "zero_offset_score": 0.841175,
+            "resolvable": true
+          },
+          {
+            "start": 30,
+            "best_step_rad": 0.0,
+            "best_score": 0.977344,
+            "zero_offset_score": 0.977344,
+            "resolvable": true
+          },
+          {
+            "start": 31,
+            "best_step_rad": 0.0,
+            "best_score": 0.972577,
+            "zero_offset_score": 0.972577,
+            "resolvable": true
+          },
+          {
+            "start": 32,
+            "best_step_rad": 0.043633,
+            "best_score": 0.903781,
+            "zero_offset_score": 0.896065,
+            "resolvable": true
+          },
+          {
+            "start": 33,
+            "best_step_rad": 0.043633,
+            "best_score": 0.718021,
+            "zero_offset_score": 0.706621,
+            "resolvable": false
+          },
+          {
+            "start": 34,
+            "best_step_rad": 0.043633,
+            "best_score": 0.850312,
+            "zero_offset_score": 0.845573,
+            "resolvable": true
+          },
+          {
+            "start": 35,
+            "best_step_rad": 0.0,
+            "best_score": 0.940549,
+            "zero_offset_score": 0.940549,
+            "resolvable": true
+          },
+          {
+            "start": 36,
+            "best_step_rad": 0.0,
+            "best_score": 0.825708,
+            "zero_offset_score": 0.825708,
+            "resolvable": true
+          },
+          {
+            "start": 37,
+            "best_step_rad": 0.0,
+            "best_score": 0.810769,
+            "zero_offset_score": 0.810769,
+            "resolvable": true
+          },
+          {
+            "start": 38,
+            "best_step_rad": 0.043633,
+            "best_score": 0.765764,
+            "zero_offset_score": 0.762704,
+            "resolvable": false
+          },
+          {
+            "start": 39,
+            "best_step_rad": 0.0,
+            "best_score": 0.96644,
+            "zero_offset_score": 0.96644,
+            "resolvable": true
+          },
+          {
+            "start": 40,
+            "best_step_rad": 0.0,
+            "best_score": 0.982895,
+            "zero_offset_score": 0.982895,
+            "resolvable": true
+          },
+          {
+            "start": 41,
+            "best_step_rad": 0.0,
+            "best_score": 0.950807,
+            "zero_offset_score": 0.950807,
+            "resolvable": true
+          },
+          {
+            "start": 42,
+            "best_step_rad": -0.043633,
+            "best_score": 0.725597,
+            "zero_offset_score": 0.700499,
+            "resolvable": false
+          },
+          {
+            "start": 43,
+            "best_step_rad": 0.0,
+            "best_score": 0.902777,
+            "zero_offset_score": 0.902777,
+            "resolvable": true
+          },
+          {
+            "start": 44,
+            "best_step_rad": 0.0,
+            "best_score": 0.870721,
+            "zero_offset_score": 0.870721,
+            "resolvable": true
+          },
+          {
+            "start": 45,
+            "best_step_rad": 0.0,
+            "best_score": 0.90468,
+            "zero_offset_score": 0.90468,
+            "resolvable": true
+          },
+          {
+            "start": 46,
+            "best_step_rad": 0.043633,
+            "best_score": 0.679239,
+            "zero_offset_score": 0.678757,
+            "resolvable": false
+          },
+          {
+            "start": 47,
+            "best_step_rad": 0.0,
+            "best_score": 0.955661,
+            "zero_offset_score": 0.955661,
+            "resolvable": true
+          },
+          {
+            "start": 48,
+            "best_step_rad": 0.0,
+            "best_score": 0.959078,
+            "zero_offset_score": 0.959078,
+            "resolvable": true
+          },
+          {
+            "start": 49,
+            "best_step_rad": 0.0,
+            "best_score": 0.981738,
+            "zero_offset_score": 0.981738,
+            "resolvable": true
+          },
+          {
+            "start": 50,
+            "best_step_rad": 0.0,
+            "best_score": 0.833974,
+            "zero_offset_score": 0.833974,
+            "resolvable": true
+          },
+          {
+            "start": 51,
+            "best_step_rad": 0.0,
+            "best_score": 0.810115,
+            "zero_offset_score": 0.810115,
+            "resolvable": true
+          },
+          {
+            "start": 52,
+            "best_step_rad": 0.0,
+            "best_score": 0.931014,
+            "zero_offset_score": 0.931014,
+            "resolvable": true
+          },
+          {
+            "start": 53,
+            "best_step_rad": 0.0,
+            "best_score": 0.941422,
+            "zero_offset_score": 0.941422,
+            "resolvable": true
+          },
+          {
+            "start": 54,
+            "best_step_rad": 0.0,
+            "best_score": 0.959181,
+            "zero_offset_score": 0.959181,
+            "resolvable": true
+          },
+          {
+            "start": 55,
+            "best_step_rad": 0.043633,
+            "best_score": 0.691084,
+            "zero_offset_score": 0.648358,
+            "resolvable": false
+          },
+          {
+            "start": 56,
+            "best_step_rad": 0.0,
+            "best_score": 0.974495,
+            "zero_offset_score": 0.974495,
+            "resolvable": true
+          },
+          {
+            "start": 57,
+            "best_step_rad": 0.0,
+            "best_score": 0.982473,
+            "zero_offset_score": 0.982473,
+            "resolvable": true
+          },
+          {
+            "start": 58,
+            "best_step_rad": 0.0,
+            "best_score": 0.965895,
+            "zero_offset_score": 0.965895,
+            "resolvable": true
+          },
+          {
+            "start": 59,
+            "best_step_rad": 0.0,
+            "best_score": 0.813388,
+            "zero_offset_score": 0.813388,
+            "resolvable": true
+          },
+          {
+            "start": 60,
+            "best_step_rad": 0.0,
+            "best_score": 0.936096,
+            "zero_offset_score": 0.936096,
+            "resolvable": true
+          },
+          {
+            "start": 61,
+            "best_step_rad": 0.0,
+            "best_score": 0.935578,
+            "zero_offset_score": 0.935578,
+            "resolvable": true
+          },
+          {
+            "start": 62,
+            "best_step_rad": 0.0,
+            "best_score": 0.948464,
+            "zero_offset_score": 0.948464,
+            "resolvable": true
+          },
+          {
+            "start": 63,
+            "best_step_rad": -0.043633,
+            "best_score": 0.632845,
+            "zero_offset_score": 0.61916,
+            "resolvable": false
+          },
+          {
+            "start": 64,
+            "best_step_rad": 0.0,
+            "best_score": 0.946497,
+            "zero_offset_score": 0.946497,
+            "resolvable": true
+          },
+          {
+            "start": 65,
+            "best_step_rad": 0.0,
+            "best_score": 0.901895,
+            "zero_offset_score": 0.901895,
+            "resolvable": true
+          },
+          {
+            "start": 66,
+            "best_step_rad": 0.0,
+            "best_score": 0.910153,
+            "zero_offset_score": 0.910153,
+            "resolvable": true
+          },
+          {
+            "start": 67,
+            "best_step_rad": 0.0,
+            "best_score": 0.878421,
+            "zero_offset_score": 0.878421,
+            "resolvable": true
+          },
+          {
+            "start": 68,
+            "best_step_rad": 0.0,
+            "best_score": 0.876199,
+            "zero_offset_score": 0.876199,
+            "resolvable": true
+          },
+          {
+            "start": 69,
+            "best_step_rad": 0.0,
+            "best_score": 0.977097,
+            "zero_offset_score": 0.977097,
+            "resolvable": true
+          },
+          {
+            "start": 70,
+            "best_step_rad": 0.0,
+            "best_score": 0.936794,
+            "zero_offset_score": 0.936794,
+            "resolvable": true
+          },
+          {
+            "start": 71,
+            "best_step_rad": 0.0,
+            "best_score": 0.902307,
+            "zero_offset_score": 0.902307,
+            "resolvable": true
+          },
+          {
+            "start": 72,
+            "best_step_rad": 0.0,
+            "best_score": 0.793158,
+            "zero_offset_score": 0.793158,
+            "resolvable": false
+          },
+          {
+            "start": 73,
+            "best_step_rad": 0.0,
+            "best_score": 0.920667,
+            "zero_offset_score": 0.920667,
+            "resolvable": true
+          },
+          {
+            "start": 74,
+            "best_step_rad": 0.0,
+            "best_score": 0.951092,
+            "zero_offset_score": 0.951092,
+            "resolvable": true
+          },
+          {
+            "start": 75,
+            "best_step_rad": 0.0,
+            "best_score": 0.943302,
+            "zero_offset_score": 0.943302,
+            "resolvable": true
+          },
+          {
+            "start": 76,
+            "best_step_rad": -0.043633,
+            "best_score": 0.516177,
+            "zero_offset_score": 0.512188,
+            "resolvable": false
+          },
+          {
+            "start": 77,
+            "best_step_rad": 0.0,
+            "best_score": 0.943849,
+            "zero_offset_score": 0.943849,
+            "resolvable": true
+          },
+          {
+            "start": 78,
+            "best_step_rad": 0.0,
+            "best_score": 0.982523,
+            "zero_offset_score": 0.982523,
+            "resolvable": true
+          },
+          {
+            "start": 79,
+            "best_step_rad": 0.0,
+            "best_score": 0.958382,
+            "zero_offset_score": 0.958382,
+            "resolvable": true
+          },
+          {
+            "start": 80,
+            "best_step_rad": 0.0,
+            "best_score": 0.687645,
+            "zero_offset_score": 0.687645,
+            "resolvable": false
+          },
+          {
+            "start": 81,
+            "best_step_rad": 0.0,
+            "best_score": 0.908742,
+            "zero_offset_score": 0.908742,
+            "resolvable": true
+          },
+          {
+            "start": 82,
+            "best_step_rad": 0.0,
+            "best_score": 0.90629,
+            "zero_offset_score": 0.90629,
+            "resolvable": true
+          },
+          {
+            "start": 83,
+            "best_step_rad": 0.0,
+            "best_score": 0.865661,
+            "zero_offset_score": 0.865661,
+            "resolvable": true
+          },
+          {
+            "start": 84,
+            "best_step_rad": -0.043633,
+            "best_score": 0.81562,
+            "zero_offset_score": 0.813563,
+            "resolvable": true
+          },
+          {
+            "start": 85,
+            "best_step_rad": -0.043633,
+            "best_score": 0.516008,
+            "zero_offset_score": 0.515233,
+            "resolvable": false
+          },
+          {
+            "start": 86,
+            "best_step_rad": 0.0,
+            "best_score": 0.801563,
+            "zero_offset_score": 0.801563,
+            "resolvable": true
+          },
+          {
+            "start": 87,
+            "best_step_rad": 0.0,
+            "best_score": 0.854824,
+            "zero_offset_score": 0.854824,
+            "resolvable": true
+          },
+          {
+            "start": 88,
+            "best_step_rad": 0.0,
+            "best_score": 0.899216,
+            "zero_offset_score": 0.899216,
+            "resolvable": true
+          },
+          {
+            "start": 89,
+            "best_step_rad": 0.0,
+            "best_score": 0.603212,
+            "zero_offset_score": 0.603212,
+            "resolvable": false
+          },
+          {
+            "start": 90,
+            "best_step_rad": 0.0,
+            "best_score": 0.983657,
+            "zero_offset_score": 0.983657,
+            "resolvable": true
+          },
+          {
+            "start": 91,
+            "best_step_rad": 0.0,
+            "best_score": 0.986064,
+            "zero_offset_score": 0.986064,
+            "resolvable": true
+          },
+          {
+            "start": 92,
+            "best_step_rad": 0.0,
+            "best_score": 0.962861,
+            "zero_offset_score": 0.962861,
+            "resolvable": true
+          },
+          {
+            "start": 93,
+            "best_step_rad": -0.043633,
+            "best_score": 0.747108,
+            "zero_offset_score": 0.730437,
+            "resolvable": false
+          },
+          {
+            "start": 94,
+            "best_step_rad": 0.0,
+            "best_score": 0.985804,
+            "zero_offset_score": 0.985804,
+            "resolvable": true
+          },
+          {
+            "start": 95,
+            "best_step_rad": 0.0,
+            "best_score": 0.975533,
+            "zero_offset_score": 0.975533,
+            "resolvable": true
+          },
+          {
+            "start": 96,
+            "best_step_rad": 0.0,
+            "best_score": 0.977712,
+            "zero_offset_score": 0.977712,
+            "resolvable": true
+          },
+          {
+            "start": 97,
+            "best_step_rad": 0.043633,
+            "best_score": 0.463056,
+            "zero_offset_score": 0.428805,
+            "resolvable": false
+          },
+          {
+            "start": 98,
+            "best_step_rad": 0.0,
+            "best_score": 0.987153,
+            "zero_offset_score": 0.987153,
+            "resolvable": true
+          },
+          {
+            "start": 99,
+            "best_step_rad": 0.0,
+            "best_score": 0.967115,
+            "zero_offset_score": 0.967115,
+            "resolvable": true
+          },
+          {
+            "start": 100,
+            "best_step_rad": 0.0,
+            "best_score": 0.958902,
+            "zero_offset_score": 0.958902,
+            "resolvable": true
+          },
+          {
+            "start": 101,
+            "best_step_rad": -0.043633,
+            "best_score": 0.755572,
+            "zero_offset_score": 0.748974,
+            "resolvable": false
+          },
+          {
+            "start": 102,
+            "best_step_rad": 0.0,
+            "best_score": 0.612733,
+            "zero_offset_score": 0.612733,
+            "resolvable": false
+          },
+          {
+            "start": 103,
+            "best_step_rad": 0.0,
+            "best_score": 0.918704,
+            "zero_offset_score": 0.918704,
+            "resolvable": true
+          },
+          {
+            "start": 104,
+            "best_step_rad": 0.0,
+            "best_score": 0.869184,
+            "zero_offset_score": 0.869184,
+            "resolvable": true
+          },
+          {
+            "start": 105,
+            "best_step_rad": -0.043633,
+            "best_score": 0.884277,
+            "zero_offset_score": 0.880755,
+            "resolvable": true
+          },
+          {
+            "start": 106,
+            "best_step_rad": -0.043633,
+            "best_score": 0.759104,
+            "zero_offset_score": 0.726457,
+            "resolvable": false
+          },
+          {
+            "start": 107,
+            "best_step_rad": 0.0,
+            "best_score": 0.981469,
+            "zero_offset_score": 0.981469,
+            "resolvable": true
+          },
+          {
+            "start": 108,
+            "best_step_rad": 0.0,
+            "best_score": 0.974491,
+            "zero_offset_score": 0.974491,
+            "resolvable": true
+          },
+          {
+            "start": 109,
+            "best_step_rad": 0.0,
+            "best_score": 0.981403,
+            "zero_offset_score": 0.981403,
+            "resolvable": true
+          },
+          {
+            "start": 110,
+            "best_step_rad": 0.0,
+            "best_score": 0.335669,
+            "zero_offset_score": 0.335669,
+            "resolvable": false
+          },
+          {
+            "start": 111,
+            "best_step_rad": 0.0,
+            "best_score": 0.966008,
+            "zero_offset_score": 0.966008,
+            "resolvable": true
+          },
+          {
+            "start": 112,
+            "best_step_rad": -0.043633,
+            "best_score": 0.94955,
+            "zero_offset_score": 0.931132,
+            "resolvable": true
+          },
+          {
+            "start": 113,
+            "best_step_rad": -0.043633,
+            "best_score": 0.910548,
+            "zero_offset_score": 0.877393,
+            "resolvable": true
+          },
+          {
+            "start": 114,
+            "best_step_rad": -0.043633,
+            "best_score": 0.461552,
+            "zero_offset_score": 0.447281,
+            "resolvable": false
+          },
+          {
+            "start": 115,
+            "best_step_rad": -0.043633,
+            "best_score": 0.9155,
+            "zero_offset_score": 0.897652,
+            "resolvable": true
+          },
+          {
+            "start": 116,
+            "best_step_rad": -0.043633,
+            "best_score": 0.946813,
+            "zero_offset_score": 0.943107,
+            "resolvable": true
+          },
+          {
+            "start": 117,
+            "best_step_rad": 0.0,
+            "best_score": 0.954127,
+            "zero_offset_score": 0.954127,
+            "resolvable": true
+          },
+          {
+            "start": 118,
+            "best_step_rad": -0.043633,
+            "best_score": 0.820977,
+            "zero_offset_score": 0.780325,
+            "resolvable": true
+          },
+          {
+            "start": 119,
+            "best_step_rad": -0.043633,
+            "best_score": 0.705287,
+            "zero_offset_score": 0.668014,
+            "resolvable": false
+          },
+          {
+            "start": 120,
+            "best_step_rad": 0.0,
+            "best_score": 0.885614,
+            "zero_offset_score": 0.885614,
+            "resolvable": true
+          },
+          {
+            "start": 121,
+            "best_step_rad": 0.0,
+            "best_score": 0.8641,
+            "zero_offset_score": 0.8641,
+            "resolvable": true
+          },
+          {
+            "start": 122,
+            "best_step_rad": 0.0,
+            "best_score": 0.917357,
+            "zero_offset_score": 0.917357,
+            "resolvable": true
+          },
+          {
+            "start": 123,
+            "best_step_rad": 0.0,
+            "best_score": 0.531197,
+            "zero_offset_score": 0.531197,
+            "resolvable": false
+          },
+          {
+            "start": 124,
+            "best_step_rad": 0.0,
+            "best_score": 0.9852,
+            "zero_offset_score": 0.9852,
+            "resolvable": true
+          },
+          {
+            "start": 125,
+            "best_step_rad": 0.0,
+            "best_score": 0.980825,
+            "zero_offset_score": 0.980825,
+            "resolvable": true
+          },
+          {
+            "start": 126,
+            "best_step_rad": 0.0,
+            "best_score": 0.975277,
+            "zero_offset_score": 0.975277,
+            "resolvable": true
+          },
+          {
+            "start": 127,
+            "best_step_rad": -0.043633,
+            "best_score": 0.719552,
+            "zero_offset_score": 0.670503,
+            "resolvable": false
+          },
+          {
+            "start": 128,
+            "best_step_rad": 0.0,
+            "best_score": 0.976921,
+            "zero_offset_score": 0.976921,
+            "resolvable": true
+          },
+          {
+            "start": 129,
+            "best_step_rad": 0.0,
+            "best_score": 0.949218,
+            "zero_offset_score": 0.949218,
+            "resolvable": true
+          },
+          {
+            "start": 130,
+            "best_step_rad": 0.0,
+            "best_score": 0.948358,
+            "zero_offset_score": 0.948358,
+            "resolvable": true
+          },
+          {
+            "start": 131,
+            "best_step_rad": 0.0,
+            "best_score": 0.774957,
+            "zero_offset_score": 0.774957,
+            "resolvable": false
+          },
+          {
+            "start": 132,
+            "best_step_rad": 0.0,
+            "best_score": 0.9485,
+            "zero_offset_score": 0.9485,
+            "resolvable": true
+          },
+          {
+            "start": 133,
+            "best_step_rad": 0.0,
+            "best_score": 0.885921,
+            "zero_offset_score": 0.885921,
+            "resolvable": true
+          },
+          {
+            "start": 134,
+            "best_step_rad": 0.0,
+            "best_score": 0.810001,
+            "zero_offset_score": 0.810001,
+            "resolvable": true
+          },
+          {
+            "start": 135,
+            "best_step_rad": -0.043633,
+            "best_score": 0.381557,
+            "zero_offset_score": 0.366341,
+            "resolvable": false
+          },
+          {
+            "start": 136,
+            "best_step_rad": -0.043633,
+            "best_score": 0.575622,
+            "zero_offset_score": 0.534276,
+            "resolvable": false
+          },
+          {
+            "start": 137,
+            "best_step_rad": 0.0,
+            "best_score": 0.916195,
+            "zero_offset_score": 0.916195,
+            "resolvable": true
+          },
+          {
+            "start": 138,
+            "best_step_rad": 0.0,
+            "best_score": 0.953116,
+            "zero_offset_score": 0.953116,
+            "resolvable": true
+          },
+          {
+            "start": 139,
+            "best_step_rad": 0.0,
+            "best_score": 0.926516,
+            "zero_offset_score": 0.926516,
+            "resolvable": true
+          },
+          {
+            "start": 140,
+            "best_step_rad": 0.0,
+            "best_score": 0.602839,
+            "zero_offset_score": 0.602839,
+            "resolvable": false
+          },
+          {
+            "start": 141,
+            "best_step_rad": -0.043633,
+            "best_score": 0.892319,
+            "zero_offset_score": 0.886149,
+            "resolvable": true
+          },
+          {
+            "start": 142,
+            "best_step_rad": 0.0,
+            "best_score": 0.941351,
+            "zero_offset_score": 0.941351,
+            "resolvable": true
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "case": "original-H3-dual-wheel-source-preflight",
+  "initial_npu_output_canvas": [
+    384,
+    256
+  ],
+  "requested_output_frames": 144,
+  "fps": 24,
+  "seed": 42107,
+  "steps": 4,
+  "original_checkpoint": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+  "provider": "ModelArts",
+  "closed_attempts": [
+    {
+      "reference_frame_size": [
+        576,
+        384
+      ],
+      "reference_sha256": "ba7d42e82e2ed4860403b06619a31134bf315d3efa4ca01f064afa7db1e59466",
+      "execution": "isolated CPU",
+      "reference_encoding_s": 1823.97,
+      "qwen_conditioning_s": 219.99,
+      "sampling_steps_completed": 0,
+      "termination": "private supervisor elapsed-time bound",
+      "elapsed_seconds_to_worker_closure": 2912.519,
+      "peak_sampled_rss_gib": 52.194,
+      "verified_generation_output_files": 0,
+      "production_weights_and_resident_processes_unchanged": true
+    },
+    {
+      "reference_frame_size": [
+        384,
+        256
+      ],
+      "reference_sha256": "21d4ecb5059bbd3d79a7293540ed9c899e91f2cb1c6a908f36babce0258c77aa",
+      "execution": "isolated CPU, original video VAE materialized as private FP32 weights",
+      "reference_encoding_s": 590.54,
+      "qwen_conditioning_s": 129.8,
+      "sampling_steps_completed": 0,
+      "termination": "manual private-worker stop after capped NPU demonstrated all four original sampling steps",
+      "elapsed_seconds_to_worker_closure": 1615.639,
+      "peak_sampled_rss_gib": 63.489,
+      "verified_generation_output_files": 0,
+      "production_weights_and_resident_processes_unchanged": true
+    },
+    {
+      "reference_frame_size": [
+        384,
+        256
+      ],
+      "reference_sha256": "21d4ecb5059bbd3d79a7293540ed9c899e91f2cb1c6a908f36babce0258c77aa",
+      "execution": "capped single ModelArts NPU sampling; original CPU VAE and text encoder",
+      "npu_allocator_fraction": 0.125,
+      "reference_encoding_s": 586.35,
+      "qwen_conditioning_s": 120.69,
+      "sampling_steps_completed": 4,
+      "sampling_wall_seconds_rounded": 21,
+      "termination": "the built-in audio VAE decoder reported an illegal immediate parameter before video save",
+      "elapsed_seconds_to_worker_closure": 753.187,
+      "peak_sampled_rss_gib": 45.236,
+      "verified_generation_output_files": 0,
+      "production_weights_and_resident_processes_unchanged": true
+    },
+    {
+      "reference_frame_size": [
+        384,
+        256
+      ],
+      "reference_sha256": "21d4ecb5059bbd3d79a7293540ed9c899e91f2cb1c6a908f36babce0258c77aa",
+      "execution": "isolated capped single NPU, original H3 CPU video VAE and separate CPU original audio VAE",
+      "npu_allocator_fraction": 0.125,
+      "reference_encoding_s": 575.59,
+      "sampling_steps_completed": 4,
+      "sampling_wall_seconds_rounded": 21,
+      "elapsed_seconds_to_verified_picture": 1188.336,
+      "native_picture_sha256": "b7725a89c1c9079fa9d134cbc88b112548d16ef5194561ce6ffa11942f048483",
+      "native_audio_recoded_with_identical_picture_packets": true,
+      "source_mp4_sha256": "569f2b11a2edad46e95806e3271191e4e1b19a4d86461d04d02ec9c4cdf84120",
+      "native_video_packet_sha256": "a7fa2aaa8a754a79f7d40f9cc2889f484ef442143ad9cce14445cb96bd9256b0",
+      "verified_actual_output": {
+        "width": 384,
+        "height": 256,
+        "r_frame_rate": "24/1",
+        "duration": "6.000000",
+        "nb_frames": "144"
+      },
+      "peak_sampled_rss_gib": 44.992,
+      "shared_free_minimum_observed_gib": 16.048,
+      "production_weights_and_resident_processes_unchanged": true,
+      "production_queue_submissions": 0,
+      "source_receipt": "modelarts-source-receipt.json",
+      "qwen_conditioning_s": 120.2,
+      "generation_source_acceptance": {
+        "status": "rejected under frozen rolling screen",
+        "rear_rim_visible_frames": 142,
+        "front_rim_visible_frames": 134,
+        "shared_road_motion_pairs": 64,
+        "contact_witnesses_inside_threshold": 14,
+        "contact_max_px": 2.12,
+        "spoke_motion_pairs_over_threshold": 0,
+        "common_road_and_spoke_pairs": 0,
+        "shared_four_frame_windows": 0,
+        "new_wheel_derivation": false
+      }
+    },
+    {
+      "reference_frame_size": [
+        384,
+        256
+      ],
+      "reference_sha256": "c2394e3affd3c7440a7fd2b34785725c4aa8014e1673e33a144e94664603fe98",
+      "anchor_sha256": "803baa6b243fcd4cee6d99ff2ceb597d57a07e1fbdaa1951bb2b4f87143dba2f",
+      "execution": "bounded native NPU with original native video VAE and CPU text encoder, localized contrast reference and still",
+      "reference_encoding_s": 2.37,
+      "sampling_steps_completed": 4,
+      "output_wall_seconds": 176.385,
+      "source_mp4_sha256": "cfa901f00371f45256e7fecaafaeb4a6681eab6109764306a6bed9891f6f6a3f",
+      "picture_packet_sha256": "e0899526af3c67be655c35b4bcf3e765eb132ee92b6e5de5b20fff9ada140d24",
+      "checked_output": {
+        "width": 384,
+        "height": 256,
+        "r_frame_rate": "24/1",
+        "duration": "6.000000",
+        "nb_frames": "144"
+      },
+      "production_queue_submissions": 0,
+      "production_weights_and_resident_processes_unchanged": true,
+      "generation_source_acceptance": {
+        "status": "rejected under frozen rolling screen",
+        "rear_rim_visible_frames": 126,
+        "front_rim_visible_frames": 134,
+        "shared_road_motion_pairs": 48,
+        "contact_witnesses_inside_threshold": 14,
+        "contact_max_px": 2.12,
+        "rear_spoke_steps": 0,
+        "rear_joint_pairs": 0,
+        "front_same_direction_pairs": 1,
+        "shared_four_frame_windows": 0
+      }
+    },
+    {
+      "reference_frame_size": [
+        384,
+        256
+      ],
+      "reference_sha256": "c2394e3affd3c7440a7fd2b34785725c4aa8014e1673e33a144e94664603fe98",
+      "anchor_sha256": "803baa6b243fcd4cee6d99ff2ceb597d57a07e1fbdaa1951bb2b4f87143dba2f",
+      "execution": "bounded native NPU with initialized original reference latent, denoise 0.20",
+      "reference_encoding_s": 2.58,
+      "sampling_steps_completed": 4,
+      "output_wall_seconds": 186.53,
+      "source_mp4_sha256": "21850d97e08a20def19798aa570243577038d2b927fa2431503231768bca22aa",
+      "picture_packet_sha256": "7c3c4ca9f50b3b3c4bc97f36503db6935181b9d45af41f0f6d24aa9fd8be1798",
+      "checked_output": {
+        "width": 384,
+        "height": 256,
+        "r_frame_rate": "24/1",
+        "duration": "6.000000",
+        "nb_frames": "144"
+      },
+      "production_queue_submissions": 0,
+      "production_weights_and_resident_processes_unchanged": true,
+      "generation_source_acceptance": {
+        "status": "rejected under frozen rolling screen",
+        "rear_rim_visible_frames": 131,
+        "front_rim_visible_frames": 144,
+        "shared_road_motion_pairs": 50,
+        "contact_witnesses_inside_threshold": 14,
+        "rear_spoke_steps": 21,
+        "rear_joint_same_direction_pairs": 5,
+        "rear_joint_pairs": 5,
+        "front_same_direction_pairs": 1,
+        "shared_four_frame_windows": 0
+      },
+      "denoise": 0.2,
+      "start_mode": "video-latent"
+    },
+    {
+      "reference_frame_size": [384, 256],
+      "reference_sha256": "c2394e3affd3c7440a7fd2b34785725c4aa8014e1673e33a144e94664603fe98",
+      "anchor_sha256": "803baa6b243fcd4cee6d99ff2ceb597d57a07e1fbdaa1951bb2b4f87143dba2f",
+      "execution": "bounded original H3 NPU with initialized original reference latent",
+      "denoise": 0.06,
+      "start_mode": "video-latent",
+      "sampling_steps_completed": 4,
+      "output_wall_seconds": 186.391,
+      "source_mp4_sha256": "025b25aa07b0d5d9fb05c6a5ad9fbc157c740a755e2a3901eff736dc2feccda7",
+      "picture_packet_sha256": "9566bb3ddfbbbb60bb989a50ddcac7f2c0778b20e4157e694af2603045f76b4c",
+      "shared_free_minimum_observed_gib": 15.924,
+      "production_queue_submissions": 0,
+      "production_weights_and_resident_processes_unchanged": true,
+      "generation_source_acceptance": {
+        "status": "passed adjacent frames; failed the independent four-frame screen",
+        "rear_rim_visible_frames": 144,
+        "front_rim_visible_frames": 144,
+        "shared_road_motion_pairs": 80,
+        "contact_witnesses_inside_threshold": 14,
+        "contact_max_px": 2.12,
+        "rear_joint_same_direction_pairs": 20,
+        "front_same_direction_pairs": 7,
+        "shared_four_frame_windows": 5,
+        "shared_four_frame_windows_required": 8
+      }
+    },
+    {
+      "reference_frame_size": [384, 256],
+      "reference_sha256": "c2394e3affd3c7440a7fd2b34785725c4aa8014e1673e33a144e94664603fe98",
+      "anchor_sha256": "803baa6b243fcd4cee6d99ff2ceb597d57a07e1fbdaa1951bb2b4f87143dba2f",
+      "execution": "bounded original H3 NPU with initialized original reference latent",
+      "denoise": 0.02,
+      "start_mode": "video-latent",
+      "reference_encoding_s": 2.56,
+      "qwen_conditioning_s": 133.89,
+      "sampling_steps_completed": 4,
+      "output_wall_seconds": 181.4,
+      "source_mp4_sha256": "d32d115790c2d0cb5c800f164b863cd2882009ac202340a1a2c1b10d3ecbd206",
+      "picture_packet_sha256": "806bac6a08efbbd62e23f08d724ce757f3a4609a6da25597600db287e6625f45",
+      "shared_free_minimum_observed_gib": 15.924,
+      "production_queue_submissions": 0,
+      "production_weights_and_resident_processes_unchanged": true,
+      "generation_source_acceptance": {
+        "status": "passed adjacent frames; failed the independent four-frame screen",
+        "rear_rim_visible_frames": 144,
+        "front_rim_visible_frames": 144,
+        "shared_road_motion_pairs": 74,
+        "contact_witnesses_inside_threshold": 14,
+        "contact_max_px": 2.12,
+        "rear_joint_same_direction_pairs": 18,
+        "front_same_direction_pairs": 8,
+        "spoke_four_frame_windows": 9,
+        "spoke_four_frame_windows_required": 10,
+        "shared_four_frame_windows": 6,
+        "shared_four_frame_windows_required": 8
+      }
+    },
+    {
+      "reference_frame_size": [576, 384],
+      "reference_sha256": "fd9236bea2b62863d30fb5506ab6e6def1d0e4475d521993de8402382f488ecc",
+      "anchor_sha256": "803baa6b243fcd4cee6d99ff2ceb597d57a07e1fbdaa1951bb2b4f87143dba2f",
+      "source_cadence_144_display_frames_72_independent_camera_frames": true,
+      "execution": "bounded original H3 NPU with initialized original reference latent",
+      "denoise": 0.02,
+      "start_mode": "video-latent",
+      "reference_encoding_s": 6.56,
+      "qwen_conditioning_s": 230.45,
+      "sampling_steps_completed": 4,
+      "output_wall_seconds": 326.711,
+      "peak_sampled_rss_gib": 34.046,
+      "source_mp4_sha256": "12f688ce13dd8181d38017f8e439515ba9b743e515fa82579f9bfdcd747bcccd",
+      "picture_packet_sha256": "f16d6155f0addfd74e7f3d969822b26eceaf0e4c702b6eef0774173d637747ba",
+      "shared_free_minimum_observed_gib": 14.457,
+      "production_queue_submissions": 0,
+      "production_weights_and_resident_processes_unchanged": true,
+      "generation_source_acceptance": {
+        "status": "passed both frozen screens, independent front and rear measurement, and contact",
+        "rear_rim_visible_frames": 144,
+        "front_rim_visible_frames": 144,
+        "shared_road_motion_pairs": 138,
+        "contact_witnesses_inside_threshold": 14,
+        "contact_max_px": 1.4142135623730951,
+        "rear_joint_same_direction_and_total_pairs": [66, 67],
+        "front_joint_same_direction_and_total_pairs": [49, 50],
+        "spoke_four_frame_windows": 18,
+        "spoke_four_frame_windows_required": 10,
+        "shared_four_frame_windows": 18,
+        "shared_four_frame_windows_same_direction": 17,
+        "shared_four_frame_windows_required": 8
+      }
+    }
+  ],
+  "original_vae_diagnostic_without_diffusion": {
+    "paired_output_shape": [384, 256, 144],
+    "encode_seconds": 2.539,
+    "decode_seconds": 7.214,
+    "encode_runner_wall_seconds": 14.558,
+    "decode_runner_wall_seconds": 19.407,
+    "source_timebase_distinct_reference_frames": 72,
+    "source_timebase_two_wheel_road_pairs": 58,
+    "source_timebase_rear_and_front_same_direction_pairs": [24, 16],
+    "delivery_timebase_two_wheel_road_pairs": 134,
+    "delivery_timebase_rear_and_front_same_direction_pairs": [40, 29],
+    "delivery_timebase_joint_and_same_direction_four_frame_windows": [12, 9],
+    "production_queue_submissions": 0,
+    "production_weights_and_resident_processes_unchanged": true,
+    "full_evidence": "initialized-native-h3-motion.json"
+  }
+}

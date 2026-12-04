@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | 车漆 | [百条严格复验](quality-round/body-paint/README.md) | [首批百条](fresh100/README.md) · [漆色和光色组合](paint-grid/README.md) · [同母版材质预演](paint-showcase/README.md) |
 | 人物 | [第二座舱的身体覆盖与接触](three-case-followup/person/README.md) | [真实成片的头颈肩连接](production-proof/person/README.md) · [车内百条与遮挡](replacement-cabin-transfer/README.md) |
-| 轮毂 | [双轮参考与原 H3 母版复验](three-case-followup/wheel/README.md) | [五辐判读](production-proof/wheel/README.md) · [同母版百条](replacement-wheel-batch/README.md) · [第二母版](replacement-wheel-transfer/README.md) |
+| 轮毂 | [原 H3 双轮母版与六秒换毂实片](three-case-followup/wheel/README.md) | [五辐判读](production-proof/wheel/README.md) · [同母版百条](replacement-wheel-batch/README.md) · [第二母版](replacement-wheel-transfer/README.md) |
 | 车标 | [真实 Porsche 车标与反光](production-proof/badge/README.md) | [盾形车标百条](replacement-badge-batch/README.md) · [近景跟踪](replacement-badge-closeup/README.md) |
 | 车型 | [同一辆真车的实拍多角度替换](three-case-followup/model/README.md) | [动态旅行车轮廓与写实度边界](production-proof/model/README.md) · [历史多视角实验](replacement-model-multiview/REPROJECTION.md) |
 | 环境 | [中近景遮挡与车窗联动](production-proof/environment/README.md) | [实景远景素材库](replacement-environment-library/README.md) |

@@ -208,6 +208,7 @@ def fixed_anchors(data):
     frames = np.asarray(data["anchor_frames"])
     radii = np.asarray(data["rear_then_front_outer_tire_ellipses"], dtype=np.float64)
     absent = set(data.get("frames_without_both_tire_outlines", []))
+    width, height = data.get("native_annotation_size", (384, 256))
     if (frames[0] != 0 or frames[-1] != 143 or np.any(np.diff(frames) <= 0)
             or radii.shape != (len(frames), 2, 4) or not np.all(np.isfinite(radii))
             or np.any(radii[:, :, 2:] <= 0) or any(i < 0 or i > 143 for i in absent)):
@@ -220,14 +221,15 @@ def fixed_anchors(data):
         if i in absent:
             continue
         for cx, cy, rx, ry in pair:
-            polygon = np.column_stack(((cx + rx * np.cos(angles)) / 384,
-                                       (cy + ry * np.sin(angles)) / 256)).tolist()
+            polygon = np.column_stack(((cx + rx * np.cos(angles)) / width,
+                                       (cy + ry * np.sin(angles)) / height)).tolist()
             outlines.append({"kind": "wheels", "start_frame": i, "end_frame": i, "polygon": polygon, "polygon_end": polygon})
     return {"exclude": outlines}
 
 
 def contact_gate(data):
     marks = data["same_frame_contact_audit"]
+    scale = screen.WIDTH / data.get("native_annotation_size", (384, 256))[0]
     if tuple(row["frame"] for row in marks) != CLOCK_MARKS:
         raise ValueError("Manually review both original contact points at all predetermined frames.")
     gaps = {}
@@ -242,19 +244,53 @@ def contact_gate(data):
             road = np.asarray(view["tire_road_join_native_xy"], dtype=np.float64)
             if tire.shape != (2,) or road.shape != (2,) or not np.all(np.isfinite(np.r_[tire, road])):
                 raise ValueError("Use original screen coordinates for actual tire edge and observed pavement join.")
-            frame_gaps[key] = float(np.linalg.norm(tire-road)*1.5)
+            frame_gaps[key] = float(np.linalg.norm(tire-road)*scale)
         gaps[str(row["frame"])] = frame_gaps
     return {"frames": gaps, "limit_px_at_576_width": CONTACT_GAP_LIMIT,
             "pass": all(value is not None and value <= CONTACT_GAP_LIMIT for row in gaps.values() for value in row.values())}
 
 
-def check_output(source, receipt_file, annotations, reference_variant="locked-576"):
+def generation_isolation_verified(receipt):
+    compute = receipt.get("compute")
+    private_cpu = compute == "isolated original H3 on CPU"
+    private_npu_cpu_vae = compute == "isolated original H3 on capped NPU with CPU VAE and text encoder"
+    private_npu_video_vae = compute == "isolated original H3 on capped NPU with native video VAE and CPU text encoder"
+    private_npu = private_npu_cpu_vae or private_npu_video_vae
+    if private_cpu or private_npu:
+        device = "cpu" if private_cpu else "npu"
+        resource_guard = private_cpu or (
+            receipt.get("npu_fraction") == .125 and receipt.get("production_queue_submissions") == 0
+        )
+        if private_npu_video_vae and receipt.get("video_vae_device") != "npu":
+            return False
+        if private_npu_cpu_vae and receipt.get("video_vae_device", "cpu") != "cpu":
+            return False
+        return (
+            receipt.get("provider") == "ModelArts" and receipt.get("devices") == [device]
+            and receipt.get("reference_kind") == "video" and receipt.get("source_container") == "mp4"
+            and receipt.get("conditioned_duration_s") == 6.0 and bool(receipt.get("conditioned_sha256"))
+            and receipt.get("production_weights_unchanged") is True
+            and receipt.get("production_processes_unchanged") is True and resource_guard
+        )
+    return (
+        receipt.get("provider") == "ModelArts" and receipt.get("service_pids_unchanged") is True
+        and receipt.get("queued_when_idle") is True and receipt.get("conditioned_reference_seconds") == 6.0
+        and bool(receipt.get("conditioned_reference_sha256"))
+    )
+
+
+def check_output(source, receipt_file, annotations, reference_variant="locked-576", request_binding=None):
     receipt = screen.read(receipt_file)
     data = screen.read(annotations)
     plan = screen.read(PLAN)
     config = plan["planned_graph"]
     sha = screen.sha(source)
     expected_reference_sha = plan["model_reference_video"]["sha256"]
+    expected_prompt = config["prompt"]
+    binding_sha = None
+    generation_mode = "ordinary H3 Ref2VA generation from the bound reference"
+    denoise = None
+    expected_raster = (576, 384) if reference_variant == "initialized-minimal-spokes-576" else (384, 256)
     report_path = WORK / "output-preflight.json"
     if reference_variant == "validated-384":
         resized = screen.read(WORK / "reference-native-384-preflight.json")
@@ -266,30 +302,63 @@ def check_output(source, receipt_file, annotations, reference_variant="locked-57
             raise ValueError("Alternate reference must match the already verified 384x256 input and frozen clock.")
         expected_reference_sha = resized["alternate_reference_sha256"]
         report_path = WORK / "output-preflight-384.json"
-    cpu = receipt.get("compute") == "isolated original H3 on CPU"
-    if cpu:
-        original_runtime_intact = (
-            receipt.get("provider") == "ModelArts" and receipt.get("devices") == ["cpu"]
-            and receipt.get("reference_kind") == "video" and receipt.get("source_container") == "mp4"
-            and receipt.get("conditioned_duration_s") == 6.0 and receipt.get("conditioned_sha256")
-            and receipt.get("production_weights_unchanged") is True
-            and receipt.get("production_processes_unchanged") is True
-        )
-    else:
-        original_runtime_intact = (
-            receipt.get("provider") == "ModelArts" and receipt.get("service_pids_unchanged") is True
-            and receipt.get("queued_when_idle") is True and receipt.get("conditioned_reference_seconds") == 6.0
-            and receipt.get("conditioned_reference_sha256")
-        )
+    elif reference_variant in ("guided-spokes-384", "initialized-spokes-384", "initialized-low-spokes-384",
+                              "initialized-minimal-spokes-384", "initialized-minimal-spokes-576"):
+        if request_binding is None:
+            raise ValueError("The guided wheel trial requires the original request binding.")
+        binding = screen.read(request_binding)
+        staged = screen.read(WORK / f"reference-spokes-{expected_raster[0]}-preflight.json")
+        atlas = staged["optional_reference_image"]
+        actual_ref = WORK / staged["reference_file"]
+        actual_atlas = WORK / atlas["file"]
+        expected_reference_sha = staged["reference_sha256"]
+        expected_prompt = binding["prompt"]
+        binding_sha = screen.sha(request_binding)
+        expected_denoise = {
+            "initialized-spokes-384": .20,
+            "initialized-low-spokes-384": .06,
+            "initialized-minimal-spokes-384": .02,
+            "initialized-minimal-spokes-576": .02,
+        }.get(reference_variant)
+        report_path = WORK / {
+            "guided-spokes-384": "output-preflight-guided-384.json",
+            "initialized-spokes-384": "output-preflight-initialized-384.json",
+            "initialized-low-spokes-384": "output-preflight-initialized-low-384.json",
+            "initialized-minimal-spokes-384": "output-preflight-initialized-minimal-384.json",
+            "initialized-minimal-spokes-576": "output-preflight-initialized-minimal-576.json",
+        }[reference_variant]
+        if (screen.sha(actual_ref) != expected_reference_sha or screen.sha(actual_atlas) != atlas["sha256"]
+                or not staged["readback_frozen_four_frame"]["pass"]
+                or binding.get("reference_sha256") != expected_reference_sha or binding.get("anchor_sha256") != atlas["sha256"]
+                or binding.get("seed") != config["seed"] or binding.get("compute_route") != "bounded-npu"
+                or binding.get("video_vae_device") not in ("cpu", "npu")
+                or not receipt.get("conditioned_anchor_sha256")
+                or any(receipt.get(k) != binding[k] for k in
+                       ("anchor_sha256", "video_vae_device", "video_vae_matrix", "compute_route"))):
+            raise ValueError("Guided video, authentic wheel atlas and declared VAE placement must all match the bound trial.")
+        if expected_denoise is not None:
+            denoise = binding.get("denoise")
+            if (binding.get("start_mode") != "video-latent" or denoise != expected_denoise
+                    or receipt.get("start_mode") != "video-latent" or receipt.get("denoise") != denoise
+                    or not receipt.get("video_latent_sha256")):
+                raise ValueError("Initialized trial must execute the original H3 VAE initialization and exactly bound denoise.")
+            generation_mode = "original H3 Ref2VA conditioned and initialized from the authentic video VAE latent"
+        elif binding.get("start_mode") is not None or receipt.get("start_mode") is not None:
+            raise ValueError("Keep ordinary guided generation and explicit video-latent initialization as distinct trials.")
     if (sha != receipt.get("video_sha256") or sha != data.get("generated_video_sha256")
             or receipt.get("model") != config["checkpoint"] or receipt.get("graph_count") != 1
             or receipt.get("reference_sha256") != expected_reference_sha
             or receipt.get("seed") != config["seed"] or receipt.get("steps") != config["steps"]
-            or receipt.get("prompt") != config["prompt"] or not original_runtime_intact):
+            or receipt.get("prompt") != expected_prompt or not generation_isolation_verified(receipt)):
         raise ValueError("The file, native H3 receipt, frozen request and original-frame wheel anchors disagree.")
     stream = verify_timeline(source, 144)
-    if (stream["width"], stream["height"]) != (384, 256):
-        raise ValueError("Anchor coordinates expect the original 384x256 generated raster.")
+    if ((stream["width"], stream["height"]) != expected_raster
+            or tuple(data.get("native_annotation_size", (384, 256))) != expected_raster):
+        raise ValueError("Source and annotations must match the exact planned native raster.")
+    source_audio_streams = len(json.loads(subprocess.check_output([
+        "ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index",
+        "-of", "json", str(source),
+    ], timeout=15))["streams"])
     absent = set(data.get("frames_without_both_tire_outlines", []))
     if any(not isinstance(i, int) or not 0 <= i < 144 for i in absent):
         raise ValueError("Absent two-wheel annotations must refer to generated frame 0 through 143.")
@@ -299,9 +368,13 @@ def check_output(source, receipt_file, annotations, reference_variant="locked-57
             "generated_native_h3_source_receipt_sha256": screen.sha(receipt_file),
             "h3_output_sha256": sha,
             "reference_sha256": expected_reference_sha,
+            "request_binding_sha256": binding_sha,
+            "generation_mode": generation_mode,
+            "denoise": denoise,
             "compute": receipt.get("compute", "deployed native ModelArts graph"),
             "anchor_sha256": screen.sha(annotations),
             "native_picture_count": 144,
+            "source_audio_streams": source_audio_streams,
             "frames_with_both_tire_outlines": both_visible_count,
             "raw_motion_measurement_requires_at_least_100_annotatable_frames": True,
             "passes_motion_and_contacts_before_visual_qc": False,
@@ -312,7 +385,15 @@ def check_output(source, receipt_file, annotations, reference_variant="locked-57
     if data["facing"] not in ("left", "right"):
         raise ValueError("Declare which way the visible car faces before measuring its motion.")
     annotation = fixed_anchors(data)
-    selected = "protected-generated-mother" if reference_variant == "locked-576" else "protected-generated-mother-384"
+    selected = {
+        "locked-576": "protected-generated-mother",
+        "validated-384": "protected-generated-mother-384",
+        "guided-spokes-384": "protected-generated-mother-guided-384",
+        "initialized-spokes-384": "protected-generated-mother-initialized-384",
+        "initialized-low-spokes-384": "protected-generated-mother-initialized-low-384",
+        "initialized-minimal-spokes-384": "protected-generated-mother-initialized-minimal-384",
+        "initialized-minimal-spokes-576": "protected-generated-mother-initialized-minimal-576",
+    }[reference_variant]
     measured = "covered-ferry-exit" if data["facing"] == "left" else "native-right-travel"
     images = decode(source, 144, "scale=576:384:flags=lanczos")
     gray, poses, _ = screen.fit(measured, images, annotation)
@@ -334,9 +415,13 @@ def check_output(source, receipt_file, annotations, reference_variant="locked-57
         "generated_native_h3_source_receipt_sha256": screen.sha(receipt_file),
         "h3_output_sha256": sha,
         "reference_sha256": expected_reference_sha,
+        "request_binding_sha256": binding_sha,
+        "generation_mode": generation_mode,
+        "denoise": denoise,
         "compute": receipt.get("compute", "deployed native ModelArts graph"),
         "anchor_sha256": screen.sha(annotations),
         "native_picture_count": 144,
+        "source_audio_streams": source_audio_streams,
         "exact_adjacent_duplicate_sources": duplicates,
         "all_144_frames_are_distinct": unique_timeline,
         "frozen_adjacent": adjacent,
@@ -362,10 +447,14 @@ if __name__ == "__main__":
     output.add_argument("--video", required=True, type=Path)
     output.add_argument("--receipt", required=True, type=Path)
     output.add_argument("--annotations", required=True, type=Path)
-    output.add_argument("--reference-variant", default="locked-576", choices=("locked-576", "validated-384"))
+    output.add_argument("--reference-variant", default="locked-576",
+                        choices=("locked-576", "validated-384", "guided-spokes-384", "initialized-spokes-384",
+                                 "initialized-low-spokes-384", "initialized-minimal-spokes-384",
+                                 "initialized-minimal-spokes-576"))
+    output.add_argument("--request-binding", type=Path)
     args = parser.parse_args()
     WORK.mkdir(parents=True, exist_ok=True)
     if args.mode == "reference":
         check_reference()
     else:
-        check_output(args.video, args.receipt, args.annotations, args.reference_variant)
+        check_output(args.video, args.receipt, args.annotations, args.reference_variant, args.request_binding)
