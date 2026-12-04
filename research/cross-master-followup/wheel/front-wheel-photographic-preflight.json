@@ -1,0 +1,3521 @@
+{
+  "scope": "Physical stock reference preparation and optical calibration complete. Separate reference prerequisite to the original native H3 graph.",
+  "reference": {
+    "athentic_reference_source_url": "https://www.pexels.com/video/car-driving-through-urban-street-scene-30802750/",
+    "license_url": "https://www.pexels.com/license/",
+    "capture_input_sha256": "8cf6c5008567329a7c20e30a526719d8206465485d740f45ec81dc0590849d7e",
+    "source_reference_sha256": "fa8b7eeb523557af86136af16996cd79785088a5c818d98fd1ca8c94a6eb07b5",
+    "source_capture_fps": "30000/1001",
+    "derived_frame_clock": [
+      144,
+      24,
+      6.0
+    ],
+    "decoded_size": [
+      576,
+      384
+    ],
+    "capture_crop_whxy": [
+      1080,
+      720,
+      0,
+      680
+    ],
+    "crop_timing": "A fixed 1080x720 crop, all consecutive 144 native 29.97 fps pictures presented at 24 fps, constant 0.8008x capture playback velocity. No skipped, repeated or interpolated pictures. Six seconds display represents 4.805 seconds captured.",
+    "first_and_last_native_frame": [
+      285,
+      428
+    ],
+    "capture_frame_indices": [
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428
+    ],
+    "all_144_distinct_capture_frames_mapped_by_picture_readback": true,
+    "source_occluder_is_captured_tree_and_pole": true
+  },
+  "source_measurement": {
+    "case_scope": "Original captured front wheel, separately estimated road motion, visible source contacts and real foreground.",
+    "source": "fa8b7eeb523557af86136af16996cd79785088a5c818d98fd1ca8c94a6eb07b5",
+    "frame_clock": {
+      "width": 576,
+      "height": 384,
+      "avg_frame_rate": "24/1",
+      "duration": "6.000000",
+      "nb_read_frames": "144"
+    },
+    "locked_thresholds": {
+      "clear_front_frames_at_least": 84,
+      "clear_rim_pairs_with_independent_road_at_least": 28,
+      "same_direction_fraction_at_least": 0.9,
+      "absolute_median_signed_step_difference_degrees_at_most": 5.0,
+      "minimum_eligible_pairs_per_speed_window": 8,
+      "min_speed_window_ratio": 1.25,
+      "frames_substantially_occluded_at_least": 5,
+      "substantial_foreground_face_share_at_least": 0.15,
+      "minimum_measurable_steps_on_each_side_of_occlusion": 5,
+      "minimum_contact_observations": 5,
+      "contact_dist_at_most_px": 3.0,
+      "old_rim_min_x_radius_for_positive_evidence_px": 16.0,
+      "original_spoke_min_step_rad": 0.045,
+      "observed_road_min_step_rad": 0.045
+    },
+    "annotations_sha256": "15c7e4b4d1f2d95dccfc73f9fc290898e1e8137dfde5b324e556a67d352eeeeb",
+    "optical_method": "inner-fork",
+    "locked_inner_fork_parameters": {
+      "radius_fraction": [
+        0.25,
+        0.63
+      ],
+      "angular_samples": 144,
+      "minimum_fivefold_amplitude_luma": 0.4,
+      "minimum_tenfold_amplitude_luma": 0.65,
+      "max_fork_phase_residual_rad": 0.12
+    },
+    "source_native_proof": null,
+    "source_pass": true,
+    "gates": {
+      "clear_frame_coverage": true,
+      "independent_after_and_before_occlusion": true,
+      "joint_source_angle_and_road": true,
+      "substantial_photographed_occlusion": true,
+      "unequal_speed_windows": true,
+      "observed_tire_footprints": true
+    },
+    "visible_front": 119,
+    "independent_road_pairs": 112,
+    "same_sign_and_total": [
+      72,
+      78
+    ],
+    "occluded_frames": [
+      16,
+      17,
+      18,
+      19,
+      64,
+      65,
+      67,
+      68,
+      69,
+      70,
+      93,
+      94,
+      95
+    ],
+    "same_direction_before_after": [
+      43,
+      29
+    ],
+    "primary_occlusion_interval": [
+      63,
+      72
+    ],
+    "speed_ratio": 1.4142589739098659,
+    "speed_periods": [
+      {
+        "frames": [
+          0,
+          38
+        ],
+        "n": 30,
+        "median_absolute_rate_rad_per_display_pair": 0.38032126230408436
+      },
+      {
+        "frames": [
+          106,
+          140
+        ],
+        "n": 32,
+        "median_absolute_rate_rad_per_display_pair": 0.5378727581822793
+      }
+    ],
+    "contact": [
+      {
+        "frame": 3,
+        "visible": true,
+        "pixel_dist": 1.0
+      },
+      {
+        "frame": 18,
+        "visible": false,
+        "foreground_provenance": "captured pole crosses the front-wheel footprint"
+      },
+      {
+        "frame": 33,
+        "visible": true,
+        "pixel_dist": 1.0
+      },
+      {
+        "frame": 48,
+        "visible": true,
+        "pixel_dist": 1.0
+      },
+      {
+        "frame": 78,
+        "visible": true,
+        "pixel_dist": 1.0
+      },
+      {
+        "frame": 108,
+        "visible": true,
+        "pixel_dist": 2.0
+      },
+      {
+        "frame": 138,
+        "visible": true,
+        "pixel_dist": 2.0
+      }
+    ],
+    "all_steps": [
+      {
+        "frame": 0,
+        "actual_road_endpoints": [
+          0,
+          1
+        ],
+        "road_features": 189,
+        "road_inliers": 180,
+        "road_median_reprojection_error": 0.07023373991250992,
+        "near_front_road_displacement_px": -12.193431923625724,
+        "near_front_road_step_rad": -0.32483000282882457,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 1,
+        "actual_road_endpoints": [
+          1,
+          2
+        ],
+        "road_features": 186,
+        "road_inliers": 183,
+        "road_median_reprojection_error": 0.11386089771986008,
+        "near_front_road_displacement_px": -12.000109233176772,
+        "near_front_road_step_rad": -0.31410198522567967,
+        "original_rim_step_rad": -0.2695773243904114,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 2,
+        "actual_road_endpoints": [
+          2,
+          3
+        ],
+        "road_features": 177,
+        "road_inliers": 177,
+        "road_median_reprojection_error": 0.08834657818078995,
+        "near_front_road_displacement_px": -12.23917626958223,
+        "near_front_road_step_rad": -0.31609330470900654,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 3,
+        "actual_road_endpoints": [
+          3,
+          4
+        ],
+        "road_features": 190,
+        "road_inliers": 185,
+        "road_median_reprojection_error": 0.06275792419910431,
+        "near_front_road_displacement_px": -12.115249111291575,
+        "near_front_road_step_rad": -0.3145464809399887,
+        "original_rim_step_rad": -0.3267587423324585,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 4,
+        "actual_road_endpoints": [
+          4,
+          5
+        ],
+        "road_features": 187,
+        "road_inliers": 181,
+        "road_median_reprojection_error": 0.059680402278900146,
+        "near_front_road_displacement_px": -12.056404306883621,
+        "near_front_road_step_rad": -0.3224256871175225,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 5,
+        "actual_road_endpoints": [
+          5,
+          6
+        ],
+        "road_features": 178,
+        "road_inliers": 171,
+        "road_median_reprojection_error": 0.06898944824934006,
+        "near_front_road_displacement_px": -12.11940584570857,
+        "near_front_road_step_rad": -0.3344281769845421,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 6,
+        "actual_road_endpoints": [
+          6,
+          7
+        ],
+        "road_features": 206,
+        "road_inliers": 196,
+        "road_median_reprojection_error": 0.06703919172286987,
+        "near_front_road_displacement_px": -12.49966205820715,
+        "near_front_road_step_rad": -0.3450239284947151,
+        "original_rim_step_rad": -0.3340455889701843,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 7,
+        "actual_road_endpoints": [
+          7,
+          8
+        ],
+        "road_features": 203,
+        "road_inliers": 198,
+        "road_median_reprojection_error": 0.055575065314769745,
+        "near_front_road_displacement_px": -12.669838253761043,
+        "near_front_road_step_rad": -0.34290987956886915,
+        "original_rim_step_rad": -0.34196025133132935,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 8,
+        "actual_road_endpoints": [
+          8,
+          9
+        ],
+        "road_features": 213,
+        "road_inliers": 208,
+        "road_median_reprojection_error": 0.06263633072376251,
+        "near_front_road_displacement_px": -12.68281185984813,
+        "near_front_road_step_rad": -0.3390892433753013,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 9,
+        "actual_road_endpoints": [
+          9,
+          10
+        ],
+        "road_features": 206,
+        "road_inliers": 200,
+        "road_median_reprojection_error": 0.08965655416250229,
+        "near_front_road_displacement_px": -12.843760842210628,
+        "near_front_road_step_rad": -0.34589244538727726,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 10,
+        "actual_road_endpoints": [
+          10,
+          11
+        ],
+        "road_features": 211,
+        "road_inliers": 196,
+        "road_median_reprojection_error": 0.06114044785499573,
+        "near_front_road_displacement_px": -12.771279003950923,
+        "near_front_road_step_rad": -0.34875918249809046,
+        "original_rim_step_rad": -0.32198283076286316,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 11,
+        "actual_road_endpoints": [
+          11,
+          12
+        ],
+        "road_features": 201,
+        "road_inliers": 189,
+        "road_median_reprojection_error": 0.056094683706760406,
+        "near_front_road_displacement_px": -12.992966243362588,
+        "near_front_road_step_rad": -0.3534952115929453,
+        "original_rim_step_rad": -0.3379594385623932,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 12,
+        "actual_road_endpoints": [
+          12,
+          13
+        ],
+        "road_features": 189,
+        "road_inliers": 174,
+        "road_median_reprojection_error": 0.06819914281368256,
+        "near_front_road_displacement_px": -13.38201918142147,
+        "near_front_road_step_rad": -0.3528105015898939,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 13,
+        "actual_road_endpoints": [
+          13,
+          14
+        ],
+        "road_features": 201,
+        "road_inliers": 191,
+        "road_median_reprojection_error": 0.06160333752632141,
+        "near_front_road_displacement_px": -13.478502240818358,
+        "near_front_road_step_rad": -0.340732459097767,
+        "original_rim_step_rad": -0.3075098991394043,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 22,
+        "actual_road_endpoints": [
+          22,
+          23
+        ],
+        "road_features": 176,
+        "road_inliers": 165,
+        "road_median_reprojection_error": 0.060249727219343185,
+        "near_front_road_displacement_px": -15.541662401897241,
+        "near_front_road_step_rad": -0.3754428580803729,
+        "original_rim_step_rad": -0.35777631402015686,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 23,
+        "actual_road_endpoints": [
+          23,
+          24
+        ],
+        "road_features": 196,
+        "road_inliers": 185,
+        "road_median_reprojection_error": 0.08014164865016937,
+        "near_front_road_displacement_px": -15.62083265819939,
+        "near_front_road_step_rad": -0.38519966652779575,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 24,
+        "actual_road_endpoints": [
+          24,
+          25
+        ],
+        "road_features": 197,
+        "road_inliers": 187,
+        "road_median_reprojection_error": 0.07607981562614441,
+        "near_front_road_displacement_px": -15.839552562419698,
+        "near_front_road_step_rad": -0.39946388399787924,
+        "original_rim_step_rad": -0.377629816532135,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 25,
+        "actual_road_endpoints": [
+          25,
+          26
+        ],
+        "road_features": 200,
+        "road_inliers": 190,
+        "road_median_reprojection_error": 0.08536846935749054,
+        "near_front_road_displacement_px": -16.0401320232331,
+        "near_front_road_step_rad": -0.4118427539713716,
+        "original_rim_step_rad": -0.38115501403808594,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 26,
+        "actual_road_endpoints": [
+          26,
+          27
+        ],
+        "road_features": 202,
+        "road_inliers": 191,
+        "road_median_reprojection_error": 0.0740920826792717,
+        "near_front_road_displacement_px": -16.00052318262948,
+        "near_front_road_step_rad": -0.41380054897909746,
+        "original_rim_step_rad": -0.3839660584926605,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 27,
+        "actual_road_endpoints": [
+          27,
+          28
+        ],
+        "road_features": 194,
+        "road_inliers": 173,
+        "road_median_reprojection_error": 0.071495920419693,
+        "near_front_road_displacement_px": -16.523980058629235,
+        "near_front_road_step_rad": -0.4273869351410195,
+        "original_rim_step_rad": -0.39024388790130615,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 28,
+        "actual_road_endpoints": [
+          28,
+          29
+        ],
+        "road_features": 205,
+        "road_inliers": 182,
+        "road_median_reprojection_error": 0.09663976728916168,
+        "near_front_road_displacement_px": -16.34064768681722,
+        "near_front_road_step_rad": -0.42340047133208925,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 29,
+        "actual_road_endpoints": [
+          29,
+          30
+        ],
+        "road_features": 184,
+        "road_inliers": 171,
+        "road_median_reprojection_error": 0.11664330214262009,
+        "near_front_road_displacement_px": -16.436589517929235,
+        "near_front_road_step_rad": -0.42792149597107326,
+        "original_rim_step_rad": -0.3879730701446533,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 30,
+        "actual_road_endpoints": [
+          30,
+          31
+        ],
+        "road_features": 181,
+        "road_inliers": 173,
+        "road_median_reprojection_error": 0.09092920273542404,
+        "near_front_road_displacement_px": -16.441977182932845,
+        "near_front_road_step_rad": -0.43049542292683535,
+        "original_rim_step_rad": -0.39104917645454407,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 31,
+        "actual_road_endpoints": [
+          31,
+          32
+        ],
+        "road_features": 183,
+        "road_inliers": 173,
+        "road_median_reprojection_error": 0.08952733874320984,
+        "near_front_road_displacement_px": -16.701629115162007,
+        "near_front_road_step_rad": -0.4321512109813591,
+        "original_rim_step_rad": -0.3838483393192291,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 32,
+        "actual_road_endpoints": [
+          32,
+          33
+        ],
+        "road_features": 199,
+        "road_inliers": 189,
+        "road_median_reprojection_error": 0.09994371235370636,
+        "near_front_road_displacement_px": -16.586801624530324,
+        "near_front_road_step_rad": -0.42562757930118655,
+        "original_rim_step_rad": -0.3966201841831207,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 33,
+        "actual_road_endpoints": [
+          33,
+          34
+        ],
+        "road_features": 190,
+        "road_inliers": 181,
+        "road_median_reprojection_error": 0.1274472177028656,
+        "near_front_road_displacement_px": -16.985446198493577,
+        "near_front_road_step_rad": -0.4327222736034304,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 34,
+        "actual_road_endpoints": [
+          34,
+          35
+        ],
+        "road_features": 205,
+        "road_inliers": 199,
+        "road_median_reprojection_error": 0.1029801294207573,
+        "near_front_road_displacement_px": -16.924524151424293,
+        "near_front_road_step_rad": -0.4306788224564827,
+        "original_rim_step_rad": -0.3987850546836853,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 35,
+        "actual_road_endpoints": [
+          35,
+          36
+        ],
+        "road_features": 188,
+        "road_inliers": 178,
+        "road_median_reprojection_error": 0.10134341567754745,
+        "near_front_road_displacement_px": -17.255171471654734,
+        "near_front_road_step_rad": -0.4430349496697189,
+        "original_rim_step_rad": -0.40413379669189453,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 36,
+        "actual_road_endpoints": [
+          36,
+          37
+        ],
+        "road_features": 198,
+        "road_inliers": 192,
+        "road_median_reprojection_error": 0.09971214085817337,
+        "near_front_road_displacement_px": -17.00528513601239,
+        "near_front_road_step_rad": -0.44122324706799154,
+        "original_rim_step_rad": -0.4123913049697876,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 37,
+        "actual_road_endpoints": [
+          37,
+          38
+        ],
+        "road_features": 198,
+        "road_inliers": 188,
+        "road_median_reprojection_error": 0.11295029520988464,
+        "near_front_road_displacement_px": -17.311071398738505,
+        "near_front_road_step_rad": -0.44579431083432414,
+        "original_rim_step_rad": -0.41826221346855164,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 38,
+        "actual_road_endpoints": [
+          38,
+          39
+        ],
+        "road_features": 180,
+        "road_inliers": 168,
+        "road_median_reprojection_error": 0.09553994983434677,
+        "near_front_road_displacement_px": -17.266289474038246,
+        "near_front_road_step_rad": -0.4413730930533159,
+        "original_rim_step_rad": -0.4112805724143982,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 39,
+        "actual_road_endpoints": [
+          39,
+          40
+        ],
+        "road_features": 189,
+        "road_inliers": 174,
+        "road_median_reprojection_error": 0.07270435988903046,
+        "near_front_road_displacement_px": -17.429856396148324,
+        "near_front_road_step_rad": -0.44282205904422234,
+        "original_rim_step_rad": -0.42112261056900024,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 40,
+        "actual_road_endpoints": [
+          40,
+          41
+        ],
+        "road_features": 186,
+        "road_inliers": 179,
+        "road_median_reprojection_error": 0.09910421818494797,
+        "near_front_road_displacement_px": -17.714302185208368,
+        "near_front_road_step_rad": -0.4473192195168663,
+        "original_rim_step_rad": -0.4245326817035675,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 41,
+        "actual_road_endpoints": [
+          41,
+          42
+        ],
+        "road_features": 185,
+        "road_inliers": 175,
+        "road_median_reprojection_error": 0.0918080285191536,
+        "near_front_road_displacement_px": -18.051743496338958,
+        "near_front_road_step_rad": -0.45199065898318613,
+        "original_rim_step_rad": -0.4311468005180359,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 42,
+        "actual_road_endpoints": [
+          42,
+          43
+        ],
+        "road_features": 185,
+        "road_inliers": 173,
+        "road_median_reprojection_error": 0.09549631178379059,
+        "near_front_road_displacement_px": -17.94983789310669,
+        "near_front_road_step_rad": -0.4432275017527655,
+        "original_rim_step_rad": -0.4271849989891052,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 43,
+        "actual_road_endpoints": [
+          43,
+          44
+        ],
+        "road_features": 196,
+        "road_inliers": 187,
+        "road_median_reprojection_error": 0.10524623841047287,
+        "near_front_road_displacement_px": -18.158283092244062,
+        "near_front_road_step_rad": -0.43940879911170805,
+        "original_rim_step_rad": -0.43407270312309265,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 44,
+        "actual_road_endpoints": [
+          44,
+          45
+        ],
+        "road_features": 171,
+        "road_inliers": 162,
+        "road_median_reprojection_error": 0.09619069844484329,
+        "near_front_road_displacement_px": -18.164519070128392,
+        "near_front_road_step_rad": -0.42913660829047473,
+        "original_rim_step_rad": -0.4439762234687805,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 45,
+        "actual_road_endpoints": [
+          45,
+          46
+        ],
+        "road_features": 182,
+        "road_inliers": 176,
+        "road_median_reprojection_error": 0.07750876992940903,
+        "near_front_road_displacement_px": -18.39324053459282,
+        "near_front_road_step_rad": -0.4267946189779012,
+        "original_rim_step_rad": -0.44126224517822266,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 46,
+        "actual_road_endpoints": [
+          46,
+          47
+        ],
+        "road_features": 182,
+        "road_inliers": 179,
+        "road_median_reprojection_error": 0.07438910007476807,
+        "near_front_road_displacement_px": -18.860042091399635,
+        "near_front_road_step_rad": -0.43590028911556156,
+        "original_rim_step_rad": -0.44377487897872925,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 47,
+        "actual_road_endpoints": [
+          47,
+          48
+        ],
+        "road_features": 192,
+        "road_inliers": 185,
+        "road_median_reprojection_error": 0.06304746866226196,
+        "near_front_road_displacement_px": -18.828879960539098,
+        "near_front_road_step_rad": -0.4369867980501779,
+        "original_rim_step_rad": -0.44805729389190674,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 48,
+        "actual_road_endpoints": [
+          48,
+          49
+        ],
+        "road_features": 192,
+        "road_inliers": 187,
+        "road_median_reprojection_error": 0.12846502661705017,
+        "near_front_road_displacement_px": -19.204077849163838,
+        "near_front_road_step_rad": -0.4486298936031847,
+        "original_rim_step_rad": -0.44884002208709717,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 49,
+        "actual_road_endpoints": [
+          49,
+          50
+        ],
+        "road_features": 200,
+        "road_inliers": 198,
+        "road_median_reprojection_error": 0.1049315333366394,
+        "near_front_road_displacement_px": -19.346085115540916,
+        "near_front_road_step_rad": -0.4539768280269377,
+        "original_rim_step_rad": -0.4558159410953522,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 50,
+        "actual_road_endpoints": [
+          50,
+          51
+        ],
+        "road_features": 195,
+        "road_inliers": 193,
+        "road_median_reprojection_error": 0.08824824541807175,
+        "near_front_road_displacement_px": -19.422887053003308,
+        "near_front_road_step_rad": -0.45495289869995675,
+        "original_rim_step_rad": -0.4633045792579651,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 51,
+        "actual_road_endpoints": [
+          51,
+          52
+        ],
+        "road_features": 210,
+        "road_inliers": 208,
+        "road_median_reprojection_error": 0.10943803191184998,
+        "near_front_road_displacement_px": -19.774104469651633,
+        "near_front_road_step_rad": -0.4576653396241998,
+        "original_rim_step_rad": -0.46622782945632935,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 52,
+        "actual_road_endpoints": [
+          52,
+          53
+        ],
+        "road_features": 191,
+        "road_inliers": 189,
+        "road_median_reprojection_error": 0.09571253508329391,
+        "near_front_road_displacement_px": -19.754489638301152,
+        "near_front_road_step_rad": -0.4505719566054214,
+        "original_rim_step_rad": -0.47404393553733826,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 53,
+        "actual_road_endpoints": [
+          53,
+          54
+        ],
+        "road_features": 198,
+        "road_inliers": 195,
+        "road_median_reprojection_error": 0.09821335971355438,
+        "near_front_road_displacement_px": -19.837467673647353,
+        "near_front_road_step_rad": -0.4476859223540617,
+        "original_rim_step_rad": -0.4660090208053589,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 54,
+        "actual_road_endpoints": [
+          54,
+          55
+        ],
+        "road_features": 177,
+        "road_inliers": 175,
+        "road_median_reprojection_error": 0.09836654365062714,
+        "near_front_road_displacement_px": -20.256137577941786,
+        "near_front_road_step_rad": -0.454686733749286,
+        "original_rim_step_rad": -0.4805070161819458,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 55,
+        "actual_road_endpoints": [
+          55,
+          56
+        ],
+        "road_features": 198,
+        "road_inliers": 198,
+        "road_median_reprojection_error": 0.10758514702320099,
+        "near_front_road_displacement_px": -20.14132244100753,
+        "near_front_road_step_rad": -0.45360273449564315,
+        "original_rim_step_rad": -0.48013725876808167,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 56,
+        "actual_road_endpoints": [
+          56,
+          57
+        ],
+        "road_features": 187,
+        "road_inliers": 186,
+        "road_median_reprojection_error": 0.09755362570285797,
+        "near_front_road_displacement_px": -20.47718627281199,
+        "near_front_road_step_rad": -0.4640129881563924,
+        "original_rim_step_rad": -0.4811133146286011,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 57,
+        "actual_road_endpoints": [
+          57,
+          58
+        ],
+        "road_features": 194,
+        "road_inliers": 189,
+        "road_median_reprojection_error": 0.09622252732515335,
+        "near_front_road_displacement_px": -20.673784921628084,
+        "near_front_road_step_rad": -0.4667826112592112,
+        "original_rim_step_rad": -0.48440128564834595,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 58,
+        "actual_road_endpoints": [
+          58,
+          59
+        ],
+        "road_features": 193,
+        "road_inliers": 190,
+        "road_median_reprojection_error": 0.1016729474067688,
+        "near_front_road_displacement_px": -20.716320226142102,
+        "near_front_road_step_rad": -0.4639608981193196,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 59,
+        "actual_road_endpoints": [
+          59,
+          60
+        ],
+        "road_features": 141,
+        "road_inliers": 141,
+        "road_median_reprojection_error": 0.13867738842964172,
+        "near_front_road_displacement_px": -20.960996879474777,
+        "near_front_road_step_rad": -0.4700469592632233,
+        "original_rim_step_rad": -0.5057141780853271,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 60,
+        "actual_road_endpoints": [
+          60,
+          61
+        ],
+        "road_features": 127,
+        "road_inliers": 127,
+        "road_median_reprojection_error": 0.10106036812067032,
+        "near_front_road_displacement_px": -21.541862492340186,
+        "near_front_road_step_rad": -0.48678608653676386,
+        "original_rim_step_rad": -0.5029201507568359,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 61,
+        "actual_road_endpoints": [
+          61,
+          62
+        ],
+        "road_features": 113,
+        "road_inliers": 113,
+        "road_median_reprojection_error": 0.07036727666854858,
+        "near_front_road_displacement_px": -21.731020012627454,
+        "near_front_road_step_rad": -0.4970980511046485,
+        "original_rim_step_rad": -0.5145757794380188,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 74,
+        "actual_road_endpoints": [
+          74,
+          75
+        ],
+        "road_features": 60,
+        "road_inliers": 52,
+        "road_median_reprojection_error": 0.10532025247812271,
+        "near_front_road_displacement_px": -22.13892782986065,
+        "near_front_road_step_rad": -0.5250897913527373,
+        "original_rim_step_rad": 0.7064136266708374,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": false
+      },
+      {
+        "frame": 75,
+        "actual_road_endpoints": [
+          75,
+          76
+        ],
+        "road_features": 55,
+        "road_inliers": 46,
+        "road_median_reprojection_error": 0.1424509882926941,
+        "near_front_road_displacement_px": -23.890776635001487,
+        "near_front_road_step_rad": -0.5750598757244729,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 76,
+        "actual_road_endpoints": [
+          76,
+          77
+        ],
+        "road_features": 52,
+        "road_inliers": 45,
+        "road_median_reprojection_error": 0.10330140590667725,
+        "near_front_road_displacement_px": -23.031029914141754,
+        "near_front_road_step_rad": -0.5615307143240551,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 77,
+        "actual_road_endpoints": [
+          77,
+          78
+        ],
+        "road_features": 54,
+        "road_inliers": 40,
+        "road_median_reprojection_error": 0.11087311804294586,
+        "near_front_road_displacement_px": -22.846245142651156,
+        "near_front_road_step_rad": -0.5590735217935648,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 78,
+        "actual_road_endpoints": [
+          78,
+          79
+        ],
+        "road_features": 68,
+        "road_inliers": 43,
+        "road_median_reprojection_error": 0.11930018663406372,
+        "near_front_road_displacement_px": -21.53219947371531,
+        "near_front_road_step_rad": -0.5251706956945443,
+        "original_rim_step_rad": -0.5535950064659119,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 79,
+        "actual_road_endpoints": [
+          79,
+          80
+        ],
+        "road_features": 83,
+        "road_inliers": 67,
+        "road_median_reprojection_error": 0.09405277669429779,
+        "near_front_road_displacement_px": -21.447014677533332,
+        "near_front_road_step_rad": -0.5239237959436336,
+        "original_rim_step_rad": -0.5363986492156982,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 80,
+        "actual_road_endpoints": [
+          80,
+          81
+        ],
+        "road_features": 66,
+        "road_inliers": 42,
+        "road_median_reprojection_error": 0.1516030728816986,
+        "near_front_road_displacement_px": -21.776467910177104,
+        "near_front_road_step_rad": -0.5373892528454336,
+        "original_rim_step_rad": -0.5431212186813354,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 81,
+        "actual_road_endpoints": [
+          81,
+          82
+        ],
+        "road_features": 54,
+        "road_inliers": 32,
+        "road_median_reprojection_error": 0.1376742720603943,
+        "near_front_road_displacement_px": -21.698694933975503,
+        "near_front_road_step_rad": -0.5418620677740809,
+        "original_rim_step_rad": -0.5422173738479614,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 82,
+        "actual_road_endpoints": [
+          82,
+          83
+        ],
+        "road_features": 57,
+        "road_inliers": 33,
+        "road_median_reprojection_error": 0.15853439271450043,
+        "near_front_road_displacement_px": -22.38916912435357,
+        "near_front_road_step_rad": -0.5611485777177115,
+        "original_rim_step_rad": -0.5415005087852478,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 83,
+        "actual_road_endpoints": [
+          83,
+          84
+        ],
+        "road_features": 46,
+        "road_inliers": 19,
+        "road_median_reprojection_error": 0.11856290698051453,
+        "near_front_road_displacement_px": -22.37217128604979,
+        "near_front_road_step_rad": -0.5584196497815689,
+        "original_rim_step_rad": 0.7145035862922668,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": false
+      },
+      {
+        "frame": 84,
+        "actual_road_endpoints": [
+          84,
+          85
+        ],
+        "road_features": 54,
+        "road_inliers": 33,
+        "road_median_reprojection_error": 0.10675149410963058,
+        "near_front_road_displacement_px": -21.78084682538298,
+        "near_front_road_step_rad": -0.5411353912421575,
+        "original_rim_step_rad": -0.5354008078575134,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 85,
+        "actual_road_endpoints": [
+          85,
+          86
+        ],
+        "road_features": 56,
+        "road_inliers": 36,
+        "road_median_reprojection_error": 0.08861234784126282,
+        "near_front_road_displacement_px": -22.026494708043714,
+        "near_front_road_step_rad": -0.5457209562282449,
+        "original_rim_step_rad": -0.5258699059486389,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 86,
+        "actual_road_endpoints": [
+          86,
+          87
+        ],
+        "road_features": 56,
+        "road_inliers": 40,
+        "road_median_reprojection_error": 0.13248643279075623,
+        "near_front_road_displacement_px": -21.987032677020437,
+        "near_front_road_step_rad": -0.5426746855453323,
+        "original_rim_step_rad": -0.530845046043396,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 87,
+        "actual_road_endpoints": [
+          87,
+          88
+        ],
+        "road_features": 52,
+        "road_inliers": 37,
+        "road_median_reprojection_error": 0.1312139928340912,
+        "near_front_road_displacement_px": -22.358583413814557,
+        "near_front_road_step_rad": -0.5467074661039136,
+        "original_rim_step_rad": -0.5285868644714355,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 88,
+        "actual_road_endpoints": [
+          88,
+          89
+        ],
+        "road_features": 49,
+        "road_inliers": 44,
+        "road_median_reprojection_error": 0.10286859422922134,
+        "near_front_road_displacement_px": -22.13205631832045,
+        "near_front_road_step_rad": -0.534588317221689,
+        "original_rim_step_rad": -0.5332527160644531,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 89,
+        "actual_road_endpoints": [
+          89,
+          90
+        ],
+        "road_features": 55,
+        "road_inliers": 48,
+        "road_median_reprojection_error": 0.17272517085075378,
+        "near_front_road_displacement_px": -22.441895921338897,
+        "near_front_road_step_rad": -0.5408419407377671,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 90,
+        "actual_road_endpoints": [
+          90,
+          91
+        ],
+        "road_features": 52,
+        "road_inliers": 44,
+        "road_median_reprojection_error": 0.17085376381874084,
+        "near_front_road_displacement_px": -20.625872255983523,
+        "near_front_road_step_rad": -0.5001567389819506,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 97,
+        "actual_road_endpoints": [
+          97,
+          98
+        ],
+        "road_features": 80,
+        "road_inliers": 69,
+        "road_median_reprojection_error": 0.14360471069812775,
+        "near_front_road_displacement_px": -21.061628336039007,
+        "near_front_road_step_rad": -0.5309053480289572,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 98,
+        "actual_road_endpoints": [
+          98,
+          99
+        ],
+        "road_features": 88,
+        "road_inliers": 86,
+        "road_median_reprojection_error": 0.12395797669887543,
+        "near_front_road_displacement_px": -20.66188618567537,
+        "near_front_road_step_rad": -0.5221336703831373,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 99,
+        "actual_road_endpoints": [
+          99,
+          100
+        ],
+        "road_features": 100,
+        "road_inliers": 94,
+        "road_median_reprojection_error": 0.13984429836273193,
+        "near_front_road_displacement_px": -21.15883972906215,
+        "near_front_road_step_rad": -0.5374321397145517,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 100,
+        "actual_road_endpoints": [
+          100,
+          101
+        ],
+        "road_features": 113,
+        "road_inliers": 108,
+        "road_median_reprojection_error": 0.14230665564537048,
+        "near_front_road_displacement_px": -20.75344310198801,
+        "near_front_road_step_rad": -0.5270312220932142,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 101,
+        "actual_road_endpoints": [
+          101,
+          102
+        ],
+        "road_features": 101,
+        "road_inliers": 95,
+        "road_median_reprojection_error": 0.20245955884456635,
+        "near_front_road_displacement_px": -20.687406427697795,
+        "near_front_road_step_rad": -0.5226010050905764,
+        "original_rim_step_rad": -0.5123018622398376,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 102,
+        "actual_road_endpoints": [
+          102,
+          103
+        ],
+        "road_features": 118,
+        "road_inliers": 109,
+        "road_median_reprojection_error": 0.18361760675907135,
+        "near_front_road_displacement_px": -20.558805966839998,
+        "near_front_road_step_rad": -0.5221756469115423,
+        "original_rim_step_rad": -0.5233678221702576,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 103,
+        "actual_road_endpoints": [
+          103,
+          104
+        ],
+        "road_features": 118,
+        "road_inliers": 110,
+        "road_median_reprojection_error": 0.1685371994972229,
+        "near_front_road_displacement_px": -20.31987791161555,
+        "near_front_road_step_rad": -0.5269544935287002,
+        "original_rim_step_rad": -0.5279942154884338,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 104,
+        "actual_road_endpoints": [
+          104,
+          105
+        ],
+        "road_features": 137,
+        "road_inliers": 127,
+        "road_median_reprojection_error": 0.1410122513771057,
+        "near_front_road_displacement_px": -20.490613296702918,
+        "near_front_road_step_rad": -0.5451264356404462,
+        "original_rim_step_rad": -0.5293646454811096,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 105,
+        "actual_road_endpoints": [
+          105,
+          106
+        ],
+        "road_features": 126,
+        "road_inliers": 118,
+        "road_median_reprojection_error": 0.1569524109363556,
+        "near_front_road_displacement_px": -20.391824024326354,
+        "near_front_road_step_rad": -0.5513333117515126,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 106,
+        "actual_road_endpoints": [
+          106,
+          107
+        ],
+        "road_features": 115,
+        "road_inliers": 107,
+        "road_median_reprojection_error": 0.13367986679077148,
+        "near_front_road_displacement_px": -20.345533569383235,
+        "near_front_road_step_rad": -0.5504614413483363,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 107,
+        "actual_road_endpoints": [
+          107,
+          108
+        ],
+        "road_features": 122,
+        "road_inliers": 108,
+        "road_median_reprojection_error": 0.12917733192443848,
+        "near_front_road_displacement_px": -21.169890583012034,
+        "near_front_road_step_rad": -0.5708565557520549,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 108,
+        "actual_road_endpoints": [
+          108,
+          109
+        ],
+        "road_features": 128,
+        "road_inliers": 119,
+        "road_median_reprojection_error": 0.21296784281730652,
+        "near_front_road_displacement_px": -19.21538393271436,
+        "near_front_road_step_rad": -0.5201288321072904,
+        "original_rim_step_rad": -0.5307269096374512,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 109,
+        "actual_road_endpoints": [
+          109,
+          110
+        ],
+        "road_features": 152,
+        "road_inliers": 129,
+        "road_median_reprojection_error": 0.14612185955047607,
+        "near_front_road_displacement_px": -18.829481796059326,
+        "near_front_road_step_rad": -0.5155435769693294,
+        "original_rim_step_rad": -0.5368586778640747,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 110,
+        "actual_road_endpoints": [
+          110,
+          111
+        ],
+        "road_features": 177,
+        "road_inliers": 171,
+        "road_median_reprojection_error": 0.12443652749061584,
+        "near_front_road_displacement_px": -19.233841697447417,
+        "near_front_road_step_rad": -0.5332977240936323,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 111,
+        "actual_road_endpoints": [
+          111,
+          112
+        ],
+        "road_features": 169,
+        "road_inliers": 160,
+        "road_median_reprojection_error": 0.12359175086021423,
+        "near_front_road_displacement_px": -19.00101347808686,
+        "near_front_road_step_rad": -0.5304207094425719,
+        "original_rim_step_rad": -0.5233163833618164,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 112,
+        "actual_road_endpoints": [
+          112,
+          113
+        ],
+        "road_features": 178,
+        "road_inliers": 171,
+        "road_median_reprojection_error": 0.15063542127609253,
+        "near_front_road_displacement_px": -17.98589708921338,
+        "near_front_road_step_rad": -0.5019431293841128,
+        "original_rim_step_rad": -0.5335588455200195,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 113,
+        "actual_road_endpoints": [
+          113,
+          114
+        ],
+        "road_features": 183,
+        "road_inliers": 176,
+        "road_median_reprojection_error": 0.2084924280643463,
+        "near_front_road_displacement_px": -19.782267851018787,
+        "near_front_road_step_rad": -0.5530511602565629,
+        "original_rim_step_rad": -0.5289910435676575,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 114,
+        "actual_road_endpoints": [
+          114,
+          115
+        ],
+        "road_features": 198,
+        "road_inliers": 193,
+        "road_median_reprojection_error": 0.1527247130870819,
+        "near_front_road_displacement_px": -18.39787733477283,
+        "near_front_road_step_rad": -0.5181551039583618,
+        "original_rim_step_rad": -0.5423883199691772,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 115,
+        "actual_road_endpoints": [
+          115,
+          116
+        ],
+        "road_features": 197,
+        "road_inliers": 186,
+        "road_median_reprojection_error": 0.12732213735580444,
+        "near_front_road_displacement_px": -19.00084954119103,
+        "near_front_road_step_rad": -0.5398534655857671,
+        "original_rim_step_rad": -0.5327730178833008,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 116,
+        "actual_road_endpoints": [
+          116,
+          117
+        ],
+        "road_features": 169,
+        "road_inliers": 151,
+        "road_median_reprojection_error": 0.19911518692970276,
+        "near_front_road_displacement_px": -18.645582369393424,
+        "near_front_road_step_rad": -0.5317368361865747,
+        "original_rim_step_rad": -0.5267648100852966,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 117,
+        "actual_road_endpoints": [
+          117,
+          118
+        ],
+        "road_features": 164,
+        "road_inliers": 144,
+        "road_median_reprojection_error": 0.23632366955280304,
+        "near_front_road_displacement_px": -19.769479225366524,
+        "near_front_road_step_rad": -0.562449102688095,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 118,
+        "actual_road_endpoints": [
+          118,
+          119
+        ],
+        "road_features": 174,
+        "road_inliers": 153,
+        "road_median_reprojection_error": 0.1106148213148117,
+        "near_front_road_displacement_px": -18.87961026380458,
+        "near_front_road_step_rad": -0.5363780437752483,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 119,
+        "actual_road_endpoints": [
+          119,
+          120
+        ],
+        "road_features": 166,
+        "road_inliers": 140,
+        "road_median_reprojection_error": 0.0958995670080185,
+        "near_front_road_displacement_px": -19.34589030845933,
+        "near_front_road_step_rad": -0.5503155093292607,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 120,
+        "actual_road_endpoints": [
+          120,
+          121
+        ],
+        "road_features": 126,
+        "road_inliers": 94,
+        "road_median_reprojection_error": 0.2925761342048645,
+        "near_front_road_displacement_px": -19.0012967120594,
+        "near_front_road_step_rad": -0.5393674725893102,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 121,
+        "actual_road_endpoints": [
+          121,
+          122
+        ],
+        "road_features": 118,
+        "road_inliers": 79,
+        "road_median_reprojection_error": 0.2766980826854706,
+        "near_front_road_displacement_px": -20.51470714241043,
+        "near_front_road_step_rad": -0.5741858583508722,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 122,
+        "actual_road_endpoints": [
+          122,
+          123
+        ],
+        "road_features": 125,
+        "road_inliers": 82,
+        "road_median_reprojection_error": 0.07836563885211945,
+        "near_front_road_displacement_px": -20.061194130006584,
+        "near_front_road_step_rad": -0.5603062973650274,
+        "original_rim_step_rad": -0.5463429689407349,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 123,
+        "actual_road_endpoints": [
+          123,
+          124
+        ],
+        "road_features": 131,
+        "road_inliers": 91,
+        "road_median_reprojection_error": 0.158578559756279,
+        "near_front_road_displacement_px": -20.648425477304272,
+        "near_front_road_step_rad": -0.5780104207679481,
+        "original_rim_step_rad": -0.5725832581520081,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 124,
+        "actual_road_endpoints": [
+          124,
+          125
+        ],
+        "road_features": 114,
+        "road_inliers": 52,
+        "road_median_reprojection_error": 0.3927319645881653,
+        "near_front_road_displacement_px": -18.775700880347017,
+        "near_front_road_step_rad": -0.5207984113653217,
+        "original_rim_step_rad": 0.697143018245697,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": false
+      },
+      {
+        "frame": 126,
+        "actual_road_endpoints": [
+          126,
+          127
+        ],
+        "road_features": 125,
+        "road_inliers": 69,
+        "road_median_reprojection_error": 0.13834083080291748,
+        "near_front_road_displacement_px": -21.70397503824745,
+        "near_front_road_step_rad": -0.5672239223518772,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 127,
+        "actual_road_endpoints": [
+          127,
+          128
+        ],
+        "road_features": 112,
+        "road_inliers": 64,
+        "road_median_reprojection_error": 0.2551172375679016,
+        "near_front_road_displacement_px": -21.745734905003644,
+        "near_front_road_step_rad": -0.5455558968608673,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 129,
+        "actual_road_endpoints": [
+          129,
+          130
+        ],
+        "road_features": 86,
+        "road_inliers": 40,
+        "road_median_reprojection_error": 0.43826669454574585,
+        "near_front_road_displacement_px": -23.538840385057085,
+        "near_front_road_step_rad": -0.5610546245910605,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 130,
+        "actual_road_endpoints": [
+          130,
+          131
+        ],
+        "road_features": 101,
+        "road_inliers": 58,
+        "road_median_reprojection_error": 0.1846284568309784,
+        "near_front_road_displacement_px": -21.365260726765825,
+        "near_front_road_step_rad": -0.5024686196165099,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 131,
+        "actual_road_endpoints": [
+          131,
+          132
+        ],
+        "road_features": 91,
+        "road_inliers": 60,
+        "road_median_reprojection_error": 0.16046160459518433,
+        "near_front_road_displacement_px": -22.490909337319636,
+        "near_front_road_step_rad": -0.5202367590191066,
+        "original_rim_step_rad": 0.6390666365623474,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": false
+      },
+      {
+        "frame": 132,
+        "actual_road_endpoints": [
+          132,
+          133
+        ],
+        "road_features": 56,
+        "road_inliers": 33,
+        "road_median_reprojection_error": 0.41937652230262756,
+        "near_front_road_displacement_px": -21.912378036334985,
+        "near_front_road_step_rad": -0.4969103883403506,
+        "original_rim_step_rad": -0.5893118381500244,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 133,
+        "actual_road_endpoints": [
+          133,
+          134
+        ],
+        "road_features": 61,
+        "road_inliers": 33,
+        "road_median_reprojection_error": 0.38772282004356384,
+        "near_front_road_displacement_px": -24.42911197117462,
+        "near_front_road_step_rad": -0.5448712287409601,
+        "original_rim_step_rad": -0.6679051518440247,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 134,
+        "actual_road_endpoints": [
+          134,
+          135
+        ],
+        "road_features": 105,
+        "road_inliers": 82,
+        "road_median_reprojection_error": 0.17284564673900604,
+        "near_front_road_displacement_px": -23.23511081225172,
+        "near_front_road_step_rad": -0.5139931894709949,
+        "original_rim_step_rad": 0.6509467363357544,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": false
+      },
+      {
+        "frame": 135,
+        "actual_road_endpoints": [
+          135,
+          136
+        ],
+        "road_features": 89,
+        "road_inliers": 66,
+        "road_median_reprojection_error": 0.2477462887763977,
+        "near_front_road_displacement_px": -23.305706912664505,
+        "near_front_road_step_rad": -0.5120368319845916,
+        "original_rim_step_rad": -0.6519443392753601,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 136,
+        "actual_road_endpoints": [
+          136,
+          137
+        ],
+        "road_features": 84,
+        "road_inliers": 59,
+        "road_median_reprojection_error": 0.30655789375305176,
+        "near_front_road_displacement_px": -22.883164655417033,
+        "near_front_road_step_rad": -0.4994702305016065,
+        "original_rim_step_rad": 0.6318405866622925,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": false
+      },
+      {
+        "frame": 137,
+        "actual_road_endpoints": [
+          137,
+          138
+        ],
+        "road_features": 68,
+        "road_inliers": 40,
+        "road_median_reprojection_error": 0.39845335483551025,
+        "near_front_road_displacement_px": -23.734324274318908,
+        "near_front_road_step_rad": -0.5131485979659706,
+        "original_rim_step_rad": -0.5488417148590088,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      },
+      {
+        "frame": 138,
+        "actual_road_endpoints": [
+          138,
+          139
+        ],
+        "road_features": 82,
+        "road_inliers": 64,
+        "road_median_reprojection_error": 0.1757955551147461,
+        "near_front_road_displacement_px": -27.76616354492876,
+        "near_front_road_step_rad": -0.5927450749573785,
+        "original_rim_step_rad": null,
+        "spoke_has_independent_road_also": false,
+        "same_rotation_direction": null
+      },
+      {
+        "frame": 139,
+        "actual_road_endpoints": [
+          139,
+          140
+        ],
+        "road_features": 104,
+        "road_inliers": 81,
+        "road_median_reprojection_error": 0.1478365957736969,
+        "near_front_road_displacement_px": -27.401780235682054,
+        "near_front_road_step_rad": -0.5740249291966812,
+        "original_rim_step_rad": -0.5302918553352356,
+        "spoke_has_independent_road_also": true,
+        "same_rotation_direction": true
+      }
+    ],
+    "known_gate_scope": "Only the near-side front rim is measured or later edited."
+  },
+  "source_annotations": {
+    "actual_source_sha256": "fa8b7eeb523557af86136af16996cd79785088a5c818d98fd1ca8c94a6eb07b5",
+    "source_kind": "Licensed photographic reference, Pexels 30802750",
+    "pre_registered_scope": "Near-side photographed hatchback, same real scene at original consecutive photographs projected onto a slower exact display clock.",
+    "native_annotation_size": [
+      576,
+      384
+    ],
+    "occlusion_provenance": "capture",
+    "facing": "left",
+    "anchor_frames": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42,
+      48,
+      54,
+      60,
+      66,
+      72,
+      78,
+      84,
+      90,
+      96,
+      102,
+      108,
+      114,
+      120,
+      126,
+      132,
+      138,
+      143
+    ],
+    "front_tire_ellipses": [
+      [
+        262.0,
+        150.33333333333334,
+        38.5,
+        47.166666666666664
+      ],
+      [
+        257.6666666666667,
+        150.16666666666666,
+        39.416666666666664,
+        47.208333333333336
+      ],
+      [
+        251.66666666666666,
+        148.66666666666666,
+        40.166666666666664,
+        47.583333333333336
+      ],
+      [
+        245.0,
+        147.0,
+        41.0,
+        48.0
+      ],
+      [
+        242.5,
+        142.83333333333334,
+        41.833333333333336,
+        46.75
+      ],
+      [
+        240.0,
+        138.66666666666666,
+        42.666666666666664,
+        45.5
+      ],
+      [
+        238.79166666666666,
+        138.875,
+        43.625,
+        45.0
+      ],
+      [
+        238.41666666666666,
+        142.25,
+        44.75,
+        45.0
+      ],
+      [
+        238.0,
+        146.0,
+        46.0,
+        45.0
+      ],
+      [
+        237.16666666666666,
+        148.91666666666666,
+        44.75,
+        46.666666666666664
+      ],
+      [
+        236.33333333333334,
+        151.83333333333334,
+        43.5,
+        48.333333333333336
+      ],
+      [
+        232.0,
+        155.0,
+        43.25,
+        47.5
+      ],
+      [
+        225.0,
+        160.0,
+        44.5,
+        45.5
+      ],
+      [
+        222.0,
+        163.0,
+        45.0,
+        47.0
+      ],
+      [
+        228.66666666666666,
+        168.0,
+        45.416666666666664,
+        45.75
+      ],
+      [
+        235.33333333333334,
+        173.0,
+        45.833333333333336,
+        44.5
+      ],
+      [
+        250.70833333333334,
+        174.16666666666666,
+        45.375,
+        45.25
+      ],
+      [
+        273.5833333333333,
+        172.66666666666666,
+        44.25,
+        47.5
+      ],
+      [
+        299.0,
+        171.0,
+        43.0,
+        50.0
+      ],
+      [
+        336.5,
+        168.91666666666666,
+        43.0,
+        52.5
+      ],
+      [
+        374.0,
+        166.83333333333334,
+        43.0,
+        55.0
+      ],
+      [
+        406.2916666666667,
+        168.70833333333334,
+        44.041666666666664,
+        57.666666666666664
+      ],
+      [
+        437.4166666666667,
+        173.58333333333334,
+        45.916666666666664,
+        60.666666666666664
+      ],
+      [
+        472.0,
+        179.0,
+        48.0,
+        64.0
+      ],
+      [
+        485.6666666666667,
+        187.0,
+        50.0,
+        66.66666666666667
+      ]
+    ],
+    "road_plane_y_top_to_bottom": [
+      [
+        197.5,
+        239.16666666666666
+      ],
+      [
+        197.375,
+        240.625
+      ],
+      [
+        196.25,
+        241.75
+      ],
+      [
+        195.0,
+        243.0
+      ],
+      [
+        189.58333333333334,
+        239.25
+      ],
+      [
+        184.16666666666666,
+        235.5
+      ],
+      [
+        183.875,
+        236.70833333333334
+      ],
+      [
+        187.25,
+        241.58333333333334
+      ],
+      [
+        191.0,
+        247.0
+      ],
+      [
+        195.58333333333334,
+        247.83333333333334
+      ],
+      [
+        200.16666666666666,
+        248.66666666666666
+      ],
+      [
+        202.5,
+        255.5
+      ],
+      [
+        205.5,
+        258.5
+      ],
+      [
+        210.0,
+        263.0
+      ],
+      [
+        213.75,
+        259.6666666666667
+      ],
+      [
+        217.5,
+        256.3333333333333
+      ],
+      [
+        219.41666666666666,
+        257.2916666666667
+      ],
+      [
+        220.16666666666666,
+        261.4166666666667
+      ],
+      [
+        221.0,
+        266.0
+      ],
+      [
+        221.41666666666666,
+        307.25
+      ],
+      [
+        221.83333333333334,
+        348.5
+      ],
+      [
+        226.375,
+        365.0
+      ],
+      [
+        234.25,
+        365.0
+      ],
+      [
+        243.0,
+        365.0
+      ],
+      [
+        253.66666666666666,
+        365.0
+      ]
+    ],
+    "frames_with_unmeasurable_original_spoke_face": {
+      "front": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        92,
+        93,
+        94,
+        95,
+        96
+      ]
+    },
+    "foreground_protection": [
+      {
+        "start_frame": 12,
+        "end_frame": 24,
+        "polygon": [
+          [
+            0.2690972222222222,
+            0.0
+          ],
+          [
+            0.3003472222222222,
+            0.0
+          ],
+          [
+            0.3003472222222222,
+            1.0
+          ],
+          [
+            0.2690972222222222,
+            1.0
+          ]
+        ],
+        "polygon_end": [
+          [
+            0.5555555555555556,
+            0.0
+          ],
+          [
+            0.5885416666666666,
+            0.0
+          ],
+          [
+            0.5885416666666666,
+            1.0
+          ],
+          [
+            0.5555555555555556,
+            1.0
+          ]
+        ],
+        "kind": "first captured road sign post"
+      },
+      {
+        "start_frame": 60,
+        "end_frame": 65,
+        "polygon": [
+          [
+            0.019097222222222224,
+            0.0
+          ],
+          [
+            0.1232638888888889,
+            0.0
+          ],
+          [
+            0.1232638888888889,
+            1.0
+          ],
+          [
+            0.019097222222222224,
+            1.0
+          ]
+        ],
+        "polygon_end": [
+          [
+            0.21006944444444442,
+            0.0
+          ],
+          [
+            0.3611111111111111,
+            0.0
+          ],
+          [
+            0.3611111111111111,
+            1.0
+          ],
+          [
+            0.21006944444444442,
+            1.0
+          ]
+        ],
+        "kind": "facing trunk edge"
+      },
+      {
+        "start_frame": 67,
+        "end_frame": 70,
+        "polygon": [
+          [
+            0.2517361111111111,
+            0.0
+          ],
+          [
+            0.4236111111111111,
+            0.0
+          ],
+          [
+            0.4236111111111111,
+            1.0
+          ],
+          [
+            0.2517361111111111,
+            1.0
+          ]
+        ],
+        "polygon_end": [
+          [
+            0.3993055555555556,
+            0.0
+          ],
+          [
+            0.5520833333333334,
+            0.0
+          ],
+          [
+            0.5520833333333334,
+            1.0
+          ],
+          [
+            0.3993055555555556,
+            1.0
+          ]
+        ],
+        "kind": "central captured tree trunk"
+      },
+      {
+        "start_frame": 72,
+        "end_frame": 78,
+        "polygon": [
+          [
+            0.4583333333333333,
+            0.0
+          ],
+          [
+            0.6145833333333334,
+            0.0
+          ],
+          [
+            0.6145833333333334,
+            1.0
+          ],
+          [
+            0.4583333333333333,
+            1.0
+          ]
+        ],
+        "polygon_end": [
+          [
+            0.7118055555555556,
+            0.0
+          ],
+          [
+            0.8680555555555556,
+            0.0
+          ],
+          [
+            0.8680555555555556,
+            1.0
+          ],
+          [
+            0.7118055555555556,
+            1.0
+          ]
+        ],
+        "kind": "departing central trunk"
+      },
+      {
+        "start_frame": 60,
+        "end_frame": 65,
+        "polygon": [
+          [
+            0.13541666666666666,
+            0.0
+          ],
+          [
+            0.1892361111111111,
+            0.0
+          ],
+          [
+            0.1892361111111111,
+            1.0
+          ],
+          [
+            0.13541666666666666,
+            1.0
+          ]
+        ],
+        "polygon_end": [
+          [
+            0.40451388888888884,
+            0.0
+          ],
+          [
+            0.4670138888888889,
+            0.0
+          ],
+          [
+            0.4670138888888889,
+            1.0
+          ],
+          [
+            0.40451388888888884,
+            1.0
+          ]
+        ],
+        "kind": "adjacent captured steel post"
+      },
+      {
+        "start_frame": 67,
+        "end_frame": 75,
+        "polygon": [
+          [
+            0.4496527777777778,
+            0.0
+          ],
+          [
+            0.5104166666666666,
+            0.0
+          ],
+          [
+            0.5104166666666666,
+            1.0
+          ],
+          [
+            0.4496527777777778,
+            1.0
+          ]
+        ],
+        "polygon_end": [
+          [
+            0.7829861111111112,
+            0.0
+          ],
+          [
+            0.8368055555555556,
+            0.0
+          ],
+          [
+            0.8368055555555556,
+            1.0
+          ],
+          [
+            0.7829861111111112,
+            1.0
+          ]
+        ],
+        "kind": "right post as trunk crosses"
+      },
+      {
+        "start_frame": 87,
+        "end_frame": 98,
+        "polygon": [
+          [
+            0.052083333333333336,
+            0.0
+          ],
+          [
+            0.0954861111111111,
+            0.0
+          ],
+          [
+            0.0954861111111111,
+            1.0
+          ],
+          [
+            0.052083333333333336,
+            1.0
+          ]
+        ],
+        "polygon_end": [
+          [
+            0.6059027777777778,
+            0.0
+          ],
+          [
+            0.6388888888888888,
+            0.0
+          ],
+          [
+            0.6388888888888888,
+            1.0
+          ],
+          [
+            0.6059027777777778,
+            1.0
+          ]
+        ],
+        "kind": "next thin captured post"
+      }
+    ],
+    "primary_occlusion_interval": [
+      63,
+      72
+    ],
+    "speed_comparison_periods": [
+      [
+        0,
+        38
+      ],
+      [
+        106,
+        140
+      ]
+    ],
+    "same_frame_front_contact_audit": [
+      {
+        "frame": 3,
+        "visible": true,
+        "tire_bottom_xy": [
+          261,
+          196
+        ],
+        "road_touch_xy": [
+          261,
+          197
+        ]
+      },
+      {
+        "frame": 18,
+        "visible": false,
+        "foreground_provenance": "captured pole crosses the front-wheel footprint"
+      },
+      {
+        "frame": 33,
+        "visible": true,
+        "tire_bottom_xy": [
+          238,
+          181
+        ],
+        "road_touch_xy": [
+          238,
+          182
+        ]
+      },
+      {
+        "frame": 48,
+        "visible": true,
+        "tire_bottom_xy": [
+          235,
+          190
+        ],
+        "road_touch_xy": [
+          235,
+          191
+        ]
+      },
+      {
+        "frame": 78,
+        "visible": true,
+        "tire_bottom_xy": [
+          222,
+          211
+        ],
+        "road_touch_xy": [
+          222,
+          212
+        ]
+      },
+      {
+        "frame": 108,
+        "visible": true,
+        "tire_bottom_xy": [
+          294,
+          220
+        ],
+        "road_touch_xy": [
+          294,
+          222
+        ]
+      },
+      {
+        "frame": 138,
+        "visible": true,
+        "tire_bottom_xy": [
+          465,
+          226
+        ],
+        "road_touch_xy": [
+          465,
+          228
+        ]
+      }
+    ]
+  },
+  "legacy_full_ring_readout_same_exact_road": {
+    "source_pass": false,
+    "same_sign_and_total": [
+      30,
+      37
+    ],
+    "annotations_sha256": "15c7e4b4d1f2d95dccfc73f9fc290898e1e8137dfde5b324e556a67d352eeeeb",
+    "optical_method": "full-ring"
+  },
+  "independent_angle_control": {
+    "scope": "Calibration-only. Rotate the pixels from actual photographed frontal rim crops by a separately known angle with both signs. No road data used. Controls cannot qualify the real source, only lock the spoke-branch method.",
+    "source_sha": "fa8b7eeb523557af86136af16996cd79785088a5c818d98fd1ca8c94a6eb07b5",
+    "source_pose_sha": "f84d37091085baa189369053f9df48b5b8c4b9551ef0b16386205f70681dd37d",
+    "optical_method": {
+      "radius_fraction": [
+        0.25,
+        0.63
+      ],
+      "angular_samples": 144,
+      "minimum_fivefold_amplitude_luma": 0.4,
+      "minimum_tenfold_amplitude_luma": 0.65,
+      "max_fork_phase_residual_rad": 0.12
+    },
+    "result": {
+      "-1": {
+        "all": 78,
+        "ambiguous": 0,
+        "scorable": 78,
+        "correct_angle_sign": 78,
+        "median_abs_error_rad": 0.0002298820018768466,
+        "passes": true
+      },
+      "1": {
+        "all": 78,
+        "ambiguous": 0,
+        "scorable": 78,
+        "correct_angle_sign": 78,
+        "median_abs_error_rad": 0.00018652677536010187,
+        "passes": true
+      }
+    },
+    "control_runs": [
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 1,
+        "known_angle": -0.3,
+        "estimated_angle": -0.2995934784412384
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 1,
+        "known_angle": 0.3,
+        "estimated_angle": 0.3010929226875305
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 1,
+        "known_angle": -0.36,
+        "estimated_angle": -0.35823556780815125
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 1,
+        "known_angle": 0.36,
+        "estimated_angle": 0.3611578941345215
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 1,
+        "known_angle": -0.4,
+        "estimated_angle": -0.3988521993160248
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 1,
+        "known_angle": 0.4,
+        "estimated_angle": 0.4013553857803345
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 1,
+        "known_angle": -0.45,
+        "estimated_angle": -0.44852137565612793
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 1,
+        "known_angle": 0.45,
+        "estimated_angle": 0.4510127305984497
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 1,
+        "known_angle": -0.51,
+        "estimated_angle": -0.5088058710098267
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 1,
+        "known_angle": 0.51,
+        "estimated_angle": 0.5112383365631104
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 1,
+        "known_angle": -0.55,
+        "estimated_angle": -0.5490986108779907
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 1,
+        "known_angle": 0.55,
+        "estimated_angle": 0.5510544776916504
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 3,
+        "known_angle": -0.3,
+        "estimated_angle": -0.2996339201927185
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 3,
+        "known_angle": 0.3,
+        "estimated_angle": 0.30092424154281616
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 3,
+        "known_angle": -0.36,
+        "estimated_angle": -0.35947901010513306
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 3,
+        "known_angle": 0.36,
+        "estimated_angle": 0.3608507812023163
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 3,
+        "known_angle": -0.4,
+        "estimated_angle": -0.39933010935783386
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 3,
+        "known_angle": 0.4,
+        "estimated_angle": 0.4006000757217407
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 3,
+        "known_angle": -0.45,
+        "estimated_angle": -0.4493796229362488
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 3,
+        "known_angle": 0.45,
+        "estimated_angle": 0.4505627751350403
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 3,
+        "known_angle": -0.51,
+        "estimated_angle": -0.5093233585357666
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 3,
+        "known_angle": 0.51,
+        "estimated_angle": 0.5105518698692322
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 3,
+        "known_angle": -0.55,
+        "estimated_angle": -0.549131453037262
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 3,
+        "known_angle": 0.55,
+        "estimated_angle": 0.5507781505584717
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 6,
+        "known_angle": -0.3,
+        "estimated_angle": -0.2998047471046448
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 6,
+        "known_angle": 0.3,
+        "estimated_angle": 0.30019786953926086
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 6,
+        "known_angle": -0.36,
+        "estimated_angle": -0.3598276972770691
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 6,
+        "known_angle": 0.36,
+        "estimated_angle": 0.36012357473373413
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 6,
+        "known_angle": -0.4,
+        "estimated_angle": -0.3998028635978699
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 6,
+        "known_angle": 0.4,
+        "estimated_angle": 0.40016335248947144
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 6,
+        "known_angle": -0.45,
+        "estimated_angle": -0.4498063921928406
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 6,
+        "known_angle": 0.45,
+        "estimated_angle": 0.45016515254974365
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 6,
+        "known_angle": -0.51,
+        "estimated_angle": -0.5097699165344238
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 6,
+        "known_angle": 0.51,
+        "estimated_angle": 0.5101620554924011
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 6,
+        "known_angle": -0.55,
+        "estimated_angle": -0.54981929063797
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 6,
+        "known_angle": 0.55,
+        "estimated_angle": 0.5500982403755188
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 10,
+        "known_angle": -0.3,
+        "estimated_angle": -0.2999843955039978
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 10,
+        "known_angle": 0.3,
+        "estimated_angle": 0.30008941888809204
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 10,
+        "known_angle": -0.36,
+        "estimated_angle": -0.35988345742225647
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 10,
+        "known_angle": 0.36,
+        "estimated_angle": 0.35996514558792114
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 10,
+        "known_angle": -0.4,
+        "estimated_angle": -0.3997703194618225
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 10,
+        "known_angle": 0.4,
+        "estimated_angle": 0.3999149203300476
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 10,
+        "known_angle": -0.45,
+        "estimated_angle": -0.44975531101226807
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 10,
+        "known_angle": 0.45,
+        "estimated_angle": 0.4501449465751648
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 10,
+        "known_angle": -0.51,
+        "estimated_angle": -0.5098142027854919
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 10,
+        "known_angle": 0.51,
+        "estimated_angle": 0.510103702545166
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 10,
+        "known_angle": -0.55,
+        "estimated_angle": -0.5497227907180786
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 10,
+        "known_angle": 0.55,
+        "estimated_angle": 0.5501067042350769
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 22,
+        "known_angle": -0.3,
+        "estimated_angle": -0.29981714487075806
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 22,
+        "known_angle": 0.3,
+        "estimated_angle": 0.30029281973838806
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 22,
+        "known_angle": -0.36,
+        "estimated_angle": -0.3600453734397888
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 22,
+        "known_angle": 0.36,
+        "estimated_angle": 0.36026662588119507
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 22,
+        "known_angle": -0.4,
+        "estimated_angle": -0.4001176059246063
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 22,
+        "known_angle": 0.4,
+        "estimated_angle": 0.39998677372932434
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 22,
+        "known_angle": -0.45,
+        "estimated_angle": -0.4501234292984009
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 22,
+        "known_angle": 0.45,
+        "estimated_angle": 0.44991907477378845
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 22,
+        "known_angle": -0.51,
+        "estimated_angle": -0.5100358724594116
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 22,
+        "known_angle": 0.51,
+        "estimated_angle": 0.5099552273750305
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 22,
+        "known_angle": -0.55,
+        "estimated_angle": -0.5500591993331909
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 22,
+        "known_angle": 0.55,
+        "estimated_angle": 0.5500094890594482
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 32,
+        "known_angle": -0.3,
+        "estimated_angle": -0.30012446641921997
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 32,
+        "known_angle": 0.3,
+        "estimated_angle": 0.30003851652145386
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 32,
+        "known_angle": -0.36,
+        "estimated_angle": -0.36009591817855835
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 32,
+        "known_angle": 0.36,
+        "estimated_angle": 0.36007001996040344
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 32,
+        "known_angle": -0.4,
+        "estimated_angle": -0.4000394344329834
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 32,
+        "known_angle": 0.4,
+        "estimated_angle": 0.4002537131309509
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 32,
+        "known_angle": -0.45,
+        "estimated_angle": -0.4500066936016083
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 32,
+        "known_angle": 0.45,
+        "estimated_angle": 0.4500238597393036
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 32,
+        "known_angle": -0.51,
+        "estimated_angle": -0.5099623203277588
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 32,
+        "known_angle": 0.51,
+        "estimated_angle": 0.509922981262207
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 32,
+        "known_angle": -0.55,
+        "estimated_angle": -0.5498870015144348
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 32,
+        "known_angle": 0.55,
+        "estimated_angle": 0.5499480962753296
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 42,
+        "known_angle": -0.3,
+        "estimated_angle": -0.3001149296760559
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 42,
+        "known_angle": 0.3,
+        "estimated_angle": 0.29988202452659607
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 42,
+        "known_angle": -0.36,
+        "estimated_angle": -0.36014634370803833
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 42,
+        "known_angle": 0.36,
+        "estimated_angle": 0.3599044680595398
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 42,
+        "known_angle": -0.4,
+        "estimated_angle": -0.40003257989883423
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 42,
+        "known_angle": 0.4,
+        "estimated_angle": 0.3998701572418213
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 42,
+        "known_angle": -0.45,
+        "estimated_angle": -0.4500587284564972
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 42,
+        "known_angle": 0.45,
+        "estimated_angle": 0.4498633146286011
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 42,
+        "known_angle": -0.51,
+        "estimated_angle": -0.5099958181381226
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 42,
+        "known_angle": 0.51,
+        "estimated_angle": 0.5099625587463379
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 42,
+        "known_angle": -0.55,
+        "estimated_angle": -0.5500423908233643
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 42,
+        "known_angle": 0.55,
+        "estimated_angle": 0.5499465465545654
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 56,
+        "known_angle": -0.3,
+        "estimated_angle": -0.3000955581665039
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 56,
+        "known_angle": 0.3,
+        "estimated_angle": 0.30000144243240356
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 56,
+        "known_angle": -0.36,
+        "estimated_angle": -0.3599383533000946
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 56,
+        "known_angle": 0.36,
+        "estimated_angle": 0.3598923087120056
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 56,
+        "known_angle": -0.4,
+        "estimated_angle": -0.39999377727508545
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 56,
+        "known_angle": 0.4,
+        "estimated_angle": 0.3999985158443451
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 56,
+        "known_angle": -0.45,
+        "estimated_angle": -0.45002901554107666
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 56,
+        "known_angle": 0.45,
+        "estimated_angle": 0.4499532878398895
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 56,
+        "known_angle": -0.51,
+        "estimated_angle": -0.5100283026695251
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 56,
+        "known_angle": 0.51,
+        "estimated_angle": 0.5099087357521057
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 56,
+        "known_angle": -0.55,
+        "estimated_angle": -0.5500870943069458
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 56,
+        "known_angle": 0.55,
+        "estimated_angle": 0.5498894453048706
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 79,
+        "known_angle": -0.3,
+        "estimated_angle": -0.2998032569885254
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 79,
+        "known_angle": 0.3,
+        "estimated_angle": 0.30008554458618164
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 79,
+        "known_angle": -0.36,
+        "estimated_angle": -0.3599429130554199
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 79,
+        "known_angle": 0.36,
+        "estimated_angle": 0.3601594567298889
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 79,
+        "known_angle": -0.4,
+        "estimated_angle": -0.3999011218547821
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 79,
+        "known_angle": 0.4,
+        "estimated_angle": 0.40017518401145935
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 79,
+        "known_angle": -0.45,
+        "estimated_angle": -0.44986191391944885
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 79,
+        "known_angle": 0.45,
+        "estimated_angle": 0.4500451385974884
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 79,
+        "known_angle": -0.51,
+        "estimated_angle": -0.5099450945854187
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 79,
+        "known_angle": 0.51,
+        "estimated_angle": 0.51009202003479
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 79,
+        "known_angle": -0.55,
+        "estimated_angle": -0.5498769879341125
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 79,
+        "known_angle": 0.55,
+        "estimated_angle": 0.5500940084457397
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 104,
+        "known_angle": -0.3,
+        "estimated_angle": -0.2996397912502289
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 104,
+        "known_angle": 0.3,
+        "estimated_angle": 0.3002646863460541
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 104,
+        "known_angle": -0.36,
+        "estimated_angle": -0.359704852104187
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 104,
+        "known_angle": 0.36,
+        "estimated_angle": 0.36031240224838257
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 104,
+        "known_angle": -0.4,
+        "estimated_angle": -0.3997275233268738
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 104,
+        "known_angle": 0.4,
+        "estimated_angle": 0.4004112184047699
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 104,
+        "known_angle": -0.45,
+        "estimated_angle": -0.4496452808380127
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 104,
+        "known_angle": 0.45,
+        "estimated_angle": 0.45022115111351013
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 104,
+        "known_angle": -0.51,
+        "estimated_angle": -0.5096449851989746
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 104,
+        "known_angle": 0.51,
+        "estimated_angle": 0.5102492570877075
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 104,
+        "known_angle": -0.55,
+        "estimated_angle": -0.5496516227722168
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 104,
+        "known_angle": 0.55,
+        "estimated_angle": 0.550217866897583
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 117,
+        "known_angle": -0.3,
+        "estimated_angle": -0.2994338870048523
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 117,
+        "known_angle": 0.3,
+        "estimated_angle": 0.3006182014942169
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 117,
+        "known_angle": -0.36,
+        "estimated_angle": -0.3594721257686615
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 117,
+        "known_angle": 0.36,
+        "estimated_angle": 0.36054399609565735
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 117,
+        "known_angle": -0.4,
+        "estimated_angle": -0.39945486187934875
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 117,
+        "known_angle": 0.4,
+        "estimated_angle": 0.40056174993515015
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 117,
+        "known_angle": -0.45,
+        "estimated_angle": -0.4495725631713867
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 117,
+        "known_angle": 0.45,
+        "estimated_angle": 0.45058849453926086
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 117,
+        "known_angle": -0.51,
+        "estimated_angle": -0.5094950795173645
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 117,
+        "known_angle": 0.51,
+        "estimated_angle": 0.5102875232696533
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 117,
+        "known_angle": -0.55,
+        "estimated_angle": -0.5494931936264038
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 117,
+        "known_angle": 0.55,
+        "estimated_angle": 0.5502758026123047
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 126,
+        "known_angle": -0.3,
+        "estimated_angle": -0.2991146147251129
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 126,
+        "known_angle": 0.3,
+        "estimated_angle": 0.30179211497306824
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 126,
+        "known_angle": -0.36,
+        "estimated_angle": -0.35865840315818787
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 126,
+        "known_angle": 0.36,
+        "estimated_angle": 0.3613343834877014
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 126,
+        "known_angle": -0.4,
+        "estimated_angle": -0.39874014258384705
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 126,
+        "known_angle": 0.4,
+        "estimated_angle": 0.4011956751346588
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 126,
+        "known_angle": -0.45,
+        "estimated_angle": -0.44858768582344055
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 126,
+        "known_angle": 0.45,
+        "estimated_angle": 0.45098280906677246
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 126,
+        "known_angle": -0.51,
+        "estimated_angle": -0.5093066692352295
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 126,
+        "known_angle": 0.51,
+        "estimated_angle": 0.5104122161865234
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 126,
+        "known_angle": -0.55,
+        "estimated_angle": -0.5490342378616333
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 126,
+        "known_angle": 0.55,
+        "estimated_angle": 0.5504136085510254
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 134,
+        "known_angle": -0.3,
+        "estimated_angle": -0.3022443950176239
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 134,
+        "known_angle": 0.3,
+        "estimated_angle": 0.29900819063186646
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 134,
+        "known_angle": -0.36,
+        "estimated_angle": -0.3619064688682556
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 134,
+        "known_angle": 0.36,
+        "estimated_angle": 0.3594960570335388
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 134,
+        "known_angle": -0.4,
+        "estimated_angle": -0.4007125496864319
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 134,
+        "known_angle": 0.4,
+        "estimated_angle": 0.4001707434654236
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 134,
+        "known_angle": -0.45,
+        "estimated_angle": -0.4509015679359436
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 134,
+        "known_angle": 0.45,
+        "estimated_angle": 0.4481700658798218
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 134,
+        "known_angle": -0.51,
+        "estimated_angle": -0.5112894773483276
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 134,
+        "known_angle": 0.51,
+        "estimated_angle": 0.507563054561615
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 134,
+        "known_angle": -0.55,
+        "estimated_angle": -0.5507972836494446
+      },
+      {
+        "actual_rim_crop_capture_frame_as_displayed": 134,
+        "known_angle": 0.55,
+        "estimated_angle": 0.5489853024482727
+      }
+    ]
+  },
+  "full_authentic_reference_mp4_preserved_locally": true,
+  "annotated_picture_file_sha256": "ca732994226e61ca257156b445d13899ffa294448f80b5f626bbb51a93a8a89b"
+}

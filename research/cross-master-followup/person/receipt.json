@@ -1,0 +1,251 @@
+{
+  "target": "original 25202 direct empty cabin with separately generated moving directional light",
+  "original_H3_graph_id": "3b8932df-b075-443f-9696-961cdb160e31",
+  "original_H3_target_sha256": "5bee9a7ef77b976c9ada456bb7ec5ff126eb299ffa2f040d65e87fbace682d3e",
+  "original_H3_prior_same_family_camera_sha256": "282ce775bd3c825b78405179137ab277018326ce3c9c10880e9e407411d61a09",
+  "donor_original_H3_graph_id": "b57023ed-b1b0-41dd-8215-fea183bf3de5",
+  "donor_original_H3_archive_sha256": "6837503c2ac4a4ce8b3cb2cf6ca0e8cf2540aa524f5d8e5894c070a5b4c2225b",
+  "donor_reused_and_source_camera_family_shared": true,
+  "scope_of_new_result": "Independent original take and audio, different light events and whole posture from prior stock. This does not add a newly generated identity.",
+  "whole_occupant_source_unique_rgb_frames": 144,
+  "lap_opaque_area_8bit_min_max": [
+    4986,
+    5061
+  ],
+  "cpu_or_npu_crop_original_xyxy": [
+    32,
+    32,
+    208,
+    256
+  ],
+  "model_crop_xyvisible": [
+    176,
+    224,
+    158
+  ],
+  "input_control_data_sha256": "ae398f226565244c4bbdea8d04b23e27f23d1bf44389c44d628d26a6621bc7db",
+  "original_H3_NPU_model_legs": [
+    {
+      "entry": "neutral_encode",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "device": "npu",
+      "matrix_mode": "native",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "input_sha256": "a6b18987118524da707865cda9db3153b6cae0c84b4f53fa160f0d5d613b8676",
+      "output_sha256": "6feb5a4095acc578f375f30c5b507d1616442a44c308b5af1cd4b6134eaa67c6",
+      "seconds": 13.757,
+      "encode_seconds": 1.418,
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "cache_hit": false,
+      "checkpoint_disk_identity_unchanged": true,
+      "worker_queue_submissions": 0
+    },
+    {
+      "entry": "guide_encode",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "device": "npu",
+      "matrix_mode": "native",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "input_sha256": "ffea4bdf72f2d096defb796945480d3770bd5b0e55b9b0040a67193e0188c40d",
+      "output_sha256": "b6d7c7e3db463cee85be8777b48b20554f23c5beda0808f766b11df85e5bed7a",
+      "seconds": 14.562,
+      "encode_seconds": 1.406,
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "cache_hit": false,
+      "checkpoint_disk_identity_unchanged": true,
+      "worker_queue_submissions": 0
+    },
+    {
+      "entry": "neutral_decode",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "device": "npu",
+      "matrix_mode": "native",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "input_sha256": "6feb5a4095acc578f375f30c5b507d1616442a44c308b5af1cd4b6134eaa67c6",
+      "output_sha256": "044fe2547cd69e61f132660f2d46728633100a693809907a074998c9fcba6a38",
+      "seconds": 16.18,
+      "decode_seconds": 3.501,
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "cache_hit": false,
+      "checkpoint_disk_identity_unchanged": true,
+      "worker_queue_submissions": 0
+    },
+    {
+      "entry": "edited_decode",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "device": "npu",
+      "matrix_mode": "native",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "input_sha256": "0f5cd8ed61cc7d5e79d72a2ab2ba8692c54cb856fb3ff0f5bcb0b6c4a9dc87e2",
+      "output_sha256": "6e98a7bc07c99737abec4182445456de95f05a495c3dfec3a286ce8fcf54238a",
+      "seconds": 15.375,
+      "decode_seconds": 3.474,
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "cache_hit": false,
+      "checkpoint_disk_identity_unchanged": true,
+      "worker_queue_submissions": 0
+    }
+  ],
+  "four_actual_native_walls_seconds": 59.874,
+  "four_original_NPU_kernels_seconds": 9.799,
+  "isolated_write": {
+    "latent_shape": [
+      1,
+      24,
+      47,
+      14,
+      11
+    ],
+    "train_cells": 4235,
+    "holdout_cells": 1452,
+    "outside_context_cells_changed": 0,
+    "heldout_activation_rmse_before": 0.01350072603725797,
+    "heldout_activation_rmse_after": 0.013182019963202278,
+    "native_post_quant_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+    "weight_equivalence_error": 2.9683880936604012e-08,
+    "rank": 3,
+    "production_weights_written": false,
+    "actual_changed_latent_float_count": 154532,
+    "actual_changed_latent_float_count_outside_support": 0,
+    "source_to_model_receipt": "masked local rank-three equivalence in the exact original H3 VAE projection space"
+  },
+  "compose": {
+    "target_picture_outside_edit_pixels_changed_pre_hypit": 0,
+    "standalone_unchanged_phase_border_native_raw_RGB_error_p95": 5.818392276763916,
+    "actual_native_signal_mean_magnitude_8bit": 5.804174439774619
+  },
+  "post_Hypit_guard_P95": 1.9555232533661613,
+  "actual_hypit": {
+    "version": "0.3.3",
+    "candidate_build_id": "bld_20261204T070544844Z_63389ABAC7",
+    "candidate_build_wall_seconds_from_log": 2.16,
+    "comparison_batch_wall_seconds": 13.079,
+    "same_source_complete_pcm": "1c0d851f497f4a28e5cb9d48b97a176b70361a8b3aea7bdf5d3d0179b61c5805",
+    "exact_source_48000hz_samples_per_channel": 288000,
+    "actual_video_clock": {
+      "count": 144,
+      "first": 0,
+      "last": 73216,
+      "frame_pts_step": 512,
+      "time_base": "1/12288"
+    },
+    "frame_dimensions": [
+      384,
+      256
+    ],
+    "duration_s": 6,
+    "external_provider_requests": 0
+  },
+  "timed_dynamic_direction_and_independent_wrist_thigh_audit": {
+    "actual_delivered_color_phase_check": {
+      "early_right": {
+        "start_seconds": 1.7083333333333333,
+        "end_seconds_exclusive": 2.0,
+        "previous_H3_capture_warm_opponent_probe_L_R": [
+          2.1399998664855957,
+          1.315000057220459
+        ],
+        "independent_H3_capture_warm_opponent_probe_L_R": [
+          3.4800000190734863,
+          10.619000434875488
+        ],
+        "delivered_jacket_corrected_minus_matched_negative_L_R": [
+          1.9953011274337769,
+          8.085014343261719
+        ],
+        "delivered_signed_left_minus_right": -7.39616060256958,
+        "strict_protected_original_L_R": [
+          4.019999980926514,
+          10.619000434875488
+        ],
+        "strict_protected_actual_delivered_L_R": [
+          4.340000152587891,
+          10.614999771118164
+        ],
+        "strict_protected_prior_original_L_R": [
+          2.0,
+          1.315000057220459
+        ]
+      },
+      "later_left": {
+        "start_seconds": 3.4583333333333335,
+        "end_seconds_exclusive": 3.75,
+        "previous_H3_capture_warm_opponent_probe_L_R": [
+          8.119999885559082,
+          2.315000057220459
+        ],
+        "independent_H3_capture_warm_opponent_probe_L_R": [
+          8.47599983215332,
+          3.9865000247955322
+        ],
+        "delivered_jacket_corrected_minus_matched_negative_L_R": [
+          6.047242641448975,
+          2.760296583175659
+        ],
+        "delivered_signed_left_minus_right": 3.1511683464050293,
+        "strict_protected_original_L_R": [
+          8.059999465942383,
+          3.9865000247955322
+        ],
+        "strict_protected_actual_delivered_L_R": [
+          9.020000457763672,
+          3.890000104904175
+        ],
+        "strict_protected_prior_original_L_R": [
+          8.899999618530273,
+          2.315000057220459
+        ]
+      }
+    },
+    "actual_jacket_signed_response_correlation_with_original_capture": 0.9856623417955493,
+    "independent_unchanged_side_zone_match_correlation": 0.9977562979991756,
+    "independent_strict_side_probe_visible_rgb_delta_p95": 2.2296164558867813,
+    "actual_upper_thigh_and_wrist_independently_selected_rois": {
+      "wrist_left": {
+        "count_frames_at_least_half_visible": 144,
+        "fraction_pass_05": 0.9894563904456917,
+        "source_mask_px_min": 831
+      },
+      "thigh_left": {
+        "count_frames_at_least_half_visible": 144,
+        "fraction_pass_05": 0.9588374926886333,
+        "source_mask_px_min": 424
+      },
+      "wrist_right": {
+        "count_frames_at_least_half_visible": 144,
+        "fraction_pass_05": 0.9859154929577465,
+        "source_mask_px_min": 352
+      },
+      "thigh_right": {
+        "count_frames_at_least_half_visible": 144,
+        "fraction_pass_05": 0.9938650306748467,
+        "source_mask_px_min": 151
+      }
+    },
+    "scope": "The local contrast measures added warm response, not face or posture identity. Native content and the underlying donor were held fixed in the control.",
+    "directional_checks": {
+      "right_phase_negative_delta_late_left_positive": true,
+      "same_timing_correlation_min": true
+    }
+  },
+  "scope_visual_review": {
+    "dense_positions_reviewed": "48 originally sampled same-time pairs across 144 delivered frames",
+    "focus_times": [
+      1.833333333,
+      2.625,
+      3.5,
+      5.208333333
+    ],
+    "observation": "Coherent upright torso and lap, visible wrists and both trousered upper thighs remain along the original cushion edge. Small original-frame crop at knees and fingertips is retained. Subtle garment flash response, similar-appearing driver and donor and close original mirror placement. Applies to this one fixed shot."
+  },
+  "publication": {
+    "whole-person-window-light.mp4": "38d41fac9cb4a244ea074181ce8472999eab879283eef11de7414033cd0e0191",
+    "original-and-final.mp4": "bba4bc8c69538249e738574c3e0f9e6f3aaaf99c2dec79ac00260170ae1f158c",
+    "same-time.jpg": "4a7cf5bcff46588e698b929ad7cf8ae638880acffce9d38503444d3861505eca",
+    "window-light-phases.jpg": "1cb034106d9efee9a699b60d31d700fa79f401b2601acd578239618f0040ff5c"
+  }
+}
