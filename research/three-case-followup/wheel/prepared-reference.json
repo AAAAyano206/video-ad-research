@@ -1,0 +1,5236 @@
+{
+  "scope": "Authentic stock preflight; the future original H3 output is a separate condition.",
+  "raw_reference_sha256": "ba7d42e82e2ed4860403b06619a31134bf315d3efa4ca01f064afa7db1e59466",
+  "original_stock_sha256": "1327887e63293e4c2e90f4312473e7a50319e1444ba3fa831ac92d455e2b798c",
+  "previous_plan_sha256": "d30da14744d9f0355431f2dc636468e85060522bd5c8fde44317b3935458870d",
+  "native_reference_poses_sha256": "a875a5930277defc12b1dbaa8f4528058614f06587a65c39e837db0618399d73",
+  "frame_stream": {
+    "width": 576,
+    "height": 384,
+    "avg_frame_rate": "24/1",
+    "duration": "6.000000",
+    "nb_read_frames": "144"
+  },
+  "chronology": {
+    "unique_native_frames": 72,
+    "native_frame_indices": [
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187
+    ],
+    "per_output_frame_best_unique_source_index": [
+      116,
+      116,
+      117,
+      117,
+      118,
+      118,
+      119,
+      119,
+      120,
+      120,
+      121,
+      121,
+      122,
+      122,
+      123,
+      123,
+      124,
+      124,
+      125,
+      125,
+      126,
+      126,
+      127,
+      127,
+      128,
+      128,
+      129,
+      129,
+      130,
+      130,
+      131,
+      131,
+      132,
+      132,
+      133,
+      133,
+      134,
+      134,
+      135,
+      135,
+      136,
+      136,
+      137,
+      137,
+      138,
+      138,
+      139,
+      139,
+      140,
+      140,
+      141,
+      141,
+      142,
+      142,
+      143,
+      143,
+      144,
+      144,
+      145,
+      145,
+      146,
+      146,
+      147,
+      147,
+      148,
+      148,
+      149,
+      149,
+      150,
+      150,
+      151,
+      151,
+      152,
+      152,
+      153,
+      153,
+      154,
+      154,
+      155,
+      155,
+      156,
+      156,
+      157,
+      157,
+      158,
+      158,
+      159,
+      159,
+      160,
+      160,
+      161,
+      161,
+      162,
+      162,
+      163,
+      163,
+      164,
+      164,
+      165,
+      165,
+      166,
+      166,
+      167,
+      167,
+      168,
+      168,
+      169,
+      169,
+      170,
+      170,
+      171,
+      171,
+      172,
+      172,
+      173,
+      173,
+      174,
+      174,
+      175,
+      175,
+      176,
+      176,
+      177,
+      177,
+      178,
+      178,
+      179,
+      179,
+      180,
+      180,
+      181,
+      181,
+      182,
+      182,
+      183,
+      183,
+      184,
+      184,
+      185,
+      185,
+      186,
+      186,
+      187,
+      187
+    ],
+    "readback_match_mean_rgb_error_p95": 2.0374104976654053,
+    "only_native_unrepeated_pairs_count_for_physical_measurements": true
+  },
+  "native_72_frame_movement": {
+    "adjacent_native_pairs": 71,
+    "two_wheel_road_motion_pairs": 62,
+    "nonzero_stock_spoke_pairs": 67,
+    "joint_pairs": 58,
+    "joint_same_direction_pairs": 58,
+    "rear_rim_visible_frames": 72,
+    "front_rim_visible_frames": 64,
+    "road_speed_units": "Pixels per source frame at 576x384. Physical speed requires a calibrated scene scale.",
+    "summary": {
+      "rear": {
+        "road_speed_median_abs_px_per_frame": 7.6266583938357435,
+        "road_speed_p90_abs_px_per_frame": 8.906601967452431,
+        "independent_spoke_and_road_pairs": 58,
+        "independent_same_direction_pairs": 58
+      },
+      "front": {
+        "road_speed_median_abs_px_per_frame": 8.319905858871225,
+        "road_speed_p90_abs_px_per_frame": 9.090182768727976,
+        "independent_spoke_and_road_pairs": 51,
+        "independent_same_direction_pairs": 51
+      }
+    },
+    "events": [
+      {
+        "source_pair_start": 0,
+        "motion_fit_endpoints": [
+          0,
+          2
+        ],
+        "road_inliers": 200,
+        "road_point_tracks": 229,
+        "median_road_reprojection_error_px": 0.21316435933113098,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              418.5,
+              255.0
+            ],
+            "end_contact_xy": [
+              419.2500305175781,
+              256.5
+            ],
+            "road_relative_px_per_frame": -4.637969028498888,
+            "road_implied_rotation_rad_per_frame": -0.21097336047433218,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              231.0,
+              272.5
+            ],
+            "end_contact_xy": [
+              225.75,
+              273.5
+            ],
+            "road_relative_px_per_frame": -7.590046017582722,
+            "road_implied_rotation_rad_per_frame": -0.22805673512895575,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          }
+        }
+      },
+      {
+        "source_pair_start": 1,
+        "motion_fit_endpoints": [
+          0,
+          3
+        ],
+        "road_inliers": 173,
+        "road_point_tracks": 203,
+        "median_road_reprojection_error_px": 0.2260924130678177,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              418.5,
+              255.0
+            ],
+            "end_contact_xy": [
+              419.625,
+              257.25
+            ],
+            "road_relative_px_per_frame": -4.614876358221143,
+            "road_implied_rotation_rad_per_frame": -0.20394286380471116,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              231.0,
+              272.5
+            ],
+            "end_contact_xy": [
+              223.12501525878906,
+              274.0
+            ],
+            "road_relative_px_per_frame": -7.593763468615241,
+            "road_implied_rotation_rad_per_frame": -0.22270649978462764,
+            "measured_spoke_rotation_rad": -0.261799,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 2,
+        "motion_fit_endpoints": [
+          1,
+          4
+        ],
+        "road_inliers": 124,
+        "road_point_tracks": 161,
+        "median_road_reprojection_error_px": 0.14548471570014954,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              418.875,
+              255.75
+            ],
+            "end_contact_xy": [
+              420.0000305175781,
+              258.0
+            ],
+            "road_relative_px_per_frame": -4.73811431253434,
+            "road_implied_rotation_rad_per_frame": -0.20296523896623095,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              228.375,
+              273.0
+            ],
+            "end_contact_xy": [
+              220.5,
+              274.5
+            ],
+            "road_relative_px_per_frame": -7.683686321539128,
+            "road_implied_rotation_rad_per_frame": -0.2219136106400489,
+            "measured_spoke_rotation_rad": -0.261799,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 3,
+        "motion_fit_endpoints": [
+          2,
+          5
+        ],
+        "road_inliers": 139,
+        "road_point_tracks": 171,
+        "median_road_reprojection_error_px": 0.15993623435497284,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              419.2500305175781,
+              256.5
+            ],
+            "end_contact_xy": [
+              420.125,
+              258.5
+            ],
+            "road_relative_px_per_frame": -4.869110055032397,
+            "road_implied_rotation_rad_per_frame": -0.20247271813195955,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              225.75,
+              273.5
+            ],
+            "end_contact_xy": [
+              218.125,
+              274.5
+            ],
+            "road_relative_px_per_frame": -7.65965505864521,
+            "road_implied_rotation_rad_per_frame": -0.2185350191005011,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 4,
+        "motion_fit_endpoints": [
+          3,
+          6
+        ],
+        "road_inliers": 136,
+        "road_point_tracks": 174,
+        "median_road_reprojection_error_px": 0.16728167235851288,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              419.625,
+              257.25
+            ],
+            "end_contact_xy": [
+              420.2500305175781,
+              259.0
+            ],
+            "road_relative_px_per_frame": -4.9597928179129305,
+            "road_implied_rotation_rad_per_frame": -0.201136343033716,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              223.12501525878906,
+              274.0
+            ],
+            "end_contact_xy": [
+              215.74998474121094,
+              274.5
+            ],
+            "road_relative_px_per_frame": -7.62992991795728,
+            "road_implied_rotation_rad_per_frame": -0.2143369800913377,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          }
+        }
+      },
+      {
+        "source_pair_start": 5,
+        "motion_fit_endpoints": [
+          4,
+          7
+        ],
+        "road_inliers": 166,
+        "road_point_tracks": 193,
+        "median_road_reprojection_error_px": 0.14329849183559418,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              420.0000305175781,
+              258.0
+            ],
+            "end_contact_xy": [
+              420.375,
+              259.5
+            ],
+            "road_relative_px_per_frame": -5.019132493455313,
+            "road_implied_rotation_rad_per_frame": -0.20199775021050204,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              220.5,
+              274.5
+            ],
+            "end_contact_xy": [
+              213.37498474121094,
+              274.5
+            ],
+            "road_relative_px_per_frame": -7.477781540502555,
+            "road_implied_rotation_rad_per_frame": -0.20909338574292272,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          }
+        }
+      },
+      {
+        "source_pair_start": 6,
+        "motion_fit_endpoints": [
+          5,
+          8
+        ],
+        "road_inliers": 150,
+        "road_point_tracks": 182,
+        "median_road_reprojection_error_px": 0.11593730002641678,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              420.125,
+              258.5
+            ],
+            "end_contact_xy": [
+              420.5,
+              260.0
+            ],
+            "road_relative_px_per_frame": -5.220459358937806,
+            "road_implied_rotation_rad_per_frame": -0.2105423834179551,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              218.125,
+              274.5
+            ],
+            "end_contact_xy": [
+              211.0,
+              274.5
+            ],
+            "road_relative_px_per_frame": -7.5310983273090875,
+            "road_implied_rotation_rad_per_frame": -0.20986201341836552,
+            "measured_spoke_rotation_rad": -0.261799,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 7,
+        "motion_fit_endpoints": [
+          6,
+          9
+        ],
+        "road_inliers": 144,
+        "road_point_tracks": 176,
+        "median_road_reprojection_error_px": 0.16970860958099365,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              420.2500305175781,
+              259.0
+            ],
+            "end_contact_xy": [
+              420.625,
+              260.5
+            ],
+            "road_relative_px_per_frame": -5.243463947146618,
+            "road_implied_rotation_rad_per_frame": -0.21177140987849807,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              215.74998474121094,
+              274.5
+            ],
+            "end_contact_xy": [
+              208.625,
+              274.5
+            ],
+            "road_relative_px_per_frame": -7.58772816745639,
+            "road_implied_rotation_rad_per_frame": -0.2116355923211436,
+            "measured_spoke_rotation_rad": -0.261799,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 8,
+        "motion_fit_endpoints": [
+          7,
+          10
+        ],
+        "road_inliers": 172,
+        "road_point_tracks": 208,
+        "median_road_reprojection_error_px": 0.21653714776039124,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              420.375,
+              259.5
+            ],
+            "end_contact_xy": [
+              420.75,
+              261.0
+            ],
+            "road_relative_px_per_frame": -5.291702929485772,
+            "road_implied_rotation_rad_per_frame": -0.2117638558847841,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              213.37498474121094,
+              274.5
+            ],
+            "end_contact_xy": [
+              206.25,
+              274.5
+            ],
+            "road_relative_px_per_frame": -7.735096722020768,
+            "road_implied_rotation_rad_per_frame": -0.21751257120344983,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 9,
+        "motion_fit_endpoints": [
+          8,
+          11
+        ],
+        "road_inliers": 164,
+        "road_point_tracks": 197,
+        "median_road_reprojection_error_px": 0.20543965697288513,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              420.5,
+              260.0
+            ],
+            "end_contact_xy": [
+              420.875,
+              261.5
+            ],
+            "road_relative_px_per_frame": -5.361248650879678,
+            "road_implied_rotation_rad_per_frame": -0.21141936085495464,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              211.0,
+              274.5
+            ],
+            "end_contact_xy": [
+              203.875,
+              274.5
+            ],
+            "road_relative_px_per_frame": -7.714599766185315,
+            "road_implied_rotation_rad_per_frame": -0.22187151056641732,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 10,
+        "motion_fit_endpoints": [
+          9,
+          12
+        ],
+        "road_inliers": 174,
+        "road_point_tracks": 202,
+        "median_road_reprojection_error_px": 0.21652954816818237,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              420.625,
+              260.5
+            ],
+            "end_contact_xy": [
+              421.0,
+              262.0
+            ],
+            "road_relative_px_per_frame": -5.398511404702231,
+            "road_implied_rotation_rad_per_frame": -0.21010717504972276,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              208.625,
+              274.5
+            ],
+            "end_contact_xy": [
+              201.5,
+              274.5
+            ],
+            "road_relative_px_per_frame": -7.788866481431756,
+            "road_implied_rotation_rad_per_frame": -0.23181422771704543,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 11,
+        "motion_fit_endpoints": [
+          10,
+          13
+        ],
+        "road_inliers": 172,
+        "road_point_tracks": 196,
+        "median_road_reprojection_error_px": 0.23520614206790924,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              420.75,
+              261.0
+            ],
+            "end_contact_xy": [
+              421.125,
+              262.5
+            ],
+            "road_relative_px_per_frame": -5.4866794466159625,
+            "road_implied_rotation_rad_per_frame": -0.2099803702579632,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              206.25,
+              274.5
+            ],
+            "end_contact_xy": [
+              199.125,
+              274.5
+            ],
+            "road_relative_px_per_frame": -7.850370029945323,
+            "road_implied_rotation_rad_per_frame": -0.24053526001405046,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 12,
+        "motion_fit_endpoints": [
+          11,
+          14
+        ],
+        "road_inliers": 190,
+        "road_point_tracks": 212,
+        "median_road_reprojection_error_px": 0.10770753026008606,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              420.875,
+              261.5
+            ],
+            "end_contact_xy": [
+              421.25,
+              263.0
+            ],
+            "road_relative_px_per_frame": -5.585664320381788,
+            "road_implied_rotation_rad_per_frame": -0.20965445362407478,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              203.875,
+              274.5
+            ],
+            "end_contact_xy": [
+              196.75,
+              274.5
+            ],
+            "road_relative_px_per_frame": -7.924663119668176,
+            "road_implied_rotation_rad_per_frame": -0.245645584996282,
+            "measured_spoke_rotation_rad": -0.261799,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 13,
+        "motion_fit_endpoints": [
+          12,
+          15
+        ],
+        "road_inliers": 187,
+        "road_point_tracks": 216,
+        "median_road_reprojection_error_px": 0.19489385187625885,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              421.0,
+              262.0
+            ],
+            "end_contact_xy": [
+              421.375,
+              263.5
+            ],
+            "road_relative_px_per_frame": -5.610810125640355,
+            "road_implied_rotation_rad_per_frame": -0.20679227814651194,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              201.5,
+              274.5
+            ],
+            "end_contact_xy": [
+              194.375,
+              274.5
+            ],
+            "road_relative_px_per_frame": -7.936934493270775,
+            "road_implied_rotation_rad_per_frame": -0.24471070553017463,
+            "measured_spoke_rotation_rad": -0.261799,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 14,
+        "motion_fit_endpoints": [
+          13,
+          16
+        ],
+        "road_inliers": 158,
+        "road_point_tracks": 186,
+        "median_road_reprojection_error_px": 0.23355922102928162,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              421.125,
+              262.5
+            ],
+            "end_contact_xy": [
+              421.5,
+              264.0
+            ],
+            "road_relative_px_per_frame": -5.724111591622368,
+            "road_implied_rotation_rad_per_frame": -0.21071904251509257,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              199.125,
+              274.5
+            ],
+            "end_contact_xy": [
+              192.0,
+              274.5
+            ],
+            "road_relative_px_per_frame": -8.042995557664259,
+            "road_implied_rotation_rad_per_frame": -0.24594092179518515,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 15,
+        "motion_fit_endpoints": [
+          14,
+          17
+        ],
+        "road_inliers": 151,
+        "road_point_tracks": 181,
+        "median_road_reprojection_error_px": 0.2045382857322693,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              421.25,
+              263.0
+            ],
+            "end_contact_xy": [
+              421.2499694824219,
+              264.625
+            ],
+            "road_relative_px_per_frame": -5.891194366981253,
+            "road_implied_rotation_rad_per_frame": -0.2215461129470818,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              196.75,
+              274.5
+            ],
+            "end_contact_xy": [
+              189.125,
+              274.75
+            ],
+            "road_relative_px_per_frame": -8.214031279301402,
+            "road_implied_rotation_rad_per_frame": -0.25275195719041094,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 16,
+        "motion_fit_endpoints": [
+          15,
+          18
+        ],
+        "road_inliers": 169,
+        "road_point_tracks": 200,
+        "median_road_reprojection_error_px": 0.2019795924425125,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              421.375,
+              263.5
+            ],
+            "end_contact_xy": [
+              421.0,
+              265.25
+            ],
+            "road_relative_px_per_frame": -6.0853713292855405,
+            "road_implied_rotation_rad_per_frame": -0.23179951980152055,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              194.375,
+              274.5
+            ],
+            "end_contact_xy": [
+              186.25,
+              275.0
+            ],
+            "road_relative_px_per_frame": -8.454197189851154,
+            "road_implied_rotation_rad_per_frame": -0.2647209158337375,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 17,
+        "motion_fit_endpoints": [
+          16,
+          19
+        ],
+        "road_inliers": 189,
+        "road_point_tracks": 210,
+        "median_road_reprojection_error_px": 0.26560595631599426,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              421.5,
+              264.0
+            ],
+            "end_contact_xy": [
+              420.75,
+              265.875
+            ],
+            "road_relative_px_per_frame": -6.240599299054597,
+            "road_implied_rotation_rad_per_frame": -0.23397253355513956,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              192.0,
+              274.5
+            ],
+            "end_contact_xy": [
+              183.37498474121094,
+              275.25
+            ],
+            "road_relative_px_per_frame": -8.664101952431853,
+            "road_implied_rotation_rad_per_frame": -0.2742024732554151,
+            "measured_spoke_rotation_rad": -0.261799,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 18,
+        "motion_fit_endpoints": [
+          17,
+          20
+        ],
+        "road_inliers": 154,
+        "road_point_tracks": 181,
+        "median_road_reprojection_error_px": 0.25222665071487427,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              421.2499694824219,
+              264.625
+            ],
+            "end_contact_xy": [
+              420.5000305175781,
+              266.5
+            ],
+            "road_relative_px_per_frame": -6.279004353071997,
+            "road_implied_rotation_rad_per_frame": -0.23141103395403387,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              189.125,
+              274.75
+            ],
+            "end_contact_xy": [
+              180.5,
+              275.5
+            ],
+            "road_relative_px_per_frame": -8.762620844042205,
+            "road_implied_rotation_rad_per_frame": -0.2798038853454216,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          }
+        }
+      },
+      {
+        "source_pair_start": 19,
+        "motion_fit_endpoints": [
+          18,
+          21
+        ],
+        "road_inliers": 172,
+        "road_point_tracks": 185,
+        "median_road_reprojection_error_px": 0.1232002004981041,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              421.0,
+              265.25
+            ],
+            "end_contact_xy": [
+              420.25,
+              267.125
+            ],
+            "road_relative_px_per_frame": -6.445603978775638,
+            "road_implied_rotation_rad_per_frame": -0.23598914233782084,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              186.25,
+              275.0
+            ],
+            "end_contact_xy": [
+              177.62501525878906,
+              275.75
+            ],
+            "road_relative_px_per_frame": -9.00084809921345,
+            "road_implied_rotation_rad_per_frame": -0.28737584035485936,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          }
+        }
+      },
+      {
+        "source_pair_start": 20,
+        "motion_fit_endpoints": [
+          19,
+          22
+        ],
+        "road_inliers": 153,
+        "road_point_tracks": 179,
+        "median_road_reprojection_error_px": 0.24702918529510498,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              420.75,
+              265.875
+            ],
+            "end_contact_xy": [
+              420.0,
+              267.75
+            ],
+            "road_relative_px_per_frame": -6.527703063859161,
+            "road_implied_rotation_rad_per_frame": -0.23864309139161186,
+            "measured_spoke_rotation_rad": -0.261799,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              183.37498474121094,
+              275.25
+            ],
+            "end_contact_xy": [
+              174.75,
+              276.0
+            ],
+            "road_relative_px_per_frame": -8.821387944221463,
+            "road_implied_rotation_rad_per_frame": -0.27770194358636313,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          }
+        }
+      },
+      {
+        "source_pair_start": 21,
+        "motion_fit_endpoints": [
+          20,
+          23
+        ],
+        "road_inliers": 171,
+        "road_point_tracks": 197,
+        "median_road_reprojection_error_px": 0.27000564336776733,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              420.5000305175781,
+              266.5
+            ],
+            "end_contact_xy": [
+              419.75,
+              268.375
+            ],
+            "road_relative_px_per_frame": -6.606963259642413,
+            "road_implied_rotation_rad_per_frame": -0.24030988971256925,
+            "measured_spoke_rotation_rad": -0.261799,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              180.5,
+              275.5
+            ],
+            "end_contact_xy": [
+              171.875,
+              276.25
+            ],
+            "road_relative_px_per_frame": -8.894865503723887,
+            "road_implied_rotation_rad_per_frame": -0.27466474132124225,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 22,
+        "motion_fit_endpoints": [
+          21,
+          24
+        ],
+        "road_inliers": 137,
+        "road_point_tracks": 179,
+        "median_road_reprojection_error_px": 0.24848666787147522,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              420.25,
+              267.125
+            ],
+            "end_contact_xy": [
+              419.4999694824219,
+              269.0
+            ],
+            "road_relative_px_per_frame": -6.628629679173937,
+            "road_implied_rotation_rad_per_frame": -0.23619235299704758,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              177.62501525878906,
+              275.75
+            ],
+            "end_contact_xy": [
+              168.99998474121094,
+              276.5
+            ],
+            "road_relative_px_per_frame": -8.957561388059021,
+            "road_implied_rotation_rad_per_frame": -0.27212900988429345,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 23,
+        "motion_fit_endpoints": [
+          22,
+          25
+        ],
+        "road_inliers": 127,
+        "road_point_tracks": 163,
+        "median_road_reprojection_error_px": 0.23152104020118713,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              420.0,
+              267.75
+            ],
+            "end_contact_xy": [
+              419.25,
+              269.625
+            ],
+            "road_relative_px_per_frame": -6.730603208765384,
+            "road_implied_rotation_rad_per_frame": -0.23238289639803436,
+            "measured_spoke_rotation_rad": -0.261799,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              174.75,
+              276.0
+            ],
+            "end_contact_xy": [
+              166.12501525878906,
+              276.75
+            ],
+            "road_relative_px_per_frame": -9.057143490166695,
+            "road_implied_rotation_rad_per_frame": -0.2712580935547935,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 24,
+        "motion_fit_endpoints": [
+          23,
+          26
+        ],
+        "road_inliers": 130,
+        "road_point_tracks": 171,
+        "median_road_reprojection_error_px": 0.15960505604743958,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              419.75,
+              268.375
+            ],
+            "end_contact_xy": [
+              419.0,
+              270.25
+            ],
+            "road_relative_px_per_frame": -6.744023346394386,
+            "road_implied_rotation_rad_per_frame": -0.228368650014091,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              171.875,
+              276.25
+            ],
+            "end_contact_xy": [
+              163.25001525878906,
+              277.0
+            ],
+            "road_relative_px_per_frame": -9.464963558701925,
+            "road_implied_rotation_rad_per_frame": -0.27625171386057074,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          }
+        }
+      },
+      {
+        "source_pair_start": 25,
+        "motion_fit_endpoints": [
+          24,
+          27
+        ],
+        "road_inliers": 118,
+        "road_point_tracks": 170,
+        "median_road_reprojection_error_px": 0.22671931982040405,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              419.4999694824219,
+              269.0
+            ],
+            "end_contact_xy": [
+              418.7500305175781,
+              270.875
+            ],
+            "road_relative_px_per_frame": -6.885859429080974,
+            "road_implied_rotation_rad_per_frame": -0.23201547726012028,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              168.99998474121094,
+              276.5
+            ],
+            "end_contact_xy": [
+              160.375,
+              277.25
+            ],
+            "road_relative_px_per_frame": -9.091359144866216,
+            "road_implied_rotation_rad_per_frame": -0.2538033635124266,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          }
+        }
+      },
+      {
+        "source_pair_start": 26,
+        "motion_fit_endpoints": [
+          25,
+          28
+        ],
+        "road_inliers": 110,
+        "road_point_tracks": 152,
+        "median_road_reprojection_error_px": 0.2600560188293457,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              419.25,
+              269.625
+            ],
+            "end_contact_xy": [
+              418.5,
+              271.5
+            ],
+            "road_relative_px_per_frame": -6.921178576122319,
+            "road_implied_rotation_rad_per_frame": -0.23162123821379196,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              166.12501525878906,
+              276.75
+            ],
+            "end_contact_xy": [
+              157.5,
+              277.5
+            ],
+            "road_relative_px_per_frame": -9.191208875460203,
+            "road_implied_rotation_rad_per_frame": -0.24421773939122413,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 27,
+        "motion_fit_endpoints": [
+          26,
+          29
+        ],
+        "road_inliers": 101,
+        "road_point_tracks": 153,
+        "median_road_reprojection_error_px": 0.25666549801826477,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              419.0,
+              270.25
+            ],
+            "end_contact_xy": [
+              417.7499694824219,
+              272.0
+            ],
+            "road_relative_px_per_frame": -7.180173288941119,
+            "road_implied_rotation_rad_per_frame": -0.23526710268025317,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              163.25001525878906,
+              277.0
+            ],
+            "end_contact_xy": [
+              155.62501525878906,
+              277.25
+            ],
+            "road_relative_px_per_frame": -8.829366142598575,
+            "road_implied_rotation_rad_per_frame": -0.22606176930377084,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 28,
+        "motion_fit_endpoints": [
+          27,
+          30
+        ],
+        "road_inliers": 114,
+        "road_point_tracks": 161,
+        "median_road_reprojection_error_px": 0.15085002779960632,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              418.7500305175781,
+              270.875
+            ],
+            "end_contact_xy": [
+              417.0000305175781,
+              272.5
+            ],
+            "road_relative_px_per_frame": -7.437911276509411,
+            "road_implied_rotation_rad_per_frame": -0.23614336417777618,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              160.375,
+              277.25
+            ],
+            "end_contact_xy": [
+              153.75,
+              277.0
+            ],
+            "road_relative_px_per_frame": -8.992212694768659,
+            "road_implied_rotation_rad_per_frame": -0.22555952801637988,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 29,
+        "motion_fit_endpoints": [
+          28,
+          31
+        ],
+        "road_inliers": 89,
+        "road_point_tracks": 144,
+        "median_road_reprojection_error_px": 0.210212841629982,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              418.5,
+              271.5
+            ],
+            "end_contact_xy": [
+              416.25,
+              273.0
+            ],
+            "road_relative_px_per_frame": -7.646636236964621,
+            "road_implied_rotation_rad_per_frame": -0.23567927791854248,
+            "measured_spoke_rotation_rad": -0.174533,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              157.5,
+              277.5
+            ],
+            "end_contact_xy": [
+              151.87498474121094,
+              276.75
+            ],
+            "road_relative_px_per_frame": -8.319987028449404,
+            "road_implied_rotation_rad_per_frame": -0.21029319732550086,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 30,
+        "motion_fit_endpoints": [
+          29,
+          32
+        ],
+        "road_inliers": 65,
+        "road_point_tracks": 109,
+        "median_road_reprojection_error_px": 0.17818503081798553,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              417.7499694824219,
+              272.0
+            ],
+            "end_contact_xy": [
+              415.5,
+              273.5
+            ],
+            "road_relative_px_per_frame": -7.709428724171842,
+            "road_implied_rotation_rad_per_frame": -0.23169397748772078,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              155.62501525878906,
+              277.25
+            ],
+            "end_contact_xy": [
+              149.99998474121094,
+              276.5
+            ],
+            "road_relative_px_per_frame": -8.706615599301086,
+            "road_implied_rotation_rad_per_frame": -0.22497799295092177,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 31,
+        "motion_fit_endpoints": [
+          30,
+          33
+        ],
+        "road_inliers": 68,
+        "road_point_tracks": 122,
+        "median_road_reprojection_error_px": 0.2834928631782532,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              417.0000305175781,
+              272.5
+            ],
+            "end_contact_xy": [
+              414.75,
+              274.0
+            ],
+            "road_relative_px_per_frame": -7.606680550706866,
+            "road_implied_rotation_rad_per_frame": -0.2264276098985126,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              153.75,
+              277.0
+            ],
+            "end_contact_xy": [
+              148.125,
+              276.25
+            ],
+            "road_relative_px_per_frame": -8.815205348463467,
+            "road_implied_rotation_rad_per_frame": -0.23445066577053256,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 32,
+        "motion_fit_endpoints": [
+          31,
+          34
+        ],
+        "road_inliers": 65,
+        "road_point_tracks": 111,
+        "median_road_reprojection_error_px": 0.28265392780303955,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              416.25,
+              273.0
+            ],
+            "end_contact_xy": [
+              414.0,
+              274.5
+            ],
+            "road_relative_px_per_frame": -7.594384525072269,
+            "road_implied_rotation_rad_per_frame": -0.22753729766668543,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              151.87498474121094,
+              276.75
+            ],
+            "end_contact_xy": [
+              146.25,
+              276.0
+            ],
+            "road_relative_px_per_frame": -8.994151497502717,
+            "road_implied_rotation_rad_per_frame": -0.2443271233342993,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 33,
+        "motion_fit_endpoints": [
+          32,
+          35
+        ],
+        "road_inliers": 72,
+        "road_point_tracks": 126,
+        "median_road_reprojection_error_px": 0.2834666967391968,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              415.5,
+              273.5
+            ],
+            "end_contact_xy": [
+              413.25,
+              275.0
+            ],
+            "road_relative_px_per_frame": -7.7855806744168445,
+            "road_implied_rotation_rad_per_frame": -0.2351685667844635,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              149.99998474121094,
+              276.5
+            ],
+            "end_contact_xy": [
+              144.375,
+              275.75
+            ],
+            "road_relative_px_per_frame": -9.149932485950552,
+            "road_implied_rotation_rad_per_frame": -0.24975795493739192,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 34,
+        "motion_fit_endpoints": [
+          33,
+          36
+        ],
+        "road_inliers": 60,
+        "road_point_tracks": 108,
+        "median_road_reprojection_error_px": 0.31273534893989563,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              414.75,
+              274.0
+            ],
+            "end_contact_xy": [
+              412.5,
+              275.5
+            ],
+            "road_relative_px_per_frame": -7.791750490667482,
+            "road_implied_rotation_rad_per_frame": -0.23602920469295272,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              148.125,
+              276.25
+            ],
+            "end_contact_xy": [
+              142.50001525878906,
+              275.5
+            ],
+            "road_relative_px_per_frame": -9.079595383483811,
+            "road_implied_rotation_rad_per_frame": -0.24595843215643343,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 35,
+        "motion_fit_endpoints": [
+          34,
+          37
+        ],
+        "road_inliers": 82,
+        "road_point_tracks": 135,
+        "median_road_reprojection_error_px": 0.3233013451099396,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              414.0,
+              274.5
+            ],
+            "end_contact_xy": [
+              411.75,
+              276.0
+            ],
+            "road_relative_px_per_frame": -7.864822901728215,
+            "road_implied_rotation_rad_per_frame": -0.23800081203972392,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              146.25,
+              276.0
+            ],
+            "end_contact_xy": [
+              140.62498474121094,
+              275.25
+            ],
+            "road_relative_px_per_frame": -9.247789055019734,
+            "road_implied_rotation_rad_per_frame": -0.2494324468178735,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 36,
+        "motion_fit_endpoints": [
+          35,
+          38
+        ],
+        "road_inliers": 94,
+        "road_point_tracks": 133,
+        "median_road_reprojection_error_px": 0.16146796941757202,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              413.25,
+              275.0
+            ],
+            "end_contact_xy": [
+              411.0,
+              276.5
+            ],
+            "road_relative_px_per_frame": -8.0387159656201,
+            "road_implied_rotation_rad_per_frame": -0.24282792675078788,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              144.375,
+              275.75
+            ],
+            "end_contact_xy": [
+              138.74998474121094,
+              275.0
+            ],
+            "road_relative_px_per_frame": -9.11655697259268,
+            "road_implied_rotation_rad_per_frame": -0.24760971937796758,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 37,
+        "motion_fit_endpoints": [
+          36,
+          39
+        ],
+        "road_inliers": 94,
+        "road_point_tracks": 132,
+        "median_road_reprojection_error_px": 0.1692422777414322,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              412.5,
+              275.5
+            ],
+            "end_contact_xy": [
+              410.25,
+              277.0
+            ],
+            "road_relative_px_per_frame": -8.004075146235552,
+            "road_implied_rotation_rad_per_frame": -0.2410724343816617,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              142.50001525878906,
+              275.5
+            ],
+            "end_contact_xy": [
+              136.87498474121094,
+              274.75
+            ],
+            "road_relative_px_per_frame": -9.048709038725173,
+            "road_implied_rotation_rad_per_frame": -0.24853014068179277,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 38,
+        "motion_fit_endpoints": [
+          37,
+          40
+        ],
+        "road_inliers": 70,
+        "road_point_tracks": 113,
+        "median_road_reprojection_error_px": 0.31899210810661316,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              411.75,
+              276.0
+            ],
+            "end_contact_xy": [
+              409.5,
+              277.5
+            ],
+            "road_relative_px_per_frame": -7.87450768970493,
+            "road_implied_rotation_rad_per_frame": -0.23550285022943074,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              140.62498474121094,
+              275.25
+            ],
+            "end_contact_xy": [
+              134.99998474121094,
+              274.5
+            ],
+            "road_relative_px_per_frame": -9.25610384531615,
+            "road_implied_rotation_rad_per_frame": -0.2571569197962206,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 39,
+        "motion_fit_endpoints": [
+          38,
+          41
+        ],
+        "road_inliers": 71,
+        "road_point_tracks": 118,
+        "median_road_reprojection_error_px": 0.38004302978515625,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              411.0,
+              276.5
+            ],
+            "end_contact_xy": [
+              408.875,
+              278.0
+            ],
+            "road_relative_px_per_frame": -7.90793047581598,
+            "road_implied_rotation_rad_per_frame": -0.2335159299492894,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              138.74998474121094,
+              275.0
+            ],
+            "end_contact_xy": [
+              133.87498474121094,
+              274.25
+            ],
+            "road_relative_px_per_frame": -8.946844263090131,
+            "road_implied_rotation_rad_per_frame": -0.2511437911019731,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 40,
+        "motion_fit_endpoints": [
+          39,
+          42
+        ],
+        "road_inliers": 82,
+        "road_point_tracks": 128,
+        "median_road_reprojection_error_px": 0.19026541709899902,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              410.25,
+              277.0
+            ],
+            "end_contact_xy": [
+              408.25,
+              278.5
+            ],
+            "road_relative_px_per_frame": -8.013801442697305,
+            "road_implied_rotation_rad_per_frame": -0.23317047198498916,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              136.87498474121094,
+              274.75
+            ],
+            "end_contact_xy": [
+              132.74998474121094,
+              274.0
+            ],
+            "road_relative_px_per_frame": -8.72297917064637,
+            "road_implied_rotation_rad_per_frame": -0.2468416220471157,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 41,
+        "motion_fit_endpoints": [
+          40,
+          43
+        ],
+        "road_inliers": 88,
+        "road_point_tracks": 135,
+        "median_road_reprojection_error_px": 0.2835254669189453,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              409.5,
+              277.5
+            ],
+            "end_contact_xy": [
+              407.625,
+              279.0
+            ],
+            "road_relative_px_per_frame": -8.076749652524477,
+            "road_implied_rotation_rad_per_frame": -0.23216919064689145,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              134.99998474121094,
+              274.5
+            ],
+            "end_contact_xy": [
+              131.62498474121094,
+              273.75
+            ],
+            "road_relative_px_per_frame": -8.6308558808228,
+            "road_implied_rotation_rad_per_frame": -0.24564647495908631,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 42,
+        "motion_fit_endpoints": [
+          41,
+          44
+        ],
+        "road_inliers": 85,
+        "road_point_tracks": 136,
+        "median_road_reprojection_error_px": 0.33191239833831787,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              408.875,
+              278.0
+            ],
+            "end_contact_xy": [
+              407.0,
+              279.5
+            ],
+            "road_relative_px_per_frame": -8.076550680312945,
+            "road_implied_rotation_rad_per_frame": -0.22927880448899315,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              133.87498474121094,
+              274.25
+            ],
+            "end_contact_xy": [
+              130.50001525878906,
+              273.5
+            ],
+            "road_relative_px_per_frame": -8.668256428453995,
+            "road_implied_rotation_rad_per_frame": -0.24701922762771647,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          }
+        }
+      },
+      {
+        "source_pair_start": 52,
+        "motion_fit_endpoints": [
+          51,
+          54
+        ],
+        "road_inliers": 94,
+        "road_point_tracks": 115,
+        "median_road_reprojection_error_px": 0.24396803975105286,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              402.625,
+              283.0
+            ],
+            "end_contact_xy": [
+              399.5,
+              284.0
+            ],
+            "road_relative_px_per_frame": -8.729779951138651,
+            "road_implied_rotation_rad_per_frame": -0.25462037569040685,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              122.625,
+              271.75
+            ],
+            "end_contact_xy": [
+              120.49999237060547,
+              270.75
+            ],
+            "road_relative_px_per_frame": -8.594184098267634,
+            "road_implied_rotation_rad_per_frame": -0.2479774937738879,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          }
+        }
+      },
+      {
+        "source_pair_start": 53,
+        "motion_fit_endpoints": [
+          52,
+          55
+        ],
+        "road_inliers": 112,
+        "road_point_tracks": 136,
+        "median_road_reprojection_error_px": 0.23055994510650635,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              402.0,
+              283.5
+            ],
+            "end_contact_xy": [
+              398.25,
+              284.25
+            ],
+            "road_relative_px_per_frame": -8.931292258895517,
+            "road_implied_rotation_rad_per_frame": -0.2602158642150993,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              121.50000762939453,
+              271.5
+            ],
+            "end_contact_xy": [
+              120.0,
+              270.375
+            ],
+            "road_relative_px_per_frame": -8.353541663150104,
+            "road_implied_rotation_rad_per_frame": -0.24873160305688732,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          }
+        }
+      },
+      {
+        "source_pair_start": 54,
+        "motion_fit_endpoints": [
+          53,
+          56
+        ],
+        "road_inliers": 108,
+        "road_point_tracks": 127,
+        "median_road_reprojection_error_px": 0.30008429288864136,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              400.75,
+              283.75
+            ],
+            "end_contact_xy": [
+              397.0,
+              284.5
+            ],
+            "road_relative_px_per_frame": -8.885394693783578,
+            "road_implied_rotation_rad_per_frame": -0.2576113402398743,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              121.0,
+              271.125
+            ],
+            "end_contact_xy": [
+              119.5,
+              270.0
+            ],
+            "road_relative_px_per_frame": -8.313686245326421,
+            "road_implied_rotation_rad_per_frame": -0.25419222972951044,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 55,
+        "motion_fit_endpoints": [
+          54,
+          57
+        ],
+        "road_inliers": 111,
+        "road_point_tracks": 134,
+        "median_road_reprojection_error_px": 0.27676600217819214,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              399.5,
+              284.0
+            ],
+            "end_contact_xy": [
+              395.75,
+              284.75
+            ],
+            "road_relative_px_per_frame": -9.219270803465454,
+            "road_implied_rotation_rad_per_frame": -0.26500502872223386,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              120.49999237060547,
+              270.75
+            ],
+            "end_contact_xy": [
+              119.0,
+              269.625
+            ],
+            "road_relative_px_per_frame": -8.293987476399076,
+            "road_implied_rotation_rad_per_frame": -0.25920480050472666,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 56,
+        "motion_fit_endpoints": [
+          55,
+          58
+        ],
+        "road_inliers": 104,
+        "road_point_tracks": 132,
+        "median_road_reprojection_error_px": 0.21403858065605164,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              398.25,
+              284.25
+            ],
+            "end_contact_xy": [
+              394.5,
+              285.0
+            ],
+            "road_relative_px_per_frame": -8.919180181700069,
+            "road_implied_rotation_rad_per_frame": -0.2529058632010953,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              120.0,
+              270.375
+            ],
+            "end_contact_xy": [
+              118.5,
+              269.25
+            ],
+            "road_relative_px_per_frame": -8.270861687443771,
+            "road_implied_rotation_rad_per_frame": -0.2618086505685138,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 57,
+        "motion_fit_endpoints": [
+          56,
+          59
+        ],
+        "road_inliers": 106,
+        "road_point_tracks": 132,
+        "median_road_reprojection_error_px": 0.23754781484603882,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              397.0,
+              284.5
+            ],
+            "end_contact_xy": [
+              393.25,
+              285.25
+            ],
+            "road_relative_px_per_frame": -8.908958331193416,
+            "road_implied_rotation_rad_per_frame": -0.2478353372296592,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              119.5,
+              270.0
+            ],
+            "end_contact_xy": [
+              118.0,
+              268.875
+            ],
+            "road_relative_px_per_frame": -8.26909961060995,
+            "road_implied_rotation_rad_per_frame": -0.26189919810145323,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 58,
+        "motion_fit_endpoints": [
+          57,
+          60
+        ],
+        "road_inliers": 99,
+        "road_point_tracks": 134,
+        "median_road_reprojection_error_px": 0.23038382828235626,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              395.75,
+              284.75
+            ],
+            "end_contact_xy": [
+              392.0,
+              285.5
+            ],
+            "road_relative_px_per_frame": -8.909099118727516,
+            "road_implied_rotation_rad_per_frame": -0.24332327711700355,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              119.0,
+              269.625
+            ],
+            "end_contact_xy": [
+              117.5,
+              268.5
+            ],
+            "road_relative_px_per_frame": -8.164170908531252,
+            "road_implied_rotation_rad_per_frame": -0.2567712429376779,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 59,
+        "motion_fit_endpoints": [
+          58,
+          61
+        ],
+        "road_inliers": 83,
+        "road_point_tracks": 105,
+        "median_road_reprojection_error_px": 0.24896851181983948,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              394.5,
+              285.0
+            ],
+            "end_contact_xy": [
+              390.75,
+              285.75
+            ],
+            "road_relative_px_per_frame": -8.932441533950211,
+            "road_implied_rotation_rad_per_frame": -0.24433129130094955,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              118.5,
+              269.25
+            ],
+            "end_contact_xy": [
+              117.0,
+              268.125
+            ],
+            "road_relative_px_per_frame": -8.27391644830105,
+            "road_implied_rotation_rad_per_frame": -0.25966227328523245,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 60,
+        "motion_fit_endpoints": [
+          59,
+          62
+        ],
+        "road_inliers": 102,
+        "road_point_tracks": 141,
+        "median_road_reprojection_error_px": 0.2479667216539383,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              393.25,
+              285.25
+            ],
+            "end_contact_xy": [
+              389.5,
+              286.0
+            ],
+            "road_relative_px_per_frame": -8.867229579596726,
+            "road_implied_rotation_rad_per_frame": -0.2517345416668161,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              118.0,
+              268.875
+            ],
+            "end_contact_xy": [
+              116.5,
+              267.75
+            ],
+            "road_relative_px_per_frame": -8.319824689293046,
+            "road_implied_rotation_rad_per_frame": -0.26320838432466703,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 61,
+        "motion_fit_endpoints": [
+          60,
+          63
+        ],
+        "road_inliers": 104,
+        "road_point_tracks": 127,
+        "median_road_reprojection_error_px": 0.21010741591453552,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              392.0,
+              285.5
+            ],
+            "end_contact_xy": [
+              388.25,
+              286.25
+            ],
+            "road_relative_px_per_frame": -8.93099206891471,
+            "road_implied_rotation_rad_per_frame": -0.2677886076783577,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              117.5,
+              268.5
+            ],
+            "end_contact_xy": [
+              115.99999237060547,
+              267.375
+            ],
+            "road_relative_px_per_frame": -8.367815331074224,
+            "road_implied_rotation_rad_per_frame": -0.2669921168467055,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 62,
+        "motion_fit_endpoints": [
+          61,
+          64
+        ],
+        "road_inliers": 99,
+        "road_point_tracks": 126,
+        "median_road_reprojection_error_px": 0.3871780037879944,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              390.75,
+              285.75
+            ],
+            "end_contact_xy": [
+              387.0,
+              286.5
+            ],
+            "road_relative_px_per_frame": -8.473452401393986,
+            "road_implied_rotation_rad_per_frame": -0.2615760562854788,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          },
+          "front": {
+            "start_contact_xy": [
+              117.0,
+              268.125
+            ],
+            "end_contact_xy": [
+              115.5,
+              267.0
+            ],
+            "road_relative_px_per_frame": -8.567202545980757,
+            "road_implied_rotation_rad_per_frame": -0.2727816831125568,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 63,
+        "motion_fit_endpoints": [
+          62,
+          65
+        ],
+        "road_inliers": 110,
+        "road_point_tracks": 152,
+        "median_road_reprojection_error_px": 0.3257126212120056,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              389.5,
+              286.0
+            ],
+            "end_contact_xy": [
+              386.4544982910156,
+              286.9090881347656
+            ],
+            "road_relative_px_per_frame": -8.249342724903808,
+            "road_implied_rotation_rad_per_frame": -0.2512423379777173,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          },
+          "front": {
+            "start_contact_xy": [
+              116.5,
+              267.75
+            ],
+            "end_contact_xy": [
+              116.45453643798828,
+              266.8636474609375
+            ],
+            "road_relative_px_per_frame": -8.125652274736346,
+            "road_implied_rotation_rad_per_frame": -0.25591667052528705,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 64,
+        "motion_fit_endpoints": [
+          63,
+          66
+        ],
+        "road_inliers": 108,
+        "road_point_tracks": 139,
+        "median_road_reprojection_error_px": 0.27251094579696655,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              388.25,
+              286.25
+            ],
+            "end_contact_xy": [
+              385.9090881347656,
+              287.31817626953125
+            ],
+            "road_relative_px_per_frame": -8.096509009140359,
+            "road_implied_rotation_rad_per_frame": -0.23930336650175474,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          },
+          "front": {
+            "start_contact_xy": [
+              115.99999237060547,
+              267.375
+            ],
+            "end_contact_xy": [
+              117.40908813476562,
+              266.7272644042969
+            ],
+            "road_relative_px_per_frame": -7.722938216723627,
+            "road_implied_rotation_rad_per_frame": -0.243018802526023,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 65,
+        "motion_fit_endpoints": [
+          64,
+          67
+        ],
+        "road_inliers": 133,
+        "road_point_tracks": 156,
+        "median_road_reprojection_error_px": 0.12180472165346146,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              387.0,
+              286.5
+            ],
+            "end_contact_xy": [
+              385.3636474609375,
+              287.7272644042969
+            ],
+            "road_relative_px_per_frame": -8.385008712997415,
+            "road_implied_rotation_rad_per_frame": -0.24093056769696167,
+            "measured_spoke_rotation_rad": null,
+            "spoke_direction_matches": null
+          },
+          "front": {
+            "start_contact_xy": [
+              115.5,
+              267.0
+            ],
+            "end_contact_xy": [
+              118.36363983154297,
+              266.5909118652344
+            ],
+            "road_relative_px_per_frame": -7.049718757744684,
+            "road_implied_rotation_rad_per_frame": -0.2239221731480653,
+            "measured_spoke_rotation_rad": -0.261799,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 66,
+        "motion_fit_endpoints": [
+          65,
+          68
+        ],
+        "road_inliers": 118,
+        "road_point_tracks": 146,
+        "median_road_reprojection_error_px": 0.2773324251174927,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              386.4544982910156,
+              286.9090881347656
+            ],
+            "end_contact_xy": [
+              384.81817626953125,
+              288.1363525390625
+            ],
+            "road_relative_px_per_frame": -7.944903656280026,
+            "road_implied_rotation_rad_per_frame": -0.223451379191578,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              116.45453643798828,
+              266.8636474609375
+            ],
+            "end_contact_xy": [
+              119.31818389892578,
+              266.4545593261719
+            ],
+            "road_relative_px_per_frame": -7.297448127082145,
+            "road_implied_rotation_rad_per_frame": -0.23261078840435712,
+            "measured_spoke_rotation_rad": -0.261799,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 67,
+        "motion_fit_endpoints": [
+          66,
+          69
+        ],
+        "road_inliers": 100,
+        "road_point_tracks": 115,
+        "median_road_reprojection_error_px": 0.20363113284111023,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              385.9090881347656,
+              287.31817626953125
+            ],
+            "end_contact_xy": [
+              384.2727355957031,
+              288.5454406738281
+            ],
+            "road_relative_px_per_frame": -7.849619837017208,
+            "road_implied_rotation_rad_per_frame": -0.21829848742655614,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              117.40908813476562,
+              266.7272644042969
+            ],
+            "end_contact_xy": [
+              120.2727279663086,
+              266.31817626953125
+            ],
+            "road_relative_px_per_frame": -7.247409383617161,
+            "road_implied_rotation_rad_per_frame": -0.22631908135675657,
+            "measured_spoke_rotation_rad": -0.261799,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 68,
+        "motion_fit_endpoints": [
+          67,
+          70
+        ],
+        "road_inliers": 96,
+        "road_point_tracks": 111,
+        "median_road_reprojection_error_px": 0.1774517297744751,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              385.3636474609375,
+              287.7272644042969
+            ],
+            "end_contact_xy": [
+              383.7272644042969,
+              288.9545593261719
+            ],
+            "road_relative_px_per_frame": -7.775463508282816,
+            "road_implied_rotation_rad_per_frame": -0.21766602526296183,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              118.36363983154297,
+              266.5909118652344
+            ],
+            "end_contact_xy": [
+              121.2272720336914,
+              266.18182373046875
+            ],
+            "road_relative_px_per_frame": -7.254874000884016,
+            "road_implied_rotation_rad_per_frame": -0.21979967055759653,
+            "measured_spoke_rotation_rad": -0.261799,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 69,
+        "motion_fit_endpoints": [
+          68,
+          71
+        ],
+        "road_inliers": 109,
+        "road_point_tracks": 129,
+        "median_road_reprojection_error_px": 0.21081529557704926,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              384.81817626953125,
+              288.1363525390625
+            ],
+            "end_contact_xy": [
+              383.18182373046875,
+              289.3636474609375
+            ],
+            "road_relative_px_per_frame": -7.763133072428754,
+            "road_implied_rotation_rad_per_frame": -0.22176705594900414,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              119.31818389892578,
+              266.4545593261719
+            ],
+            "end_contact_xy": [
+              122.18181610107422,
+              266.0454406738281
+            ],
+            "road_relative_px_per_frame": -7.24787427590751,
+            "road_implied_rotation_rad_per_frame": -0.21591637779660697,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      },
+      {
+        "source_pair_start": 70,
+        "motion_fit_endpoints": [
+          69,
+          71
+        ],
+        "road_inliers": 135,
+        "road_point_tracks": 151,
+        "median_road_reprojection_error_px": 0.14436845481395721,
+        "wheels": {
+          "rear": {
+            "start_contact_xy": [
+              384.2727355957031,
+              288.5454406738281
+            ],
+            "end_contact_xy": [
+              383.18182373046875,
+              289.3636474609375
+            ],
+            "road_relative_px_per_frame": -7.695796605640625,
+            "road_implied_rotation_rad_per_frame": -0.22442131384479308,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          },
+          "front": {
+            "start_contact_xy": [
+              120.2727279663086,
+              266.31817626953125
+            ],
+            "end_contact_xy": [
+              122.18181610107422,
+              266.0454406738281
+            ],
+            "road_relative_px_per_frame": -7.318699297701008,
+            "road_implied_rotation_rad_per_frame": -0.2176554735555678,
+            "measured_spoke_rotation_rad": -0.218166,
+            "spoke_direction_matches": true
+          }
+        }
+      }
+    ]
+  },
+  "installed_h3_ref2va_conditioning_clock": {
+    "author_reference_frames": 144,
+    "reference_frames_retained_by_installed_encoder_rule": 141,
+    "rule": "The installed original Ref2VA node fits a reference VAE window with frame count congruent to 5 modulo 17.",
+    "distinct_authentic_source_frames_retained": 71,
+    "authentic_source_frames_inclusive": [
+      116,
+      186
+    ],
+    "expected_whole_shot_output_frames": 144,
+    "retained_authentic_source_preflight": {
+      "adjacent_native_pairs": 70,
+      "two_wheel_road_motion_pairs": 61,
+      "nonzero_stock_spoke_pairs": 66,
+      "joint_pairs": 57,
+      "joint_same_direction_pairs": 57,
+      "rear_rim_visible_frames": 71,
+      "front_rim_visible_frames": 63,
+      "road_speed_units": "Pixels per source frame at 576x384. Physical speed requires a calibrated scene scale.",
+      "summary": {
+        "rear": {
+          "road_speed_median_abs_px_per_frame": 7.606680550706866,
+          "road_speed_p90_abs_px_per_frame": 8.908958331193416,
+          "independent_spoke_and_road_pairs": 57,
+          "independent_same_direction_pairs": 57
+        },
+        "front": {
+          "road_speed_median_abs_px_per_frame": 8.319987028449404,
+          "road_speed_p90_abs_px_per_frame": 9.091359144866216,
+          "independent_spoke_and_road_pairs": 50,
+          "independent_same_direction_pairs": 50
+        }
+      },
+      "events": [
+        {
+          "source_pair_start": 0,
+          "motion_fit_endpoints": [
+            0,
+            2
+          ],
+          "road_inliers": 200,
+          "road_point_tracks": 229,
+          "median_road_reprojection_error_px": 0.21316435933113098,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                418.5,
+                255.0
+              ],
+              "end_contact_xy": [
+                419.2500305175781,
+                256.5
+              ],
+              "road_relative_px_per_frame": -4.637969028498888,
+              "road_implied_rotation_rad_per_frame": -0.21097336047433218,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                231.0,
+                272.5
+              ],
+              "end_contact_xy": [
+                225.75,
+                273.5
+              ],
+              "road_relative_px_per_frame": -7.590046017582722,
+              "road_implied_rotation_rad_per_frame": -0.22805673512895575,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 1,
+          "motion_fit_endpoints": [
+            0,
+            3
+          ],
+          "road_inliers": 173,
+          "road_point_tracks": 203,
+          "median_road_reprojection_error_px": 0.2260924130678177,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                418.5,
+                255.0
+              ],
+              "end_contact_xy": [
+                419.625,
+                257.25
+              ],
+              "road_relative_px_per_frame": -4.614876358221143,
+              "road_implied_rotation_rad_per_frame": -0.20394286380471116,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                231.0,
+                272.5
+              ],
+              "end_contact_xy": [
+                223.12501525878906,
+                274.0
+              ],
+              "road_relative_px_per_frame": -7.593763468615241,
+              "road_implied_rotation_rad_per_frame": -0.22270649978462764,
+              "measured_spoke_rotation_rad": -0.261799,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 2,
+          "motion_fit_endpoints": [
+            1,
+            4
+          ],
+          "road_inliers": 124,
+          "road_point_tracks": 161,
+          "median_road_reprojection_error_px": 0.14548471570014954,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                418.875,
+                255.75
+              ],
+              "end_contact_xy": [
+                420.0000305175781,
+                258.0
+              ],
+              "road_relative_px_per_frame": -4.73811431253434,
+              "road_implied_rotation_rad_per_frame": -0.20296523896623095,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                228.375,
+                273.0
+              ],
+              "end_contact_xy": [
+                220.5,
+                274.5
+              ],
+              "road_relative_px_per_frame": -7.683686321539128,
+              "road_implied_rotation_rad_per_frame": -0.2219136106400489,
+              "measured_spoke_rotation_rad": -0.261799,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 3,
+          "motion_fit_endpoints": [
+            2,
+            5
+          ],
+          "road_inliers": 139,
+          "road_point_tracks": 171,
+          "median_road_reprojection_error_px": 0.15993623435497284,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                419.2500305175781,
+                256.5
+              ],
+              "end_contact_xy": [
+                420.125,
+                258.5
+              ],
+              "road_relative_px_per_frame": -4.869110055032397,
+              "road_implied_rotation_rad_per_frame": -0.20247271813195955,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                225.75,
+                273.5
+              ],
+              "end_contact_xy": [
+                218.125,
+                274.5
+              ],
+              "road_relative_px_per_frame": -7.65965505864521,
+              "road_implied_rotation_rad_per_frame": -0.2185350191005011,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 4,
+          "motion_fit_endpoints": [
+            3,
+            6
+          ],
+          "road_inliers": 136,
+          "road_point_tracks": 174,
+          "median_road_reprojection_error_px": 0.16728167235851288,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                419.625,
+                257.25
+              ],
+              "end_contact_xy": [
+                420.2500305175781,
+                259.0
+              ],
+              "road_relative_px_per_frame": -4.9597928179129305,
+              "road_implied_rotation_rad_per_frame": -0.201136343033716,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                223.12501525878906,
+                274.0
+              ],
+              "end_contact_xy": [
+                215.74998474121094,
+                274.5
+              ],
+              "road_relative_px_per_frame": -7.62992991795728,
+              "road_implied_rotation_rad_per_frame": -0.2143369800913377,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 5,
+          "motion_fit_endpoints": [
+            4,
+            7
+          ],
+          "road_inliers": 166,
+          "road_point_tracks": 193,
+          "median_road_reprojection_error_px": 0.14329849183559418,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.0000305175781,
+                258.0
+              ],
+              "end_contact_xy": [
+                420.375,
+                259.5
+              ],
+              "road_relative_px_per_frame": -5.019132493455313,
+              "road_implied_rotation_rad_per_frame": -0.20199775021050204,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                220.5,
+                274.5
+              ],
+              "end_contact_xy": [
+                213.37498474121094,
+                274.5
+              ],
+              "road_relative_px_per_frame": -7.477781540502555,
+              "road_implied_rotation_rad_per_frame": -0.20909338574292272,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 6,
+          "motion_fit_endpoints": [
+            5,
+            8
+          ],
+          "road_inliers": 150,
+          "road_point_tracks": 182,
+          "median_road_reprojection_error_px": 0.11593730002641678,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.125,
+                258.5
+              ],
+              "end_contact_xy": [
+                420.5,
+                260.0
+              ],
+              "road_relative_px_per_frame": -5.220459358937806,
+              "road_implied_rotation_rad_per_frame": -0.2105423834179551,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                218.125,
+                274.5
+              ],
+              "end_contact_xy": [
+                211.0,
+                274.5
+              ],
+              "road_relative_px_per_frame": -7.5310983273090875,
+              "road_implied_rotation_rad_per_frame": -0.20986201341836552,
+              "measured_spoke_rotation_rad": -0.261799,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 7,
+          "motion_fit_endpoints": [
+            6,
+            9
+          ],
+          "road_inliers": 144,
+          "road_point_tracks": 176,
+          "median_road_reprojection_error_px": 0.16970860958099365,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.2500305175781,
+                259.0
+              ],
+              "end_contact_xy": [
+                420.625,
+                260.5
+              ],
+              "road_relative_px_per_frame": -5.243463947146618,
+              "road_implied_rotation_rad_per_frame": -0.21177140987849807,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                215.74998474121094,
+                274.5
+              ],
+              "end_contact_xy": [
+                208.625,
+                274.5
+              ],
+              "road_relative_px_per_frame": -7.58772816745639,
+              "road_implied_rotation_rad_per_frame": -0.2116355923211436,
+              "measured_spoke_rotation_rad": -0.261799,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 8,
+          "motion_fit_endpoints": [
+            7,
+            10
+          ],
+          "road_inliers": 172,
+          "road_point_tracks": 208,
+          "median_road_reprojection_error_px": 0.21653714776039124,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.375,
+                259.5
+              ],
+              "end_contact_xy": [
+                420.75,
+                261.0
+              ],
+              "road_relative_px_per_frame": -5.291702929485772,
+              "road_implied_rotation_rad_per_frame": -0.2117638558847841,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                213.37498474121094,
+                274.5
+              ],
+              "end_contact_xy": [
+                206.25,
+                274.5
+              ],
+              "road_relative_px_per_frame": -7.735096722020768,
+              "road_implied_rotation_rad_per_frame": -0.21751257120344983,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 9,
+          "motion_fit_endpoints": [
+            8,
+            11
+          ],
+          "road_inliers": 164,
+          "road_point_tracks": 197,
+          "median_road_reprojection_error_px": 0.20543965697288513,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.5,
+                260.0
+              ],
+              "end_contact_xy": [
+                420.875,
+                261.5
+              ],
+              "road_relative_px_per_frame": -5.361248650879678,
+              "road_implied_rotation_rad_per_frame": -0.21141936085495464,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                211.0,
+                274.5
+              ],
+              "end_contact_xy": [
+                203.875,
+                274.5
+              ],
+              "road_relative_px_per_frame": -7.714599766185315,
+              "road_implied_rotation_rad_per_frame": -0.22187151056641732,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 10,
+          "motion_fit_endpoints": [
+            9,
+            12
+          ],
+          "road_inliers": 174,
+          "road_point_tracks": 202,
+          "median_road_reprojection_error_px": 0.21652954816818237,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.625,
+                260.5
+              ],
+              "end_contact_xy": [
+                421.0,
+                262.0
+              ],
+              "road_relative_px_per_frame": -5.398511404702231,
+              "road_implied_rotation_rad_per_frame": -0.21010717504972276,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                208.625,
+                274.5
+              ],
+              "end_contact_xy": [
+                201.5,
+                274.5
+              ],
+              "road_relative_px_per_frame": -7.788866481431756,
+              "road_implied_rotation_rad_per_frame": -0.23181422771704543,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 11,
+          "motion_fit_endpoints": [
+            10,
+            13
+          ],
+          "road_inliers": 172,
+          "road_point_tracks": 196,
+          "median_road_reprojection_error_px": 0.23520614206790924,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.75,
+                261.0
+              ],
+              "end_contact_xy": [
+                421.125,
+                262.5
+              ],
+              "road_relative_px_per_frame": -5.4866794466159625,
+              "road_implied_rotation_rad_per_frame": -0.2099803702579632,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                206.25,
+                274.5
+              ],
+              "end_contact_xy": [
+                199.125,
+                274.5
+              ],
+              "road_relative_px_per_frame": -7.850370029945323,
+              "road_implied_rotation_rad_per_frame": -0.24053526001405046,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 12,
+          "motion_fit_endpoints": [
+            11,
+            14
+          ],
+          "road_inliers": 190,
+          "road_point_tracks": 212,
+          "median_road_reprojection_error_px": 0.10770753026008606,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.875,
+                261.5
+              ],
+              "end_contact_xy": [
+                421.25,
+                263.0
+              ],
+              "road_relative_px_per_frame": -5.585664320381788,
+              "road_implied_rotation_rad_per_frame": -0.20965445362407478,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                203.875,
+                274.5
+              ],
+              "end_contact_xy": [
+                196.75,
+                274.5
+              ],
+              "road_relative_px_per_frame": -7.924663119668176,
+              "road_implied_rotation_rad_per_frame": -0.245645584996282,
+              "measured_spoke_rotation_rad": -0.261799,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 13,
+          "motion_fit_endpoints": [
+            12,
+            15
+          ],
+          "road_inliers": 187,
+          "road_point_tracks": 216,
+          "median_road_reprojection_error_px": 0.19489385187625885,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                421.0,
+                262.0
+              ],
+              "end_contact_xy": [
+                421.375,
+                263.5
+              ],
+              "road_relative_px_per_frame": -5.610810125640355,
+              "road_implied_rotation_rad_per_frame": -0.20679227814651194,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                201.5,
+                274.5
+              ],
+              "end_contact_xy": [
+                194.375,
+                274.5
+              ],
+              "road_relative_px_per_frame": -7.936934493270775,
+              "road_implied_rotation_rad_per_frame": -0.24471070553017463,
+              "measured_spoke_rotation_rad": -0.261799,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 14,
+          "motion_fit_endpoints": [
+            13,
+            16
+          ],
+          "road_inliers": 158,
+          "road_point_tracks": 186,
+          "median_road_reprojection_error_px": 0.23355922102928162,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                421.125,
+                262.5
+              ],
+              "end_contact_xy": [
+                421.5,
+                264.0
+              ],
+              "road_relative_px_per_frame": -5.724111591622368,
+              "road_implied_rotation_rad_per_frame": -0.21071904251509257,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                199.125,
+                274.5
+              ],
+              "end_contact_xy": [
+                192.0,
+                274.5
+              ],
+              "road_relative_px_per_frame": -8.042995557664259,
+              "road_implied_rotation_rad_per_frame": -0.24594092179518515,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 15,
+          "motion_fit_endpoints": [
+            14,
+            17
+          ],
+          "road_inliers": 151,
+          "road_point_tracks": 181,
+          "median_road_reprojection_error_px": 0.2045382857322693,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                421.25,
+                263.0
+              ],
+              "end_contact_xy": [
+                421.2499694824219,
+                264.625
+              ],
+              "road_relative_px_per_frame": -5.891194366981253,
+              "road_implied_rotation_rad_per_frame": -0.2215461129470818,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                196.75,
+                274.5
+              ],
+              "end_contact_xy": [
+                189.125,
+                274.75
+              ],
+              "road_relative_px_per_frame": -8.214031279301402,
+              "road_implied_rotation_rad_per_frame": -0.25275195719041094,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 16,
+          "motion_fit_endpoints": [
+            15,
+            18
+          ],
+          "road_inliers": 169,
+          "road_point_tracks": 200,
+          "median_road_reprojection_error_px": 0.2019795924425125,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                421.375,
+                263.5
+              ],
+              "end_contact_xy": [
+                421.0,
+                265.25
+              ],
+              "road_relative_px_per_frame": -6.0853713292855405,
+              "road_implied_rotation_rad_per_frame": -0.23179951980152055,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                194.375,
+                274.5
+              ],
+              "end_contact_xy": [
+                186.25,
+                275.0
+              ],
+              "road_relative_px_per_frame": -8.454197189851154,
+              "road_implied_rotation_rad_per_frame": -0.2647209158337375,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 17,
+          "motion_fit_endpoints": [
+            16,
+            19
+          ],
+          "road_inliers": 189,
+          "road_point_tracks": 210,
+          "median_road_reprojection_error_px": 0.26560595631599426,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                421.5,
+                264.0
+              ],
+              "end_contact_xy": [
+                420.75,
+                265.875
+              ],
+              "road_relative_px_per_frame": -6.240599299054597,
+              "road_implied_rotation_rad_per_frame": -0.23397253355513956,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                192.0,
+                274.5
+              ],
+              "end_contact_xy": [
+                183.37498474121094,
+                275.25
+              ],
+              "road_relative_px_per_frame": -8.664101952431853,
+              "road_implied_rotation_rad_per_frame": -0.2742024732554151,
+              "measured_spoke_rotation_rad": -0.261799,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 18,
+          "motion_fit_endpoints": [
+            17,
+            20
+          ],
+          "road_inliers": 154,
+          "road_point_tracks": 181,
+          "median_road_reprojection_error_px": 0.25222665071487427,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                421.2499694824219,
+                264.625
+              ],
+              "end_contact_xy": [
+                420.5000305175781,
+                266.5
+              ],
+              "road_relative_px_per_frame": -6.279004353071997,
+              "road_implied_rotation_rad_per_frame": -0.23141103395403387,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                189.125,
+                274.75
+              ],
+              "end_contact_xy": [
+                180.5,
+                275.5
+              ],
+              "road_relative_px_per_frame": -8.762620844042205,
+              "road_implied_rotation_rad_per_frame": -0.2798038853454216,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 19,
+          "motion_fit_endpoints": [
+            18,
+            21
+          ],
+          "road_inliers": 172,
+          "road_point_tracks": 185,
+          "median_road_reprojection_error_px": 0.1232002004981041,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                421.0,
+                265.25
+              ],
+              "end_contact_xy": [
+                420.25,
+                267.125
+              ],
+              "road_relative_px_per_frame": -6.445603978775638,
+              "road_implied_rotation_rad_per_frame": -0.23598914233782084,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                186.25,
+                275.0
+              ],
+              "end_contact_xy": [
+                177.62501525878906,
+                275.75
+              ],
+              "road_relative_px_per_frame": -9.00084809921345,
+              "road_implied_rotation_rad_per_frame": -0.28737584035485936,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 20,
+          "motion_fit_endpoints": [
+            19,
+            22
+          ],
+          "road_inliers": 153,
+          "road_point_tracks": 179,
+          "median_road_reprojection_error_px": 0.24702918529510498,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.75,
+                265.875
+              ],
+              "end_contact_xy": [
+                420.0,
+                267.75
+              ],
+              "road_relative_px_per_frame": -6.527703063859161,
+              "road_implied_rotation_rad_per_frame": -0.23864309139161186,
+              "measured_spoke_rotation_rad": -0.261799,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                183.37498474121094,
+                275.25
+              ],
+              "end_contact_xy": [
+                174.75,
+                276.0
+              ],
+              "road_relative_px_per_frame": -8.821387944221463,
+              "road_implied_rotation_rad_per_frame": -0.27770194358636313,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 21,
+          "motion_fit_endpoints": [
+            20,
+            23
+          ],
+          "road_inliers": 171,
+          "road_point_tracks": 197,
+          "median_road_reprojection_error_px": 0.27000564336776733,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.5000305175781,
+                266.5
+              ],
+              "end_contact_xy": [
+                419.75,
+                268.375
+              ],
+              "road_relative_px_per_frame": -6.606963259642413,
+              "road_implied_rotation_rad_per_frame": -0.24030988971256925,
+              "measured_spoke_rotation_rad": -0.261799,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                180.5,
+                275.5
+              ],
+              "end_contact_xy": [
+                171.875,
+                276.25
+              ],
+              "road_relative_px_per_frame": -8.894865503723887,
+              "road_implied_rotation_rad_per_frame": -0.27466474132124225,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 22,
+          "motion_fit_endpoints": [
+            21,
+            24
+          ],
+          "road_inliers": 137,
+          "road_point_tracks": 179,
+          "median_road_reprojection_error_px": 0.24848666787147522,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.25,
+                267.125
+              ],
+              "end_contact_xy": [
+                419.4999694824219,
+                269.0
+              ],
+              "road_relative_px_per_frame": -6.628629679173937,
+              "road_implied_rotation_rad_per_frame": -0.23619235299704758,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                177.62501525878906,
+                275.75
+              ],
+              "end_contact_xy": [
+                168.99998474121094,
+                276.5
+              ],
+              "road_relative_px_per_frame": -8.957561388059021,
+              "road_implied_rotation_rad_per_frame": -0.27212900988429345,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 23,
+          "motion_fit_endpoints": [
+            22,
+            25
+          ],
+          "road_inliers": 127,
+          "road_point_tracks": 163,
+          "median_road_reprojection_error_px": 0.23152104020118713,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                420.0,
+                267.75
+              ],
+              "end_contact_xy": [
+                419.25,
+                269.625
+              ],
+              "road_relative_px_per_frame": -6.730603208765384,
+              "road_implied_rotation_rad_per_frame": -0.23238289639803436,
+              "measured_spoke_rotation_rad": -0.261799,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                174.75,
+                276.0
+              ],
+              "end_contact_xy": [
+                166.12501525878906,
+                276.75
+              ],
+              "road_relative_px_per_frame": -9.057143490166695,
+              "road_implied_rotation_rad_per_frame": -0.2712580935547935,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 24,
+          "motion_fit_endpoints": [
+            23,
+            26
+          ],
+          "road_inliers": 130,
+          "road_point_tracks": 171,
+          "median_road_reprojection_error_px": 0.15960505604743958,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                419.75,
+                268.375
+              ],
+              "end_contact_xy": [
+                419.0,
+                270.25
+              ],
+              "road_relative_px_per_frame": -6.744023346394386,
+              "road_implied_rotation_rad_per_frame": -0.228368650014091,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                171.875,
+                276.25
+              ],
+              "end_contact_xy": [
+                163.25001525878906,
+                277.0
+              ],
+              "road_relative_px_per_frame": -9.464963558701925,
+              "road_implied_rotation_rad_per_frame": -0.27625171386057074,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 25,
+          "motion_fit_endpoints": [
+            24,
+            27
+          ],
+          "road_inliers": 118,
+          "road_point_tracks": 170,
+          "median_road_reprojection_error_px": 0.22671931982040405,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                419.4999694824219,
+                269.0
+              ],
+              "end_contact_xy": [
+                418.7500305175781,
+                270.875
+              ],
+              "road_relative_px_per_frame": -6.885859429080974,
+              "road_implied_rotation_rad_per_frame": -0.23201547726012028,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                168.99998474121094,
+                276.5
+              ],
+              "end_contact_xy": [
+                160.375,
+                277.25
+              ],
+              "road_relative_px_per_frame": -9.091359144866216,
+              "road_implied_rotation_rad_per_frame": -0.2538033635124266,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 26,
+          "motion_fit_endpoints": [
+            25,
+            28
+          ],
+          "road_inliers": 110,
+          "road_point_tracks": 152,
+          "median_road_reprojection_error_px": 0.2600560188293457,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                419.25,
+                269.625
+              ],
+              "end_contact_xy": [
+                418.5,
+                271.5
+              ],
+              "road_relative_px_per_frame": -6.921178576122319,
+              "road_implied_rotation_rad_per_frame": -0.23162123821379196,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                166.12501525878906,
+                276.75
+              ],
+              "end_contact_xy": [
+                157.5,
+                277.5
+              ],
+              "road_relative_px_per_frame": -9.191208875460203,
+              "road_implied_rotation_rad_per_frame": -0.24421773939122413,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 27,
+          "motion_fit_endpoints": [
+            26,
+            29
+          ],
+          "road_inliers": 101,
+          "road_point_tracks": 153,
+          "median_road_reprojection_error_px": 0.25666549801826477,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                419.0,
+                270.25
+              ],
+              "end_contact_xy": [
+                417.7499694824219,
+                272.0
+              ],
+              "road_relative_px_per_frame": -7.180173288941119,
+              "road_implied_rotation_rad_per_frame": -0.23526710268025317,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                163.25001525878906,
+                277.0
+              ],
+              "end_contact_xy": [
+                155.62501525878906,
+                277.25
+              ],
+              "road_relative_px_per_frame": -8.829366142598575,
+              "road_implied_rotation_rad_per_frame": -0.22606176930377084,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 28,
+          "motion_fit_endpoints": [
+            27,
+            30
+          ],
+          "road_inliers": 114,
+          "road_point_tracks": 161,
+          "median_road_reprojection_error_px": 0.15085002779960632,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                418.7500305175781,
+                270.875
+              ],
+              "end_contact_xy": [
+                417.0000305175781,
+                272.5
+              ],
+              "road_relative_px_per_frame": -7.437911276509411,
+              "road_implied_rotation_rad_per_frame": -0.23614336417777618,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                160.375,
+                277.25
+              ],
+              "end_contact_xy": [
+                153.75,
+                277.0
+              ],
+              "road_relative_px_per_frame": -8.992212694768659,
+              "road_implied_rotation_rad_per_frame": -0.22555952801637988,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 29,
+          "motion_fit_endpoints": [
+            28,
+            31
+          ],
+          "road_inliers": 89,
+          "road_point_tracks": 144,
+          "median_road_reprojection_error_px": 0.210212841629982,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                418.5,
+                271.5
+              ],
+              "end_contact_xy": [
+                416.25,
+                273.0
+              ],
+              "road_relative_px_per_frame": -7.646636236964621,
+              "road_implied_rotation_rad_per_frame": -0.23567927791854248,
+              "measured_spoke_rotation_rad": -0.174533,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                157.5,
+                277.5
+              ],
+              "end_contact_xy": [
+                151.87498474121094,
+                276.75
+              ],
+              "road_relative_px_per_frame": -8.319987028449404,
+              "road_implied_rotation_rad_per_frame": -0.21029319732550086,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 30,
+          "motion_fit_endpoints": [
+            29,
+            32
+          ],
+          "road_inliers": 65,
+          "road_point_tracks": 109,
+          "median_road_reprojection_error_px": 0.17818503081798553,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                417.7499694824219,
+                272.0
+              ],
+              "end_contact_xy": [
+                415.5,
+                273.5
+              ],
+              "road_relative_px_per_frame": -7.709428724171842,
+              "road_implied_rotation_rad_per_frame": -0.23169397748772078,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                155.62501525878906,
+                277.25
+              ],
+              "end_contact_xy": [
+                149.99998474121094,
+                276.5
+              ],
+              "road_relative_px_per_frame": -8.706615599301086,
+              "road_implied_rotation_rad_per_frame": -0.22497799295092177,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 31,
+          "motion_fit_endpoints": [
+            30,
+            33
+          ],
+          "road_inliers": 68,
+          "road_point_tracks": 122,
+          "median_road_reprojection_error_px": 0.2834928631782532,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                417.0000305175781,
+                272.5
+              ],
+              "end_contact_xy": [
+                414.75,
+                274.0
+              ],
+              "road_relative_px_per_frame": -7.606680550706866,
+              "road_implied_rotation_rad_per_frame": -0.2264276098985126,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                153.75,
+                277.0
+              ],
+              "end_contact_xy": [
+                148.125,
+                276.25
+              ],
+              "road_relative_px_per_frame": -8.815205348463467,
+              "road_implied_rotation_rad_per_frame": -0.23445066577053256,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 32,
+          "motion_fit_endpoints": [
+            31,
+            34
+          ],
+          "road_inliers": 65,
+          "road_point_tracks": 111,
+          "median_road_reprojection_error_px": 0.28265392780303955,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                416.25,
+                273.0
+              ],
+              "end_contact_xy": [
+                414.0,
+                274.5
+              ],
+              "road_relative_px_per_frame": -7.594384525072269,
+              "road_implied_rotation_rad_per_frame": -0.22753729766668543,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                151.87498474121094,
+                276.75
+              ],
+              "end_contact_xy": [
+                146.25,
+                276.0
+              ],
+              "road_relative_px_per_frame": -8.994151497502717,
+              "road_implied_rotation_rad_per_frame": -0.2443271233342993,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 33,
+          "motion_fit_endpoints": [
+            32,
+            35
+          ],
+          "road_inliers": 72,
+          "road_point_tracks": 126,
+          "median_road_reprojection_error_px": 0.2834666967391968,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                415.5,
+                273.5
+              ],
+              "end_contact_xy": [
+                413.25,
+                275.0
+              ],
+              "road_relative_px_per_frame": -7.7855806744168445,
+              "road_implied_rotation_rad_per_frame": -0.2351685667844635,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                149.99998474121094,
+                276.5
+              ],
+              "end_contact_xy": [
+                144.375,
+                275.75
+              ],
+              "road_relative_px_per_frame": -9.149932485950552,
+              "road_implied_rotation_rad_per_frame": -0.24975795493739192,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 34,
+          "motion_fit_endpoints": [
+            33,
+            36
+          ],
+          "road_inliers": 60,
+          "road_point_tracks": 108,
+          "median_road_reprojection_error_px": 0.31273534893989563,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                414.75,
+                274.0
+              ],
+              "end_contact_xy": [
+                412.5,
+                275.5
+              ],
+              "road_relative_px_per_frame": -7.791750490667482,
+              "road_implied_rotation_rad_per_frame": -0.23602920469295272,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                148.125,
+                276.25
+              ],
+              "end_contact_xy": [
+                142.50001525878906,
+                275.5
+              ],
+              "road_relative_px_per_frame": -9.079595383483811,
+              "road_implied_rotation_rad_per_frame": -0.24595843215643343,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 35,
+          "motion_fit_endpoints": [
+            34,
+            37
+          ],
+          "road_inliers": 82,
+          "road_point_tracks": 135,
+          "median_road_reprojection_error_px": 0.3233013451099396,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                414.0,
+                274.5
+              ],
+              "end_contact_xy": [
+                411.75,
+                276.0
+              ],
+              "road_relative_px_per_frame": -7.864822901728215,
+              "road_implied_rotation_rad_per_frame": -0.23800081203972392,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                146.25,
+                276.0
+              ],
+              "end_contact_xy": [
+                140.62498474121094,
+                275.25
+              ],
+              "road_relative_px_per_frame": -9.247789055019734,
+              "road_implied_rotation_rad_per_frame": -0.2494324468178735,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 36,
+          "motion_fit_endpoints": [
+            35,
+            38
+          ],
+          "road_inliers": 94,
+          "road_point_tracks": 133,
+          "median_road_reprojection_error_px": 0.16146796941757202,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                413.25,
+                275.0
+              ],
+              "end_contact_xy": [
+                411.0,
+                276.5
+              ],
+              "road_relative_px_per_frame": -8.0387159656201,
+              "road_implied_rotation_rad_per_frame": -0.24282792675078788,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                144.375,
+                275.75
+              ],
+              "end_contact_xy": [
+                138.74998474121094,
+                275.0
+              ],
+              "road_relative_px_per_frame": -9.11655697259268,
+              "road_implied_rotation_rad_per_frame": -0.24760971937796758,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 37,
+          "motion_fit_endpoints": [
+            36,
+            39
+          ],
+          "road_inliers": 94,
+          "road_point_tracks": 132,
+          "median_road_reprojection_error_px": 0.1692422777414322,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                412.5,
+                275.5
+              ],
+              "end_contact_xy": [
+                410.25,
+                277.0
+              ],
+              "road_relative_px_per_frame": -8.004075146235552,
+              "road_implied_rotation_rad_per_frame": -0.2410724343816617,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                142.50001525878906,
+                275.5
+              ],
+              "end_contact_xy": [
+                136.87498474121094,
+                274.75
+              ],
+              "road_relative_px_per_frame": -9.048709038725173,
+              "road_implied_rotation_rad_per_frame": -0.24853014068179277,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 38,
+          "motion_fit_endpoints": [
+            37,
+            40
+          ],
+          "road_inliers": 70,
+          "road_point_tracks": 113,
+          "median_road_reprojection_error_px": 0.31899210810661316,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                411.75,
+                276.0
+              ],
+              "end_contact_xy": [
+                409.5,
+                277.5
+              ],
+              "road_relative_px_per_frame": -7.87450768970493,
+              "road_implied_rotation_rad_per_frame": -0.23550285022943074,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                140.62498474121094,
+                275.25
+              ],
+              "end_contact_xy": [
+                134.99998474121094,
+                274.5
+              ],
+              "road_relative_px_per_frame": -9.25610384531615,
+              "road_implied_rotation_rad_per_frame": -0.2571569197962206,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 39,
+          "motion_fit_endpoints": [
+            38,
+            41
+          ],
+          "road_inliers": 71,
+          "road_point_tracks": 118,
+          "median_road_reprojection_error_px": 0.38004302978515625,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                411.0,
+                276.5
+              ],
+              "end_contact_xy": [
+                408.875,
+                278.0
+              ],
+              "road_relative_px_per_frame": -7.90793047581598,
+              "road_implied_rotation_rad_per_frame": -0.2335159299492894,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                138.74998474121094,
+                275.0
+              ],
+              "end_contact_xy": [
+                133.87498474121094,
+                274.25
+              ],
+              "road_relative_px_per_frame": -8.946844263090131,
+              "road_implied_rotation_rad_per_frame": -0.2511437911019731,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 40,
+          "motion_fit_endpoints": [
+            39,
+            42
+          ],
+          "road_inliers": 82,
+          "road_point_tracks": 128,
+          "median_road_reprojection_error_px": 0.19026541709899902,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                410.25,
+                277.0
+              ],
+              "end_contact_xy": [
+                408.25,
+                278.5
+              ],
+              "road_relative_px_per_frame": -8.013801442697305,
+              "road_implied_rotation_rad_per_frame": -0.23317047198498916,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                136.87498474121094,
+                274.75
+              ],
+              "end_contact_xy": [
+                132.74998474121094,
+                274.0
+              ],
+              "road_relative_px_per_frame": -8.72297917064637,
+              "road_implied_rotation_rad_per_frame": -0.2468416220471157,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 41,
+          "motion_fit_endpoints": [
+            40,
+            43
+          ],
+          "road_inliers": 88,
+          "road_point_tracks": 135,
+          "median_road_reprojection_error_px": 0.2835254669189453,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                409.5,
+                277.5
+              ],
+              "end_contact_xy": [
+                407.625,
+                279.0
+              ],
+              "road_relative_px_per_frame": -8.076749652524477,
+              "road_implied_rotation_rad_per_frame": -0.23216919064689145,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                134.99998474121094,
+                274.5
+              ],
+              "end_contact_xy": [
+                131.62498474121094,
+                273.75
+              ],
+              "road_relative_px_per_frame": -8.6308558808228,
+              "road_implied_rotation_rad_per_frame": -0.24564647495908631,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 42,
+          "motion_fit_endpoints": [
+            41,
+            44
+          ],
+          "road_inliers": 85,
+          "road_point_tracks": 136,
+          "median_road_reprojection_error_px": 0.33191239833831787,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                408.875,
+                278.0
+              ],
+              "end_contact_xy": [
+                407.0,
+                279.5
+              ],
+              "road_relative_px_per_frame": -8.076550680312945,
+              "road_implied_rotation_rad_per_frame": -0.22927880448899315,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                133.87498474121094,
+                274.25
+              ],
+              "end_contact_xy": [
+                130.50001525878906,
+                273.5
+              ],
+              "road_relative_px_per_frame": -8.668256428453995,
+              "road_implied_rotation_rad_per_frame": -0.24701922762771647,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 52,
+          "motion_fit_endpoints": [
+            51,
+            54
+          ],
+          "road_inliers": 94,
+          "road_point_tracks": 115,
+          "median_road_reprojection_error_px": 0.24396803975105286,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                402.625,
+                283.0
+              ],
+              "end_contact_xy": [
+                399.5,
+                284.0
+              ],
+              "road_relative_px_per_frame": -8.729779951138651,
+              "road_implied_rotation_rad_per_frame": -0.25462037569040685,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                122.625,
+                271.75
+              ],
+              "end_contact_xy": [
+                120.49999237060547,
+                270.75
+              ],
+              "road_relative_px_per_frame": -8.594184098267634,
+              "road_implied_rotation_rad_per_frame": -0.2479774937738879,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 53,
+          "motion_fit_endpoints": [
+            52,
+            55
+          ],
+          "road_inliers": 112,
+          "road_point_tracks": 136,
+          "median_road_reprojection_error_px": 0.23055994510650635,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                402.0,
+                283.5
+              ],
+              "end_contact_xy": [
+                398.25,
+                284.25
+              ],
+              "road_relative_px_per_frame": -8.931292258895517,
+              "road_implied_rotation_rad_per_frame": -0.2602158642150993,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                121.50000762939453,
+                271.5
+              ],
+              "end_contact_xy": [
+                120.0,
+                270.375
+              ],
+              "road_relative_px_per_frame": -8.353541663150104,
+              "road_implied_rotation_rad_per_frame": -0.24873160305688732,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            }
+          }
+        },
+        {
+          "source_pair_start": 54,
+          "motion_fit_endpoints": [
+            53,
+            56
+          ],
+          "road_inliers": 108,
+          "road_point_tracks": 127,
+          "median_road_reprojection_error_px": 0.30008429288864136,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                400.75,
+                283.75
+              ],
+              "end_contact_xy": [
+                397.0,
+                284.5
+              ],
+              "road_relative_px_per_frame": -8.885394693783578,
+              "road_implied_rotation_rad_per_frame": -0.2576113402398743,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                121.0,
+                271.125
+              ],
+              "end_contact_xy": [
+                119.5,
+                270.0
+              ],
+              "road_relative_px_per_frame": -8.313686245326421,
+              "road_implied_rotation_rad_per_frame": -0.25419222972951044,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 55,
+          "motion_fit_endpoints": [
+            54,
+            57
+          ],
+          "road_inliers": 111,
+          "road_point_tracks": 134,
+          "median_road_reprojection_error_px": 0.27676600217819214,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                399.5,
+                284.0
+              ],
+              "end_contact_xy": [
+                395.75,
+                284.75
+              ],
+              "road_relative_px_per_frame": -9.219270803465454,
+              "road_implied_rotation_rad_per_frame": -0.26500502872223386,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                120.49999237060547,
+                270.75
+              ],
+              "end_contact_xy": [
+                119.0,
+                269.625
+              ],
+              "road_relative_px_per_frame": -8.293987476399076,
+              "road_implied_rotation_rad_per_frame": -0.25920480050472666,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 56,
+          "motion_fit_endpoints": [
+            55,
+            58
+          ],
+          "road_inliers": 104,
+          "road_point_tracks": 132,
+          "median_road_reprojection_error_px": 0.21403858065605164,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                398.25,
+                284.25
+              ],
+              "end_contact_xy": [
+                394.5,
+                285.0
+              ],
+              "road_relative_px_per_frame": -8.919180181700069,
+              "road_implied_rotation_rad_per_frame": -0.2529058632010953,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                120.0,
+                270.375
+              ],
+              "end_contact_xy": [
+                118.5,
+                269.25
+              ],
+              "road_relative_px_per_frame": -8.270861687443771,
+              "road_implied_rotation_rad_per_frame": -0.2618086505685138,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 57,
+          "motion_fit_endpoints": [
+            56,
+            59
+          ],
+          "road_inliers": 106,
+          "road_point_tracks": 132,
+          "median_road_reprojection_error_px": 0.23754781484603882,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                397.0,
+                284.5
+              ],
+              "end_contact_xy": [
+                393.25,
+                285.25
+              ],
+              "road_relative_px_per_frame": -8.908958331193416,
+              "road_implied_rotation_rad_per_frame": -0.2478353372296592,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                119.5,
+                270.0
+              ],
+              "end_contact_xy": [
+                118.0,
+                268.875
+              ],
+              "road_relative_px_per_frame": -8.26909961060995,
+              "road_implied_rotation_rad_per_frame": -0.26189919810145323,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 58,
+          "motion_fit_endpoints": [
+            57,
+            60
+          ],
+          "road_inliers": 99,
+          "road_point_tracks": 134,
+          "median_road_reprojection_error_px": 0.23038382828235626,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                395.75,
+                284.75
+              ],
+              "end_contact_xy": [
+                392.0,
+                285.5
+              ],
+              "road_relative_px_per_frame": -8.909099118727516,
+              "road_implied_rotation_rad_per_frame": -0.24332327711700355,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                119.0,
+                269.625
+              ],
+              "end_contact_xy": [
+                117.5,
+                268.5
+              ],
+              "road_relative_px_per_frame": -8.164170908531252,
+              "road_implied_rotation_rad_per_frame": -0.2567712429376779,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 59,
+          "motion_fit_endpoints": [
+            58,
+            61
+          ],
+          "road_inliers": 83,
+          "road_point_tracks": 105,
+          "median_road_reprojection_error_px": 0.24896851181983948,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                394.5,
+                285.0
+              ],
+              "end_contact_xy": [
+                390.75,
+                285.75
+              ],
+              "road_relative_px_per_frame": -8.932441533950211,
+              "road_implied_rotation_rad_per_frame": -0.24433129130094955,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                118.5,
+                269.25
+              ],
+              "end_contact_xy": [
+                117.0,
+                268.125
+              ],
+              "road_relative_px_per_frame": -8.27391644830105,
+              "road_implied_rotation_rad_per_frame": -0.25966227328523245,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 60,
+          "motion_fit_endpoints": [
+            59,
+            62
+          ],
+          "road_inliers": 102,
+          "road_point_tracks": 141,
+          "median_road_reprojection_error_px": 0.2479667216539383,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                393.25,
+                285.25
+              ],
+              "end_contact_xy": [
+                389.5,
+                286.0
+              ],
+              "road_relative_px_per_frame": -8.867229579596726,
+              "road_implied_rotation_rad_per_frame": -0.2517345416668161,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                118.0,
+                268.875
+              ],
+              "end_contact_xy": [
+                116.5,
+                267.75
+              ],
+              "road_relative_px_per_frame": -8.319824689293046,
+              "road_implied_rotation_rad_per_frame": -0.26320838432466703,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 61,
+          "motion_fit_endpoints": [
+            60,
+            63
+          ],
+          "road_inliers": 104,
+          "road_point_tracks": 127,
+          "median_road_reprojection_error_px": 0.21010741591453552,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                392.0,
+                285.5
+              ],
+              "end_contact_xy": [
+                388.25,
+                286.25
+              ],
+              "road_relative_px_per_frame": -8.93099206891471,
+              "road_implied_rotation_rad_per_frame": -0.2677886076783577,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                117.5,
+                268.5
+              ],
+              "end_contact_xy": [
+                115.99999237060547,
+                267.375
+              ],
+              "road_relative_px_per_frame": -8.367815331074224,
+              "road_implied_rotation_rad_per_frame": -0.2669921168467055,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 62,
+          "motion_fit_endpoints": [
+            61,
+            64
+          ],
+          "road_inliers": 99,
+          "road_point_tracks": 126,
+          "median_road_reprojection_error_px": 0.3871780037879944,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                390.75,
+                285.75
+              ],
+              "end_contact_xy": [
+                387.0,
+                286.5
+              ],
+              "road_relative_px_per_frame": -8.473452401393986,
+              "road_implied_rotation_rad_per_frame": -0.2615760562854788,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                117.0,
+                268.125
+              ],
+              "end_contact_xy": [
+                115.5,
+                267.0
+              ],
+              "road_relative_px_per_frame": -8.567202545980757,
+              "road_implied_rotation_rad_per_frame": -0.2727816831125568,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 63,
+          "motion_fit_endpoints": [
+            62,
+            65
+          ],
+          "road_inliers": 110,
+          "road_point_tracks": 152,
+          "median_road_reprojection_error_px": 0.3257126212120056,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                389.5,
+                286.0
+              ],
+              "end_contact_xy": [
+                386.4544982910156,
+                286.9090881347656
+              ],
+              "road_relative_px_per_frame": -8.249342724903808,
+              "road_implied_rotation_rad_per_frame": -0.2512423379777173,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                116.5,
+                267.75
+              ],
+              "end_contact_xy": [
+                116.45453643798828,
+                266.8636474609375
+              ],
+              "road_relative_px_per_frame": -8.125652274736346,
+              "road_implied_rotation_rad_per_frame": -0.25591667052528705,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 64,
+          "motion_fit_endpoints": [
+            63,
+            66
+          ],
+          "road_inliers": 108,
+          "road_point_tracks": 139,
+          "median_road_reprojection_error_px": 0.27251094579696655,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                388.25,
+                286.25
+              ],
+              "end_contact_xy": [
+                385.9090881347656,
+                287.31817626953125
+              ],
+              "road_relative_px_per_frame": -8.096509009140359,
+              "road_implied_rotation_rad_per_frame": -0.23930336650175474,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                115.99999237060547,
+                267.375
+              ],
+              "end_contact_xy": [
+                117.40908813476562,
+                266.7272644042969
+              ],
+              "road_relative_px_per_frame": -7.722938216723627,
+              "road_implied_rotation_rad_per_frame": -0.243018802526023,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 65,
+          "motion_fit_endpoints": [
+            64,
+            67
+          ],
+          "road_inliers": 133,
+          "road_point_tracks": 156,
+          "median_road_reprojection_error_px": 0.12180472165346146,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                387.0,
+                286.5
+              ],
+              "end_contact_xy": [
+                385.3636474609375,
+                287.7272644042969
+              ],
+              "road_relative_px_per_frame": -8.385008712997415,
+              "road_implied_rotation_rad_per_frame": -0.24093056769696167,
+              "measured_spoke_rotation_rad": null,
+              "spoke_direction_matches": null
+            },
+            "front": {
+              "start_contact_xy": [
+                115.5,
+                267.0
+              ],
+              "end_contact_xy": [
+                118.36363983154297,
+                266.5909118652344
+              ],
+              "road_relative_px_per_frame": -7.049718757744684,
+              "road_implied_rotation_rad_per_frame": -0.2239221731480653,
+              "measured_spoke_rotation_rad": -0.261799,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 66,
+          "motion_fit_endpoints": [
+            65,
+            68
+          ],
+          "road_inliers": 118,
+          "road_point_tracks": 146,
+          "median_road_reprojection_error_px": 0.2773324251174927,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                386.4544982910156,
+                286.9090881347656
+              ],
+              "end_contact_xy": [
+                384.81817626953125,
+                288.1363525390625
+              ],
+              "road_relative_px_per_frame": -7.944903656280026,
+              "road_implied_rotation_rad_per_frame": -0.223451379191578,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                116.45453643798828,
+                266.8636474609375
+              ],
+              "end_contact_xy": [
+                119.31818389892578,
+                266.4545593261719
+              ],
+              "road_relative_px_per_frame": -7.297448127082145,
+              "road_implied_rotation_rad_per_frame": -0.23261078840435712,
+              "measured_spoke_rotation_rad": -0.261799,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 67,
+          "motion_fit_endpoints": [
+            66,
+            69
+          ],
+          "road_inliers": 100,
+          "road_point_tracks": 115,
+          "median_road_reprojection_error_px": 0.20363113284111023,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                385.9090881347656,
+                287.31817626953125
+              ],
+              "end_contact_xy": [
+                384.2727355957031,
+                288.5454406738281
+              ],
+              "road_relative_px_per_frame": -7.849619837017208,
+              "road_implied_rotation_rad_per_frame": -0.21829848742655614,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                117.40908813476562,
+                266.7272644042969
+              ],
+              "end_contact_xy": [
+                120.2727279663086,
+                266.31817626953125
+              ],
+              "road_relative_px_per_frame": -7.247409383617161,
+              "road_implied_rotation_rad_per_frame": -0.22631908135675657,
+              "measured_spoke_rotation_rad": -0.261799,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 68,
+          "motion_fit_endpoints": [
+            67,
+            70
+          ],
+          "road_inliers": 96,
+          "road_point_tracks": 111,
+          "median_road_reprojection_error_px": 0.1774517297744751,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                385.3636474609375,
+                287.7272644042969
+              ],
+              "end_contact_xy": [
+                383.7272644042969,
+                288.9545593261719
+              ],
+              "road_relative_px_per_frame": -7.775463508282816,
+              "road_implied_rotation_rad_per_frame": -0.21766602526296183,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                118.36363983154297,
+                266.5909118652344
+              ],
+              "end_contact_xy": [
+                121.2272720336914,
+                266.18182373046875
+              ],
+              "road_relative_px_per_frame": -7.254874000884016,
+              "road_implied_rotation_rad_per_frame": -0.21979967055759653,
+              "measured_spoke_rotation_rad": -0.261799,
+              "spoke_direction_matches": true
+            }
+          }
+        },
+        {
+          "source_pair_start": 69,
+          "motion_fit_endpoints": [
+            68,
+            70
+          ],
+          "road_inliers": 138,
+          "road_point_tracks": 153,
+          "median_road_reprojection_error_px": 0.28872835636138916,
+          "wheels": {
+            "rear": {
+              "start_contact_xy": [
+                384.81817626953125,
+                288.1363525390625
+              ],
+              "end_contact_xy": [
+                383.7272644042969,
+                288.9545593261719
+              ],
+              "road_relative_px_per_frame": -8.496394425653202,
+              "road_implied_rotation_rad_per_frame": -0.24265902405190778,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            },
+            "front": {
+              "start_contact_xy": [
+                119.31818389892578,
+                266.4545593261719
+              ],
+              "end_contact_xy": [
+                121.2272720336914,
+                266.18182373046875
+              ],
+              "road_relative_px_per_frame": -7.4886706826972045,
+              "road_implied_rotation_rad_per_frame": -0.2230393281532443,
+              "measured_spoke_rotation_rad": -0.218166,
+              "spoke_direction_matches": true
+            }
+          }
+        }
+      ]
+    },
+    "generated_motion_results_are_independently_measured": true
+  },
+  "original_H3_request": {
+    "symbolic_runner": "h3-live-studio/engine/native_ad_h3.py",
+    "checkpoint": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "steps": 4,
+    "seed": 42107,
+    "width": 384,
+    "height": 256,
+    "frames": 144,
+    "reference_role": "reference_video",
+    "prompt": "Use <Video 1> as continuous motion and camera reference for the full six-second tracking shot. Photoreal daylight, the unbranded graphite sports coupe crawls to screen left, both near tires and textured pavement stay continuously in frame. Keep both full wheels and tire contact patches visible. The bare silver wheel spokes turn continuously in the same physical direction as the slow car, with clear rims and controlled shutter, no painted fake streaks or locked wheels. Preserve fixed building geometry, lane markings, contact shadows, natural glass and road movement. One unbroken shot, no pan away, entry or exit from frame."
+  },
+  "actual_h3_receipt": null,
+  "request_binding_sha256": "97d0dd3f67bee272e8a7677b70c8e7aae6d15a43bee231b910b53041f28dd2aa"
+}

@@ -1,0 +1,245 @@
+{
+  "case": "25202-second-empty-cabin-new-complete-passenger",
+  "independent_visual_result": "fit for a limited single fixed-camera comparative demonstration",
+  "donor": {
+    "type": "continuous staged commercial-stock footage; performer is a distinct new research sample",
+    "provider": "Pexels",
+    "source_page": "https://www.pexels.com/video/8348875/",
+    "license": "https://www.pexels.com/license/",
+    "terms": "https://www.pexels.com/terms-of-service/",
+    "clip_sha256": "db9cbb629b95ded86db249a7a2c16bc47ade398dc2fe30272b533b16c9e9bd3a",
+    "source_interval_seconds": [
+      4.5,
+      10.5
+    ],
+    "capture_usage": "neutral non-endorsement technical comparison; untransformed source pictures and footage remain local",
+    "visual_endorsement_explicitly_claimed": false,
+    "source_144_distinct_frames": 144
+  },
+  "master_original_h3_sha256": "282ce775bd3c825b78405179137ab277018326ce3c9c10880e9e407411d61a09",
+  "compact_model_crop": {
+    "frozen_crop_original_xyxy": [
+      40,
+      32,
+      200,
+      256
+    ],
+    "original_frame_dimensions": [
+      384,
+      256
+    ],
+    "compact_cpu_dimensions": [
+      160,
+      224
+    ],
+    "original_frames": 144,
+    "model_cropped_input_padded_frames": 158,
+    "entire_active_bounding_box_xyxy": [
+      56,
+      47,
+      177,
+      256
+    ],
+    "active_rgb_pixels_lost_by_crop": 0,
+    "controls_sha256": "920d223b3e8ad53bba147d3c192a93857c61c42a467bc0d1e27180ef8661503b",
+    "master_sha256": "282ce775bd3c825b78405179137ab277018326ce3c9c10880e9e407411d61a09",
+    "outside_edit_pixels_changed_pre_encode": 0,
+    "compact_crop_outer_12px_side_or_top10_band_pixels": 969984,
+    "selected_two_paired_cropped_encodes_and_decodes": 4,
+    "alternative_full_frame_with_two_verified_cached_legs_rgb_frame_area_work": 196608,
+    "selected_four_compact_legs_rgb_frame_area_work": 143360,
+    "raw_geometry_area_comparison_only": true,
+    "input_sha256s": {
+      "neutral.mp4": "bfc8b3b3be3bae0fe55978142e375d06db5cab7a2ce6282d31010567a459ca74",
+      "continuous-guide.mp4": "80f5e7b9662caa9a008c4b136fafde62a3c921223a3a536f97aa5d689cc886e3"
+    }
+  },
+  "pairs_of_actual_original_h3_cpu_jobs": [
+    {
+      "phase": "neutral_encode",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "checkpoint_disk_identity_unchanged": true,
+      "device": "cpu",
+      "threads": 4,
+      "latent_shape": [
+        1,
+        24,
+        47,
+        14,
+        10
+      ],
+      "input_sha256": "bfc8b3b3be3bae0fe55978142e375d06db5cab7a2ce6282d31010567a459ca74",
+      "output_sha256": "30787d7bfca76bee53d51c64f312d2726957923547520f05aad3bcdaed95122d",
+      "encode_seconds": 270.654,
+      "seconds": 281.409,
+      "max_sampled_gib_rss": 16.027,
+      "production_weight_written": false,
+      "resident_processes_unchanged": true,
+      "worker_queue_submissions": 0,
+      "cache_hit": false
+    },
+    {
+      "phase": "guide_encode",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "checkpoint_disk_identity_unchanged": true,
+      "device": "cpu",
+      "threads": 4,
+      "latent_shape": [
+        1,
+        24,
+        47,
+        14,
+        10
+      ],
+      "input_sha256": "80f5e7b9662caa9a008c4b136fafde62a3c921223a3a536f97aa5d689cc886e3",
+      "output_sha256": "0e9d46b350e23e3d25d5da3d5cfa93728bf3c15de587c951475ea12608bedef8",
+      "encode_seconds": 269.656,
+      "seconds": 280.596,
+      "max_sampled_gib_rss": 15.878,
+      "production_weight_written": false,
+      "resident_processes_unchanged": true,
+      "worker_queue_submissions": 0,
+      "cache_hit": false
+    },
+    {
+      "phase": "neutral_decode",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "checkpoint_disk_identity_unchanged": true,
+      "device": "cpu",
+      "threads": 4,
+      "latent_shape": [
+        1,
+        24,
+        47,
+        14,
+        10
+      ],
+      "input_sha256": "30787d7bfca76bee53d51c64f312d2726957923547520f05aad3bcdaed95122d",
+      "output_sha256": "e01ae072c77aaa18b73991fb80e882d9c64c494742e03dddb5f37aa7331edcd1",
+      "decode_seconds": 183.256,
+      "seconds": 194.016,
+      "max_sampled_gib_rss": 17.091,
+      "production_weight_written": false,
+      "resident_processes_unchanged": true,
+      "worker_queue_submissions": 0,
+      "cache_hit": false
+    },
+    {
+      "phase": "isolated_decode",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "checkpoint_disk_identity_unchanged": true,
+      "device": "cpu",
+      "threads": 4,
+      "latent_shape": [
+        1,
+        24,
+        47,
+        14,
+        10
+      ],
+      "input_sha256": "b98dfb60fcf15e76b9eb476f4a0463df88f91ae4c2123c590e8842e67692e19d",
+      "output_sha256": "7d453babc6be42999dc21575c8300723981728fed26e0313750a6d5171a274e7",
+      "decode_seconds": 185.833,
+      "seconds": 196.454,
+      "max_sampled_gib_rss": 17.347,
+      "production_weight_written": false,
+      "resident_processes_unchanged": true,
+      "worker_queue_submissions": 0,
+      "cache_hit": false
+    }
+  ],
+  "private_model_arms_wall_seconds_sum": 952.475,
+  "vae_core_seconds_sum": 909.399,
+  "isolated_rank_three": {
+    "latent_shape": [
+      1,
+      24,
+      47,
+      14,
+      10
+    ],
+    "train_cells": 3102,
+    "holdout_cells": 1066,
+    "outside_context_cells_changed": 0,
+    "heldout_activation_rmse_before": 0.022495352949572025,
+    "heldout_activation_rmse_after": 0.021498240782078466,
+    "native_post_quant_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+    "weight_equivalence_error": 2.3805673321497522e-08,
+    "rank": 3,
+    "production_weights_written": false,
+    "changed_latent_float_count_in_active_area": 105369,
+    "changed_latent_float_count_outside_active_area": 0,
+    "isolated_latent_sha256": "b98dfb60fcf15e76b9eb476f4a0463df88f91ae4c2123c590e8842e67692e19d"
+  },
+  "real_native_appearance_signal_mean_8bit": 6.138908531930712,
+  "native_inactive_border_preclamp_rgb_mean_p95_8bit": 4.3675923347473145,
+  "pre_Hypit_outside_edit_changed_pixels": 0,
+  "post_Hypit_protected_rgb_mean_p95_8bit": 1.8672926304582846,
+  "actual_Hypit": {
+    "version": "0.3.3",
+    "build_id": "bld_20261204T050916273Z_9C0D7C9415",
+    "batch_wall_seconds": 11.528,
+    "candidate_build_seconds_from_log": 2.04,
+    "video_clock": {
+      "frames": 144,
+      "fps": 24,
+      "duration_s": 6.0,
+      "width": 384,
+      "height": 256
+    },
+    "all_pts": {
+      "count": 144,
+      "first": 0,
+      "last": 73216,
+      "frame_pts_step": 512,
+      "time_base": "1/12288"
+    },
+    "exact_complete_original_pcm_sha256": "38bdce74b9bde3153ae731575a5ce0bc49f25b7f09af772078eda9a5f1a5910d",
+    "same_pcm_at_48000_hz_samples_per_channel": 288000,
+    "external_provider_requests": 0
+  },
+  "unfitted_appearance_holdouts": {
+    "wrist": {
+      "trials": 288,
+      "observations_with_actual_visible_change": 288,
+      "actual_visible_change_area_fraction_p05": 1.0,
+      "contrast_8bit_pixel_threshold": 11
+    },
+    "thigh": {
+      "trials": 288,
+      "observations_with_actual_visible_change": 288,
+      "actual_visible_change_area_fraction_p05": 0.8192147651006711,
+      "contrast_8bit_pixel_threshold": 11
+    }
+  },
+  "target_lap_opaque_pixels_min_max": [
+    4075,
+    4571
+  ],
+  "visual_review": {
+    "actual_export_sampled_frames": 48,
+    "focus_seconds": [
+      0.5,
+      2.625,
+      3.5,
+      5.917
+    ],
+    "observation": "Coherent head/neck/shoulders and complete lap, hands resting in-frame; upper hair is marginally occluded by the original roof late, and the warmer donor light does not fully reproduce every cabin reflection.",
+    "late_mask_max_forehead_hair_pixels_in_preflight": 107,
+    "late_mask_time_seconds": 5.916666666666667,
+    "commercial_approval": false,
+    "scope": "single source and fixed cabin shot, independent visual assessment of frame-sequence"
+  },
+  "new_original_H3_main_calls": 0,
+  "new_NPU_queue_submissions": 0,
+  "publication": {
+    "whole-person-25202.mp4": "862d7da87ca5811929b87f2dfb699916844ecf5e073072f0a4f1eca2666ae869",
+    "original-and-final.mp4": "ba969ca829cc8145b0ea27a7b90f5ee059be49cb96bc525856afb862bd8a9514",
+    "same-time.jpg": "221568f2f7306dd0ef438ee5ad30d77a70d6967caf3964b54aba695773f2dfb4",
+    "geometry-check.jpg": "0374d3fb527cb377aaef4c6d4660db6f7f7115d2a6e343389453500da1651b63"
+  }
+}
