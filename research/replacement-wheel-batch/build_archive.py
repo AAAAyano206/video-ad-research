@@ -125,7 +125,7 @@ def package(run, movies, review, out, pilot):
     info = {}
     for relative, source in files.items():
         if isinstance(source, bytes):
-            if any(marker in source for marker in ("/Users/".encode(), b"ssh://", "领导".encode())):
+            if any(marker in source for marker in ("/Users/".encode(), b"ssh://", "\u9886\u5bfc".encode())):
                 raise ValueError(f"Unintended local metadata in {relative}")
             info[relative] = {"bytes": len(source), "sha256": hashlib.sha256(source).hexdigest()}
         else:

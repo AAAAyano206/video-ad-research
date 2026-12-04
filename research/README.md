@@ -1,18 +1,18 @@
 # 实验与证据目录
 
-[四项技术试点依据](funding-pilot/README.md) 汇总湿路尾灯、高架桥补光、副驾迁移和授权实拍轮毂的实验。[双段尾灯和海岸日出](breakthrough-dec04/README.md) 提供上一轮的实片与对照。[跨母版与同单组合验证](transfer-validation/README.md) 记录迁移和同单实验。[进展账本](../PROJECT_PROGRESS.md) 按研究轮次登记结果。旧实验的数字按当时的母版和验收条件解读。
+[完整成片与边界复测](production-proof/README.md) 收录真实车标、人物连续性、动态小雨、中近景和运动准入的新实片及反例。[四项技术试点依据](funding-pilot/README.md) 汇总湿路尾灯、高架桥补光、副驾迁移和授权实拍轮毂的实验。[双段尾灯和海岸日出](breakthrough-dec04/README.md) 提供上一轮的实片与对照。[跨母版与同单组合验证](transfer-validation/README.md) 记录迁移和同单实验。[进展账本](../PROJECT_PROGRESS.md) 按研究轮次登记结果。旧实验的数字按当时的母版和验收条件解读。
 
 ## 按方向查证据
 
 | 方向 | 本轮复验 | 历史实验与批次 |
 | --- | --- | --- |
 | 车漆 | [百条严格复验](quality-round/body-paint/README.md) | [首批百条](fresh100/README.md) · [漆色和光色组合](paint-grid/README.md) · [同母版材质预演](paint-showcase/README.md) |
-| 人物 | [整段头颈及上身](quality-round/person/README.md) | [车内百条与遮挡](replacement-cabin-transfer/README.md) |
-| 轮毂 | [跟踪、接地与金属反光](quality-round/wheel-badge/README.md) | [同母版百条](replacement-wheel-batch/README.md) · [第二母版](replacement-wheel-transfer/README.md) |
-| 车标 | [盾形浮雕与反光](quality-round/wheel-badge/README.md) | [盾形车标百条](replacement-badge-batch/README.md) · [近景跟踪](replacement-badge-closeup/README.md) |
-| 车型 | [同侧视旅行车](quality-round/body-paint/README.md) | [多视角探索和整车样片](replacement-model-multiview/REPROJECTION.md) |
-| 环境 | [车窗与远景联动](quality-round/scene-weather/README.md) | [实景远景素材库](replacement-environment-library/README.md) |
-| 天气 | [雨后浅湿路](quality-round/scene-weather/README.md) | [海岸远雾百条](replacement-weather-batch/README.md) |
+| 人物 | [真实成片的头颈肩连接](production-proof/person/README.md) | [车内百条与遮挡](replacement-cabin-transfer/README.md) |
+| 轮毂 | [原 H3 母版准入与五辐判读](production-proof/wheel/README.md) | [同母版百条](replacement-wheel-batch/README.md) · [第二母版](replacement-wheel-transfer/README.md) |
+| 车标 | [真实 Porsche 车标与反光](production-proof/badge/README.md) | [盾形车标百条](replacement-badge-batch/README.md) · [近景跟踪](replacement-badge-closeup/README.md) |
+| 车型 | [动态旅行车轮廓与写实度边界](production-proof/model/README.md) | [同侧视旅行车](quality-round/body-paint/README.md) · [历史多视角实验](replacement-model-multiview/REPROJECTION.md) |
+| 环境 | [中近景遮挡与车窗联动](production-proof/environment/README.md) | [实景远景素材库](replacement-environment-library/README.md) |
+| 天气 | [真实动态雨与飞水错时对照](production-proof/weather/README.md) | [海岸远雾百条](replacement-weather-batch/README.md) |
 | 光照 | [黄昏和定向路影](quality-round/light-lamp/README.md) | [车身补光百条](replacement-light-batch/README.md) |
 | 车灯 | [尾灯编解码及落地溢光](quality-round/light-lamp/README.md) | [隔离 CPU 编解码回执](quality-round/cpu-vae/README.md) |
 

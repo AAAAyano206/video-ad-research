@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-04",
+  "scope": "Local Hypit rendering and isolated ModelArts CPU original H3 VAE operations for the newly tested camera paths. The footage, input preparation, local rendering and human visual review are measured separately.",
+  "new_h3_video_generation_calls": 0,
+  "new_modelarts_npu_submissions": 0,
+  "production_weight_writes": 0,
+  "original_h3_vae_cpu_jobs": 16,
+  "cpu_job_seconds_sum_rounded": 1181.92,
+  "by_experiment": {
+    "badge": {
+      "cpu_jobs": {"encode": 2, "decode": 2, "seconds": 477.853},
+      "hypit_seconds": {"primary_outputs": 3.83, "native_off": 3.87, "edge_cleanup_with_reused_decode": 3.92},
+      "receipt": "badge/evidence/review.json",
+      "refinement_receipt": "badge/evidence/edge-review.json"
+    },
+    "person": {
+      "cpu_jobs": {"encode": 0, "decode": 0, "seconds": 0},
+      "hypit_seconds": {"b_candidate": 3.52, "b_four_outputs_with_media_verification": 23.792},
+      "receipt": "person/person-b-receipt.json"
+    },
+    "weather": {
+      "cpu_jobs": {"encode": 2, "decode": 2, "seconds": 195.666},
+      "hypit_seconds": {"six_variant_group": 8.06, "with_mother_and_media_verification": 16.89},
+      "receipt": "weather/evidence/review.json"
+    },
+    "environment": {
+      "cpu_jobs": {"encode": 2, "decode": 2, "seconds": 232.557},
+      "hypit_seconds": {"six_variants_and_mother": 23.361, "with_assembly_and_media_verification": 44.269},
+      "receipt": "environment/evidence/record.json"
+    },
+    "model": {
+      "cpu_jobs": {"encode": 2, "decode": 2, "seconds": 275.84},
+      "hypit_seconds": {"source_and_full_variant_group": 13.762},
+      "receipt": "model/model-orbit-receipt.json"
+    },
+    "wheel": {
+      "cpu_jobs": {"encode": 0, "decode": 0, "seconds": 0},
+      "new_hypit_derivations": 0,
+      "receipt": "wheel/measurements.json"
+    }
+  },
+  "cost_basis": "Per-operation timing from the original receipts. This is elapsed task time summed across operations; computing currency charges or an end-to-end speedup requires matched resource invoices and a direct-generation baseline."
+}

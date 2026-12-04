@@ -1,0 +1,41 @@
+{
+  "jobs": {
+    "base.mp4": "e38365a219284fdc7d3979389f9a7594039a5148627ccfb8ca6001fab6c59ee5",
+    "reference.mp4": "1a1c5383b975f38c8911e5e1ca166fb0eb20009bfde4ab4baa48ef287b9c6fe2"
+  },
+  "independent_gates": {
+    "letter_correlation_p10_min": 0.36,
+    "horse_correlation_p10_min": 0.3,
+    "bars_correlation_p10_min": 0.43,
+    "local_structure_corr_to_reference_p10_min": 0.45,
+    "max_protected_frame_rgb_mae_p95": 1.75,
+    "max_pre_codec_changed_outside_declared_zone": 0,
+    "min_relight_correlation_with_source": 0.7,
+    "expected_source_frames": 144,
+    "retained_model_dim_change_rgb_min": 0.6
+  },
+  "inputs": {
+    "original_h3_mother_sha256": "3fd0f59d9d5a3128f427206f535b49510694e6d7a38057f577926c60ab735d2a",
+    "h3_mother_capture_receipt_sha256": "c0a1db210a523fb3956111b0edb19ff2fe560ffe35f72ac25da363aee1a8c6bd",
+    "original_h3_family": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "sized_source_sha256": "92c9905b664343a029c603f6803933bd9802bbab0aeff5a5d9c9a5aa4f947e85",
+    "source_crest_photo_derivative_sha256": "43911f6a43e4c4fcbe46bc477c996d03b8791a6465749f7daee5045468a421ac",
+    "source_photo_unmodified_sha256": "321e7229c2b8bb5f50d74481706216e1eb5be612e7827db029def516e67dd6c0",
+    "source_photo": "https://commons.wikimedia.org/wiki/File:Porsche_emblem.jpg",
+    "source_photo_cutout": "https://commons.wikimedia.org/wiki/File:Porsche_hood_emblem.png",
+    "photo_license": "https://creativecommons.org/licenses/by/2.0/",
+    "photo_credits": "Tony from Wellington; cutout by Diego HC"
+  },
+  "crop": [
+    176,
+    96,
+    224,
+    208
+  ],
+  "model_plate": [
+    192,
+    176,
+    158
+  ],
+  "recorded_frames": 144
+}

@@ -1,0 +1,252 @@
+{
+  "checks": {
+    "6_seconds_144_frames_PCM_exact": true,
+    "pre_encode_guard_pixel_edits": true,
+    "post_encode_guard_RGB_max_P95": true,
+    "detector_single_face_matches": true,
+    "donor_eye_center_error": true,
+    "neck_line_RGB_luminance_gradient_improves": true
+  },
+  "measured_gates_scope": "Direct archived-donor similarity, not a face-recognition or production-quality score.",
+  "report_decision": "hold_source_coverage",
+  "mechanical_checks_pass": true,
+  "clock": {
+    "before": {
+      "width": 384,
+      "height": 256,
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "6.000000",
+      "nb_frames": "144"
+    },
+    "continuous": {
+      "width": 384,
+      "height": 256,
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "6.000000",
+      "nb_frames": "144"
+    },
+    "uncoupled": {
+      "width": 384,
+      "height": 256,
+      "avg_frame_rate": "24/1",
+      "start_time": "0.000000",
+      "duration": "6.000000",
+      "nb_frames": "144"
+    }
+  },
+  "before_encode_outside_support_change_pixels": 0,
+  "protected_RGB_P95_max": 1.87115,
+  "match": {
+    "before": {
+      "pairs": 144,
+      "eye_error_px_p95": 8.28627,
+      "neck_line_gradient_luma_mae_mean": 1.482527256011963,
+      "neck_line_gradient_chroma_mae_mean": 0.8995203375816345,
+      "chin_to_collar_profile_shape_mae_mean": 2.0788223134974637,
+      "detected_candidate_faces": 144
+    },
+    "new": {
+      "pairs": 144,
+      "eye_error_px_p95": 0.69093,
+      "neck_line_gradient_luma_mae_mean": 1.2944151163101196,
+      "neck_line_gradient_chroma_mae_mean": 0.8654057383537292,
+      "chin_to_collar_profile_shape_mae_mean": 1.6383489820485313,
+      "detected_candidate_faces": 144
+    },
+    "ablation": {
+      "pairs": 144,
+      "eye_error_px_p95": 0.87142,
+      "neck_line_gradient_luma_mae_mean": 1.8043920993804932,
+      "neck_line_gradient_chroma_mae_mean": 1.039739966392517,
+      "chin_to_collar_profile_shape_mae_mean": 2.1215335335582495,
+      "detected_candidate_faces": 144
+    }
+  },
+  "processing": {
+    "min_max_confirmed_mask_contact_nonzero_pixels": [
+      1127,
+      1180
+    ],
+    "max_optical_displacement_range_px": [
+      2.4132134914398193,
+      2.953326940536499
+    ],
+    "peak_shadow_change_at_supported_pixels": 8.0
+  },
+  "frozen_gates": {
+    "head_neck_shape": "Observe lower face, chin, neck, lining, shoulder and seat jointly in all dense sections. Check no seam that sticks to the camera while the head moves, no stretched neck, no flat crop replacing real hair, and no dark outline pasted on the window. Manually review highlights at 2.625 and 3.500 s.",
+    "input": [
+      384,
+      256,
+      24,
+      144
+    ],
+    "pcm_exact": true,
+    "guarded_pixel_change_before_Hypit": 0,
+    "post_hypit_guard_max_p95_rgb": 2.5,
+    "same_time_valid_single_face_count": 141,
+    "reference_position_p95_px_max": 4.0,
+    "reference_neck_color_gradient_mae_must_beat_baseline_and_negative": true,
+    "edit_only_contact_support": "A small swept band on unguarded target seat only. Separate from person mask. Holdout if dark stripe appears.",
+    "whole_shot": "Actual encoded media in time. Dense three-frame contact sheet and full-resolution closeups."
+  },
+  "actual_Hypit_record": {
+    "hypit_version": "0.3.3",
+    "format": "Hypit local source normalization and authored trim, then stream-copy one continuous audio track",
+    "video": {
+      "frames": 144,
+      "fps": 24,
+      "duration_s": 6.0,
+      "width": 384,
+      "height": 256
+    },
+    "audio": {
+      "source_decoded_pcm_sha256": "38bdce74b9bde3153ae731575a5ce0bc49f25b7f09af772078eda9a5f1a5910d",
+      "delivery_decoded_pcm_sha256": "38bdce74b9bde3153ae731575a5ce0bc49f25b7f09af772078eda9a5f1a5910d",
+      "pcm_identical_to_source": true,
+      "source_samples_per_channel": 288000,
+      "delivery_decode_samples_per_channel": 288000,
+      "timeline_samples_per_channel": 288000,
+      "verification_pcm_sample_rate": 48000,
+      "delivery_aac_sample_rate": 32000,
+      "audio_mode": "copy original AAC packets"
+    },
+    "local_wall_s": 20.44,
+    "master": {
+      "file_sha256": "9d8813b646dc0cc455f1983b19c7546aa544856038df9ceaa04f3965e3ce45a4",
+      "hypit_picture_archive_sha256": "18fe4a292699bb39914a379278c10b56b4fa0a84e67963d7cfdde8b83530eb5b",
+      "decoded_rgb_frames_sha256": "b4e389999015ef9ca8593ea2f11c2c71fc8d4145cb6581c9b8a14fff3ffcdf05",
+      "decoded_pcm_sha256": "38bdce74b9bde3153ae731575a5ce0bc49f25b7f09af772078eda9a5f1a5910d",
+      "decoded_frames": 144,
+      "source_sha256": "282ce775bd3c825b78405179137ab277018326ce3c9c10880e9e407411d61a09",
+      "hypit_build_id": "bld_20261204T035816374Z_C2C4BFC664",
+      "file": "master.mp4"
+    },
+    "variants": [
+      {
+        "file_sha256": "9983ba79c8e35b533be22efcb85cddeb8bca5aa237934f12a13c09a38804b27c",
+        "hypit_picture_archive_sha256": "0e9ab3d33563bab96a0448422325c929ad4e605881c4016c3c1fa44b3a64c3c1",
+        "decoded_rgb_frames_sha256": "26e0d1e428da2d6c541e9c18a4292a46ced77c3705bd0177ec15e9411c9a9215",
+        "decoded_pcm_sha256": "38bdce74b9bde3153ae731575a5ce0bc49f25b7f09af772078eda9a5f1a5910d",
+        "decoded_frames": 144,
+        "id": "variant-001",
+        "file": "variants/variant-001.mp4",
+        "source_sha256": "e99f8cad2dd8442cb9ffec19272da38ec8ba670acbf6f3344f08b03fa50d4b42",
+        "hypit_build_id": "bld_20261204T035820990Z_8A971E7FF1",
+        "changed_frames_vs_master": 144
+      },
+      {
+        "file_sha256": "d6a3de06d1f36166e3eae1f857b92e0e085b907747cd5d0a6416c4c0ea322ce1",
+        "hypit_picture_archive_sha256": "0c06d0f4b0a2db09cbcbd314978e56f4d424d6e59f692aa76e422f6cc3221bc5",
+        "decoded_rgb_frames_sha256": "94f30e0c1d6e4adad7f34330816ec17c587bfe324855d3a5d8a3e75e93b3d076",
+        "decoded_pcm_sha256": "38bdce74b9bde3153ae731575a5ce0bc49f25b7f09af772078eda9a5f1a5910d",
+        "decoded_frames": 144,
+        "id": "variant-002",
+        "file": "variants/variant-002.mp4",
+        "source_sha256": "cf05c727a3eb7b78a784f5afbf8c4bde2b34bbc26ade255650a9cf4364c474a2",
+        "hypit_build_id": "bld_20261204T035826090Z_4DC88C4CC6",
+        "changed_frames_vs_master": 144
+      },
+      {
+        "file_sha256": "a0aefe3cbca4b728dbd7dd43e1185f2daf6567ef6e66a92b1743c54eb7478252",
+        "hypit_picture_archive_sha256": "3fe841b5d0516fc5dcb846bddcbb8787fd71eac876b1476107e4a62c843020ea",
+        "decoded_rgb_frames_sha256": "78605617c28528936e4335fc691561898dba418ea56600e21c702e7f0b538195",
+        "decoded_pcm_sha256": "38bdce74b9bde3153ae731575a5ce0bc49f25b7f09af772078eda9a5f1a5910d",
+        "decoded_frames": 144,
+        "id": "variant-003",
+        "file": "variants/variant-003.mp4",
+        "source_sha256": "d39b648047b07b964139e4a8572ab75f83bb2210c0bc8df32e9e42ff659cbc3f",
+        "hypit_build_id": "bld_20261204T035830946Z_D397030AE3",
+        "changed_frames_vs_master": 144
+      }
+    ],
+    "hypit_external_provider_requests": 0,
+    "hypit_local_operations": 12
+  },
+  "lineage": {
+    "source_A": "30bc5dd7abe342cf78e7ebaee53a003eb47e4db934224818abd0346e50f2f593",
+    "original_empty_A": "1e07c15725dfc4a958a086fc33025a678b4f9b68ac15bc92cfa6bc4409ea3f13",
+    "target_empty_B": "282ce775bd3c825b78405179137ab277018326ce3c9c10880e9e407411d61a09",
+    "target_original_donor_B": "6837503c2ac4a4ce8b3cb2cf6ca0e8cf2540aa524f5d8e5894c070a5b4c2225b",
+    "native_A_changed_latent": "c5c121ca1b9762eb699a80ae35f4928b7bc9689728fe56ab4f44c5205b7b86f5",
+    "native_A_isolated_rgb": "8648c76c02a41e3f91446922a94e773e4e3e2a186ea5b336db3b674cfadce32d",
+    "native_A_neutral_rgb": "4267cd35d5f9a476ea9dbfe11cc326eeb046413d04c3bc0eb3e324a566d3c788",
+    "native_B_neutral_rgb": "41bb61e629e701b07b18c9d4547f929e1886b096874793c58f0e58870de073e1",
+    "A_archived_decode": {
+      "output_sha256": "8648c76c02a41e3f91446922a94e773e4e3e2a186ea5b336db3b674cfadce32d",
+      "input_sha256": "c5c121ca1b9762eb699a80ae35f4928b7bc9689728fe56ab4f44c5205b7b86f5",
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "prompt_id": "f8aa1cfb-8896-410b-9ef6-059e94f90c57",
+      "operation": "decode"
+    },
+    "A_archived_rank": 3,
+    "A_archived_production_write": false,
+    "target_B_previous_qualified_delivery": "f64600c051f4c2088975dd838277f7b2f4f152f0cb19616bb4dc108a6da08de7",
+    "new_H3_jobs": 0,
+    "new_VAE_jobs": 0,
+    "new_weight_edits": 0,
+    "scope": "Complete visible head, neck, shoulders and torso. Hands below source frame occlusion unavailable; no synthesis of hands, expression, or moving action. A on a second similar fixed camera.",
+    "true_before_hypit_sha256": "9983ba79c8e35b533be22efcb85cddeb8bca5aa237934f12a13c09a38804b27c",
+    "frozen_source_mask_sha256": "00d8d7ea11b62ab05830521e81bb8c3e52cc1958d1654d37662777b563960928",
+    "source_vision_track_sha256": "80299e252f57a478f064fd333e103207edb45dc882df30e6741ab806d536f925",
+    "target_B_vision_track_sha256": "2494d8197445303360b09879ecd442f68dcd6b217d1211621e9d03c8c81a36b9",
+    "same_codec_before_input_sha256": "e99f8cad2dd8442cb9ffec19272da38ec8ba670acbf6f3344f08b03fa50d4b42",
+    "camera_registration": {
+      "x_translation_px": -2.5312576293945312,
+      "target_y_nodes": [
+        0.0,
+        73.11234130859376,
+        125.0,
+        172.0,
+        226.0,
+        248.0,
+        255.0
+      ],
+      "source_y_nodes": [
+        -9.9,
+        63.21234130859375,
+        114.5,
+        154.0,
+        202.0,
+        214.0,
+        219.0
+      ],
+      "human_subject_sources_per_frame": 1,
+      "no_neck_and_face_independent_transform": true
+    },
+    "source_controls_mask_sha256": "06a7389c27cb16b86123592c971c59a767a0b6f3891140ea0e053a1b7f641012",
+    "render_algorithm": "whole A with coherent chroma across neck/collar, same-shot optical-registration of archived A isolated VAE plate, one slow recipient light trend and bounded chest/seat contact attenuation",
+    "funding_control": "same person, geometry, source and time, direct unregistered RGB mixing, no contact light",
+    "working_source_rights": "synthetic characters from the original internal H3 assets",
+    "maximum_new_light_offset_fraction": 0.09,
+    "physical_contact_peak_nominal_max_fraction": 0.078,
+    "candidate_input_sha256": {
+      "before": "e99f8cad2dd8442cb9ffec19272da38ec8ba670acbf6f3344f08b03fa50d4b42",
+      "continuous": "cf05c727a3eb7b78a784f5afbf8c4bde2b34bbc26ade255650a9cf4364c474a2",
+      "uncoupled": "d39b648047b07b964139e4a8572ab75f83bb2210c0bc8df32e9e42ff659cbc3f",
+      "ref-registered": "9cdfd4fc0c2120b849372b7f8cb22174181857ca2e1528b5ef2d9fb185050c7a"
+    }
+  },
+  "dense_visual_files": [
+    "dense-1.jpg",
+    "dense-2.jpg",
+    "dense-3.jpg"
+  ],
+  "visual_review": {
+    "method": "48 matched timepoints at three-frame intervals spanning six seconds. Review head, jaw, neck, collar and seat interaction. Six comparison close-ups with full-frame insets. Manual non-blind research review.",
+    "focus_seconds": [
+      2.625,
+      3.5
+    ],
+    "findings": [
+      "Neck continuity improved but bottom of the upper body is missing visible lower extent because donor A is behind a dashboard while empty target B is open to the seat cushion.",
+      "The waist-to-seat connection remains artificial. Preserve as a real rejected six-second example even though the numeric neck and guard checks passed."
+    ]
+  },
+  "published_artifact_sha256": {
+    "a-hold.mp4": "d6a3de06d1f36166e3eae1f857b92e0e085b907747cd5d0a6416c4c0ea322ce1",
+    "a-source-coverage-failure.jpg": "8adf049062bb80b5729785cb31285a119c1a15e30034f59eaa5f50eca0e2acf0"
+  }
+}

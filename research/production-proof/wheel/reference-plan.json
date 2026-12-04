@@ -1,0 +1,352 @@
+{
+  "experiment_status": "input prepared, original H3 graph not submitted",
+  "original_camera_asset": {
+    "page": "https://www.pexels.com/video/sports-car-driving-in-the-streets-of-zurich-16976173/",
+    "license": "https://www.pexels.com/terms-of-service/",
+    "sha256": "1327887e63293e4c2e90f4312473e7a50319e1444ba3fa831ac92d455e2b798c"
+  },
+  "model_reference_video": {
+    "local_file": ".runtime/production-proof/wheel/source-motion-reference.mp4",
+    "sha256": "ba7d42e82e2ed4860403b06619a31134bf315d3efa4ca01f064afa7db1e59466",
+    "source_frames_inclusive": [
+      116,
+      187
+    ],
+    "crop_xywh": [
+      150,
+      0,
+      1620,
+      1080
+    ],
+    "native_unique_source_frames": 72,
+    "mapped_frames": 144,
+    "fps": 24,
+    "seconds": 6,
+    "speed": 0.5,
+    "duration_change_method": "repeat each source frame at the authored 24 fps clock",
+    "audio_removed": true
+  },
+  "planned_graph": {
+    "symbolic_runner": "h3-live-studio/engine/native_ad_h3.py",
+    "checkpoint": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "steps": 4,
+    "seed": 42107,
+    "width": 384,
+    "height": 256,
+    "frames": 144,
+    "reference_role": "reference_video",
+    "prompt": "Use <Video 1> as continuous motion and camera reference for the full six-second tracking shot. Photoreal daylight, the unbranded graphite sports coupe crawls to screen left, both near tires and textured pavement stay continuously in frame. Keep both full wheels and tire contact patches visible. The bare silver wheel spokes turn continuously in the same physical direction as the slow car, with clear rims and controlled shutter, no painted fake streaks or locked wheels. Preserve fixed building geometry, lane markings, contact shadows, natural glass and road movement. One unbroken shot, no pan away, entry or exit from frame."
+  },
+  "preflight_measured_from_photography": {
+    "case": "source-motion-reference",
+    "decoded_file_sha256": "ba7d42e82e2ed4860403b06619a31134bf315d3efa4ca01f064afa7db1e59466",
+    "adjacent_frozen": {
+      "frame_pairs": 143,
+      "rear_rim_visible_frames": 144,
+      "front_rim_visible_frames": 128,
+      "rear_rim_median_x_radius_px": 25.7488040176191,
+      "road_transform_pairs": 143,
+      "two_wheel_road_motion_pairs": 126,
+      "nonzero_stock_spoke_pairs": 67,
+      "joint_pairs": 58,
+      "joint_same_direction_pairs": 58,
+      "joint_same_direction_fraction": 1.0,
+      "passed_observability": true,
+      "gates": {
+        "rear_face_coverage_at_least_96": true,
+        "at_least_20_two_wheel_road_motion_pairs": true,
+        "at_least_12_nonzero_stock_spoke_pairs": true,
+        "independent_same_direction_at_least_75pct_in_8_joint_pairs": true
+      },
+      "motion_step_ground_p50_abs_rad": 0.11853547528863181,
+      "stock_direction_counts": [
+        0,
+        67
+      ]
+    },
+    "four_frame_frozen": {
+      "case": "source-motion-reference",
+      "road_windows": 30,
+      "stock_windows": 20,
+      "joint_windows": 20,
+      "matching_direction": 20,
+      "gates": {
+        "road_windows": true,
+        "stock_windows": true,
+        "common_motion": true
+      },
+      "pass": true
+    },
+    "four_frame_symmetry_diagnostic": {
+      "accepted_image_windows": 20,
+      "joint_road_windows": 20,
+      "raw_same_direction": 20,
+      "unaliased_same_direction": 20,
+      "different_branch_windows": 0,
+      "windows": [
+        {
+          "frames": [
+            0,
+            4
+          ],
+          "raw_phase_rad": -0.4363323129985824,
+          "chosen_phase_rad": -0.4363323129985824,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.4180744148020427,
+          "alias_residual_rad": 3.129985823857595e-07,
+          "nearest_alternate_branch_rad": 1.2566367484373349,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            4,
+            8
+          ],
+          "raw_phase_rad": -0.4363323129985824,
+          "chosen_phase_rad": -0.4363323129985824,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.4132353145478249,
+          "alias_residual_rad": 3.129985823857595e-07,
+          "nearest_alternate_branch_rad": 1.2566367484373349,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            8,
+            12
+          ],
+          "raw_phase_rad": -0.4363323129985824,
+          "chosen_phase_rad": -0.4363323129985824,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.4043709784322716,
+          "alias_residual_rad": 3.129985823857595e-07,
+          "nearest_alternate_branch_rad": 1.2566367484373349,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            12,
+            16
+          ],
+          "raw_phase_rad": -0.47996554429844057,
+          "chosen_phase_rad": -0.47996554429844057,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.4211395490755211,
+          "alias_residual_rad": 0.043633544298440574,
+          "nearest_alternate_branch_rad": 1.2130035171374767,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            16,
+            20
+          ],
+          "raw_phase_rad": -0.4363323129985824,
+          "chosen_phase_rad": -0.4363323129985824,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.42819257356598134,
+          "alias_residual_rad": 3.129985823857595e-07,
+          "nearest_alternate_branch_rad": 1.2566367484373349,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            20,
+            24
+          ],
+          "raw_phase_rad": -0.4363323129985824,
+          "chosen_phase_rad": -0.4363323129985824,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.4252144862228596,
+          "alias_residual_rad": 3.129985823857595e-07,
+          "nearest_alternate_branch_rad": 1.2566367484373349,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            28,
+            32
+          ],
+          "raw_phase_rad": -0.4363323129985824,
+          "chosen_phase_rad": -0.4363323129985824,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.4246477577601297,
+          "alias_residual_rad": 3.129985823857595e-07,
+          "nearest_alternate_branch_rad": 1.2566367484373349,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            32,
+            36
+          ],
+          "raw_phase_rad": -0.4363323129985824,
+          "chosen_phase_rad": -0.4363323129985824,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.47350932067942825,
+          "alias_residual_rad": 3.129985823857595e-07,
+          "nearest_alternate_branch_rad": 1.2566367484373349,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            40,
+            44
+          ],
+          "raw_phase_rad": -0.47996554429844057,
+          "chosen_phase_rad": -0.47996554429844057,
+          "image_only_adjacent_sum_rad": -0.523598,
+          "joint_road_phase_rad": -0.4786896029130462,
+          "alias_residual_rad": 0.043632455701559436,
+          "nearest_alternate_branch_rad": 1.2130046057343578,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            48,
+            52
+          ],
+          "raw_phase_rad": -0.47996554429844057,
+          "chosen_phase_rad": -0.47996554429844057,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.4618607227230989,
+          "alias_residual_rad": 0.043633544298440574,
+          "nearest_alternate_branch_rad": 1.2130035171374767,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            52,
+            56
+          ],
+          "raw_phase_rad": -0.4363323129985824,
+          "chosen_phase_rad": -0.4363323129985824,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.4675118616206234,
+          "alias_residual_rad": 3.129985823857595e-07,
+          "nearest_alternate_branch_rad": 1.2566367484373349,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            60,
+            64
+          ],
+          "raw_phase_rad": -0.4363323129985824,
+          "chosen_phase_rad": -0.4363323129985824,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.46775873699928344,
+          "alias_residual_rad": 3.129985823857595e-07,
+          "nearest_alternate_branch_rad": 1.2566367484373349,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            64,
+            68
+          ],
+          "raw_phase_rad": -0.4363323129985824,
+          "chosen_phase_rad": -0.4363323129985824,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.46180969781847897,
+          "alias_residual_rad": 3.129985823857595e-07,
+          "nearest_alternate_branch_rad": 1.2566367484373349,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            68,
+            72
+          ],
+          "raw_phase_rad": -0.4363323129985824,
+          "chosen_phase_rad": -0.4363323129985824,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.4810612655661473,
+          "alias_residual_rad": 3.129985823857595e-07,
+          "nearest_alternate_branch_rad": 1.2566367484373349,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            72,
+            76
+          ],
+          "raw_phase_rad": -0.47996554429844057,
+          "chosen_phase_rad": -0.47996554429844057,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.48110031395047015,
+          "alias_residual_rad": 0.043633544298440574,
+          "nearest_alternate_branch_rad": 1.2130035171374767,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            76,
+            80
+          ],
+          "raw_phase_rad": -0.47996554429844057,
+          "chosen_phase_rad": -0.47996554429844057,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.47945165355111574,
+          "alias_residual_rad": 0.043633544298440574,
+          "nearest_alternate_branch_rad": 1.2130035171374767,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            80,
+            84
+          ],
+          "raw_phase_rad": -0.4363323129985824,
+          "chosen_phase_rad": -0.4363323129985824,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.46486417456419615,
+          "alias_residual_rad": 3.129985823857595e-07,
+          "nearest_alternate_branch_rad": 1.2566367484373349,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            104,
+            108
+          ],
+          "raw_phase_rad": -0.47996554429844057,
+          "chosen_phase_rad": -0.47996554429844057,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.5381817903761426,
+          "alias_residual_rad": 0.043633544298440574,
+          "nearest_alternate_branch_rad": 1.2130035171374767,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            116,
+            120
+          ],
+          "raw_phase_rad": -0.47996554429844057,
+          "chosen_phase_rad": -0.47996554429844057,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.48325548234406035,
+          "alias_residual_rad": 0.043633544298440574,
+          "nearest_alternate_branch_rad": 1.2130035171374767,
+          "full_period_offset": 0
+        },
+        {
+          "frames": [
+            136,
+            140
+          ],
+          "raw_phase_rad": -0.47996554429844057,
+          "chosen_phase_rad": -0.47996554429844057,
+          "image_only_adjacent_sum_rad": -0.436332,
+          "joint_road_phase_rad": -0.4511405027833034,
+          "alias_residual_rad": 0.043633544298440574,
+          "nearest_alternate_branch_rad": 1.2130035171374767,
+          "full_period_offset": 0
+        }
+      ]
+    }
+  },
+  "source_gate_on_generated_output": "Same frozen adjacent and four-frame wheel and independent road conditions as archival H3 inventory.",
+  "pending_dependency": "A scheduled ModelArts NPU worker that meets the existing memory guard"
+}

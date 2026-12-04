@@ -1,0 +1,777 @@
+{
+  "native_original_source": "lienyu-h3-ad-workbench/r2/results/runs/concrete-studio-12103--base/video.mp4",
+  "source_sha256": "b0bc27ecd3ed1c91757e9087c1fe1d6c1a507bfa7ca3babb7d6c6b9f32e497af",
+  "pilot_scope": "one six-second original shot, stationary vehicle, rear-left orbital motion, generic 3D wagon",
+  "pipeline_layer": 2,
+  "methods": {
+    "geometry": "licensed proxy supplies body, wheel and lamp styles; moving source contact points register the target view",
+    "optics": "actual photo contributes bounded lamp luminance and glass detail; HDR clearcoat rerendered",
+    "floor": "source wall and floor continue inside the old silhouette; target shadow and reflection follow the model",
+    "control": "same finish holds a fixed camera angle and follows only the rear wheel center after frame 0",
+    "H3": "isolated original encoder, rank-3 guard and paired actual decode",
+    "Hypit": "takes already prepared frame stack and performs local normalization and trim; restores the unchanged original AAC"
+  },
+  "runtime_accounting": {
+    "new_h3_full_video_generation_requests": 0,
+    "historical_source_generation_elapsed_s_not_matched_to_cpu_trial": 22.26223111152649,
+    "hypit_wall_s_for_full_group": 13.762,
+    "mobile_multimodal_api_billed_token_dollars": null,
+    "same_quality_latency_comparison_available": false,
+    "native_four_legs_elapsed_s": 275.84,
+    "native_peak_sampled_rss_gib": 14.639
+  },
+  "target_model_license": {
+    "id": "gray-station-wagon",
+    "source": "https://mint.gg/free-3d-models/gray-station-wagon",
+    "official_glb": "https://cdn.mint.gg/owned-artifacts/a59d09a355b4f8795de2553823af69845332dc06c9949f6e5d52093811ecf702",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "7f9233795bc0bc6c49ddac2ca94a4f6d1b1ca2ec6bf700b0cc9f9b1ba9633d65",
+    "bytes": 2010196,
+    "source_html_sha256": "57cd493b65a4a6c9f35761878893923083790e0db84c2cd9405fb49c22c61937",
+    "publisher_discloses_generated": true,
+    "glb_version": "2.0",
+    "nodes": 1,
+    "meshes": 1,
+    "material_count": 1,
+    "texture_count": 3,
+    "material_slots": [
+      "normalTexture",
+      "baseColorTexture",
+      "metallicRoughnessTexture"
+    ],
+    "alpha_mode": "OPAQUE",
+    "material_extensions": [],
+    "skin_count": 0,
+    "animation_count": 0,
+    "vertices": 17580,
+    "triangle_count": 19608,
+    "bbox_xyz": [
+      0.85197,
+      0.62106,
+      1.90021
+    ],
+    "geometric_components_by_triangles": [
+      19608
+    ],
+    "projected_pixel_counts": [
+      39194,
+      39194,
+      41995,
+      52319
+    ],
+    "ground_neighborhood_vertices": [
+      {
+        "side": -1,
+        "axle": -1,
+        "vertices_below_14pct_height": 393,
+        "lowest_y_fraction": 0.0009
+      },
+      {
+        "side": -1,
+        "axle": 1,
+        "vertices_below_14pct_height": 441,
+        "lowest_y_fraction": 0.0007
+      },
+      {
+        "side": 1,
+        "axle": -1,
+        "vertices_below_14pct_height": 421,
+        "lowest_y_fraction": 0.0006
+      },
+      {
+        "side": 1,
+        "axle": 1,
+        "vertices_below_14pct_height": 432,
+        "lowest_y_fraction": 0.0
+      }
+    ],
+    "has_independent_wheel_mesh_nodes": false,
+    "has_independent_glass_or_paint_material": false
+  },
+  "lens_photo": {
+    "title": "Audi A6 3.0 TDi Quattro Avant (11029335234)",
+    "credit": "nakhon100",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Audi_A6_3.0_TDi_Quattro_Avant_(11029335234).jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "ddd0d0272a624ee1484c8de8850c73053b3f46f65e7d2b5dfc24f14476e3c5e6",
+    "adaptation": "Mirrored and cropped two bounded regions, projected lens optics and rear glass photometric residual, no car branding or background transferred"
+  },
+  "stage_gates": {
+    "registered_holdout_contact_p95_max_px": 6.0,
+    "failed_frozen_p95_min_px": 25.0,
+    "camera_orbit_min_deg": 20.0,
+    "protected_scene_rgb_mae_p95_max": 0.02,
+    "old_paint_relative_residue_pooled_pixels_max": 0.035
+  },
+  "holdout_alignment": {
+    "manual_ground_witnesses_excluded_from_tuning": [
+      {
+        "frame": 8,
+        "hand_checked_source_px": [
+          [
+            33,
+            193
+          ],
+          [
+            175,
+            220
+          ]
+        ],
+        "registered_px": [
+          [
+            32.59790802001953,
+            192.44252014160156
+          ],
+          [
+            177.60569763183594,
+            218.90916442871094
+          ]
+        ],
+        "frozen_rear_aligned_px": [
+          [
+            27.235610961914062,
+            193.0968780517578
+          ],
+          [
+            177.60568237304688,
+            218.90916442871094
+          ]
+        ],
+        "registered_errors_px": [
+          0.6873585329975584,
+          2.8248154616089436
+        ],
+        "frozen_rear_aligned_errors_px": [
+          5.765203061412296,
+          2.824801386433519
+        ]
+      },
+      {
+        "frame": 24,
+        "hand_checked_source_px": [
+          [
+            37,
+            193
+          ],
+          [
+            168,
+            219
+          ]
+        ],
+        "registered_px": [
+          [
+            39.49648666381836,
+            191.3884735107422
+          ],
+          [
+            170.59051513671875,
+            218.76966857910156
+          ]
+        ],
+        "frozen_rear_aligned_px": [
+          [
+            20.220428466796875,
+            192.95741271972656
+          ],
+          [
+            170.59051513671875,
+            218.76966857910156
+          ]
+        ],
+        "registered_errors_px": [
+          2.9714412812981066,
+          2.6007347494548645
+        ],
+        "frozen_rear_aligned_errors_px": [
+          16.779625577298255,
+          2.6007347494548645
+        ]
+      },
+      {
+        "frame": 56,
+        "hand_checked_source_px": [
+          [
+            44,
+            194
+          ],
+          [
+            157,
+            221
+          ]
+        ],
+        "registered_px": [
+          [
+            43.349830627441406,
+            195.11416625976562
+          ],
+          [
+            158.61888122558594,
+            220.25079345703125
+          ]
+        ],
+        "frozen_rear_aligned_px": [
+          [
+            8.248794555664062,
+            194.4385223388672
+          ],
+          [
+            158.61886596679688,
+            220.2508087158203
+          ]
+        ],
+        "registered_errors_px": [
+          1.289994832320408,
+          1.7838404823811496
+        ],
+        "frozen_rear_aligned_errors_px": [
+          35.75389478874716,
+          1.7838202260160607
+        ]
+      },
+      {
+        "frame": 104,
+        "hand_checked_source_px": [
+          [
+            58,
+            197
+          ],
+          [
+            142,
+            221
+          ]
+        ],
+        "registered_px": [
+          [
+            58.76227569580078,
+            192.83001708984375
+          ],
+          [
+            145.95806884765625,
+            220.80039978027344
+          ]
+        ],
+        "frozen_rear_aligned_px": [
+          [
+            -4.412017822265625,
+            194.9881134033203
+          ],
+          [
+            145.95806884765625,
+            220.80039978027344
+          ]
+        ],
+        "registered_errors_px": [
+          4.239082649277289,
+          3.9630984406776686
+        ],
+        "frozen_rear_aligned_errors_px": [
+          62.44443655222378,
+          3.9630984406776686
+        ]
+      },
+      {
+        "frame": 136,
+        "hand_checked_source_px": [
+          [
+            68,
+            198
+          ],
+          [
+            132,
+            224
+          ]
+        ],
+        "registered_px": [
+          [
+            71.62005615234375,
+            193.766845703125
+          ],
+          [
+            131.01773071289062,
+            224.2765655517578
+          ]
+        ],
+        "frozen_rear_aligned_px": [
+          [
+            -19.35235595703125,
+            198.4643096923828
+          ],
+          [
+            131.01773071289062,
+            224.2765655517578
+          ]
+        ],
+        "registered_errors_px": [
+          5.5699552823405245,
+          1.020461394084785
+        ],
+        "frozen_rear_aligned_errors_px": [
+          87.35358993615736,
+          1.020461394084785
+        ]
+      }
+    ],
+    "pose_samples": 144,
+    "tracked_orbit_azimuth_min_max_deg": [
+      128.14985240582968,
+      152.05068873772254
+    ],
+    "range_azimuth_deg": 23.90083633189286,
+    "fixed_plate_orbit_azimuth_range_deg": 0.0,
+    "full_range_near_front_contact_x_px": [
+      29.86968994140625,
+      74.65792846679688
+    ],
+    "registered_holdout_contact_p95_px": 4.971062597462067,
+    "frozen_aligned_holdout_contact_p95_px": 76.14447091338722
+  },
+  "all_target_rendered_wheel_edges": {
+    "samples": 288,
+    "fallback_or_missing": 0,
+    "median_projection_to_visible_lower_edge_px": 2.608847857006348,
+    "p95_projection_to_visible_lower_edge_px": 3.1507641851984554,
+    "horizontal_search_px": 10,
+    "vertical_search_px": 12
+  },
+  "staged_frame_extent": {
+    "original_red_threshold": "R-G>22 measured only in old-body erased support outside new alpha",
+    "original_positive_before": 1060370,
+    "original_positive_after": 0,
+    "ratio_after_to_before": 0.0,
+    "outside_support_changed_pixels_before_hypit": 0,
+    "target_original_alpha_area_min_median_max_px": [
+      18550.0,
+      23169.5,
+      31024.0
+    ],
+    "target_lamp_detail_support_min_median_max_px": [
+      439.0,
+      536.5,
+      630.0
+    ],
+    "projected_shadow_area_over_alpha_0p04_min_median_max_px": [
+      9593.0,
+      10327.5,
+      12549.0
+    ],
+    "changed_area_p50_of_144": 0.5258382161458333
+  },
+  "optical_control_144_frames_8bit_luma_levels": {
+    "old_geometry": {
+      "lens_high_frequency_mean_abs_luma_frame_median": 3.5229941606521606,
+      "luma_10_to_90_median_by_surface": {
+        "within_tail_lens": 20.84100189208985,
+        "side_paint": 34.792389297485364,
+        "rear_glass": 69.29219036102295
+      }
+    },
+    "registered_optics": {
+      "lens_high_frequency_mean_abs_luma_frame_median": 9.70341682434082,
+      "luma_10_to_90_median_by_surface": {
+        "within_tail_lens": 35.01416130065918,
+        "side_paint": 35.870628356933594,
+        "rear_glass": 75.2935546875
+      }
+    },
+    "registered_optics_plus_native_h3": {
+      "lens_high_frequency_mean_abs_luma_frame_median": 9.705173969268799,
+      "luma_10_to_90_median_by_surface": {
+        "within_tail_lens": 35.01416130065918,
+        "side_paint": 38.8597957611084,
+        "rear_glass": 75.2935546875
+      },
+      "native_signed_luma_shift_median_on_side_paint": -0.9999923706054688
+    }
+  },
+  "readable_hypit_output": {
+    "variant": 3,
+    "role": "original-h3-masked-weight-edited",
+    "delivered_file": "variant-004.mp4",
+    "sha256": "70c2fb3025e9bda5632030ac696344b4e20c65912d757c5cbfd920ea0105518c",
+    "protected_scene_perframe_rgb_mae_p95": 0.00105017692420466,
+    "protected_scene_luma_mae": 0.0002977502881549299,
+    "decode_shape": [
+      144,
+      256,
+      384,
+      3
+    ],
+    "source_audio_pcm_identical": true
+  },
+  "hypit_receipt": {
+    "status": "complete",
+    "hypit_version": "0.3.3",
+    "format": "Hypit local source normalization and authored trim, then stream-copy one continuous audio track",
+    "master": {
+      "file_sha256": "4cf54c8fc2821cf1b995318aaa9a27e9f28ac84e0df7dcc3f4d3c0ea99e5beee",
+      "hypit_picture_archive_sha256": "c1a7bbab749dc38647e1a47d33020980f60d66eb9a3db83b88fa1e0f52f32448",
+      "decoded_rgb_frames_sha256": "ee71844118f614eefeccdf94c8a5d81fdc745c0da7e57dd1bcf1c231bdd76cce",
+      "decoded_pcm_sha256": "8eb14de563e3aa7d94a7ae97bd3033b895b71123d1bc3ebd3600bf395a71bae6",
+      "decoded_frames": 144,
+      "source_sha256": "b0bc27ecd3ed1c91757e9087c1fe1d6c1a507bfa7ca3babb7d6c6b9f32e497af",
+      "hypit_build_id": "bld_20261204T042541212Z_4B545E014B",
+      "file": "master.mp4"
+    },
+    "variant_count": 4,
+    "unique_variant_input_sha256s": 4,
+    "unique_decoded_variant_picture_sha256s": 4,
+    "video": {
+      "frames": 144,
+      "fps": 24,
+      "duration_s": 6.0,
+      "width": 384,
+      "height": 256
+    },
+    "audio": {
+      "source_decoded_pcm_sha256": "8eb14de563e3aa7d94a7ae97bd3033b895b71123d1bc3ebd3600bf395a71bae6",
+      "delivery_decoded_pcm_sha256": "8eb14de563e3aa7d94a7ae97bd3033b895b71123d1bc3ebd3600bf395a71bae6",
+      "pcm_identical_to_source": true,
+      "source_samples_per_channel": 288000,
+      "delivery_decode_samples_per_channel": 288000,
+      "timeline_samples_per_channel": 288000,
+      "verification_pcm_sample_rate": 48000,
+      "delivery_aac_sample_rate": 32000,
+      "audio_mode": "copy original AAC packets"
+    },
+    "hypit_builds": [
+      {
+        "name": "mother",
+        "build_id": "bld_20261204T042541212Z_4B545E014B",
+        "targets": [
+          "master"
+        ],
+        "local_operations": 3,
+        "external_provider_requests": 0,
+        "build_wall_s": 3.142,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      },
+      {
+        "name": "group-001",
+        "build_id": "bld_20261204T042545679Z_EBD2A78EA8",
+        "targets": [
+          "variant-001",
+          "variant-002",
+          "variant-003",
+          "variant-004"
+        ],
+        "local_operations": 12,
+        "external_provider_requests": 0,
+        "build_wall_s": 3.711,
+        "capabilities": [
+          "inspect-media",
+          "normalize-media",
+          "transform-media"
+        ]
+      }
+    ],
+    "hypit_local_operations": 15,
+    "hypit_external_provider_requests": 0,
+    "local_wall_s": 13.762,
+    "variants": [
+      {
+        "file_sha256": "07f4b83e1d4692b6f2156b7d7494442bc043c29828472b2b89067b1e1a3e9551",
+        "hypit_picture_archive_sha256": "e2def8da60b9f50be8f4631ec2289c738300416cd1b7ad33e741c913258b11cd",
+        "decoded_rgb_frames_sha256": "0db63cc57f7820cf3a5b8d6eea680a229884c1882f5763a56343dbc39cd1e280",
+        "decoded_pcm_sha256": "8eb14de563e3aa7d94a7ae97bd3033b895b71123d1bc3ebd3600bf395a71bae6",
+        "decoded_frames": 144,
+        "id": "variant-001",
+        "file": "variants/variant-001.mp4",
+        "source_sha256": "00ae428554c7281d86cd93bfb0978c08492076380dce9c22629d6e990a0357b5",
+        "hypit_build_id": "bld_20261204T042545679Z_EBD2A78EA8",
+        "changed_frames_vs_master": 144
+      },
+      {
+        "file_sha256": "f5cd94299c7d9057fc80a672d0e08901bc7626957d00e4be919441efa49912dc",
+        "hypit_picture_archive_sha256": "dda85e05fcacee2089d57a5a596297fa3db3354e5300c020f2d77fee51cd34de",
+        "decoded_rgb_frames_sha256": "9d8257211eb45c3ca2d3a8e20db04c11745e923bce273d35979abc8212f2f8bd",
+        "decoded_pcm_sha256": "8eb14de563e3aa7d94a7ae97bd3033b895b71123d1bc3ebd3600bf395a71bae6",
+        "decoded_frames": 144,
+        "id": "variant-002",
+        "file": "variants/variant-002.mp4",
+        "source_sha256": "f2e8a96e94811e7fdd518649a8e71b6bc68904a10a9c94e9019b945f753abad2",
+        "hypit_build_id": "bld_20261204T042545679Z_EBD2A78EA8",
+        "changed_frames_vs_master": 144
+      },
+      {
+        "file_sha256": "60cd40de0fb8fe44faa7e3249c442b259c59e84cbbe34ce4d219b527500440f4",
+        "hypit_picture_archive_sha256": "c192ac7d3f34a4856d060d7bbc6e514ead60d5755b4f6d50e5ccbc4a9aad2bf9",
+        "decoded_rgb_frames_sha256": "7b25a88735d2cb5e13a21b70a1f1bc81af61dc93844a0e37a3136b0666ec2fcf",
+        "decoded_pcm_sha256": "8eb14de563e3aa7d94a7ae97bd3033b895b71123d1bc3ebd3600bf395a71bae6",
+        "decoded_frames": 144,
+        "id": "variant-003",
+        "file": "variants/variant-003.mp4",
+        "source_sha256": "9fa8247264a7b3c3203ccb688f6456f114bb40c6d133d49b8803ea1ec6c70d8f",
+        "hypit_build_id": "bld_20261204T042545679Z_EBD2A78EA8",
+        "changed_frames_vs_master": 144
+      },
+      {
+        "file_sha256": "70c2fb3025e9bda5632030ac696344b4e20c65912d757c5cbfd920ea0105518c",
+        "hypit_picture_archive_sha256": "86f78134cffc48fdd54aa79795a33ff0fd502ba0f466d285379693cd66bad73e",
+        "decoded_rgb_frames_sha256": "9f822db328f026c7a1eb9fc9e14fa35115d2d6327767cfbf6f154168d0ce5bb7",
+        "decoded_pcm_sha256": "8eb14de563e3aa7d94a7ae97bd3033b895b71123d1bc3ebd3600bf395a71bae6",
+        "decoded_frames": 144,
+        "id": "variant-004",
+        "file": "variants/variant-004.mp4",
+        "source_sha256": "686a1463293b1d01215c8ec8010408bc5ec424e87ae769c4ee626881f2aed43d",
+        "hypit_build_id": "bld_20261204T042545679Z_EBD2A78EA8",
+        "changed_frames_vs_master": 144
+      }
+    ]
+  },
+  "acceptance": {
+    "verified_scoped_geometry_scene_delivery": true,
+    "external_art_review_complete": false,
+    "front_3qtr_angle_verified": false,
+    "driving_and_wheel_rotation_verified": false,
+    "physical_vehicle_badge_identity_verified": false,
+    "matches_photoreal_h3_direct_generation": false,
+    "native_picture_contribution_present": true
+  },
+  "native_path_used": true,
+  "native_isolated_weight": {
+    "latent_shape": [
+      1,
+      24,
+      47,
+      6,
+      12
+    ],
+    "train_cells": 2260,
+    "holdout_cells": 771,
+    "outside_context_cells_changed": 0,
+    "heldout_activation_rmse_before": 0.023855320515728598,
+    "heldout_activation_rmse_after": 0.02276853192607317,
+    "native_post_quant_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+    "weight_equivalence_error": 2.506596951355744e-08,
+    "rank": 3,
+    "production_weights_written": false,
+    "guarded_latent_sha256": "f86f2bce8692e3407d94e1bc708bf884db66b203f98a39e4b89b00659b5206a3"
+  },
+  "native_low_frequency_applied": {
+    "receipt_sha256": [
+      "b84304a30e079536e9d0541a41bb01e22860c84fb9e03be90c225fa87cbd9f8d",
+      "0e814d4f0285502e645d20a65ef65cf37cf01e167a199bb5627a4ca66813ac40",
+      "ae7ee6c8af5a3fe0838f307358726b16efec642cdbfa5a5a94ac7ac0e0dc2d0f",
+      "a45425fac68f2d9c0bdd0e7f1274dde74d830ddcd33d69fa24e43f439331cba7"
+    ],
+    "native_to_finished_rule": "use within-paint low-frequency signed H3 luma, subtract each frame interior paint robust median, soft-limit residual, freeze lens/glass core and bright highlights",
+    "causal_native_change_inside_vehicle_median_px": 14952.5,
+    "causal_native_change_inside_vehicle_median_abs_rgb": 1.9508285733867066,
+    "original_protected_native_evidence": [
+      {
+        "checkpoint_disk_identity_unchanged": true,
+        "resident_processes_unchanged": true,
+        "production_weight_written": false,
+        "worker_queue_submissions": 0
+      },
+      {
+        "checkpoint_disk_identity_unchanged": true,
+        "resident_processes_unchanged": true,
+        "production_weight_written": false,
+        "worker_queue_submissions": 0
+      },
+      {
+        "checkpoint_disk_identity_unchanged": true,
+        "resident_processes_unchanged": true,
+        "production_weight_written": false,
+        "worker_queue_submissions": 0
+      },
+      {
+        "checkpoint_disk_identity_unchanged": true,
+        "resident_processes_unchanged": true,
+        "production_weight_written": false,
+        "worker_queue_submissions": 0
+      }
+    ],
+    "native_exposure_clip_fraction_old_pooled_note": "Median of per-frame opaque fractions; from the exact same H3 decodes.",
+    "native_exposure_positive_clip_fraction_old_median": 0.8279555390485691,
+    "native_exposure_positive_5_or_more_fraction_refined_median": 0.027748930937580983,
+    "native_global_dc_removed_median_luma_levels": 67.95992279052734,
+    "outside_vehicle_changed_total": 0,
+    "protected_lamp_pixels_changed_total": 0
+  },
+  "native_isolated_original_h3_receipts": {
+    "base-encode": {
+      "torch": "2.7.1+cpu",
+      "device": "cpu",
+      "compute_dtype": "float32",
+      "threads": 8,
+      "cpu_affinity_count": 8,
+      "matrix_mode": "dequant",
+      "input_size": [
+        192,
+        96
+      ],
+      "requested_frames": 158,
+      "quantized_linears_in_source": 144,
+      "load_seconds": 2.788,
+      "encode_seconds": 69.379,
+      "latent_shape": [
+        1,
+        24,
+        47,
+        6,
+        12
+      ],
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "checkpoint_disk_identity_unchanged": true,
+      "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "worker_queue_submissions": 0,
+      "provider": "ModelArts isolated CPU",
+      "input_sha256": "23a2eb60a0751300213a9fad94ddd78fb384456f82a5141e0d02a8970628f281",
+      "output_sha256": "815c14d920648ac22ba33ae246c25d979b18ec0d71b58f3f5ef4e4d2df66ba9c",
+      "headroom_before_gib": 326.415,
+      "max_sampled_gib_rss": 14.639,
+      "rss_guard_gib": 32,
+      "nice": 15,
+      "seconds": 78.58,
+      "cache_hit": false
+    },
+    "guide-encode": {
+      "torch": "2.7.1+cpu",
+      "device": "cpu",
+      "compute_dtype": "float32",
+      "threads": 8,
+      "cpu_affinity_count": 8,
+      "matrix_mode": "dequant",
+      "input_size": [
+        192,
+        96
+      ],
+      "requested_frames": 158,
+      "quantized_linears_in_source": 144,
+      "load_seconds": 2.629,
+      "encode_seconds": 69.556,
+      "latent_shape": [
+        1,
+        24,
+        47,
+        6,
+        12
+      ],
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "checkpoint_disk_identity_unchanged": true,
+      "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "worker_queue_submissions": 0,
+      "provider": "ModelArts isolated CPU",
+      "input_sha256": "c249b0d4fd283b4cf8eb57fab49e63cf24df89ce834a849811081a9c1059640a",
+      "output_sha256": "88f64ee37f184c8de604c667f4faa94b4caf859a1ae714b2e932c7736b387abc",
+      "headroom_before_gib": 326.414,
+      "max_sampled_gib_rss": 14.507,
+      "rss_guard_gib": 32,
+      "nice": 15,
+      "seconds": 78.583,
+      "cache_hit": false
+    },
+    "base-decode": {
+      "torch": "2.7.1+cpu",
+      "device": "cpu",
+      "compute_dtype": "float32",
+      "threads": 8,
+      "cpu_affinity_count": 8,
+      "matrix_mode": "dequant",
+      "input_size": [
+        192,
+        96
+      ],
+      "requested_frames": 158,
+      "quantized_linears_in_source": 144,
+      "load_seconds": 2.636,
+      "latent_shape": [
+        1,
+        24,
+        47,
+        6,
+        12
+      ],
+      "decode_seconds": 50.575,
+      "decoded_shape": [
+        158,
+        96,
+        192,
+        3
+      ],
+      "pixels_std": 0.28342,
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "checkpoint_disk_identity_unchanged": true,
+      "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "worker_queue_submissions": 0,
+      "provider": "ModelArts isolated CPU",
+      "input_sha256": "815c14d920648ac22ba33ae246c25d979b18ec0d71b58f3f5ef4e4d2df66ba9c",
+      "output_sha256": "688d3d00fc38984666440c4ec0bcc255edbe33b768095c268d4fdd9e55848ab3",
+      "headroom_before_gib": 326.419,
+      "max_sampled_gib_rss": 14.256,
+      "rss_guard_gib": 32,
+      "nice": 15,
+      "seconds": 59.339,
+      "cache_hit": false
+    },
+    "guarded-decode": {
+      "torch": "2.7.1+cpu",
+      "device": "cpu",
+      "compute_dtype": "float32",
+      "threads": 8,
+      "cpu_affinity_count": 8,
+      "matrix_mode": "dequant",
+      "input_size": [
+        192,
+        96
+      ],
+      "requested_frames": 158,
+      "quantized_linears_in_source": 144,
+      "load_seconds": 2.721,
+      "latent_shape": [
+        1,
+        24,
+        47,
+        6,
+        12
+      ],
+      "decode_seconds": 50.48,
+      "decoded_shape": [
+        158,
+        96,
+        192,
+        3
+      ],
+      "pixels_std": 0.16164,
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "checkpoint_disk_identity_unchanged": true,
+      "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "worker_queue_submissions": 0,
+      "provider": "ModelArts isolated CPU",
+      "input_sha256": "f86f2bce8692e3407d94e1bc708bf884db66b203f98a39e4b89b00659b5206a3",
+      "output_sha256": "7053e767da721a45cf83ab20f34ac606bb571f6a8687afcdb21e09f6ee69a0f4",
+      "headroom_before_gib": 326.41,
+      "max_sampled_gib_rss": 14.317,
+      "rss_guard_gib": 32,
+      "nice": 15,
+      "seconds": 59.338,
+      "cache_hit": false
+    }
+  },
+  "public_previews_sha256": {
+    "model-orbit-comparison.mp4": "9d5308c4788682a79cb717f0ff563cbbc7df75af7f006f01573b8d506529e2f1",
+    "model-orbit-frames.jpg": "4e1ac73f7a1406e73c83a9d6722f701f01663f2de00b56cb53054ad4648dbfc1",
+    "model-orbit-sample.mp4": "3e7fa622df131189efa62893b8300d609cb5b5030d1c4a9a88b8a1de1f66be8c",
+    "model-optics-details.jpg": "b6ef9daf833ab4453457ea19f88e148b1b2593f417cf43c09bf05f5ff36a6706",
+    "model-registration-steps.jpg": "a8aeca0142a73c08d9ebdc297702c39081bd883a04086c717b1899844f5c0088",
+    "model-native-details.jpg": "87ecf53fb0b5d308a4322808e015c993b9fb82f7a9742b8adfea33e94bbe590b"
+  }
+}
