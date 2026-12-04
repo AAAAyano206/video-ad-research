@@ -10,11 +10,11 @@ from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
-from PIL import Image, ImageDraw, ImageFont
+from report_diagram import draw_overview
 
 HEADING = "## 首页研究步骤"
 COLUMNS = ["研究步骤", "出发点", "实验与对照", "结论与适用范围", "报告页"]
-FONT = "/System/Library/Fonts/STHeiti Medium.ttc"
+FONT_DIR = Path(__file__).resolve().parents[1] / "research" / "report-fonts"
 EVIDENCE_INTRO = "按首页流程图的步骤编号查找。表中每一行都指向有关的基础说明和实测页。"
 
 
@@ -34,82 +34,12 @@ def read_rows(markdown):
 
 
 def build_figure(rows):
-    """Draw the sequence as separate nodes linked by directional arrows."""
-    width = 1720
-    columns = 4
-    card_width, card_height = 394, 235
-    start_x, start_y = 14, 12
-    x_pitch, y_pitch = 432, 265
-    height = ((len(rows) - 1) // columns * y_pitch) + card_height + 2 * start_y
-    image = Image.new("RGB", (width, height), "white")
-    draw = ImageDraw.Draw(image)
-    heading = ImageFont.truetype(FONT, 34, index=1)
-    body = ImageFont.truetype(FONT, 25, index=1)
-    index_font = ImageFont.truetype(FONT, 31, index=1)
-    teal, ink, muted = "#006C68", "#163849", "#405A61"
-    cards = [("#EDF5F4", "#8BB7AF"), ("#F0F5F8", "#9EB7C4"), ("#EAF4F0", "#8DB8A8")]
-
-    def fit_lines(value, max_width):
-        lines = []
-        for paragraph in value.split("<br>"):
-            line = ""
-            for token in re.findall(r"[A-Za-z0-9][A-Za-z0-9/,.%+\-]*|.", paragraph):
-                parts = (token,) if draw.textlength(token, font=body) <= max_width else token
-                for part in parts:
-                    if line and draw.textlength(line + part, font=body) > max_width:
-                        lines.append(line.rstrip())
-                        line = ""
-                    line += part if line else part.lstrip()
-            if line:
-                lines.append(line)
-        return lines
-
-    def position(index):
-        row, col = divmod(index, columns)
-        return start_x + (
-            columns - 1 - col if row % 2 else col
-        ) * x_pitch, start_y + row * y_pitch
-
-    for index in range(len(rows) - 1):
-        x, y = position(index)
-        next_x, next_y = position(index + 1)
-        if next_y != y:
-            center = x + card_width // 2
-            base, tip = (center, y + card_height + 6), (center, next_y - 7)
-            wings = [(center - 12, tip[1] - 14), (center + 12, tip[1] - 14)]
-        else:
-            center = y + card_height // 2
-            direction = 1 if next_x > x else -1
-            base = (x + card_width + 9 if direction > 0 else x - 9, center)
-            tip = (next_x - 9 if direction > 0 else next_x + card_width + 9, center)
-            wings = [(tip[0] - direction * 21, center + dy) for dy in (-13, 13)]
-        draw.line((base, tip), fill=teal, width=7)
-        draw.polygon([tip, *wings], fill=teal)
-
-    for index, (step, question, trial, conclusion, _) in enumerate(rows):
-        x, y = position(index)
-        fill, border = cards[(index // 3) % len(cards)]
-        draw.rounded_rectangle(
-            (x, y, x + card_width, y + card_height),
-            radius=22,
-            fill=fill,
-            outline=border,
-            width=3,
-        )
-        draw.ellipse((x + 18, y + 15, x + 65, y + 62), fill=teal)
-        draw.text(
-            (x + 42, y + 39), str(index + 1), font=index_font, fill="white", anchor="mm"
-        )
-        draw.text((x + 76, y + 43), step, font=heading, fill=ink, anchor="lm")
-        for lane, (label, value) in enumerate((("问", question), ("试", trial), ("得", conclusion))):
-            top = y + 73 + lane * 51
-            draw.text((x + 16, top), label, font=body, fill=teal, anchor="lt")
-            lines = fit_lines(value, card_width - 75)
-            if len(lines) > 2:
-                raise ValueError(f"请将首页流程图中的单项文字缩短至两行：{step} {value}")
-            for offset, line in enumerate(lines):
-                draw.text((x + 55, top + offset * 25), line, font=body, fill=muted, anchor="lt")
-    return image
+    labels = ("确定母版与路径", "验证局部与远景", "验证光影与形体", "验证组合与交付")
+    names = [row[0] for row in rows]
+    first = [0, names.index("车漆与材料"), names.index("天气与光照"), names.index("同单组合")]
+    sizes = [end - start for start, end in zip(first, first[1:] + [len(rows)])]
+    stages = list(zip(labels, sizes, strict=True))
+    return draw_overview(rows, stages, FONT_DIR)
 
 
 def evidence_intro(document):
@@ -223,16 +153,17 @@ def sync_flow(document, markdown):
     graph.save(output, format="PNG")
     image_part._blob = output.getvalue()
     inline.height = round(inline.width * graph.height / graph.width)
+    shape.xpath(".//pic:spPr/a:xfrm/a:ext")[0].set("cy", str(inline.height))
     steps = "，接着".join(row[0] for row in rows)
     shape.docPr.set(
         "descr",
-        f"沿箭头依次阅读 {len(rows)} 步研究流程。{steps}。第 {evidence_page} 页列出各步骤的实验、结论及证据页码。",
+        f"沿横向主线读研究阶段，顺分支查看 {len(rows)} 项研究。{steps}。第 {evidence_page} 页列出各步骤的实验、结论及证据页码。",
     )
     caption = next(p for p in document.paragraphs if p.text.startswith("图 1　"))
     caption.runs[
         0
     ].text = (
-        "图 1　沿箭头阅读。每个节点依次给出要回答的问题、做过的试验和取得的结果。"
+        "图 1　沿横向主线读阶段，顺分支看实验。每个方框依次列出问题、试验和结果。"
         f"第 {evidence_page} 页列出对应章节页码。"
     )
     add_evidence_table(document, evidence_intro(document), rows)
