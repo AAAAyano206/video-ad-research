@@ -6,9 +6,9 @@
 
 | 场景 | 入口 |
 | --- | --- |
-| 阅读论文的方法推导、实验设计和结果 | [面向汽车广告批量派生的参考引导视频潜空间编辑](automotive-ad-research-and-validation.docx) |
+| 阅读论文的方法推导、实验设计和结果 | [面向汽车广告批量派生的参考引导视频潜空间编辑](automotive-ad-reference-guided-latent-editing-paper.docx) |
 | 展示核心技术与实片结果 | [8 页技术与结果 PowerPoint](automotive-ad-research-highlights.pptx) |
-| 查九个方向的详细实验与原页码 | [统一技术验证报告](research/report-archive/automotive-ad-technical-validation-report.docx) |
+| 查九个方向的详细实验与原页码 | [统一技术验证报告](automotive-ad-research-and-validation.docx) |
 | 看最近三项跨母版实片和回执 | [行驶车型、遮挡轮毂与窗光座舱](research/cross-master-followup/README.md) |
 | 看九项已有完整样片、同秒图和校验回执 | [九项质量复验](research/quality-round/index.html) |
 | 浏览各类别的实际成片 | [汽车广告离线工作台](automotive-ad-offline-demo/index.html) |

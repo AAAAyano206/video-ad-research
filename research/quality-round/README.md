@@ -4,7 +4,7 @@
 
 - [原片与本轮派生，浏览器同步对照](index.html)
 - [九项整段媒体与回执复核](verified.json) · [Chrome 本地同步实播](browser-playback.json)
-- [统一技术验证报告](../report-archive/automotive-ad-technical-validation-report.docx) · [研究论文](../../automotive-ad-research-and-validation.docx)
+- [统一技术验证报告](../../automotive-ad-research-and-validation.docx) · [研究论文](../../automotive-ad-reference-guided-latent-editing-paper.docx)
 - [车漆百条最终严筛](body-paint/cohort-final.json) · [原离线演示入口](../../automotive-ad-offline-demo/index.html)
 
 | 方向 | 本轮做了什么 | 通过范围及尚需验证的镜头 |
