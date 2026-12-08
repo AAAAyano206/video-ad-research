@@ -26,11 +26,11 @@
 
 ## 重算
 
-准备 Python 3.12、NumPy、opencv-python-headless、Pillow，以及 PATH 中的 ffmpeg 与 ffprobe。在仓库根目录运行：
+准备 PATH 中的 ffmpeg 与 ffprobe，在仓库根目录使用统一锁环境运行：
 
 ```sh
-uv run --python 3.12 --with numpy --with opencv-python-headless --with pillow \
-  python -B research/followup-structure/peer-review/readback.py
+uv run --locked --project research/followup-papers/reproduce python -B \
+  research/followup-structure/peer-review/readback.py
 ```
 
 [复算结果](readback.json)含轮毂公共端点、三条成片 SHA 与音轨指纹、144 帧分区读数和汇总。原投影几何生成函数见 [control.track](../../replacement-badge-closeup/control.py) 与 [genuine_crest.prepare_planes](../../production-proof/badge/genuine_crest.py)；公开复算直接使用归档投影角点。真车标照片及授权信息见[素材出处与预处理](../../production-proof/badge/README.md)。
@@ -41,9 +41,7 @@ uv run --python 3.12 --with numpy --with opencv-python-headless --with pillow \
 
 ```sh
 uv run --locked --project research/followup-papers/reproduce python -B \
-  research/followup-structure/peer-review/prepare_cfv.py /path/to/test.zip /path/to/new-cfv-audit
-uv run --locked --project research/followup-papers/reproduce python -B \
-  research/followup-structure/closure/model_photo_audit.py --assets /path/to/new-cfv-audit --check
+  research/followup-papers/reproduce/verify.py --cfv-source /path/to/test.zip
 ```
 
-第二条命令与[已归档车型照片结果](../closure/model-photo-results.json)比较。这里复核登记视点的静态照片留出重建误差，视频跨角度迁移单独评估。
+一键入口在临时目录准备照片和蒙版，并与[已归档车型照片结果](../closure/model-photo-results.json)比较；退出时清理临时数据。这里复核登记视点的静态照片留出重建误差，视频跨角度迁移单独评估。

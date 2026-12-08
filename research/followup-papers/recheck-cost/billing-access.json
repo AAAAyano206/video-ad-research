@@ -1,0 +1,94 @@
+{
+  "authority": "Huawei Cloud API; scoped read requests from existing Notebook's delegated identity",
+  "authorized_billing_retrieval_routes": {
+    "active_local_browser_sessions_available_to_task": false,
+    "authorized_owner_export_is_usable": true,
+    "billing_export_selection": {
+      "billing_mode": "yearly/monthly",
+      "detail_dimensions": [
+        "by resource name/ID",
+        "detail"
+      ],
+      "keep": [
+        "order ID",
+        "resource ID or consistent alias",
+        "accounting month",
+        "currency",
+        "product and specification",
+        "billing mode",
+        "usage interval",
+        "trade or payment time",
+        "charge type",
+        "cash paid",
+        "coupon and credit amounts",
+        "adjustment or refund amount"
+      ],
+      "period": "order or renewal billing month that covers the study; include any adjustment month for the same order",
+      "resource": "matching dedicated pool metering ID"
+    },
+    "local_configured_billing_connector_or_cli_available_to_task": false,
+    "owner_console_entry_without_authentication": {
+      "authentication_mode": "no browser cookies or account credentials",
+      "content_type": "text/html",
+      "http": 200,
+      "official_origin": "https://account.huaweicloud.com/usercenter/",
+      "response_origin": "account.huaweicloud.com"
+    },
+    "public_bss_endpoint_officially_documented": "https://bss.myhuaweicloud.com",
+    "same_region_private_bss_endpoint_found_in_official_public_list": false
+  },
+  "authorized_control_plane_readback": {
+    "auth_mode": "existing ModelArts Notebook delegated temporary AK/SK",
+    "bss_notebook_resource": {
+      "exception_class": "ConnectTimeout"
+    },
+    "bss_pool_metering_resource": {
+      "exception_class": "ConnectTimeout"
+    },
+    "has_agency_credentials": true,
+    "has_local_meter_identifier": true,
+    "method": "GET resource-scoped records",
+    "notebook_id_sha256": "328f3ac6f17ac95d97bb6cf54a09bf268b5aa3585fee5cb64e018b54bc459640",
+    "regional_notebook_get": {
+      "billing_items": [],
+      "dedicated_pool_get": {
+        "billing_mode": "subscription",
+        "billing_scope": "dedicated-resource-pool",
+        "existing_resource_configurations": 1,
+        "http": 200,
+        "metering_id_present": true,
+        "pool_identity_match": true
+      },
+      "http": 200,
+      "in_dedicated_pool": true,
+      "notebook_identity_match": true
+    },
+    "time_utc": "2026-12-08T08:22:23+00:00"
+  },
+  "bss_scope": {
+    "end_utc_plus_8": "2026-12-08",
+    "filters": [
+      "own Notebook instance resource ID",
+      "its dedicated pool metering resource ID"
+    ],
+    "start_utc_plus_8": "2026-12-02",
+    "year_month": "2026-12"
+  },
+  "cash_reconciliation_status": "pool rate and actual cash unavailable from the current network path",
+  "check_date_utc_plus_8": "2026-12-08",
+  "direct_bss_gateway_request_without_authentication": {
+    "from": "local host",
+    "http": 401,
+    "provider_error_code": "APIGW.0301"
+  },
+  "pool_actual_cash_cny": null,
+  "private_probe_source_sha256": "9a75e089ff80685e03d6c60fa4d2d8df3c8924257bb25f88245155728e902e71",
+  "sensitive_fields_removed": [
+    "project ID",
+    "billing meter ID",
+    "pool ID",
+    "access keys",
+    "security token",
+    "raw response body"
+  ]
+}

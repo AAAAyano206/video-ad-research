@@ -20,10 +20,11 @@
 
 ## 公开只读复算
 
-在仓库根目录执行，需要 FFmpeg／FFprobe 9.1、Python 3.12.13、NumPy 2.5.5、opencv-python-headless 5.1.0.95 和 Pillow 13.0.0。本轮实际 Hypit 版本为 0.3.3。固定道路和保护区已一并提供，公开复算直接读取四条视频与遮罩，不使用 `.runtime` 或远端模型权限。脚本比较归档值并输出摘要，结果文件保持只读。
+在仓库根目录执行，需要 FFmpeg／FFprobe 9.1。统一环境锁使用 Python 3.12.13、NumPy 2.3.5、opencv-python-headless 5.1.0.95 和 Pillow 13.0.0；本轮实际 Hypit 版本为 0.3.3。固定道路和保护区已一并提供，公开复算直接读取四条视频与遮罩，不使用 `.runtime` 或远端模型权限。脚本比较归档值并输出摘要，结果文件保持只读。
 
 ```sh
-uv run --python 3.12.13 --with numpy==2.5.5 --with opencv-python-headless==5.1.0.95 --with Pillow==13.0.0 python -B research/paper/module-attribution/run.py verify
+uv run --locked --project research/followup-papers/reproduce python -B \
+  research/paper/module-attribution/run.py verify
 ```
 
 完整受控导出需要已核验的 H3 母版、原蒙版与历史中间物，并需要 ModelArts 授权环境。本地脚本使用 `.runtime/production-proof/weather/v01` 的索引。 `decode` 和 `deliver` 分别执行隔离 CPU 解码和实际 Hypit 导出，属于授权重跑入口。 [历史雨夜实验与回执](../../production-proof/weather/README.md)

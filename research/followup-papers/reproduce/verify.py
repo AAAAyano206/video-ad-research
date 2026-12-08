@@ -7,6 +7,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
+from tempfile import TemporaryDirectory
 
 
 HERE = Path(__file__).resolve().parent
@@ -31,7 +32,17 @@ def check_fingerprints(manifest_path, section):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--hash-only", action="store_true", help="compare only the released file fingerprints")
+    parser.add_argument(
+        "--cfv-source", type=Path,
+        help="also reconstruct the CFV photo audit from the pinned test.zip or an extracted JPEG directory",
+    )
     args = parser.parse_args()
+    if args.hash_only and args.cfv_source is not None:
+        parser.error("--cfv-source performs a numerical readback and cannot be combined with --hash-only")
+    if args.cfv_source is not None:
+        args.cfv_source = args.cfv_source.expanduser().resolve()
+        if not args.cfv_source.exists():
+            parser.error(f"CFV source does not exist: {args.cfv_source}")
     check_fingerprints(EVIDENCE, "evidence")
     if DOCUMENTS.is_file():
         check_fingerprints(DOCUMENTS, "documents")
@@ -60,6 +71,32 @@ def main():
     subprocess.run([sys.executable, "-B", "research/paper/module-attribution/run.py", "verify"],
                    cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
     print("Matched the three-arm original H3 VAE and rank-three wet-road readback.", flush=True)
+    recheck = Path("research/followup-papers")
+    subprocess.run([sys.executable, "-B", recheck / "recheck-paint/verify.py"], cwd=ROOT, check=True)
+    for command, message in (
+        (["recheck-scene/run.py", "verify"], "Matched the frozen first-pass rain output."),
+        (["recheck-scene/run.py", "matched-verify"], "Matched the normalization-control rain output."),
+        (["recheck-badge/run.py", "verify"], "Matched the three-arm actual badge output."),
+        (["recheck-cost/readback.py", "--check"], "Matched the actual historical ModelArts metering records."),
+    ):
+        script, *arguments = command
+        subprocess.run([sys.executable, "-B", recheck / script, *arguments],
+                       cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
+        print(message, flush=True)
+    if args.cfv_source is not None:
+        with TemporaryDirectory(prefix="automotive-ad-cfv-") as temporary:
+            prepared = Path(temporary) / "audit-inputs"
+            subprocess.run(
+                [sys.executable, "-B", structure_path / "prepare_cfv.py",
+                 args.cfv_source, prepared],
+                cwd=ROOT, check=True, stdout=subprocess.DEVNULL,
+            )
+            subprocess.run(
+                [sys.executable, "-B", "research/followup-structure/closure/model_photo_audit.py",
+                 "--assets", prepared, "--check"],
+                cwd=ROOT, check=True, stdout=subprocess.DEVNULL,
+            )
+        print("Matched the pinned CFV photo audit from 35 source photos and the released mattes.", flush=True)
 
 
 if __name__ == "__main__":
