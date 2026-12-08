@@ -1,0 +1,48 @@
+{
+  "protocol": "actual-structural-readback-v1",
+  "scope": "Four fixed archive cases, plus a prospective single-badge clock intervention. Each case is a single shot, with serially dependent frames. This is paired audit and within-shot falsification, not an estimate of fleet performance.",
+  "expected_video": {"frames": 144, "frame_rate": "24/1"},
+  "archive": {
+    "vehicle": {
+      "final": "research/cross-master-followup/model/moving-model-sample.mp4",
+      "control": "research/cross-master-followup/model/moving-model-photo-only-control.mp4",
+      "receipt": "research/cross-master-followup/model/moving-model-receipt.json",
+      "contact_baselines_frames": [0, -12, 12],
+      "holdout": "Pair both manual near-side contact measurements with the target raster on exactly their archived frames. Compare with ±12-frame mismatches on the common admissible contact-frame set, using archived per-frame raster where available or otherwise only matched contact rows. Source manual contacts and target raster, not independent delivered-video contact labels."
+    },
+    "wheel": {
+      "comparison": "research/cross-master-followup/wheel/front-wheel-comparison.mp4",
+      "receipt": "research/cross-master-followup/wheel/front-wheel-cross-master-delivery.json",
+      "comparison_panels": [[0,48,576,432],[576,48,1152,432]],
+      "holdout": "On source qualified independent pairs, report non-overlapping early and late windows and exclude pairs absent from edited measurements. Compute direct paired panel differences per frame on the exact 384 pixel high visible panels."
+    },
+    "badge": {
+      "source": "research/production-proof/badge/evidence/source-hood.mp4",
+      "fixed": "research/production-proof/badge/evidence/fixed-light-control.mp4",
+      "full": "research/production-proof/badge/evidence/photo-real-badge.mp4",
+      "no_vae": "research/production-proof/badge/evidence/without-native-delta.mp4",
+      "refined": "research/production-proof/badge/evidence/photo-real-badge-refined.mp4",
+      "receipt": "research/production-proof/badge/evidence/review.json",
+      "half_split_frame": 72,
+      "holdout": "Fixed six-second shot, report both halves independently. Full minus no-VAE is an actual delivered difference, not a measurement of a VAE's isolated parametric effect."
+    },
+    "cabin": {
+      "final": "research/cross-master-followup/person/whole-person-window-light.mp4",
+      "comparison": "research/cross-master-followup/person/original-and-final.mp4",
+      "local_off": ".runtime/cross-master-followup/person/b-new-take/actual-hypit/result/variants/variant-002.mp4",
+      "receipt": "research/cross-master-followup/person/receipt.json",
+      "off_expected_sha256": "e2a77579026b5890ec458d086548c85dbef697d32a4bda6a7cea36bb29808866",
+      "phases_frames_end_exclusive": [[41,48],[83,90]],
+      "holdout": "Freeze earlier-right and later-left time bands from receipt before direct paired readback. Difference does not certify wrist, pelvis, or leg contact."
+    }
+  },
+  "badge_clock_intervention": {
+    "fixed_geometry_and_signal": "Archived pre-Hypit carrier containing the authentic VAE residual and unchanged donor geometry; no newly synthesized H3 frames, no new model weight writes.",
+    "trace": "Per-frame 8-bit RGB-to-luma difference between the geometry-matched registered dynamic donor and fixed-light donor, measured as the median over the donor alpha >= 0.98 core. Add d[t + shift] - d[t] at t, with a three-pixel inward matte where it is faded to zero at the edge. The underlying spatial and VAE residuals at t remain frozen.",
+    "offset_frames": [-12,0,12],
+    "holdout_frames_end_exclusive": [12,132],
+    "endpoint_rule": "Clip indices for rendering endpoints, exclude boundary frames from the primary comparison.",
+    "evaluate": "On the common 120 frames independently measure delivered emblem p83 luma under alpha > .66 versus registered source hood-light p82. Compare fixed offsets to 0, and report actual temporal response and RGB guard distribution with common audio. No minimum correlation drop or new scope guessed from the output.",
+    "deployment_note": "This is a deliberately perturbed optical time input to archived native media, not new H3 generation or proof the entire light trace has to be linear."
+  }
+}

@@ -1,12 +1,14 @@
 # 汽车广告的潜空间编辑与 Hypit 流水线
 
-实验数据截至 2026 年 12 月 4 日。[统一技术验证报告](automotive-ad-research-and-validation.docx) · [研究论文](automotive-ad-reference-guided-latent-editing-paper.docx) · [八页技术与结果](automotive-ad-research-highlights.pptx) · [研究目录](research/README.md) · [最新跨母版实片与回执](research/cross-master-followup/README.md)
+主线实片与批次证据归档于 2026 年 12 月 4 日。12 月 8 日追加论文与受控复验。[统一技术验证报告](automotive-ad-research-and-validation.docx) · [车漆研究论文](automotive-ad-reference-guided-latent-editing-paper.docx) · [两篇后续论文](research/followup-papers/README.md) · [八页技术与结果](automotive-ad-research-highlights.pptx) · [研究目录](research/README.md)
 
 **目标**　尽量减少文生视频主模型调用，验证每天精细制作 5 条广告样片、流水线快速生成 800 条变体。变体可指定车型、人物、时间和环境。分别记录实际导出、技术验收和独立整片过审。
 
 ## Word 阅读入口
 
 [面向汽车广告批量派生的参考引导视频潜空间编辑](automotive-ad-reference-guided-latent-editing-paper.docx) 采用单栏学术论文版式，首页连续呈现中英文摘要与引言。可用 Word 导航窗格跳转章节。项目研究路线与证据索引见附录 A，详图和报告页码见[统一技术验证报告](automotive-ad-research-and-validation.docx)及[四份分卷归档](research/report-archive/README.md)。
+
+**2026 年 12 月 8 日两项专题研究。** 结构替换篇比较真实车型、轮毂、车标与原 H3 虚构副驾。复核轮毂后，辅助母版与变体在共同可测 **55 对**上都随路面同向，另有三对只在母版可测。车标新出三条 Hypit 对照，固定空间配准和归档原 H3 解码，仅移动局部明暗半秒。同步亮度相关 **0.9868**，错时为 **0.8662、0.7706**，保护区 RGB 均差 P95 约 **0.525/255**。场景篇用 **13 条实际归档视频**重读环境、雨、日出和尾灯。同深度对照的灯柱和建筑相对漂移 **+1.18 像素**，分层后为 **−37.96 像素**。按冻结的近轮粗窗测量，雨水首个强事件窗中位响应为 **0**，后窗及落影和灯光对照保留完整逐帧数据。两篇本轮新增原 H3 主模型和 VAE 作业均为 **0**。[两篇 Word、公式与证据](research/followup-papers/README.md)
 
 **2026 年 12 月 8 日论文更新。** 对照现有视频编辑方法，补充固定母版的材质参考差、只读解码入口的等效补偿和最终 MP4 核验，加入 075 返工、H3 整镜对照和林间单色留出的图证。正文将固定百条技术通过、单镜头迁移、历史图执行秒与文字 Token 分别论证。14 个公式在 Word 内可编辑，并附同编号 [LaTeX 源式](research/paper/equations.tex)。
 

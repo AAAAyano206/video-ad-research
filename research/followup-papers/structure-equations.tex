@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb}
+\setlength{\textwidth}{170mm}
+\setlength{\oddsidemargin}{-1.5mm}
+\author{Enyu Li}
+\date{}
+\title{Cross-Master Structural Editing for Automotive Ads}
+\begin{document}
+\maketitle
+
+\begin{equation}
+Z_s=E(C_X),\qquad Z_g=E(C_G),\qquad d_i=a\,m_i\,(z_{g,i}-z_{s,i}).
+\end{equation}
+
+\begin{equation}
+\min_P\sum_{i\in\mathcal T}\|g_i P x_i+g_i W x_i\|_2^2+\lambda\|P\|_F^2,\qquad \operatorname{rank}(P)\le 3 .
+\end{equation}
+
+\begin{equation}
+z'_i=z_{s,i}+d_i+S^{-1}W^{-1}g_iP x_i,\qquad W S(z'_i-z_{s,i})=W x_i+g_i P x_i .
+\end{equation}
+
+\begin{equation}
+L_t=\mathcal{L}\!\left[D(Z')_t-D(Z_s)_t\right],\qquad Y_t=O_tX_t+(1-O_t)\left[M_t\left(P_t+L_t\right)+(1-M_t)H_t\right].
+\end{equation}
+
+\end{document}

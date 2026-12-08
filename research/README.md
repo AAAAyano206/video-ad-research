@@ -2,6 +2,8 @@
 
 [研究论文](../automotive-ad-reference-guided-latent-editing-paper.docx)汇集方法推导、实验结果、对照与适用边界。[统一技术验证报告](../automotive-ad-research-and-validation.docx)和[原四份分卷](report-archive/README.md)保留各方向的详细证据及各版本页码。
 
+[两篇后续论文及复现索引](followup-papers/README.md) 分别记录结构替换的成片测量和车标错时控制，以及环境、天气、受光和车灯的独立像素复算。两篇论文均附可编辑的 Word 公式和同编号 LaTeX 源式。
+
 [三项跨母版复验](cross-master-followup/README.md) 收录行驶车型、变速遮挡轮毂和窗光座舱。[三项连续镜头复验](three-case-followup/README.md) 收录同一真车多角度、原 H3 双轮母版和第二座舱的基线。[完整成片与边界复测](production-proof/README.md) 收录真实车标、人物连续性、动态小雨、中近景和运动准入的实片及反例。[四项技术试点依据](funding-pilot/README.md) 汇总湿路尾灯、高架桥补光、副驾迁移和授权实拍轮毂的实验。[双段尾灯和海岸日出](breakthrough-dec04/README.md) 提供上一轮的实片与对照。[跨母版与同单组合验证](transfer-validation/README.md) 记录迁移和同单实验。[进展账本](../PROJECT_PROGRESS.md) 按研究轮次登记结果。旧实验的数字按当时的母版和验收条件解读。
 
 ## 按方向查证据
