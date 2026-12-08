@@ -1,0 +1,410 @@
+{
+  "basis_sha256": "c88af9857e7e95f1651c4e77835981761ee13bdfa86abe3c6ea760c79af46df9",
+  "original_source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+  "paint_mask_sha256": "328a1c8337cd32ea4c874e5c57a9566f98df58abbf18af950cd1a3d0127fb184",
+  "shared_projection_fit": {
+    "projection": "post_quant_conv",
+    "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+    "rank": 3,
+    "weight_relative_frobenius": 0.034,
+    "held_out_colors": [
+      "cobalt",
+      "plum",
+      "teal"
+    ],
+    "held_out_time_cells": [
+      2,
+      6,
+      10,
+      14,
+      18,
+      22,
+      26,
+      30,
+      34,
+      38,
+      42,
+      46
+    ],
+    "held_out_activation_rmse_before": 0.02751741489913855,
+    "held_out_activation_rmse_after": 0.026624544469313557,
+    "production_weight_written": false
+  },
+  "orders": {
+    "variant-001": {
+      "order": {
+        "id": "variant-001",
+        "paint_id": "ruby",
+        "paint_zh": "宝石红",
+        "light_id": "neutral",
+        "light_zh": "自然日光",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "scalar_beta": 0.04502517205977744,
+      "rank_three_archive_max_abs": 0.0,
+      "equivalent_projection_max_abs": 2.1081765846919787e-08,
+      "rank_three_input_sha256": "065e912ef806766b26dc0f9cc17a91f17193aad43bacf82c1354f3c2eac8b058",
+      "rank_three_raw_sha256": "1b3ca4efeab2df9f088d32a58ae71b9ad73d538ff88081b5a03d3af7534ac5fa",
+      "rank_three_decoder_worker": 2
+    },
+    "variant-075": {
+      "order": {
+        "id": "variant-075",
+        "paint_id": "teal",
+        "paint_zh": "海松青",
+        "light_id": "bright",
+        "light_zh": "明亮薄云",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "scalar_beta": 0.05704814125086037,
+      "rank_three_archive_max_abs": 0.0,
+      "equivalent_projection_max_abs": 1.894374164479462e-08,
+      "rank_three_input_sha256": "1bfdd01ef81caf3295ef95bd5b0f845eae5af11aedc9bfe498133d4fa44197fd",
+      "rank_three_raw_sha256": "bea65051d727461f59aeac8d2fb918c6ce4a3d753a62fb2c0ffced36dc1bcd78",
+      "rank_three_decoder_worker": 2
+    }
+  },
+  "scope": "two selected archived orders, same original guarded 576x384 VAE workflow, before final targeted repair",
+  "rgb_control": "archived same registered RGB material reference already masked once, shared optical stabilization and exposure gain",
+  "flow_toggle": "rank-three-no-flow reuses the same native rank-three decode and switches off only three rounds of RGB residual stabilization",
+  "scalar_matching": "one scalar beta per order matches the Frobenius norm of the projected rank-three response, before decoding",
+  "protection_measure": "protected mask (paint alpha = 0 and optics guard >= 0.75); RGB MAE relative to same-grade unedited base",
+  "boundary_measure": "soft paint region 0.1 < alpha < 0.9; RGB MAE relative to same-grade unedited base includes intended color",
+  "interior_measure": "alpha >= 0.9; median shift along ordered palette direction relative to same-grade unedited base",
+  "temporal_measure": "existing motion-aligned per-panel directional RGB statistic, lower is smaller residual; not an independent perceptual rating",
+  "new_video_main_sampling": 0,
+  "hypit_version": "0.3.3",
+  "common_delivery_crf": 8,
+  "common_intermediate": "libx264 qp 0, yuv420p",
+  "matched_hypit_build": {
+    "name": "matched-arms",
+    "build_id": "bld_20261208T060546808Z_67FBBD6858",
+    "targets": [
+      "variant-001-rgb",
+      "variant-001-no-compensation",
+      "variant-001-scalar",
+      "variant-001-rank-three",
+      "variant-001-rank-three-no-flow",
+      "variant-075-rgb",
+      "variant-075-no-compensation",
+      "variant-075-scalar",
+      "variant-075-rank-three",
+      "variant-075-rank-three-no-flow"
+    ],
+    "local_operations": 30,
+    "external_provider_requests": 0,
+    "build_wall_s": 15.496,
+    "capabilities": [
+      "inspect-media",
+      "normalize-media",
+      "transform-media"
+    ]
+  },
+  "audio_pcm_48000_stereo_sample_exact_all": true,
+  "zero_paint_light_only": {
+    "diagnostic": "zero paint write; bounded original H3 decode of bright-only base",
+    "decode": {
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "worker": 2,
+      "input_sha256": "649217fb7e9add6995ffa4d67709f36e3f2e6bafb1b9fb9a2c485cacaf592341",
+      "output_sha256": "34c68eaa9800c1de0f51b2b58a0e32b9dab50e9024879630c27c252e7091a1bc",
+      "seconds": 11.026,
+      "cache_hit": false,
+      "free_bytes_before_operation": [
+        60798074368,
+        64547174912
+      ],
+      "required_free_bytes": 16945714606,
+      "resident_process_identifiers_unchanged": true
+    },
+    "outside_alpha_nonzero_pixel_frames": 0,
+    "interior_alpha_ge_0_9_rgb_mae": 1.655996,
+    "interior_alpha_ge_0_9_pixel_mae_p95": 4.0
+  },
+  "measured_orders": {
+    "variant-001": {
+      "rgb": {
+        "file_sha256": "c9a45220f46f03606155d2934a3620b9afd0815e431bb0a1ad3da2cbbbcd987c",
+        "decoded_rgb_frames_sha256": "ca45bbfc946cc6a006ed94a21bdbddc4ad38a071832735261a700af568c7c2e9",
+        "pre_delivery_sha256": "4a554482f2b3451654aa8740892f2e1e878ac458f29a4d10049883644db1e7a6",
+        "interior_target_color_shift_median": 49.829498,
+        "boundary_rgb_mae": 15.89915,
+        "protected_rgb_mae": 2.054785,
+        "motion_color": {
+          "door": {
+            "triplets": 142,
+            "across_frames_p95": 7.656121,
+            "peak": 9.350158,
+            "peak_frame": 1
+          },
+          "hood": {
+            "triplets": 142,
+            "across_frames_p95": 8.58048,
+            "peak": 10.796099,
+            "peak_frame": 93
+          }
+        }
+      },
+      "no-compensation": {
+        "file_sha256": "98c4a3c61fc19ad84168b524bc26364be27c51e3e15d3e4ad8ae5e122b40c0d0",
+        "decoded_rgb_frames_sha256": "22e7f57ea67cd4b579db1b2a110e4f4527798548dc1aa1be3fba09140ba37c36",
+        "pre_delivery_sha256": "fa44f82fa569a1fb1e3671b6abefef60e82d7ebacc4bf4288ff07b1a20a519f7",
+        "interior_target_color_shift_median": 49.8909,
+        "boundary_rgb_mae": 12.296673,
+        "protected_rgb_mae": 2.028019,
+        "motion_color": {
+          "door": {
+            "triplets": 142,
+            "across_frames_p95": 7.472759,
+            "peak": 9.665923,
+            "peak_frame": 1
+          },
+          "hood": {
+            "triplets": 142,
+            "across_frames_p95": 8.409484,
+            "peak": 9.840909,
+            "peak_frame": 93
+          }
+        },
+        "fresh_decode": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "worker": 2,
+          "input_sha256": "51d8183258748a05741e98e2910473379941dd2108bab52d1d599d3d50c31ccb",
+          "output_sha256": "89776846be850d88921a093c51916f5c44353ed4f05a24845e42aa8054503027",
+          "seconds": 12.031,
+          "cache_hit": false,
+          "free_bytes_before_operation": [
+            21281953280,
+            20974008832
+          ],
+          "required_free_bytes": 16945714606,
+          "resident_process_identifiers_unchanged": true
+        }
+      },
+      "scalar": {
+        "file_sha256": "1577b972bb56d52e2d7e876f7099f4891b90327824ba0b5aa4edd4a0aedfa108",
+        "decoded_rgb_frames_sha256": "ae6ce05678eb1835361dc1f4388af812db9e0a1edcf95798180a136a5f77b087",
+        "pre_delivery_sha256": "8b2ac491a1d4a5f9a9c5401bfb90a80199b2c194978ad91a7489856dba478ff6",
+        "interior_target_color_shift_median": 49.820728,
+        "boundary_rgb_mae": 11.942165,
+        "protected_rgb_mae": 2.018576,
+        "motion_color": {
+          "door": {
+            "triplets": 142,
+            "across_frames_p95": 7.58207,
+            "peak": 9.78872,
+            "peak_frame": 8
+          },
+          "hood": {
+            "triplets": 142,
+            "across_frames_p95": 8.544255,
+            "peak": 10.043087,
+            "peak_frame": 93
+          }
+        },
+        "fresh_decode": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "worker": 2,
+          "input_sha256": "610eeab75dbe49f4b976f313e27a6d9f90af9f83ef8311ce9db9a38c37ce0045",
+          "output_sha256": "67aae45980861339a14cca88ae231cd82441fd8ccc7279b9a2143ac4518adb11",
+          "seconds": 11.031,
+          "cache_hit": false,
+          "free_bytes_before_operation": [
+            61714935296,
+            64687684096
+          ],
+          "required_free_bytes": 16945714606,
+          "resident_process_identifiers_unchanged": true
+        }
+      },
+      "rank-three": {
+        "file_sha256": "933d7745f922fc47c423536a68c2697286680f3f824cb57ae031e6049bf14934",
+        "decoded_rgb_frames_sha256": "38ff4e1d902fd087b91847e351224fc2c62d1d0216389d900e51fb578bf525c0",
+        "pre_delivery_sha256": "87bc0bdd4b25fcf18ceff66a8bde1c2f5a35cd3768ba2aa8ec10cba4b95ec675",
+        "interior_target_color_shift_median": 49.882126,
+        "boundary_rgb_mae": 12.007768,
+        "protected_rgb_mae": 2.024518,
+        "motion_color": {
+          "door": {
+            "triplets": 142,
+            "across_frames_p95": 7.561852,
+            "peak": 9.54137,
+            "peak_frame": 8
+          },
+          "hood": {
+            "triplets": 142,
+            "across_frames_p95": 8.589844,
+            "peak": 10.358851,
+            "peak_frame": 93
+          }
+        }
+      },
+      "rank-three-no-flow": {
+        "file_sha256": "1e358c85c6a89c3008f5ac2d98fda2115d6b7b099840d81740115f1f877e3b65",
+        "decoded_rgb_frames_sha256": "a810f08d4ab56b23407821f272b3cd1f909f02c5d62a65acc1c3c3ab504c312e",
+        "pre_delivery_sha256": "f64ffaf52ca12d8eff54bf6d4dbce3be73322a24aa9aa465e7dd816362dc6580",
+        "interior_target_color_shift_median": 50.004921,
+        "boundary_rgb_mae": 11.929051,
+        "protected_rgb_mae": 2.025453,
+        "motion_color": {
+          "door": {
+            "triplets": 142,
+            "across_frames_p95": 7.876302,
+            "peak": 9.788721,
+            "peak_frame": 1
+          },
+          "hood": {
+            "triplets": 142,
+            "across_frames_p95": 8.77836,
+            "peak": 10.227283,
+            "peak_frame": 84
+          }
+        }
+      }
+    },
+    "variant-075": {
+      "rgb": {
+        "file_sha256": "d82221cc74afd6b337ab36c12d6f813d75d91f205b99b56b07889b62bb4f42e8",
+        "decoded_rgb_frames_sha256": "d32966a7ca1085f2a99ed69b9e5be0fa1261d896904da3317620c5246d0e360a",
+        "pre_delivery_sha256": "fab92213caedef0eb7a860aeb3ff191a9dec108829fd4f060b94c56620c2adbe",
+        "interior_target_color_shift_median": 17.991562,
+        "boundary_rgb_mae": 14.156269,
+        "protected_rgb_mae": 2.122127,
+        "motion_color": {
+          "door": {
+            "triplets": 142,
+            "across_frames_p95": 8.852046,
+            "peak": 10.318449,
+            "peak_frame": 8
+          },
+          "hood": {
+            "triplets": 142,
+            "across_frames_p95": 7.197788,
+            "peak": 8.487115,
+            "peak_frame": 93
+          }
+        }
+      },
+      "no-compensation": {
+        "file_sha256": "805da9ec23eea5d6f59fbcec5d4544b5ac2f5a09bdea2f5adb29fe799582a2a6",
+        "decoded_rgb_frames_sha256": "610728db61fbb850a5358842fb3be23d3409645e3120478754ffc9b3b5f8eec2",
+        "pre_delivery_sha256": "f3aaf7804ea960fcdee0da24e4516c417fb73627905ba7512db18031096333c0",
+        "interior_target_color_shift_median": 17.895716,
+        "boundary_rgb_mae": 10.99883,
+        "protected_rgb_mae": 2.103839,
+        "motion_color": {
+          "door": {
+            "triplets": 142,
+            "across_frames_p95": 8.186229,
+            "peak": 9.046442,
+            "peak_frame": 16
+          },
+          "hood": {
+            "triplets": 142,
+            "across_frames_p95": 6.472478,
+            "peak": 7.260978,
+            "peak_frame": 1
+          }
+        },
+        "fresh_decode": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "worker": 2,
+          "input_sha256": "015955c34a74d7e80286115224ad5e686121476aa06bfdd22bf89af56c02598a",
+          "output_sha256": "bd17e9c8a4c62deb7c3c1971d17ffb624f7a33891231735604b6b41c33b42fc4",
+          "seconds": 11.031,
+          "cache_hit": false,
+          "free_bytes_before_operation": [
+            60798365184,
+            64547174912
+          ],
+          "required_free_bytes": 16945714606,
+          "resident_process_identifiers_unchanged": true
+        }
+      },
+      "scalar": {
+        "file_sha256": "797c161c18244bb5905d5c655bb9ff5839985d745b4b978048d8193cd0d82f99",
+        "decoded_rgb_frames_sha256": "9e2bf5e3de2e7167826a11d2b1dbd2b31234b3fe62e4d214979fcf6598a34e7c",
+        "pre_delivery_sha256": "55e731d78a417833ee493c92cb889b86f2e6fe30c076ee3a2574ca1890dd44de",
+        "interior_target_color_shift_median": 17.594488,
+        "boundary_rgb_mae": 10.653909,
+        "protected_rgb_mae": 2.097756,
+        "motion_color": {
+          "door": {
+            "triplets": 142,
+            "across_frames_p95": 8.619005,
+            "peak": 9.502393,
+            "peak_frame": 15
+          },
+          "hood": {
+            "triplets": 142,
+            "across_frames_p95": 6.571575,
+            "peak": 7.475946,
+            "peak_frame": 1
+          }
+        },
+        "fresh_decode": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "worker": 2,
+          "input_sha256": "a0aca76a9d50db27d28c00431250515fe4c02a336996e30a52bbc452eb2bf01b",
+          "output_sha256": "c6e22397ddd46ac68eed0fa7c242c8057f6bfb31b0c0fa754bc105f4ecc9a33a",
+          "seconds": 11.033,
+          "cache_hit": false,
+          "free_bytes_before_operation": [
+            60798332416,
+            64547174912
+          ],
+          "required_free_bytes": 16945714606,
+          "resident_process_identifiers_unchanged": true
+        }
+      },
+      "rank-three": {
+        "file_sha256": "34d9f08999c09a74d11b8d51c8ced4f2909eed0721b2c9b552bb13d686876bed",
+        "decoded_rgb_frames_sha256": "9fdc2f184b1819f0a1e4dbae4c90ff49ee8af10202b51a8e2dc2f71abc676232",
+        "pre_delivery_sha256": "e194baa8a394327c56f9af327baaeb46502679a815b8a98bda4703f19e614233",
+        "interior_target_color_shift_median": 17.79987,
+        "boundary_rgb_mae": 10.582005,
+        "protected_rgb_mae": 2.113024,
+        "motion_color": {
+          "door": {
+            "triplets": 142,
+            "across_frames_p95": 8.819836,
+            "peak": 9.370262,
+            "peak_frame": 12
+          },
+          "hood": {
+            "triplets": 142,
+            "across_frames_p95": 6.903987,
+            "peak": 7.695705,
+            "peak_frame": 51
+          }
+        }
+      },
+      "rank-three-no-flow": {
+        "file_sha256": "1c15e9ee20038b220cdb8f9738bfc19f50317b0d4de89c87dbb2d1f306c8cda0",
+        "decoded_rgb_frames_sha256": "6c54266215385d63f321faa9e7b5c8ddc5a6bbec984ffa04fca43f2242e87d0b",
+        "pre_delivery_sha256": "7f725932fb0bc24b9c705faedc83c4d0dd5ca1de2180d39a873663cc54bf88e9",
+        "interior_target_color_shift_median": 17.99156,
+        "boundary_rgb_mae": 10.534656,
+        "protected_rgb_mae": 2.108186,
+        "motion_color": {
+          "door": {
+            "triplets": 142,
+            "across_frames_p95": 9.008788,
+            "peak": 10.106219,
+            "peak_frame": 8
+          },
+          "hood": {
+            "triplets": 142,
+            "across_frames_p95": 7.118442,
+            "peak": 7.480053,
+            "peak_frame": 88
+          }
+        }
+      }
+    }
+  }
+}

@@ -13,7 +13,7 @@
 
 \section*{Reference construction and local latent write}
 \begin{equation}\label{eq:reference}
-Q_c=d\odot\rho_c+R_s,\qquad
+Q_c=d_c\odot\rho_c+R_s,\qquad
 R_c=X+\alpha\odot\bigl[T(Q_c)-X\bigr].
 \end{equation}
 
@@ -58,11 +58,11 @@ WS(U_p+C_p)=W u_p+g_p K u_p.
 \section*{Paired decoding and local compositing}
 \begin{equation}\label{eq:decode}
 \Delta Y=D(Z_{\mathrm{edit}})-D(Z_0),\qquad
-R=\Delta Y-(P-X).
+R_{\mathrm{rgb}}=\Delta Y-(P-X).
 \end{equation}
 
 \begin{equation}\label{eq:compose}
-Y=\operatorname{clip}_{8}\bigl(P+\alpha\odot T_{\mathrm{flow}}(R)\bigr).
+Y=\operatorname{clip}_{8}\bigl(P+\alpha\odot T_{\mathrm{flow}}(R_{\mathrm{rgb}})\bigr).
 \end{equation}
 
 \section*{Motion-aligned assessment}
