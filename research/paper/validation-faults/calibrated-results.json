@@ -1,0 +1,51 @@
+{
+  "calibration_baseline_count": 64,
+  "threshold": 4.676502899999999,
+  "conditions": {
+    "baseline": {
+      "holdout_p95": 2.7712264999999996,
+      "holdout_count": 64,
+      "passes_absolute_gate": false,
+      "passes_calibrated_gate": true,
+      "failed_original_gates": []
+    },
+    "weak_target": {
+      "holdout_p95": 2.7712264999999996,
+      "holdout_count": 64,
+      "passes_absolute_gate": false,
+      "passes_calibrated_gate": true,
+      "failed_original_gates": [
+        "color_direction_p10",
+        "color_direction_median",
+        "color_flicker_p95",
+        "color_flicker_peak"
+      ]
+    },
+    "flicker": {
+      "holdout_p95": 2.7712264999999996,
+      "holdout_count": 64,
+      "passes_absolute_gate": false,
+      "passes_calibrated_gate": true,
+      "failed_original_gates": [
+        "color_flicker_p95",
+        "color_flicker_peak"
+      ]
+    },
+    "guard_tint": {
+      "holdout_p95": 2.7712264999999996,
+      "holdout_count": 64,
+      "passes_absolute_gate": false,
+      "passes_calibrated_gate": true,
+      "failed_original_gates": [
+        "protected_glass_and_wheels"
+      ]
+    },
+    "narrow_spill": {
+      "holdout_p95": 8.1354575,
+      "holdout_count": 64,
+      "passes_absolute_gate": false,
+      "passes_calibrated_gate": false,
+      "failed_original_gates": []
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # 论文公开复核资料
 
-研究论文与[原技术验证报告](../../automotive-ad-research-and-validation.docx)分开维护。[独立论文](../../automotive-ad-reference-guided-latent-editing-paper.docx) · [同编号公式 LaTeX](equations.tex) · [本轮审阅修订记录](revision-notes.md)
+研究论文与[原技术验证报告](../../automotive-ad-research-and-validation.docx)分开维护。[独立论文](../../汽车广告车漆的参考引导潜空间编辑与批量验证.docx) · [同编号公式 LaTeX](equations.tex) · [本轮审阅修订记录](revision-notes.md)
 
 ## 复核入口
 

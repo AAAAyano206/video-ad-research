@@ -6,9 +6,9 @@
 
 | 场景 | 入口 |
 | --- | --- |
-| 阅读论文的方法推导、实验设计和结果 | [面向汽车广告批量派生的参考引导视频潜空间编辑](automotive-ad-reference-guided-latent-editing-paper.docx) |
-| 阅读车型、轮毂、真实车标和乘员的结构替换论文 | [跨母版汽车广告的结构约束替换](automotive-ad-cross-master-structural-editing.docx) |
-| 阅读环境、天气、受光和车灯的时序编辑论文 | [保持镜头时钟的汽车广告场景、天气与光照编辑](automotive-ad-scene-weather-lighting-editing.docx) |
+| 阅读论文的方法推导、实验设计和结果 | [汽车广告车漆的参考引导潜空间编辑与批量验证](汽车广告车漆的参考引导潜空间编辑与批量验证.docx) |
+| 阅读车型、轮毂、真实车标和乘员的结构替换论文 | [汽车广告视频的跨母版结构替换与时序保真](汽车广告视频的跨母版结构替换与时序保真.docx) |
+| 阅读环境、天气、受光和车灯的时序编辑论文 | [汽车广告环境、天气与光照的时序一致编辑](汽车广告环境、天气与光照的时序一致编辑.docx) |
 | 展示核心技术与实片结果 | [8 页技术与结果 PowerPoint](automotive-ad-research-highlights.pptx) |
 | 查九个方向的详细实验与原页码 | [统一技术验证报告](automotive-ad-research-and-validation.docx) |
 | 看最近三项跨母版实片和回执 | [行驶车型、遮挡轮毂与窗光座舱](research/cross-master-followup/README.md) |

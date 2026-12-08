@@ -4,7 +4,7 @@
 
 - [离线原片与实际输出](index.html)
 - [独立媒体与回执核验](verified.json) · [Chrome 本地实播](browser-playback.json)
-- [统一技术验证报告](../../automotive-ad-research-and-validation.docx) · [研究论文](../../automotive-ad-reference-guided-latent-editing-paper.docx)
+- [统一技术验证报告](../../automotive-ad-research-and-validation.docx) · [研究论文](../../汽车广告车漆的参考引导潜空间编辑与批量验证.docx)
 
 | 试验 | 方法和回执 |
 | --- | --- |

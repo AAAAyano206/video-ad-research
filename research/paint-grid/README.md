@@ -21,7 +21,7 @@
 | 更保守的颜色压测 | 75/100，跨漆色沿用红车校准范围，剩余局部报警保留为后续校准证据 |
 | 最后一条的编码问题 | 同一潜空间源，Hypit 的 CRF 8 与 CRF 1 将峰值从 6.121 变为 2.639 RGB，主门槛为 4.048 |
 
-发布范围为这条母版的研究演示。实车色号匹配、不同母版迁移、真实天气和太阳位置替换、商业签收以及 5 母版加 800 变体的产能都需要新的证据。 [技术验证报告](../../automotive-ad-research-and-validation.docx) · [研究论文](../../automotive-ad-reference-guided-latent-editing-paper.docx) · [离线工作台下载](https://github.com/AAAAyano206/video-ad-research/releases/tag/paint-grid-20261203)
+发布范围为这条母版的研究演示。实车色号匹配、不同母版迁移、真实天气和太阳位置替换、商业签收以及 5 母版加 800 变体的产能都需要新的证据。 [技术验证报告](../../automotive-ad-research-and-validation.docx) · [研究论文](../../汽车广告车漆的参考引导潜空间编辑与批量验证.docx) · [离线工作台下载](https://github.com/AAAAyano206/video-ad-research/releases/tag/paint-grid-20261203)
 
 ## 替换范围预检
 

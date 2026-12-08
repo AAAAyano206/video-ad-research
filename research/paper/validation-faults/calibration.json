@@ -1,0 +1,8 @@
+{
+  "identifier": "edge-diagnostic-second-pass",
+  "first_pass_context": "The absolute 3-code-level rule was too strict for the original qualified baseline in the matched forest shot. Keep that result. Test a within-shot calibrated diagnostic with disjoint time blocks.",
+  "calibration_frames_end_exclusive": [16, 80],
+  "holdout_frames_end_exclusive": [80, 144],
+  "threshold": "Maximum of 3.0 and baseline calibration P99 plus one 8-bit code level. Apply the same threshold to all candidates on holdout P95.",
+  "use_limitation": "This is a post-first-pass diagnostic on the same selected source, with held-out times only. It neither calibrates a new source nor changes the existing technical gates."
+}

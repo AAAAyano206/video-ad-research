@@ -1,0 +1,376 @@
+{
+  "evidence": {
+    "ranks": {
+      "0": {
+        "held_activation_rmse": 0.0178711857579003,
+        "weight_relative_frobenius": 0.0,
+        "projection_equivalence_error": 1.480065502882516e-08,
+        "input_sha256": "94739d30af3b19c19131940ee1123418fadea0b8a328a99d9bb88d6b18b66ea0",
+        "archive_rank_3_max_abs_error": null,
+        "outside_support_changed": 0
+      },
+      "1": {
+        "held_activation_rmse": 0.01539949751168556,
+        "weight_relative_frobenius": 0.03400000000000001,
+        "projection_equivalence_error": 1.7665720570408938e-08,
+        "input_sha256": "f785251b3af438192c37d399456d07cf93d9f3bc545903d8ad719d580c9c9228",
+        "archive_rank_3_max_abs_error": null,
+        "outside_support_changed": 0
+      },
+      "3": {
+        "held_activation_rmse": 0.016015158146912917,
+        "weight_relative_frobenius": 0.03400000000000001,
+        "projection_equivalence_error": 1.7983408707490656e-08,
+        "input_sha256": "b46ff45b318f1c4e81b0d1437076fe63680ab0e5c8b247fa505086fda51f86fa",
+        "archive_rank_3_max_abs_error": 0.0,
+        "outside_support_changed": 0
+      },
+      "6": {
+        "held_activation_rmse": 0.016091175524950166,
+        "weight_relative_frobenius": 0.034,
+        "projection_equivalence_error": 1.777886403375728e-08,
+        "input_sha256": "80c9c6756ba227abdf92c599245bc8a1f6f9ad20d0eb872ed6e70ba9db378c7d",
+        "archive_rank_3_max_abs_error": null,
+        "outside_support_changed": 0
+      }
+    },
+    "native_projection_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+    "shape": [
+      1,
+      24,
+      47,
+      5,
+      12
+    ],
+    "held_slots": [
+      6,
+      10,
+      14,
+      18,
+      22,
+      26,
+      30,
+      34,
+      38,
+      42,
+      46
+    ],
+    "held_cells": 344,
+    "train_cells": 978,
+    "zero_rmse": 0.0178711857579003
+  },
+  "native_decode_receipts": {
+    "0": {
+      "seconds": 48.913,
+      "load_seconds": 2.75,
+      "decode_seconds": 39.964,
+      "max_sampled_gib_rss": 14.231,
+      "headroom_before_gib": 298.753,
+      "input_sha256": "94739d30af3b19c19131940ee1123418fadea0b8a328a99d9bb88d6b18b66ea0",
+      "output_sha256": "1222a4d8b88625131025547357ef740457df4812f80a93bb5e62bc3caa4d5328",
+      "cache_hit": false,
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "worker_queue_submissions": 0,
+      "checkpoint_disk_identity_unchanged": true,
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06"
+    },
+    "1": {
+      "seconds": 51.322,
+      "load_seconds": 2.757,
+      "decode_seconds": 42.408,
+      "max_sampled_gib_rss": 14.343,
+      "headroom_before_gib": 298.749,
+      "input_sha256": "f785251b3af438192c37d399456d07cf93d9f3bc545903d8ad719d580c9c9228",
+      "output_sha256": "f9aa143af4d153460753d024fe1db273edfae5cf5529669c2fb4b51f52844db8",
+      "cache_hit": false,
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "worker_queue_submissions": 0,
+      "checkpoint_disk_identity_unchanged": true,
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06"
+    },
+    "3": {
+      "seconds": 50.517,
+      "load_seconds": 2.656,
+      "decode_seconds": 42.047,
+      "max_sampled_gib_rss": 14.944,
+      "headroom_before_gib": 325.235,
+      "input_sha256": "b46ff45b318f1c4e81b0d1437076fe63680ab0e5c8b247fa505086fda51f86fa",
+      "output_sha256": "7ea3aedb59ddcadaa04185f20f63c9fbc6e43e15a3952fe95e06b9982139eab4",
+      "cache_hit": false,
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "worker_queue_submissions": 0,
+      "checkpoint_disk_identity_unchanged": true,
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06"
+    },
+    "6": {
+      "seconds": 51.32,
+      "load_seconds": 2.779,
+      "decode_seconds": 42.589,
+      "max_sampled_gib_rss": 14.235,
+      "headroom_before_gib": 298.748,
+      "input_sha256": "80c9c6756ba227abdf92c599245bc8a1f6f9ad20d0eb872ed6e70ba9db378c7d",
+      "output_sha256": "0b523a848ae81d6ba26ae6faeeae1912db2ed82a1463aff0c125e7db44825c60",
+      "cache_hit": false,
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "worker_queue_submissions": 0,
+      "checkpoint_disk_identity_unchanged": true,
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06"
+    }
+  },
+  "precodec_metrics": {
+    "0": {
+      "untracked_entry": {
+        "valid_paint_frames": 131,
+        "paint_progress_p10": 0.85849,
+        "paint_progress_median": 0.93496,
+        "paint_relative_color_flicker_p95": 4.6,
+        "paint_relative_color_flicker_max": 44.0,
+        "source_luma_texture_correlation_median": 0.9376,
+        "source_luma_texture_gain_p10": 1.05735,
+        "source_luma_texture_gain_p90": 1.11473,
+        "exterior_mean_rgb_by_frame_p95": 0.0,
+        "guard_mean_rgb_by_frame_p95": 0.02346
+      },
+      "same_tracked_entry": {
+        "valid_paint_frames": 131,
+        "paint_progress_p10": 0.88489,
+        "paint_progress_median": 0.93496,
+        "paint_relative_color_flicker_p95": 2.0,
+        "paint_relative_color_flicker_max": 3.0,
+        "source_luma_texture_correlation_median": 0.9376,
+        "source_luma_texture_gain_p10": 1.05735,
+        "source_luma_texture_gain_p90": 1.11473,
+        "exterior_mean_rgb_by_frame_p95": 0.0,
+        "guard_mean_rgb_by_frame_p95": 0.02346
+      }
+    },
+    "1": {
+      "untracked_entry": {
+        "valid_paint_frames": 131,
+        "paint_progress_p10": 0.8595,
+        "paint_progress_median": 0.93277,
+        "paint_relative_color_flicker_p95": 4.0,
+        "paint_relative_color_flicker_max": 43.0,
+        "source_luma_texture_correlation_median": 0.93798,
+        "source_luma_texture_gain_p10": 1.06051,
+        "source_luma_texture_gain_p90": 1.11365,
+        "exterior_mean_rgb_by_frame_p95": 0.0,
+        "guard_mean_rgb_by_frame_p95": 0.02343
+      },
+      "same_tracked_entry": {
+        "valid_paint_frames": 131,
+        "paint_progress_p10": 0.88136,
+        "paint_progress_median": 0.93333,
+        "paint_relative_color_flicker_p95": 2.0,
+        "paint_relative_color_flicker_max": 4.0,
+        "source_luma_texture_correlation_median": 0.93798,
+        "source_luma_texture_gain_p10": 1.06051,
+        "source_luma_texture_gain_p90": 1.11365,
+        "exterior_mean_rgb_by_frame_p95": 0.0,
+        "guard_mean_rgb_by_frame_p95": 0.02343
+      }
+    },
+    "3": {
+      "untracked_entry": {
+        "valid_paint_frames": 131,
+        "paint_progress_p10": 0.85437,
+        "paint_progress_median": 0.93333,
+        "paint_relative_color_flicker_p95": 4.6,
+        "paint_relative_color_flicker_max": 47.0,
+        "source_luma_texture_correlation_median": 0.93853,
+        "source_luma_texture_gain_p10": 1.05964,
+        "source_luma_texture_gain_p90": 1.11417,
+        "exterior_mean_rgb_by_frame_p95": 0.0,
+        "guard_mean_rgb_by_frame_p95": 0.02227
+      },
+      "same_tracked_entry": {
+        "valid_paint_frames": 131,
+        "paint_progress_p10": 0.88136,
+        "paint_progress_median": 0.93333,
+        "paint_relative_color_flicker_p95": 2.0,
+        "paint_relative_color_flicker_max": 3.0,
+        "source_luma_texture_correlation_median": 0.93867,
+        "source_luma_texture_gain_p10": 1.05964,
+        "source_luma_texture_gain_p90": 1.11417,
+        "exterior_mean_rgb_by_frame_p95": 0.0,
+        "guard_mean_rgb_by_frame_p95": 0.02227
+      }
+    },
+    "6": {
+      "untracked_entry": {
+        "valid_paint_frames": 131,
+        "paint_progress_p10": 0.86222,
+        "paint_progress_median": 0.93388,
+        "paint_relative_color_flicker_p95": 4.6,
+        "paint_relative_color_flicker_max": 44.0,
+        "source_luma_texture_correlation_median": 0.93934,
+        "source_luma_texture_gain_p10": 1.05816,
+        "source_luma_texture_gain_p90": 1.11335,
+        "exterior_mean_rgb_by_frame_p95": 0.0,
+        "guard_mean_rgb_by_frame_p95": 0.02206
+      },
+      "same_tracked_entry": {
+        "valid_paint_frames": 131,
+        "paint_progress_p10": 0.8777,
+        "paint_progress_median": 0.93388,
+        "paint_relative_color_flicker_p95": 2.0,
+        "paint_relative_color_flicker_max": 3.0,
+        "source_luma_texture_correlation_median": 0.93934,
+        "source_luma_texture_gain_p10": 1.05816,
+        "source_luma_texture_gain_p90": 1.11335,
+        "exterior_mean_rgb_by_frame_p95": 0.0,
+        "guard_mean_rgb_by_frame_p95": 0.02206
+      }
+    }
+  },
+  "hypit_outputs": {
+    "0": {
+      "actual_hypit_metrics": {
+        "valid_paint_frames": 131,
+        "paint_progress_p10": 0.89423,
+        "paint_progress_median": 0.93496,
+        "paint_relative_color_flicker_p95": 3.0,
+        "paint_relative_color_flicker_max": 6.0,
+        "source_luma_texture_correlation_median": 0.93637,
+        "source_luma_texture_gain_p10": 1.06036,
+        "source_luma_texture_gain_p90": 1.1169,
+        "exterior_mean_rgb_by_frame_p95": 0.10595,
+        "guard_mean_rgb_by_frame_p95": 0.1488
+      },
+      "frozen_gates": {
+        "color_coverage_all_visible": true,
+        "color_direction_p10": true,
+        "color_direction_median": true,
+        "color_flicker_p95": true,
+        "color_flicker_peak": true,
+        "tracked_luma_texture": true,
+        "tracked_luma_gain_low": true,
+        "tracked_luma_gain_high": true,
+        "outside_edit": true,
+        "protected_glass_and_wheels": true
+      },
+      "output_sha256": "c1c8a642c1bda4f6a98e507b8c99cd080276793aba8c53b10b1d4d8092e278a4",
+      "delivery_file_bytes": 5392645,
+      "local_artifact": ".runtime/three-paper-closure/paint/forest-rank/rank-group/delivery/variants/variant-001.mp4",
+      "published_artifact": "research/paper/closure/evidence/forest-rank-0.mp4"
+    },
+    "1": {
+      "actual_hypit_metrics": {
+        "valid_paint_frames": 131,
+        "paint_progress_p10": 0.88496,
+        "paint_progress_median": 0.93277,
+        "paint_relative_color_flicker_p95": 2.0,
+        "paint_relative_color_flicker_max": 7.0,
+        "source_luma_texture_correlation_median": 0.937,
+        "source_luma_texture_gain_p10": 1.06238,
+        "source_luma_texture_gain_p90": 1.11482,
+        "exterior_mean_rgb_by_frame_p95": 0.1048,
+        "guard_mean_rgb_by_frame_p95": 0.14276
+      },
+      "frozen_gates": {
+        "color_coverage_all_visible": true,
+        "color_direction_p10": true,
+        "color_direction_median": true,
+        "color_flicker_p95": true,
+        "color_flicker_peak": true,
+        "tracked_luma_texture": true,
+        "tracked_luma_gain_low": true,
+        "tracked_luma_gain_high": true,
+        "outside_edit": true,
+        "protected_glass_and_wheels": true
+      },
+      "output_sha256": "48c28fc545fd4eef2b4df3bd634a22517eaf945f43b74f4afadfbb2ec5a8e073",
+      "delivery_file_bytes": 5392070,
+      "local_artifact": ".runtime/three-paper-closure/paint/forest-rank/rank-group/delivery/variants/variant-002.mp4",
+      "published_artifact": "research/paper/closure/evidence/forest-rank-1.mp4"
+    },
+    "3": {
+      "actual_hypit_metrics": {
+        "valid_paint_frames": 131,
+        "paint_progress_p10": 0.88696,
+        "paint_progress_median": 0.93277,
+        "paint_relative_color_flicker_p95": 2.0,
+        "paint_relative_color_flicker_max": 6.0,
+        "source_luma_texture_correlation_median": 0.9376,
+        "source_luma_texture_gain_p10": 1.06143,
+        "source_luma_texture_gain_p90": 1.11608,
+        "exterior_mean_rgb_by_frame_p95": 0.105,
+        "guard_mean_rgb_by_frame_p95": 0.1477
+      },
+      "frozen_gates": {
+        "color_coverage_all_visible": true,
+        "color_direction_p10": true,
+        "color_direction_median": true,
+        "color_flicker_p95": true,
+        "color_flicker_peak": true,
+        "tracked_luma_texture": true,
+        "tracked_luma_gain_low": true,
+        "tracked_luma_gain_high": true,
+        "outside_edit": true,
+        "protected_glass_and_wheels": true
+      },
+      "output_sha256": "387b52d223ee8b64193909a9d2063f29fdf7d6b1781674c5a1698759f611f04d",
+      "delivery_file_bytes": 5392364,
+      "local_artifact": ".runtime/three-paper-closure/paint/forest-rank/rank-group/delivery/variants/variant-003.mp4",
+      "published_artifact": "research/paper/closure/evidence/forest-rank-3.mp4"
+    },
+    "6": {
+      "actual_hypit_metrics": {
+        "valid_paint_frames": 131,
+        "paint_progress_p10": 0.8913,
+        "paint_progress_median": 0.93333,
+        "paint_relative_color_flicker_p95": 2.0,
+        "paint_relative_color_flicker_max": 7.0,
+        "source_luma_texture_correlation_median": 0.93792,
+        "source_luma_texture_gain_p10": 1.06105,
+        "source_luma_texture_gain_p90": 1.11471,
+        "exterior_mean_rgb_by_frame_p95": 0.10563,
+        "guard_mean_rgb_by_frame_p95": 0.14727
+      },
+      "frozen_gates": {
+        "color_coverage_all_visible": true,
+        "color_direction_p10": true,
+        "color_direction_median": true,
+        "color_flicker_p95": true,
+        "color_flicker_peak": true,
+        "tracked_luma_texture": true,
+        "tracked_luma_gain_low": true,
+        "tracked_luma_gain_high": true,
+        "outside_edit": true,
+        "protected_glass_and_wheels": true
+      },
+      "output_sha256": "5d6627a7a44b96c42dc3af000dc5830f7f3ed755f594973aa8f896aa730617b3",
+      "delivery_file_bytes": 5391443,
+      "local_artifact": ".runtime/three-paper-closure/paint/forest-rank/rank-group/delivery/variants/variant-004.mp4",
+      "published_artifact": "research/paper/closure/evidence/forest-rank-6.mp4"
+    }
+  },
+  "hypit_build_ids": [
+    "bld_20261208T073000063Z_8852DCC6A9",
+    "bld_20261208T073005230Z_438C969A90"
+  ],
+  "hypit_pcm": {
+    "source_decoded_pcm_sha256": "184fe2b2e38499f370436e03e0cf0c142ed1e22b35e37b32403cfd3da6dc0dfa",
+    "delivery_decoded_pcm_sha256": "184fe2b2e38499f370436e03e0cf0c142ed1e22b35e37b32403cfd3da6dc0dfa",
+    "pcm_identical_to_source": true,
+    "source_samples_per_channel": 288000,
+    "delivery_decode_samples_per_channel": 288000,
+    "timeline_samples_per_channel": 288000,
+    "verification_pcm_sample_rate": 48000,
+    "delivery_aac_sample_rate": 32000,
+    "audio_mode": "copy original AAC packets"
+  },
+  "hypit_crf": 0,
+  "local_stage_and_hypit_wall_s": 38.94522691699967,
+  "new_main_model_calls": 0,
+  "new_npu_jobs": 0,
+  "new_h3_vae_cpu_decodes": 3,
+  "reused_original_h3_cpu_outputs": [
+    "neutral",
+    "rank-3"
+  ]
+}

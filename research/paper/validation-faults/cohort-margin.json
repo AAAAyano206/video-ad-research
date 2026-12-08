@@ -1,0 +1,733 @@
+{
+  "audit_archive_sha256": "30c992b8e7de599296d7013f18f7a86cd3a7e4536d23f340618727a1fa8a50ea",
+  "source_videos": 100,
+  "what_if_threshold_reduction_code_values": {
+    "0": {
+      "passing": 100,
+      "flagged": []
+    },
+    "0.005": {
+      "passing": 99,
+      "flagged": [
+        "variant-085"
+      ]
+    },
+    "0.02": {
+      "passing": 99,
+      "flagged": [
+        "variant-085"
+      ]
+    },
+    "0.10": {
+      "passing": 93,
+      "flagged": [
+        "variant-005",
+        "variant-012",
+        "variant-078",
+        "variant-082",
+        "variant-083",
+        "variant-085",
+        "variant-090"
+      ]
+    },
+    "0.20": {
+      "passing": 91,
+      "flagged": [
+        "variant-005",
+        "variant-006",
+        "variant-012",
+        "variant-030",
+        "variant-078",
+        "variant-082",
+        "variant-083",
+        "variant-085",
+        "variant-090"
+      ]
+    },
+    "0.50": {
+      "passing": 74,
+      "flagged": [
+        "variant-002",
+        "variant-004",
+        "variant-005",
+        "variant-006",
+        "variant-007",
+        "variant-008",
+        "variant-010",
+        "variant-012",
+        "variant-013",
+        "variant-014",
+        "variant-016",
+        "variant-018",
+        "variant-020",
+        "variant-028",
+        "variant-030",
+        "variant-035",
+        "variant-058",
+        "variant-074",
+        "variant-078",
+        "variant-081",
+        "variant-082",
+        "variant-083",
+        "variant-084",
+        "variant-085",
+        "variant-089",
+        "variant-090"
+      ]
+    },
+    "1.00": {
+      "passing": 55,
+      "flagged": [
+        "variant-002",
+        "variant-003",
+        "variant-004",
+        "variant-005",
+        "variant-006",
+        "variant-007",
+        "variant-008",
+        "variant-009",
+        "variant-010",
+        "variant-011",
+        "variant-012",
+        "variant-013",
+        "variant-014",
+        "variant-015",
+        "variant-016",
+        "variant-017",
+        "variant-018",
+        "variant-019",
+        "variant-020",
+        "variant-025",
+        "variant-028",
+        "variant-030",
+        "variant-033",
+        "variant-035",
+        "variant-037",
+        "variant-039",
+        "variant-040",
+        "variant-058",
+        "variant-060",
+        "variant-062",
+        "variant-065",
+        "variant-074",
+        "variant-077",
+        "variant-078",
+        "variant-080",
+        "variant-081",
+        "variant-082",
+        "variant-083",
+        "variant-084",
+        "variant-085",
+        "variant-086",
+        "variant-087",
+        "variant-088",
+        "variant-089",
+        "variant-090"
+      ]
+    }
+  },
+  "min_margin_rgb": "0.002346",
+  "per_order_margins": {
+    "variant-001": {
+      "door_p95": "1.580251",
+      "door_peak": "1.067023",
+      "hood_p95": "1.315556",
+      "hood_peak": "1.091584"
+    },
+    "variant-002": {
+      "door_p95": "1.499534",
+      "door_peak": "0.623199",
+      "hood_p95": "0.450316",
+      "hood_peak": "0.484613"
+    },
+    "variant-003": {
+      "door_p95": "1.647263",
+      "door_peak": "1.181489",
+      "hood_p95": "1.605972",
+      "hood_peak": "0.714420"
+    },
+    "variant-004": {
+      "door_p95": "1.941078",
+      "door_peak": "0.242965",
+      "hood_p95": "1.405199",
+      "hood_peak": "1.361738"
+    },
+    "variant-005": {
+      "door_p95": "0.692140",
+      "door_peak": "0.044295",
+      "hood_p95": "0.875854",
+      "hood_peak": "0.315766"
+    },
+    "variant-006": {
+      "door_p95": "1.312837",
+      "door_peak": "0.153937",
+      "hood_p95": "1.179383",
+      "hood_peak": "1.383228"
+    },
+    "variant-007": {
+      "door_p95": "1.816088",
+      "door_peak": "1.153859",
+      "hood_p95": "1.035710",
+      "hood_peak": "0.206126"
+    },
+    "variant-008": {
+      "door_p95": "1.383665",
+      "door_peak": "0.228492",
+      "hood_p95": "1.625971",
+      "hood_peak": "0.883704"
+    },
+    "variant-009": {
+      "door_p95": "1.102459",
+      "door_peak": "0.794239",
+      "hood_p95": "1.481814",
+      "hood_peak": "1.318758"
+    },
+    "variant-010": {
+      "door_p95": "1.624064",
+      "door_peak": "0.870987",
+      "hood_p95": "1.232427",
+      "hood_peak": "0.475841"
+    },
+    "variant-011": {
+      "door_p95": "0.828598",
+      "door_peak": "0.925324",
+      "hood_p95": "1.667047",
+      "hood_peak": "1.536695"
+    },
+    "variant-012": {
+      "door_p95": "0.432097",
+      "door_peak": "0.069750",
+      "hood_p95": "1.748973",
+      "hood_peak": "1.660583"
+    },
+    "variant-013": {
+      "door_p95": "0.663747",
+      "door_peak": "0.469388",
+      "hood_p95": "1.260790",
+      "hood_peak": "1.260946"
+    },
+    "variant-014": {
+      "door_p95": "0.906727",
+      "door_peak": "0.357490",
+      "hood_p95": "1.346616",
+      "hood_peak": "1.704370"
+    },
+    "variant-015": {
+      "door_p95": "0.724093",
+      "door_peak": "0.629243",
+      "hood_p95": "1.577676",
+      "hood_peak": "1.900713"
+    },
+    "variant-016": {
+      "door_p95": "0.240782",
+      "door_peak": "0.301541",
+      "hood_p95": "1.621524",
+      "hood_peak": "2.188454"
+    },
+    "variant-017": {
+      "door_p95": "0.721555",
+      "door_peak": "0.749135",
+      "hood_p95": "1.092820",
+      "hood_peak": "0.816999"
+    },
+    "variant-018": {
+      "door_p95": "0.468654",
+      "door_peak": "0.629244",
+      "hood_p95": "1.536643",
+      "hood_peak": "1.900713"
+    },
+    "variant-019": {
+      "door_p95": "0.884478",
+      "door_peak": "0.629244",
+      "hood_p95": "1.644267",
+      "hood_peak": "1.828952"
+    },
+    "variant-020": {
+      "door_p95": "0.464067",
+      "door_peak": "0.601442",
+      "hood_p95": "1.243083",
+      "hood_peak": "1.580656"
+    },
+    "variant-021": {
+      "door_p95": "1.910031",
+      "door_peak": "2.239940",
+      "hood_p95": "2.937912",
+      "hood_peak": "3.200650"
+    },
+    "variant-022": {
+      "door_p95": "1.761015",
+      "door_peak": "1.300629",
+      "hood_p95": "2.489495",
+      "hood_peak": "3.593656"
+    },
+    "variant-023": {
+      "door_p95": "1.909368",
+      "door_peak": "2.206105",
+      "hood_p95": "2.930729",
+      "hood_peak": "4.126686"
+    },
+    "variant-024": {
+      "door_p95": "1.286976",
+      "door_peak": "1.462778",
+      "hood_p95": "2.624835",
+      "hood_peak": "3.367222"
+    },
+    "variant-025": {
+      "door_p95": "1.210000",
+      "door_peak": "0.797791",
+      "hood_p95": "2.930494",
+      "hood_peak": "3.569712"
+    },
+    "variant-026": {
+      "door_p95": "1.881570",
+      "door_peak": "1.223850",
+      "hood_p95": "2.926745",
+      "hood_peak": "3.065311"
+    },
+    "variant-027": {
+      "door_p95": "1.872435",
+      "door_peak": "2.239940",
+      "hood_p95": "2.524828",
+      "hood_peak": "2.782139"
+    },
+    "variant-028": {
+      "door_p95": "0.577820",
+      "door_peak": "0.472717",
+      "hood_p95": "2.764665",
+      "hood_peak": "3.508808"
+    },
+    "variant-029": {
+      "door_p95": "2.047114",
+      "door_peak": "1.862551",
+      "hood_p95": "2.937717",
+      "hood_peak": "4.122001"
+    },
+    "variant-030": {
+      "door_p95": "0.196450",
+      "door_peak": "0.349090",
+      "hood_p95": "1.087794",
+      "hood_peak": "2.128344"
+    },
+    "variant-031": {
+      "door_p95": "2.282232",
+      "door_peak": "2.040896",
+      "hood_p95": "2.336880",
+      "hood_peak": "2.540580"
+    },
+    "variant-032": {
+      "door_p95": "1.574326",
+      "door_peak": "1.026807",
+      "hood_p95": "1.789766",
+      "hood_peak": "2.298259"
+    },
+    "variant-033": {
+      "door_p95": "1.625694",
+      "door_peak": "1.667317",
+      "hood_p95": "1.250792",
+      "hood_peak": "0.916275"
+    },
+    "variant-034": {
+      "door_p95": "2.332715",
+      "door_peak": "1.074137",
+      "hood_p95": "2.390141",
+      "hood_peak": "2.872510"
+    },
+    "variant-035": {
+      "door_p95": "1.712968",
+      "door_peak": "0.406492",
+      "hood_p95": "2.076449",
+      "hood_peak": "1.736631"
+    },
+    "variant-036": {
+      "door_p95": "2.209409",
+      "door_peak": "1.327816",
+      "hood_p95": "2.635554",
+      "hood_peak": "2.476214"
+    },
+    "variant-037": {
+      "door_p95": "1.559560",
+      "door_peak": "1.125882",
+      "hood_p95": "1.429314",
+      "hood_peak": "0.771134"
+    },
+    "variant-038": {
+      "door_p95": "1.637810",
+      "door_peak": "1.096222",
+      "hood_p95": "2.273524",
+      "hood_peak": "2.161955"
+    },
+    "variant-039": {
+      "door_p95": "1.708739",
+      "door_peak": "0.531440",
+      "hood_p95": "2.247146",
+      "hood_peak": "2.468642"
+    },
+    "variant-040": {
+      "door_p95": "1.615849",
+      "door_peak": "0.603378",
+      "hood_p95": "1.578682",
+      "hood_peak": "1.668478"
+    },
+    "variant-041": {
+      "door_p95": "1.404734",
+      "door_peak": "2.175230",
+      "hood_p95": "1.967132",
+      "hood_peak": "2.786936"
+    },
+    "variant-042": {
+      "door_p95": "1.273444",
+      "door_peak": "2.681632",
+      "hood_p95": "1.490615",
+      "hood_peak": "2.483095"
+    },
+    "variant-043": {
+      "door_p95": "1.250779",
+      "door_peak": "2.430153",
+      "hood_p95": "1.410262",
+      "hood_peak": "1.817194"
+    },
+    "variant-044": {
+      "door_p95": "1.422339",
+      "door_peak": "2.361255",
+      "hood_p95": "1.386317",
+      "hood_peak": "2.134127"
+    },
+    "variant-045": {
+      "door_p95": "1.058520",
+      "door_peak": "2.430154",
+      "hood_p95": "1.631167",
+      "hood_peak": "2.752490"
+    },
+    "variant-046": {
+      "door_p95": "1.586054",
+      "door_peak": "2.545901",
+      "hood_p95": "1.995003",
+      "hood_peak": "2.890286"
+    },
+    "variant-047": {
+      "door_p95": "1.271758",
+      "door_peak": "2.753973",
+      "hood_p95": "1.632029",
+      "hood_peak": "2.435558"
+    },
+    "variant-048": {
+      "door_p95": "1.370971",
+      "door_peak": "2.981341",
+      "hood_p95": "1.689560",
+      "hood_peak": "2.159963"
+    },
+    "variant-049": {
+      "door_p95": "1.343931",
+      "door_peak": "2.728138",
+      "hood_p95": "1.086441",
+      "hood_peak": "1.905038"
+    },
+    "variant-050": {
+      "door_p95": "1.138011",
+      "door_peak": "2.464602",
+      "hood_p95": "1.269072",
+      "hood_peak": "1.555379"
+    },
+    "variant-051": {
+      "door_p95": "2.204218",
+      "door_peak": "2.490462",
+      "hood_p95": "2.780232",
+      "hood_peak": "2.790330"
+    },
+    "variant-052": {
+      "door_p95": "1.576530",
+      "door_peak": "1.240588",
+      "hood_p95": "2.317311",
+      "hood_peak": "1.640313"
+    },
+    "variant-053": {
+      "door_p95": "2.070199",
+      "door_peak": "1.847576",
+      "hood_p95": "2.225755",
+      "hood_peak": "2.836332"
+    },
+    "variant-054": {
+      "door_p95": "2.293468",
+      "door_peak": "2.473632",
+      "hood_p95": "3.34206",
+      "hood_peak": "2.835211"
+    },
+    "variant-055": {
+      "door_p95": "1.554373",
+      "door_peak": "1.752204",
+      "hood_p95": "2.854058",
+      "hood_peak": "3.570100"
+    },
+    "variant-056": {
+      "door_p95": "2.227556",
+      "door_peak": "1.803820",
+      "hood_p95": "3.015005",
+      "hood_peak": "3.530830"
+    },
+    "variant-057": {
+      "door_p95": "2.248870",
+      "door_peak": "2.450069",
+      "hood_p95": "2.690756",
+      "hood_peak": "2.223738"
+    },
+    "variant-058": {
+      "door_p95": "2.181388",
+      "door_peak": "0.435017",
+      "hood_p95": "3.343462",
+      "hood_peak": "3.570103"
+    },
+    "variant-059": {
+      "door_p95": "1.861511",
+      "door_peak": "1.884599",
+      "hood_p95": "3.17483",
+      "hood_peak": "2.941796"
+    },
+    "variant-060": {
+      "door_p95": "1.532776",
+      "door_peak": "1.175520",
+      "hood_p95": "2.040017",
+      "hood_peak": "0.882984"
+    },
+    "variant-061": {
+      "door_p95": "2.514641",
+      "door_peak": "1.699406",
+      "hood_p95": "2.569942",
+      "hood_peak": "3.015411"
+    },
+    "variant-062": {
+      "door_p95": "1.834060",
+      "door_peak": "0.690616",
+      "hood_p95": "2.219191",
+      "hood_peak": "2.933398"
+    },
+    "variant-063": {
+      "door_p95": "2.242422",
+      "door_peak": "1.372712",
+      "hood_p95": "1.997751",
+      "hood_peak": "2.405771"
+    },
+    "variant-064": {
+      "door_p95": "2.353689",
+      "door_peak": "1.920843",
+      "hood_p95": "2.706837",
+      "hood_peak": "2.796706"
+    },
+    "variant-065": {
+      "door_p95": "1.707959",
+      "door_peak": "0.603134",
+      "hood_p95": "2.501529",
+      "hood_peak": "2.325122"
+    },
+    "variant-066": {
+      "door_p95": "2.608895",
+      "door_peak": "2.330921",
+      "hood_p95": "2.703490",
+      "hood_peak": "3.562178"
+    },
+    "variant-067": {
+      "door_p95": "2.542599",
+      "door_peak": "2.898190",
+      "hood_p95": "2.138543",
+      "hood_peak": "2.427635"
+    },
+    "variant-068": {
+      "door_p95": "2.212216",
+      "door_peak": "1.864798",
+      "hood_p95": "2.449924",
+      "hood_peak": "2.167925"
+    },
+    "variant-069": {
+      "door_p95": "2.161093",
+      "door_peak": "1.644727",
+      "hood_p95": "2.572060",
+      "hood_peak": "3.269660"
+    },
+    "variant-070": {
+      "door_p95": "1.824077",
+      "door_peak": "1.729479",
+      "hood_p95": "2.077166",
+      "hood_peak": "1.771519"
+    },
+    "variant-071": {
+      "door_p95": "1.282857",
+      "door_peak": "1.157468",
+      "hood_p95": "3.117339",
+      "hood_peak": "2.457752"
+    },
+    "variant-072": {
+      "door_p95": "1.042422",
+      "door_peak": "1.038345",
+      "hood_p95": "2.615211",
+      "hood_peak": "2.353691"
+    },
+    "variant-073": {
+      "door_p95": "1.484339",
+      "door_peak": "1.058199",
+      "hood_p95": "2.815803",
+      "hood_peak": "2.964363"
+    },
+    "variant-074": {
+      "door_p95": "0.25820",
+      "door_peak": "0.312658",
+      "hood_p95": "2.478153",
+      "hood_peak": "2.361906"
+    },
+    "variant-075": {
+      "door_p95": "1.052245",
+      "door_peak": "1.264267",
+      "hood_p95": "3.130723",
+      "hood_peak": "3.265592"
+    },
+    "variant-076": {
+      "door_p95": "1.379901",
+      "door_peak": "1.521681",
+      "hood_p95": "3.117031",
+      "hood_peak": "3.495621"
+    },
+    "variant-077": {
+      "door_p95": "1.148091",
+      "door_peak": "0.661810",
+      "hood_p95": "2.373750",
+      "hood_peak": "2.553597"
+    },
+    "variant-078": {
+      "door_p95": "0.477721",
+      "door_peak": "0.049769",
+      "hood_p95": "2.616957",
+      "hood_peak": "2.400244"
+    },
+    "variant-079": {
+      "door_p95": "1.283644",
+      "door_peak": "1.568919",
+      "hood_p95": "3.089715",
+      "hood_peak": "3.257376"
+    },
+    "variant-080": {
+      "door_p95": "1.032015",
+      "door_peak": "0.576235",
+      "hood_p95": "2.109285",
+      "hood_peak": "2.238676"
+    },
+    "variant-081": {
+      "door_p95": "1.729648",
+      "door_peak": "1.344271",
+      "hood_p95": "1.485729",
+      "hood_peak": "0.228061"
+    },
+    "variant-082": {
+      "door_p95": "1.188109",
+      "door_peak": "0.473658",
+      "hood_p95": "1.380786",
+      "hood_peak": "0.082958"
+    },
+    "variant-083": {
+      "door_p95": "1.450670",
+      "door_peak": "1.630663",
+      "hood_p95": "1.670375",
+      "hood_peak": "0.059801"
+    },
+    "variant-084": {
+      "door_p95": "1.542158",
+      "door_peak": "0.306570",
+      "hood_p95": "1.410041",
+      "hood_peak": "0.861820"
+    },
+    "variant-085": {
+      "door_p95": "0.645281",
+      "door_peak": "0.019299",
+      "hood_p95": "0.458640",
+      "hood_peak": "0.002346"
+    },
+    "variant-086": {
+      "door_p95": "1.149269",
+      "door_peak": "0.788486",
+      "hood_p95": "1.090700",
+      "hood_peak": "0.775638"
+    },
+    "variant-087": {
+      "door_p95": "1.651189",
+      "door_peak": "0.514697",
+      "hood_p95": "0.986166",
+      "hood_peak": "0.993144"
+    },
+    "variant-088": {
+      "door_p95": "1.161273",
+      "door_peak": "0.511766",
+      "hood_p95": "1.115763",
+      "hood_peak": "0.515332"
+    },
+    "variant-089": {
+      "door_p95": "1.637163",
+      "door_peak": "1.713621",
+      "hood_p95": "1.120775",
+      "hood_peak": "0.306034"
+    },
+    "variant-090": {
+      "door_p95": "1.245944",
+      "door_peak": "0.050663",
+      "hood_p95": "0.982356",
+      "hood_peak": "0.576892"
+    },
+    "variant-091": {
+      "door_p95": "2.482889",
+      "door_peak": "1.112831",
+      "hood_p95": "3.424104",
+      "hood_peak": "4.146278"
+    },
+    "variant-092": {
+      "door_p95": "2.711575",
+      "door_peak": "3.043669",
+      "hood_p95": "3.048871",
+      "hood_peak": "3.826249"
+    },
+    "variant-093": {
+      "door_p95": "2.687573",
+      "door_peak": "2.688972",
+      "hood_p95": "3.125011",
+      "hood_peak": "3.799580"
+    },
+    "variant-094": {
+      "door_p95": "2.846987",
+      "door_peak": "3.010333",
+      "hood_p95": "3.209285",
+      "hood_peak": "4.263621"
+    },
+    "variant-095": {
+      "door_p95": "2.438484",
+      "door_peak": "1.563538",
+      "hood_p95": "3.082207",
+      "hood_peak": "3.656901"
+    },
+    "variant-096": {
+      "door_p95": "2.594765",
+      "door_peak": "2.560960",
+      "hood_p95": "3.342830",
+      "hood_peak": "3.986264"
+    },
+    "variant-097": {
+      "door_p95": "2.519558",
+      "door_peak": "2.147590",
+      "hood_p95": "2.888856",
+      "hood_peak": "3.647567"
+    },
+    "variant-098": {
+      "door_p95": "2.527225",
+      "door_peak": "1.802226",
+      "hood_p95": "3.522579",
+      "hood_peak": "3.826249"
+    },
+    "variant-099": {
+      "door_p95": "2.412282",
+      "door_peak": "2.607631",
+      "hood_p95": "2.947529",
+      "hood_peak": "3.799580"
+    },
+    "variant-100": {
+      "door_p95": "2.183128",
+      "door_peak": "1.016823",
+      "hood_p95": "2.756778",
+      "hood_peak": "2.892833"
+    }
+  },
+  "model_or_video_exports": 0
+}

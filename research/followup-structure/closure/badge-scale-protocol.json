@@ -1,0 +1,8 @@
+{
+  "kind": "post-delivery size sensitivity on 144 frames of one registered genuine badge",
+  "scales": [1, 0.5, 0.3333333333333333, 0.25, 0.125],
+  "selected_for_illustration": [16, 83, 134],
+  "method": "Reduce the full decoded frame with INTER_AREA and compare the normalized badge against the unscaled frame's badge. Keep the independently archived pose and letter/horse/stripe regions, convert pixel-center coordinates to the reduced raster before perspective-normalization, and use the original region detail correlation.",
+  "definitions": "Report actual projected width P10/median and high-frequency correlation P10/median separately for the letter, horse, and stripe regions. The original acceptance values also appear as internal thresholds for comparison. Existing badge and lighting are fixed.",
+  "boundary": "This is a deterministic spatial sensitivity audit, not a new camera view, export, recognition study, identity substitution or a quality threshold for other makes. It keeps the true registration available even at the lowest scale; practical retrieval could be worse."
+}

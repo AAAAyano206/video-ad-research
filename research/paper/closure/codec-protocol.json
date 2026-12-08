@@ -1,0 +1,30 @@
+{
+  "study": "fixed pre-delivery RGB, two masters, three paint orders plus forest repair control",
+  "inputs": {
+    "coast-001": "archived paper ablation rank-three variant-001 before Hypit",
+    "coast-075": "archived paper ablation rank-three variant-075 before Hypit",
+    "forest-unrepaired": "archived native rank-three with color finishing, before entry stabilization",
+    "forest-repaired": "same forest latent and paint, after archived entry stabilization"
+  },
+  "clock": {"frames": 144, "fps": 24},
+  "size": [384, 256],
+  "format": ["yuv420p", "yuv444p"],
+  "crf": [0, 8, 16, 24],
+  "video_profile": "libx264 preset medium, matched RGB with explicit BT.709 limited-range conversion, 2 threads",
+  "audio_rule": "copy original audio stream and require every decoded 48000 Hz stereo PCM sample to match its source",
+  "comparison": [
+    "encode and decode each baseline and edited input under each identical configuration",
+    "independently compare the coded variant with its exact pre-code RGB, as well as the coded master with its exact pre-code RGB",
+    "framewise mean absolute RGB across pixels, then P95 over frames",
+    "variant-versus-matched-master P95 over alpha=0 and registered optical protection; report the pre-code difference separately",
+    "paint projected color difference on the guide direction; test second finite differences only on common consecutive valid frames",
+    "for forest only, also replay the original ten frozen gates",
+    "report actual video byte count without adding the common audio and exact decoded PCM identity"
+  ],
+  "boundaries": [
+    "gain and protection are diagnostic at common 384×256; published 576×384 outputs are separate",
+    "formally controlled codec component, not the complete Hypit pipeline and not a same-quality cost comparison",
+    "rank and final quality evaluated separately",
+    "orders were selected from existing receipts; adjacent frames are not independent and no human ratings are inferred"
+  ]
+}

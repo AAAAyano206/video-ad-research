@@ -1,0 +1,20 @@
+{
+  "case": "forest-9208-cobalt, fixed six-second published Hypit specimen",
+  "master": "research/transfer-validation/paint/evidence/forest-master.mp4",
+  "baseline": "research/transfer-validation/paint/evidence/forest-cobalt-after.mp4",
+  "guide_reference": "Reuse the scalar blue-minus-red in public forest-receipt.json, matching the original guide constructor.",
+  "scope": "Original source/guide registration and the forest ten preexisting technical gates. One selected frozen master, positive and known diagnostic failures. This is fault-injection coverage, not a naturally sampled quality estimate.",
+  "conditions": {
+    "baseline": "Unmodified actual Hypit output.",
+    "weak_target": "Scale the RGB displacement toward the approved paint on paint support to 0.42 of baseline, using the existing soft paint mask.",
+    "flicker": "At zero-based frames 40,42,...,58 apply an 18-code-level blue-minus-red shift on the existing core paint mask. Keep the frozen green component at 0.448, yielding a luma change of about -0.69 code levels before rounding.",
+    "guard_tint": "Add a fixed RGB bias [12,0,-8] only at guard >= 0.65 on frames 48 through 112 inclusive.",
+    "narrow_spill": "Add soft RGB bias [-6,1,12] in the two-pixel dilation outside nonzero paint support; guardian values >= 0.65 excluded."
+  },
+  "additional_read": {
+    "band": "Compute the mean over the same exterior boundary band in the unchanged master exposure. Compare candidate with the same decoded control.",
+    "criterion": "In frames with at least 90 band pixels, require temporal P95 of the frame-mean band RGB MAE <= 3.0 code values.",
+    "role": "Pre-specified diagnostic threshold for the injection study. Does not replace the production criteria. Band follows original tracked support."
+  },
+  "export": "FFmpeg lossless RGB roundtrip binds diagnostic media to exact RGB and reuses AAC. Hypit lineage remains the archived baseline. Model calls zero. No new Hypit builds."
+}
