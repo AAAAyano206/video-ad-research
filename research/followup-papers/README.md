@@ -2,12 +2,14 @@
 
 作者李恩雨。三篇论文各以中文题名命名，含方法流程图、实际成片的同刻比较、原生 Word 公式、LaTeX 源式及可复算资料。
 
-| 论文 | 本轮新增实验与主要结果 | 阅读与复现 |
+| 论文 | 评审修订的主要结果 | 阅读与复现 |
 | --- | --- | --- |
-| 汽车广告车漆的参考引导潜空间编辑与批量验证 | 百条终版的色闪阈值余量；两母版的编码控制；林间 0、1、3、6 秩的四条实际 Hypit 成片；四类已知检测故障和校准后的窄边读数 | [Word](../../汽车广告车漆的参考引导潜空间编辑与批量验证.docx) · [LaTeX](../paper/equations.tex) · [编码与隔离秩成片](../paper/closure/README.md) · [故障与百条余量复算](../paper/validation-faults/README.md) |
-| 汽车广告视频的跨母版结构替换与时序保真 | 两条 Hypit 前轮遮挡次序成片；固定帧对的双轮角步；两母版与两虚构供体的既有四格；真实车标像素尺寸与 23 张车型留出照片 | [Word](../../汽车广告视频的跨母版结构替换与时序保真.docx) · [LaTeX](structure-equations.tex) · [新增样片与各方向数据](../followup-structure/closure/README.md) |
-| 汽车广告环境、天气与光照的时序一致编辑 | 两轮六条 Hypit 飞水成片，区分旧窄窗的遮挡和新的可见地面；四条归档湿路尾灯的强弱和暗段复算 | [Word](../../汽车广告环境、天气与光照的时序一致编辑.docx) · [LaTeX](scene-equations.tex) · [新增成片、协议和逐帧数据](../followup-scene/closure/README.md) |
+| 汽车广告车漆的参考引导潜空间编辑与批量验证 | 海岸同一母版首轮 83/100，17 单筛选返工后终版 100/100；900 个预定配对用于组内可辨性；增加宝石红 001 的参考来源图和亮光残差复算 | [Word](../../汽车广告车漆的参考引导潜空间编辑与批量验证.docx) · [LaTeX](../paper/equations.tex) · [亮光与入口补偿复算](../paper/peer-review/README.md) · [既有隔离秩成片](../paper/closure/README.md) |
+| 汽车广告视频的跨母版结构替换与时序保真 | 轮辐方向按共同端点分别比较原 VAE 往返和实拍辅助最终交付；复算真车标三臂；补齐 23 张车型留出照片的公开操作 | [Word](../../汽车广告视频的跨母版结构替换与时序保真.docx) · [LaTeX](structure-equations.tex) · [固定帧对、车标和车型复算](../followup-structure/peer-review/README.md) · [各方向既有成片](../followup-structure/closure/README.md) |
+| 汽车广告环境、天气与光照的时序一致编辑 | 固定湿路和雨层，比较二维引导、加原 H3 VAE、再加秩三；飞水按可见路面和迟排窗重算 | [Word](../../汽车广告环境、天气与光照的时序一致编辑.docx) · [LaTeX](scene-equations.tex) · [实测三臂成片、图与回执](../paper/module-attribution/README.md) · [飞水复算](../followup-scene/peer-review/README.md) |
 
-本轮实际生成 **12 条 Hypit 对照**，复用已登记母版与模型产物。车漆新执行 **3 次隔离 ModelArts CPU 原 H3 视频 VAE 解码**。完整 H3 主模型视频采样和生产 NPU 新作业均为 **0 次**。正文按各案标明新导出、归档复算、定量负对照及留出照片。实物色号、独立人评、大角度与跨姿态样本、持续多母版端到端交付和实付成本仍需对应实测。
+本轮评审修订新增 **1 次原 H3 隔离 CPU VAE 解码**，实际重建 **3 条 Hypit 对照**，其中 2 条与各自历史输出逐字节一致。完整 H3 主模型视频采样和生产 NPU 新作业均为 **0 次**。上一轮论文补充实验累计 12 条 Hypit 对照和 3 次隔离 VAE 解码，分别在对应章节留档。绝对色号、独立人评、大角度与跨姿态样本、持续多母版端到端交付和实付成本仍需对应实验。
+
+[公开复核与环境锁](reproduce/README.md) · [证据指纹](reproduce/evidence-manifest.json) · [三篇 Word 指纹](reproduce/manuscript-manifest.json)
 
 [统一技术验证报告](../../automotive-ad-research-and-validation.docx) · [项目进展](../../PROJECT_PROGRESS.md)
