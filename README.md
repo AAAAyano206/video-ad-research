@@ -9,7 +9,7 @@
 | 阅读论文的方法推导、实验设计和结果 | [汽车广告车漆的参考引导潜空间编辑与批量验证](汽车广告车漆的参考引导潜空间编辑与批量验证.docx) |
 | 阅读车型、轮毂、真实车标和乘员的结构替换论文 | [汽车广告视频的跨母版结构替换与时序保真](汽车广告视频的跨母版结构替换与时序保真.docx) |
 | 阅读环境、天气、受光和车灯的时序编辑论文 | [汽车广告环境、天气与光照的时序一致编辑](汽车广告环境、天气与光照的时序一致编辑.docx) |
-| 展示核心技术与实片结果 | [8 页技术与结果 PowerPoint](automotive-ad-research-highlights.pptx) |
+| 展示三篇论文的核心技术与实片结果 | [汽车广告通过潜空间编辑批量生成（8 页 PPT）](汽车广告通过潜空间编辑批量生成.pptx) |
 | 查九个方向的详细实验与原页码 | [统一技术验证报告](automotive-ad-research-and-validation.docx) |
 | 看最近三项跨母版实片和回执 | [行驶车型、遮挡轮毂与窗光座舱](research/cross-master-followup/README.md) |
 | 看九项已有完整样片、同秒图和校验回执 | [九项质量复验](research/quality-round/index.html) |
@@ -18,9 +18,9 @@
 
 **已验证基线**　九个方向各有整段代表样片通过相应技术校验。车漆在同一条六秒母版上完成 **100/100** 全量严格校验，返工 **17** 条，原 **83** 条文件保持一致。人物的新方法已验证同一机位下的两个身份。各例的验证边界见 [九项质量复验记录](research/quality-round/README.md)。
 
-## Word 字体
+## 文档和演示文稿字体
 
-论文和统一技术验证报告内嵌了 **Noto Sans SC** 的常规和粗体。若另一台电脑的 Word 仍提示缺失字体，请先退出 Word，安装仓库提供的同版字体，再重新打开文档。macOS 双击字体文件后点「安装字体」。Windows 右键字体文件后点「安装」。[常规字体](research/report-fonts/NotoSansSC-Regular.ttf) · [粗体字体](research/report-fonts/NotoSansSC-Bold.ttf) · [开源许可](research/report-fonts/OFL.txt)
+论文、统一技术验证报告和 PowerPoint 均内嵌了 **Noto Sans SC** 的常规和粗体。如果其他电脑提示缺失字体，请退出应用，安装仓库提供的同版字体，再重新打开文件。macOS 双击字体文件后点「安装字体」。Windows 右键字体文件后点「安装」。[常规字体](research/report-fonts/NotoSansSC-Regular.ttf) · [粗体字体](research/report-fonts/NotoSansSC-Bold.ttf) · [开源许可](research/report-fonts/OFL.txt)
 
 ## 离线播放
 
