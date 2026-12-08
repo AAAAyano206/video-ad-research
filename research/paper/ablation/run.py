@@ -7,7 +7,9 @@ import importlib.util
 import json
 from pathlib import Path
 import shutil
+import subprocess
 import sys
+import warnings
 
 import cv2
 import numpy as np
@@ -201,12 +203,21 @@ def measure(delivery, quality, render, work, master, alpha, guard, staged, light
     hypit = work / "hypit"
     hypit.mkdir(exist_ok=True)
     ffmpeg, ffprobe = shutil.which("ffmpeg"), shutil.which("ffprobe")
-    source = delivery.group_build(hypit, "mother", {"master":render.MASTER},
-                                  {"master":render.digest(render.MASTER)}, ffmpeg, ffprobe, 1, CRF, None, None)
-    sound = (hypit / source["run"] / "continuous-audio.m4a", source["audio"])
-    hashes = {key:render.digest(path) for key,path in staged.items()}
-    built = delivery.group_build(hypit, "matched-arms", staged, hashes, ffmpeg, ffprobe, 1, CRF,
-                                 sound, source["master_frame_hashes"])
+    existing_profiles = set(hypit.glob("*/hypit/runtime.json"))
+    try:
+        source = delivery.group_build(hypit, "mother", {"master":render.MASTER},
+                                      {"master":render.digest(render.MASTER)}, ffmpeg, ffprobe, 1, CRF, None, None)
+        sound = (hypit / source["run"] / "continuous-audio.m4a", source["audio"])
+        hashes = {key:render.digest(path) for key,path in staged.items()}
+        built = delivery.group_build(hypit, "matched-arms", staged, hashes, ffmpeg, ffprobe, 1, CRF,
+                                     sound, source["master_frame_hashes"])
+    finally:
+        for profile in sorted(set(hypit.glob("*/hypit/runtime.json")) - existing_profiles):
+            try:
+                delivery.native.cli(profile.parent, "runtime-down", "runtime", "down",
+                                    "--runtime", profile.name, timeout=12)
+            except (RuntimeError, OSError, ValueError, subprocess.SubprocessError) as error:
+                warnings.warn(f"Could not stop the experiment's local Hypit worker at {profile}: {error}")
     protocol = quality.retake.read(quality.retake.PROTOCOL)
     tracks = {key: np.rint(coords * quality.WIDTH / protocol["width"]).astype(int)
               for key, coords in quality.retake.frame_boxes(protocol).items()}
