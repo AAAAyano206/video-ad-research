@@ -13,15 +13,25 @@ Z_s=E(C_X),\qquad Z_g=E(C_G),\qquad d_i=a\,m_i\,(z_{g,i}-z_{s,i}).
 \end{equation}
 
 \begin{equation}
-\min_P\sum_{i\in\mathcal T}\|g_i P x_i+g_i W x_i\|_2^2+\lambda\|P\|_F^2,\qquad \operatorname{rank}(P)\le 3 .
+\begin{aligned}
+\widetilde P&=\left[\operatorname{solve}(G+\lambda I,A^\top B)\right]^\top,\quad G=A^\top A,\\
+P_3&=\operatorname{SVD}_3(\widetilde P),\quad
+P=P_3\min\left\{1,\frac{0.034\|W\|_F}{\max(\|P_3\|_F,10^{-12})}\right\}.
+\end{aligned}
 \end{equation}
 
 \begin{equation}
-z'_i=z_{s,i}+d_i+S^{-1}W^{-1}g_iP x_i,\qquad W S(z'_i-z_{s,i})=W x_i+g_i P x_i .
+\begin{aligned}
+J&=\operatorname{solve}(W,P),\quad C_i=S^{-1}g_iJx_i,\quad z'_i=z_{s,i}+d_i+C_i,\\
+WS(z'_i-z_{s,i})&=Wx_i+g_iPx_i .
+\end{aligned}
 \end{equation}
 
 \begin{equation}
-L_t=\mathcal{L}\!\left[D(Z')_t-D(Z_s)_t\right],\qquad Y_t=O_tX_t+(1-O_t)\left[M_t\left(P_t+L_t\right)+(1-M_t)H_t\right].
+\begin{aligned}
+L_t&=\mathcal L\!\left[D(Z')_t-D(Z_s)_t\right],\\
+Y_t&=O_tX_t+(1-O_t)\left[M_t\left(P_t+L_t\right)+(1-M_t)H_t\right].
+\end{aligned}
 \end{equation}
 
 \end{document}

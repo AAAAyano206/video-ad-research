@@ -1,0 +1,48 @@
+{
+  "archived_ablation_sha256": "4a7ce54322424ce07b505936eba7e2e82d77901a59afc705bd7ae7b070a25a9c",
+  "light_only_residual": {
+    "reference": "bright-only (U=C=0) against neutral on one archived coastal master",
+    "stage": "Equation (10), before flow stabilization, alpha multiplication, and clipping",
+    "unit": "8-bit displayed RGB code values",
+    "regions": {
+      "paint_core": "alpha >= 0.90",
+      "paint_feather": "0.10 < alpha < 0.90",
+      "protected_optics": "alpha == 0 and guard >= 0.75"
+    },
+    "measures": {
+      "paint_core": {
+        "observed_frames": 144,
+        "pixel_frames": 2759950,
+        "rgb_mae": 2.46375,
+        "pixel_mae_p95": 6.308767,
+        "frame_region_mae_p95": 3.024321
+      },
+      "paint_feather": {
+        "observed_frames": 144,
+        "pixel_frames": 306778,
+        "rgb_mae": 3.825642,
+        "pixel_mae_p95": 9.941066,
+        "frame_region_mae_p95": 4.736561
+      },
+      "protected_optics": {
+        "observed_frames": 144,
+        "pixel_frames": 1721230,
+        "rgb_mae": 3.623555,
+        "pixel_mae_p95": 9.63458,
+        "frame_region_mae_p95": 4.168414
+      }
+    },
+    "master_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "paint_mask_sha256": "328a1c8337cd32ea4c874e5c57a9566f98df58abbf18af950cd1a3d0127fb184",
+    "bright_decode_sha256": "34c68eaa9800c1de0f51b2b58a0e32b9dab50e9024879630c27c252e7091a1bc",
+    "neutral_decode_sha256": "70103043b6686c187d5e6411d9d188743e394aab96f371e1f6ed1492bb79b026"
+  },
+  "entrance_slice_condition": {
+    "rank": 24,
+    "smallest_singular_value": 0.023743,
+    "largest_singular_value": 0.168335,
+    "condition_number_2": 7.089955,
+    "slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527"
+  },
+  "new_model_jobs": 0
+}

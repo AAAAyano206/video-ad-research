@@ -303,7 +303,11 @@ def lamps():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--out', type=Path, default=HERE/'results.json')
+    destination = parser.add_mutually_exclusive_group()
+    destination.add_argument('--check', type=Path, nargs='?', const=HERE/'results.json',
+                             help='compare media, measurements and inputs against an existing result')
+    destination.add_argument('--write-results', '--out', type=Path,
+                             help='write a new JSON result to this explicit path')
     args = parser.parse_args()
     ffmpeg = subprocess.check_output(['ffmpeg', '-version'], text=True).splitlines()[0]
     result = {'kind': 'new_matched_measurement_of_existing_hypit_exports',
@@ -316,8 +320,26 @@ def main():
                      ('sunrise', sunrise), ('lamps', lamps)]:
         manifest, rows, stats = fn()
         result['cases'][name] = {'manifest': manifest, 'results': stats, 'frame_readback': rows}
-    args.out.write_text(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False)+'\n',
-                        encoding='utf-8')
+    if args.check:
+        frozen = load(args.check)
+        # Runtime and script versions describe the current run. Media identities,
+        # source digests and all frame values are part of the comparison.
+        for key in ('versions', 'script_sha256'):
+            frozen.pop(key)
+        comparable = {key: value for key, value in result.items()
+                      if key not in ('versions', 'script_sha256')}
+        if frozen != comparable:
+            changed = sorted(key for key in frozen.keys() | comparable.keys()
+                             if frozen.get(key) != comparable.get(key))
+            parser.exit(1, f'Readback does not match {args.check}: {", ".join(changed)}\n')
+        print(f'Matched {args.check}: {len(result["cases"])} cases, '
+              f'{sum(len(case["manifest"]) for case in result["cases"].values())} videos.')
+        return
+    output = json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False)+'\n'
+    if args.write_results:
+        args.write_results.write_text(output, encoding='utf-8')
+    else:
+        print(output, end='')
 
 
 if __name__ == '__main__':

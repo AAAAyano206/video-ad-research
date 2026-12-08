@@ -15,4 +15,10 @@
 
 ## 重算
 
-在仓库根目录用 Python 3 和 NumPy 运行 `python -B research/followup-scene/measure.py`。图表需要 Matplotlib，入口为 `python -B research/followup-scene/plot.py`。飞水定位需要 Matplotlib 与 Pillow，入口为 `python -B research/followup-scene/weather_diagnostic.py`。FFmpeg 和 FFprobe 需在 PATH。成片来源及实际指纹见结果 JSON。同一视频内的帧互相关联，四组为固定母版内描述性对照。
+在仓库根目录用锁定环境复算。`--check` 核对公开成片、逐帧数据、输入和协议指纹，只读取原结果。默认将复算结果写到标准输出。如需单独留存，可显式指定 `--write-results /tmp/scene-readback.json`。
+
+```sh
+uv run --locked --project research/followup-papers/reproduce python -B research/followup-scene/measure.py --check
+```
+
+FFmpeg 与 FFprobe 需在 PATH。论文基线在 FFmpeg 9.1 下复算通过。图表重建和原模型任务的依赖不同，见 [论文复现入口](../followup-papers/reproduce/README.md)。成片来源及指纹见结果 JSON。同一视频内的帧互相关联，四组为固定母版内描述性对照。

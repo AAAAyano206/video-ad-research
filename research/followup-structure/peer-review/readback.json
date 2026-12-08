@@ -1,0 +1,2541 @@
+{
+  "wheel": {
+    "condition_to_vae": {
+      "source": "research/cross-master-followup/wheel/native-vae-loss-attribution.json",
+      "receipt_sha256": "e7c16eeb9293e06ce48da1289a8eb745f5fd382c6cf32c6b8af86b17fb1c53fd",
+      "counts": {
+        "condition_observed": 77,
+        "condition_same_direction": 72,
+        "roundtrip_observed": 45,
+        "roundtrip_same_direction": 7,
+        "same_endpoint_pair_count": 32,
+        "condition_same_direction_on_common_pairs": 31,
+        "roundtrip_same_direction_on_common_pairs": 5,
+        "road_sign_different_on_common_pairs": 0
+      },
+      "common_pair_rows": [
+        {
+          "endpoints": [
+            3,
+            4
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            6,
+            7
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            11,
+            12
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            25,
+            26
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            26,
+            27
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": true
+        },
+        {
+          "endpoints": [
+            33,
+            34
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": true
+        },
+        {
+          "endpoints": [
+            35,
+            36
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            36,
+            37
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            37,
+            38
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            39,
+            40
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            48,
+            49
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            49,
+            50
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            50,
+            51
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": true
+        },
+        {
+          "endpoints": [
+            52,
+            53
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            54,
+            55
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": true
+        },
+        {
+          "endpoints": [
+            57,
+            58
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            78,
+            79
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            79,
+            80
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            80,
+            81
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            81,
+            82
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            82,
+            83
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            83,
+            84
+          ],
+          "condition_matches_road": false,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            84,
+            85
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": true
+        },
+        {
+          "endpoints": [
+            85,
+            86
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            86,
+            87
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            87,
+            88
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            88,
+            89
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            103,
+            104
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            120,
+            121
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            121,
+            122
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            123,
+            124
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        },
+        {
+          "endpoints": [
+            131,
+            132
+          ],
+          "condition_matches_road": true,
+          "roundtrip_matches_road": false
+        }
+      ]
+    },
+    "assisted_master_to_delivered_variant": {
+      "source": "research/cross-master-followup/wheel/front-wheel-cross-master-delivery.json",
+      "receipt_sha256": "c47f53e6c196a1b42687f97e225c3843128aea11b1d5226ce5d5d2ab16e5bff5",
+      "fixed_n": 58,
+      "variant_observed": 55,
+      "source_same_direction_among_variant_observed": 55,
+      "variant_same_direction_among_observed": 55,
+      "starts_unreadable_in_variant": [
+        74,
+        78,
+        114
+      ],
+      "source_same_direction_on_missing_starts": [
+        false,
+        false,
+        false
+      ],
+      "scope": "Count unobservable derived pairs against the fixed source denominator for conservative acceptance coverage. Do not infer the actual direction of unobservable pairs."
+    }
+  },
+  "badge": {
+    "geometry_sha256": "ff2164c2558aeb0e7645e0ba23ad1cde4911fd9da2e28e4e015ba1dc202a7186",
+    "original_receipt_sha256": "35ec23c44029e4f440d0a24c6a8aaa7ee8c2eb7cc5c3130b697351eb120aa5f8",
+    "roi": "Original source-only projected alpha >0.66 defines badge core. The nearby outside ring is alpha <=0.02 within a 21x21 elliptical expansion of alpha >0.02. No metric output determines geometry.",
+    "units": "8-bit RGB or Rec.709-weighted digital luma levels. Framewise spatial mean, then temporal quantiles.",
+    "scope": "The original same-geometry Hypit contrast. Full minus dynamic guide bundles native decode with the rank-three equivalent input intervention. Dynamic guide minus fixed guide isolates the registered guide's highlight response. No rank-zero native arm or perception judgment.",
+    "videos": {
+      "full": {
+        "file_sha256": "a5bedb49b34b815efcda791680b0805379420dd3fcbe2a1d01ec2b94e3869ebb",
+        "frames": 144,
+        "fps": "24/1",
+        "width": 576,
+        "height": 384,
+        "audio": {
+          "source_sample_rate": 32000,
+          "source_channels": 2,
+          "verification_pcm_sample_rate": 48000,
+          "verification_pcm_channels": 2,
+          "decoded_pcm_s16le_sha256": "0d436a625cc00fd9d7cac280daf7c505ee54dcd16503ab12e4439e016d61034c",
+          "decoded_samples_per_channel": 288000
+        }
+      },
+      "dynamic_guide": {
+        "file_sha256": "801bc779d853267a97d362413c237b5c29844c74dc8024f190fbfca44ed367d5",
+        "frames": 144,
+        "fps": "24/1",
+        "width": 576,
+        "height": 384,
+        "audio": {
+          "source_sample_rate": 32000,
+          "source_channels": 2,
+          "verification_pcm_sample_rate": 48000,
+          "verification_pcm_channels": 2,
+          "decoded_pcm_s16le_sha256": "0d436a625cc00fd9d7cac280daf7c505ee54dcd16503ab12e4439e016d61034c",
+          "decoded_samples_per_channel": 288000
+        }
+      },
+      "fixed_guide": {
+        "file_sha256": "0d5c1f48fd4a70a21ab61ae70e39922009164dc4e1f2c942537837bba8887bee",
+        "frames": 144,
+        "fps": "24/1",
+        "width": 576,
+        "height": 384,
+        "audio": {
+          "source_sample_rate": 32000,
+          "source_channels": 2,
+          "verification_pcm_sample_rate": 48000,
+          "verification_pcm_channels": 2,
+          "decoded_pcm_s16le_sha256": "0d436a625cc00fd9d7cac280daf7c505ee54dcd16503ab12e4439e016d61034c",
+          "decoded_samples_per_channel": 288000
+        }
+      }
+    },
+    "summary": {
+      "full_minus_dynamic_guide": {
+        "badge_core_rgb_mae": {
+          "p50": 5.968774795532227,
+          "p95": 6.3050905704498295
+        },
+        "badge_core_signed_luma": {
+          "p50": 2.093343138694763,
+          "p95": 2.7280351281166078
+        },
+        "nearby_hood_ring_rgb_mae": {
+          "p50": 0.8619245886802673,
+          "p95": 1.062981379032135
+        }
+      },
+      "dynamic_guide_minus_fixed_guide": {
+        "badge_core_rgb_mae": {
+          "p50": 9.194622993469238,
+          "p95": 40.67555599212646
+        },
+        "badge_core_signed_luma": {
+          "p50": 6.517614841461182,
+          "p95": 41.53049907684326
+        },
+        "nearby_hood_ring_rgb_mae": {
+          "p50": 0.8953309953212738,
+          "p95": 1.103841483592987
+        }
+      }
+    },
+    "rows": [
+      {
+        "frame": 0,
+        "core_pixels": 3859,
+        "hood_ring_pixels": 2608,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.7609052658081055,
+          "badge_core_signed_luma": 2.7207376956939697,
+          "nearby_hood_ring_rgb_mae": 0.23926380276679993
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.0526041984558105,
+          "badge_core_signed_luma": -1.5071550607681274,
+          "nearby_hood_ring_rgb_mae": 0.2309560328722
+        }
+      },
+      {
+        "frame": 1,
+        "core_pixels": 3903,
+        "hood_ring_pixels": 2624,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.763856887817383,
+          "badge_core_signed_luma": 2.5565812587738037,
+          "nearby_hood_ring_rgb_mae": 0.6582825183868408
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.109317779541016,
+          "badge_core_signed_luma": -1.2624880075454712,
+          "nearby_hood_ring_rgb_mae": 0.6543444991111755
+        }
+      },
+      {
+        "frame": 2,
+        "core_pixels": 3954,
+        "hood_ring_pixels": 2642,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.767324447631836,
+          "badge_core_signed_luma": 2.6147897243499756,
+          "nearby_hood_ring_rgb_mae": 0.6566994786262512
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.151492118835449,
+          "badge_core_signed_luma": -1.1871224641799927,
+          "nearby_hood_ring_rgb_mae": 0.6638910174369812
+        }
+      },
+      {
+        "frame": 3,
+        "core_pixels": 3990,
+        "hood_ring_pixels": 2655,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.798245429992676,
+          "badge_core_signed_luma": 2.734081745147705,
+          "nearby_hood_ring_rgb_mae": 0.6487131118774414
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.184878826141357,
+          "badge_core_signed_luma": -1.2266324758529663,
+          "nearby_hood_ring_rgb_mae": 0.6999372243881226
+        }
+      },
+      {
+        "frame": 4,
+        "core_pixels": 4043,
+        "hood_ring_pixels": 2663,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.764036655426025,
+          "badge_core_signed_luma": 2.653982400894165,
+          "nearby_hood_ring_rgb_mae": 0.5055701732635498
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.221700191497803,
+          "badge_core_signed_luma": -1.2247748374938965,
+          "nearby_hood_ring_rgb_mae": 0.47728127241134644
+        }
+      },
+      {
+        "frame": 5,
+        "core_pixels": 4094,
+        "hood_ring_pixels": 2678,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.865656852722168,
+          "badge_core_signed_luma": 2.6663520336151123,
+          "nearby_hood_ring_rgb_mae": 0.8193925619125366
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.382673740386963,
+          "badge_core_signed_luma": -1.249381184577942,
+          "nearby_hood_ring_rgb_mae": 0.8228777647018433
+        }
+      },
+      {
+        "frame": 6,
+        "core_pixels": 4148,
+        "hood_ring_pixels": 2692,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.827306270599365,
+          "badge_core_signed_luma": 2.6581900119781494,
+          "nearby_hood_ring_rgb_mae": 0.8342000842094421
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.322645664215088,
+          "badge_core_signed_luma": -1.1297249794006348,
+          "nearby_hood_ring_rgb_mae": 0.810549795627594
+        }
+      },
+      {
+        "frame": 7,
+        "core_pixels": 4190,
+        "hood_ring_pixels": 2711,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.870882987976074,
+          "badge_core_signed_luma": 2.7137255668640137,
+          "nearby_hood_ring_rgb_mae": 0.8070822358131409
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.317342758178711,
+          "badge_core_signed_luma": -1.07973313331604,
+          "nearby_hood_ring_rgb_mae": 0.8410180807113647
+        }
+      },
+      {
+        "frame": 8,
+        "core_pixels": 4237,
+        "hood_ring_pixels": 2722,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.804342746734619,
+          "badge_core_signed_luma": 2.6817407608032227,
+          "nearby_hood_ring_rgb_mae": 0.6103355288505554
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.327354431152344,
+          "badge_core_signed_luma": -1.2066397666931152,
+          "nearby_hood_ring_rgb_mae": 0.6487876772880554
+        }
+      },
+      {
+        "frame": 9,
+        "core_pixels": 4294,
+        "hood_ring_pixels": 2745,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.9139885902404785,
+          "badge_core_signed_luma": 2.757749080657959,
+          "nearby_hood_ring_rgb_mae": 0.8387370705604553
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.440536975860596,
+          "badge_core_signed_luma": -1.1835031509399414,
+          "nearby_hood_ring_rgb_mae": 0.843230128288269
+        }
+      },
+      {
+        "frame": 10,
+        "core_pixels": 4351,
+        "hood_ring_pixels": 2752,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.885237216949463,
+          "badge_core_signed_luma": 2.8113045692443848,
+          "nearby_hood_ring_rgb_mae": 0.8479893207550049
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.321152210235596,
+          "badge_core_signed_luma": -1.2090197801589966,
+          "nearby_hood_ring_rgb_mae": 0.879723846912384
+        }
+      },
+      {
+        "frame": 11,
+        "core_pixels": 4398,
+        "hood_ring_pixels": 2770,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.936941146850586,
+          "badge_core_signed_luma": 2.729322910308838,
+          "nearby_hood_ring_rgb_mae": 0.8805054426193237
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.320221424102783,
+          "badge_core_signed_luma": -1.0722932815551758,
+          "nearby_hood_ring_rgb_mae": 0.8747292160987854
+        }
+      },
+      {
+        "frame": 12,
+        "core_pixels": 4454,
+        "hood_ring_pixels": 2786,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.887965679168701,
+          "badge_core_signed_luma": 2.7035892009735107,
+          "nearby_hood_ring_rgb_mae": 0.7596315145492554
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.250336647033691,
+          "badge_core_signed_luma": -1.1240150928497314,
+          "nearby_hood_ring_rgb_mae": 0.7562814354896545
+        }
+      },
+      {
+        "frame": 13,
+        "core_pixels": 4519,
+        "hood_ring_pixels": 2804,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.927565097808838,
+          "badge_core_signed_luma": 2.733597993850708,
+          "nearby_hood_ring_rgb_mae": 0.9980979561805725
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.302205562591553,
+          "badge_core_signed_luma": -1.0093022584915161,
+          "nearby_hood_ring_rgb_mae": 0.983832597732544
+        }
+      },
+      {
+        "frame": 14,
+        "core_pixels": 4566,
+        "hood_ring_pixels": 2814,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.968316555023193,
+          "badge_core_signed_luma": 2.767646551132202,
+          "nearby_hood_ring_rgb_mae": 0.9297559857368469
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.316761493682861,
+          "badge_core_signed_luma": -1.0357470512390137,
+          "nearby_hood_ring_rgb_mae": 0.8826107382774353
+        }
+      },
+      {
+        "frame": 15,
+        "core_pixels": 4618,
+        "hood_ring_pixels": 2825,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.9797892570495605,
+          "badge_core_signed_luma": 2.7526285648345947,
+          "nearby_hood_ring_rgb_mae": 0.9030088782310486
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.357008934020996,
+          "badge_core_signed_luma": -0.975460946559906,
+          "nearby_hood_ring_rgb_mae": 0.8742182850837708
+        }
+      },
+      {
+        "frame": 16,
+        "core_pixels": 4675,
+        "hood_ring_pixels": 2851,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.89254903793335,
+          "badge_core_signed_luma": 2.7777762413024902,
+          "nearby_hood_ring_rgb_mae": 0.7963287830352783
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.321925163269043,
+          "badge_core_signed_luma": -1.0918569564819336,
+          "nearby_hood_ring_rgb_mae": 0.7905997633934021
+        }
+      },
+      {
+        "frame": 17,
+        "core_pixels": 4750,
+        "hood_ring_pixels": 2859,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.999438762664795,
+          "badge_core_signed_luma": 2.687485933303833,
+          "nearby_hood_ring_rgb_mae": 1.0307799577713013
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.246947288513184,
+          "badge_core_signed_luma": -1.2713825702667236,
+          "nearby_hood_ring_rgb_mae": 0.9893902540206909
+        }
+      },
+      {
+        "frame": 18,
+        "core_pixels": 4818,
+        "hood_ring_pixels": 2890,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.939947605133057,
+          "badge_core_signed_luma": 2.5504775047302246,
+          "nearby_hood_ring_rgb_mae": 0.9149942398071289
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.279438018798828,
+          "badge_core_signed_luma": -1.2818998098373413,
+          "nearby_hood_ring_rgb_mae": 0.9802768230438232
+        }
+      },
+      {
+        "frame": 19,
+        "core_pixels": 4889,
+        "hood_ring_pixels": 2900,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.914978981018066,
+          "badge_core_signed_luma": 2.5730793476104736,
+          "nearby_hood_ring_rgb_mae": 0.9154022932052612
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.382150173187256,
+          "badge_core_signed_luma": -1.220443606376648,
+          "nearby_hood_ring_rgb_mae": 0.9433333277702332
+        }
+      },
+      {
+        "frame": 20,
+        "core_pixels": 4953,
+        "hood_ring_pixels": 2916,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.945891380310059,
+          "badge_core_signed_luma": 2.599813222885132,
+          "nearby_hood_ring_rgb_mae": 0.7969821691513062
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.154586315155029,
+          "badge_core_signed_luma": -1.3350517749786377,
+          "nearby_hood_ring_rgb_mae": 0.7804069519042969
+        }
+      },
+      {
+        "frame": 21,
+        "core_pixels": 5012,
+        "hood_ring_pixels": 2936,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.903165817260742,
+          "badge_core_signed_luma": 2.609001636505127,
+          "nearby_hood_ring_rgb_mae": 0.8799954652786255
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.3003458976745605,
+          "badge_core_signed_luma": -1.3011208772659302,
+          "nearby_hood_ring_rgb_mae": 0.8973660469055176
+        }
+      },
+      {
+        "frame": 22,
+        "core_pixels": 5074,
+        "hood_ring_pixels": 2949,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.906976699829102,
+          "badge_core_signed_luma": 2.55196475982666,
+          "nearby_hood_ring_rgb_mae": 0.9175992012023926
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.263894557952881,
+          "badge_core_signed_luma": -1.4643434286117554,
+          "nearby_hood_ring_rgb_mae": 0.9316152334213257
+        }
+      },
+      {
+        "frame": 23,
+        "core_pixels": 5124,
+        "hood_ring_pixels": 2965,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.953356742858887,
+          "badge_core_signed_luma": 2.569376230239868,
+          "nearby_hood_ring_rgb_mae": 0.8739741444587708
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.266523361206055,
+          "badge_core_signed_luma": -1.3755191564559937,
+          "nearby_hood_ring_rgb_mae": 0.8693647980690002
+        }
+      },
+      {
+        "frame": 24,
+        "core_pixels": 5184,
+        "hood_ring_pixels": 2976,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.896347522735596,
+          "badge_core_signed_luma": 2.5871236324310303,
+          "nearby_hood_ring_rgb_mae": 0.7653449773788452
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.229552268981934,
+          "badge_core_signed_luma": -1.5490533113479614,
+          "nearby_hood_ring_rgb_mae": 0.7673611044883728
+        }
+      },
+      {
+        "frame": 25,
+        "core_pixels": 5256,
+        "hood_ring_pixels": 2997,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.96378755569458,
+          "badge_core_signed_luma": 2.584771156311035,
+          "nearby_hood_ring_rgb_mae": 0.8799911141395569
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.25310754776001,
+          "badge_core_signed_luma": -1.330808162689209,
+          "nearby_hood_ring_rgb_mae": 0.8269380331039429
+        }
+      },
+      {
+        "frame": 26,
+        "core_pixels": 5330,
+        "hood_ring_pixels": 3018,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.911319732666016,
+          "badge_core_signed_luma": 2.564160108566284,
+          "nearby_hood_ring_rgb_mae": 0.8402915596961975
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.223514556884766,
+          "badge_core_signed_luma": -1.260988712310791,
+          "nearby_hood_ring_rgb_mae": 0.8610559105873108
+        }
+      },
+      {
+        "frame": 27,
+        "core_pixels": 5389,
+        "hood_ring_pixels": 3040,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.920083999633789,
+          "badge_core_signed_luma": 2.601608991622925,
+          "nearby_hood_ring_rgb_mae": 0.819846510887146
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.2648606300354,
+          "badge_core_signed_luma": -1.2900561094284058,
+          "nearby_hood_ring_rgb_mae": 0.8536184430122375
+        }
+      },
+      {
+        "frame": 28,
+        "core_pixels": 5458,
+        "hood_ring_pixels": 3051,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.903322219848633,
+          "badge_core_signed_luma": 2.530630350112915,
+          "nearby_hood_ring_rgb_mae": 0.7117884755134583
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.172834873199463,
+          "badge_core_signed_luma": -1.2920575141906738,
+          "nearby_hood_ring_rgb_mae": 0.6884081959724426
+        }
+      },
+      {
+        "frame": 29,
+        "core_pixels": 5527,
+        "hood_ring_pixels": 3059,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.936614036560059,
+          "badge_core_signed_luma": 2.566951274871826,
+          "nearby_hood_ring_rgb_mae": 0.8111583590507507
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.294071674346924,
+          "badge_core_signed_luma": -1.1640554666519165,
+          "nearby_hood_ring_rgb_mae": 0.8303366899490356
+        }
+      },
+      {
+        "frame": 30,
+        "core_pixels": 5601,
+        "hood_ring_pixels": 3085,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.09670877456665,
+          "badge_core_signed_luma": 2.6030147075653076,
+          "nearby_hood_ring_rgb_mae": 0.8028092980384827
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.321252346038818,
+          "badge_core_signed_luma": -1.1277875900268555,
+          "nearby_hood_ring_rgb_mae": 0.8319827318191528
+        }
+      },
+      {
+        "frame": 31,
+        "core_pixels": 5663,
+        "hood_ring_pixels": 3105,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.067690849304199,
+          "badge_core_signed_luma": 2.6183102130889893,
+          "nearby_hood_ring_rgb_mae": 0.7995705604553223
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.239566802978516,
+          "badge_core_signed_luma": -1.0299317836761475,
+          "nearby_hood_ring_rgb_mae": 0.8244766592979431
+        }
+      },
+      {
+        "frame": 32,
+        "core_pixels": 5733,
+        "hood_ring_pixels": 3119,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.025059700012207,
+          "badge_core_signed_luma": 2.6554646492004395,
+          "nearby_hood_ring_rgb_mae": 0.6604681015014648
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.132449626922607,
+          "badge_core_signed_luma": -1.1392725706100464,
+          "nearby_hood_ring_rgb_mae": 0.6779950857162476
+        }
+      },
+      {
+        "frame": 33,
+        "core_pixels": 5798,
+        "hood_ring_pixels": 3141,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.077268123626709,
+          "badge_core_signed_luma": 2.679955244064331,
+          "nearby_hood_ring_rgb_mae": 0.8243659138679504
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.249223709106445,
+          "badge_core_signed_luma": -1.074592113494873,
+          "nearby_hood_ring_rgb_mae": 0.7985779643058777
+        }
+      },
+      {
+        "frame": 34,
+        "core_pixels": 5903,
+        "hood_ring_pixels": 3159,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.135354995727539,
+          "badge_core_signed_luma": 2.5942790508270264,
+          "nearby_hood_ring_rgb_mae": 0.7416903972625732
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.027443885803223,
+          "badge_core_signed_luma": -1.0180556774139404,
+          "nearby_hood_ring_rgb_mae": 0.7649044990539551
+        }
+      },
+      {
+        "frame": 35,
+        "core_pixels": 5996,
+        "hood_ring_pixels": 3186,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.075160980224609,
+          "badge_core_signed_luma": 2.546907663345337,
+          "nearby_hood_ring_rgb_mae": 0.7607240080833435
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.047309398651123,
+          "badge_core_signed_luma": -0.793018102645874,
+          "nearby_hood_ring_rgb_mae": 0.7732789516448975
+        }
+      },
+      {
+        "frame": 36,
+        "core_pixels": 6067,
+        "hood_ring_pixels": 3203,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.032910346984863,
+          "badge_core_signed_luma": 2.5128841400146484,
+          "nearby_hood_ring_rgb_mae": 0.6534498929977417
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.019010066986084,
+          "badge_core_signed_luma": -0.8234641551971436,
+          "nearby_hood_ring_rgb_mae": 0.6780102252960205
+        }
+      },
+      {
+        "frame": 37,
+        "core_pixels": 6151,
+        "hood_ring_pixels": 3223,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.103235244750977,
+          "badge_core_signed_luma": 2.470851421356201,
+          "nearby_hood_ring_rgb_mae": 0.6474299430847168
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 4.9588141441345215,
+          "badge_core_signed_luma": -0.5311939716339111,
+          "nearby_hood_ring_rgb_mae": 0.6647016406059265
+        }
+      },
+      {
+        "frame": 38,
+        "core_pixels": 6238,
+        "hood_ring_pixels": 3239,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.1806135177612305,
+          "badge_core_signed_luma": 2.4139351844787598,
+          "nearby_hood_ring_rgb_mae": 0.6534938812255859
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.0298171043396,
+          "badge_core_signed_luma": -0.28001683950424194,
+          "nearby_hood_ring_rgb_mae": 0.670577347278595
+        }
+      },
+      {
+        "frame": 39,
+        "core_pixels": 6335,
+        "hood_ring_pixels": 3259,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.122862339019775,
+          "badge_core_signed_luma": 2.489060163497925,
+          "nearby_hood_ring_rgb_mae": 0.6907026767730713
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.129913330078125,
+          "badge_core_signed_luma": -0.005723411682993174,
+          "nearby_hood_ring_rgb_mae": 0.692441463470459
+        }
+      },
+      {
+        "frame": 40,
+        "core_pixels": 6405,
+        "hood_ring_pixels": 3285,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.0843610763549805,
+          "badge_core_signed_luma": 2.4453113079071045,
+          "nearby_hood_ring_rgb_mae": 0.5828513503074646
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.0917510986328125,
+          "badge_core_signed_luma": -0.0706450343132019,
+          "nearby_hood_ring_rgb_mae": 0.6083206534385681
+        }
+      },
+      {
+        "frame": 41,
+        "core_pixels": 6500,
+        "hood_ring_pixels": 3307,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.104307651519775,
+          "badge_core_signed_luma": 2.3732848167419434,
+          "nearby_hood_ring_rgb_mae": 0.7170647978782654
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.224461555480957,
+          "badge_core_signed_luma": 0.1985682100057602,
+          "nearby_hood_ring_rgb_mae": 0.6920673251152039
+        }
+      },
+      {
+        "frame": 42,
+        "core_pixels": 6607,
+        "hood_ring_pixels": 3328,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.13293981552124,
+          "badge_core_signed_luma": 2.3401224613189697,
+          "nearby_hood_ring_rgb_mae": 0.6527444124221802
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.246102809906006,
+          "badge_core_signed_luma": 0.3803940713405609,
+          "nearby_hood_ring_rgb_mae": 0.67578125
+        }
+      },
+      {
+        "frame": 43,
+        "core_pixels": 6736,
+        "hood_ring_pixels": 3354,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.130542278289795,
+          "badge_core_signed_luma": 2.437836170196533,
+          "nearby_hood_ring_rgb_mae": 0.7205327153205872
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.348080158233643,
+          "badge_core_signed_luma": 0.5075109601020813,
+          "nearby_hood_ring_rgb_mae": 0.7734048962593079
+        }
+      },
+      {
+        "frame": 44,
+        "core_pixels": 6848,
+        "hood_ring_pixels": 3384,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.133566856384277,
+          "badge_core_signed_luma": 2.4053750038146973,
+          "nearby_hood_ring_rgb_mae": 0.5388100743293762
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.279303073883057,
+          "badge_core_signed_luma": 0.4775259494781494,
+          "nearby_hood_ring_rgb_mae": 0.5805752277374268
+        }
+      },
+      {
+        "frame": 45,
+        "core_pixels": 6944,
+        "hood_ring_pixels": 3403,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.20314884185791,
+          "badge_core_signed_luma": 2.3516674041748047,
+          "nearby_hood_ring_rgb_mae": 0.7582525014877319
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.510416507720947,
+          "badge_core_signed_luma": 0.8774018287658691,
+          "nearby_hood_ring_rgb_mae": 0.719659149646759
+        }
+      },
+      {
+        "frame": 46,
+        "core_pixels": 7038,
+        "hood_ring_pixels": 3426,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.187316417694092,
+          "badge_core_signed_luma": 2.3273322582244873,
+          "nearby_hood_ring_rgb_mae": 0.6718233227729797
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.5147294998168945,
+          "badge_core_signed_luma": 1.0252597332000732,
+          "nearby_hood_ring_rgb_mae": 0.6470130085945129
+        }
+      },
+      {
+        "frame": 47,
+        "core_pixels": 7128,
+        "hood_ring_pixels": 3446,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.202628135681152,
+          "badge_core_signed_luma": 2.340702772140503,
+          "nearby_hood_ring_rgb_mae": 0.7706519365310669
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.704030990600586,
+          "badge_core_signed_luma": 1.2958277463912964,
+          "nearby_hood_ring_rgb_mae": 0.7157090306282043
+        }
+      },
+      {
+        "frame": 48,
+        "core_pixels": 7227,
+        "hood_ring_pixels": 3461,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.184216499328613,
+          "badge_core_signed_luma": 2.330171823501587,
+          "nearby_hood_ring_rgb_mae": 0.6500048041343689
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.665375232696533,
+          "badge_core_signed_luma": 1.2268285751342773,
+          "nearby_hood_ring_rgb_mae": 0.6161995530128479
+        }
+      },
+      {
+        "frame": 49,
+        "core_pixels": 7332,
+        "hood_ring_pixels": 3497,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.234087944030762,
+          "badge_core_signed_luma": 2.2678277492523193,
+          "nearby_hood_ring_rgb_mae": 0.819559633731842
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.8783416748046875,
+          "badge_core_signed_luma": 1.5941756963729858,
+          "nearby_hood_ring_rgb_mae": 0.7734248638153076
+        }
+      },
+      {
+        "frame": 50,
+        "core_pixels": 7468,
+        "hood_ring_pixels": 3518,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.129262447357178,
+          "badge_core_signed_luma": 2.315401077270508,
+          "nearby_hood_ring_rgb_mae": 0.837597131729126
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 6.054722309112549,
+          "badge_core_signed_luma": 1.8726774454116821,
+          "nearby_hood_ring_rgb_mae": 0.802444577217102
+        }
+      },
+      {
+        "frame": 51,
+        "core_pixels": 7597,
+        "hood_ring_pixels": 3539,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.173928260803223,
+          "badge_core_signed_luma": 2.2342798709869385,
+          "nearby_hood_ring_rgb_mae": 0.8434585928916931
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 6.2714667320251465,
+          "badge_core_signed_luma": 1.9935617446899414,
+          "nearby_hood_ring_rgb_mae": 0.8604125380516052
+        }
+      },
+      {
+        "frame": 52,
+        "core_pixels": 7711,
+        "hood_ring_pixels": 3574,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.156961917877197,
+          "badge_core_signed_luma": 2.1804771423339844,
+          "nearby_hood_ring_rgb_mae": 0.6436299085617065
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 6.203778266906738,
+          "badge_core_signed_luma": 1.9063886404037476,
+          "nearby_hood_ring_rgb_mae": 0.672915518283844
+        }
+      },
+      {
+        "frame": 53,
+        "core_pixels": 7841,
+        "hood_ring_pixels": 3594,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.173107147216797,
+          "badge_core_signed_luma": 2.1606907844543457,
+          "nearby_hood_ring_rgb_mae": 0.8119087219238281
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 6.662330627441406,
+          "badge_core_signed_luma": 2.6953978538513184,
+          "nearby_hood_ring_rgb_mae": 0.8439992666244507
+        }
+      },
+      {
+        "frame": 54,
+        "core_pixels": 7968,
+        "hood_ring_pixels": 3624,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.165369987487793,
+          "badge_core_signed_luma": 2.140526056289673,
+          "nearby_hood_ring_rgb_mae": 0.8033480644226074
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 6.989416122436523,
+          "badge_core_signed_luma": 3.0337867736816406,
+          "nearby_hood_ring_rgb_mae": 0.8359087705612183
+        }
+      },
+      {
+        "frame": 55,
+        "core_pixels": 8109,
+        "hood_ring_pixels": 3653,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.194187641143799,
+          "badge_core_signed_luma": 2.107924461364746,
+          "nearby_hood_ring_rgb_mae": 0.8458800911903381
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 7.306613922119141,
+          "badge_core_signed_luma": 3.3402340412139893,
+          "nearby_hood_ring_rgb_mae": 0.8649511933326721
+        }
+      },
+      {
+        "frame": 56,
+        "core_pixels": 8246,
+        "hood_ring_pixels": 3679,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.091033935546875,
+          "badge_core_signed_luma": 2.097487688064575,
+          "nearby_hood_ring_rgb_mae": 0.6553411483764648
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 7.570215702056885,
+          "badge_core_signed_luma": 3.683015823364258,
+          "nearby_hood_ring_rgb_mae": 0.651716947555542
+        }
+      },
+      {
+        "frame": 57,
+        "core_pixels": 8368,
+        "hood_ring_pixels": 3697,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.11751127243042,
+          "badge_core_signed_luma": 2.1745877265930176,
+          "nearby_hood_ring_rgb_mae": 0.8100261688232422
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 7.756293773651123,
+          "badge_core_signed_luma": 3.9171438217163086,
+          "nearby_hood_ring_rgb_mae": 0.8857632279396057
+        }
+      },
+      {
+        "frame": 58,
+        "core_pixels": 8474,
+        "hood_ring_pixels": 3729,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.074581146240234,
+          "badge_core_signed_luma": 2.0555219650268555,
+          "nearby_hood_ring_rgb_mae": 0.7592741847038269
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 8.634175300598145,
+          "badge_core_signed_luma": 5.021096229553223,
+          "nearby_hood_ring_rgb_mae": 0.8983641862869263
+        }
+      },
+      {
+        "frame": 59,
+        "core_pixels": 8585,
+        "hood_ring_pixels": 3747,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.164628028869629,
+          "badge_core_signed_luma": 2.103271245956421,
+          "nearby_hood_ring_rgb_mae": 0.8602437376976013
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 8.97810173034668,
+          "badge_core_signed_luma": 5.453196048736572,
+          "nearby_hood_ring_rgb_mae": 0.9066808819770813
+        }
+      },
+      {
+        "frame": 60,
+        "core_pixels": 8692,
+        "hood_ring_pixels": 3773,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.153704643249512,
+          "badge_core_signed_luma": 2.118792772293091,
+          "nearby_hood_ring_rgb_mae": 0.6233766078948975
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 9.411144256591797,
+          "badge_core_signed_luma": 6.072371006011963,
+          "nearby_hood_ring_rgb_mae": 0.6942309141159058
+        }
+      },
+      {
+        "frame": 61,
+        "core_pixels": 8811,
+        "hood_ring_pixels": 3790,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.167782783508301,
+          "badge_core_signed_luma": 2.084398031234741,
+          "nearby_hood_ring_rgb_mae": 0.8748461008071899
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 10.201376914978027,
+          "badge_core_signed_luma": 7.227588176727295,
+          "nearby_hood_ring_rgb_mae": 0.9016710519790649
+        }
+      },
+      {
+        "frame": 62,
+        "core_pixels": 8933,
+        "hood_ring_pixels": 3822,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.081719398498535,
+          "badge_core_signed_luma": 1.976730465888977,
+          "nearby_hood_ring_rgb_mae": 0.7661782503128052
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 10.907049179077148,
+          "badge_core_signed_luma": 8.101706504821777,
+          "nearby_hood_ring_rgb_mae": 0.8256584405899048
+        }
+      },
+      {
+        "frame": 63,
+        "core_pixels": 9059,
+        "hood_ring_pixels": 3840,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.116458892822266,
+          "badge_core_signed_luma": 1.953895092010498,
+          "nearby_hood_ring_rgb_mae": 0.8604166507720947
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 11.630311965942383,
+          "badge_core_signed_luma": 8.988182067871094,
+          "nearby_hood_ring_rgb_mae": 1.0082465410232544
+        }
+      },
+      {
+        "frame": 64,
+        "core_pixels": 9181,
+        "hood_ring_pixels": 3875,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.093199729919434,
+          "badge_core_signed_luma": 2.0253331661224365,
+          "nearby_hood_ring_rgb_mae": 0.6412903070449829
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 12.2330904006958,
+          "badge_core_signed_luma": 9.56521987915039,
+          "nearby_hood_ring_rgb_mae": 0.7430537343025208
+        }
+      },
+      {
+        "frame": 65,
+        "core_pixels": 9326,
+        "hood_ring_pixels": 3895,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.130995750427246,
+          "badge_core_signed_luma": 2.0239064693450928,
+          "nearby_hood_ring_rgb_mae": 0.8576807975769043
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 13.476160049438477,
+          "badge_core_signed_luma": 10.939266204833984,
+          "nearby_hood_ring_rgb_mae": 0.9463414549827576
+        }
+      },
+      {
+        "frame": 66,
+        "core_pixels": 9482,
+        "hood_ring_pixels": 3921,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.065984725952148,
+          "badge_core_signed_luma": 1.9120941162109375,
+          "nearby_hood_ring_rgb_mae": 0.858199417591095
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 14.400372505187988,
+          "badge_core_signed_luma": 11.993014335632324,
+          "nearby_hood_ring_rgb_mae": 0.9063163995742798
+        }
+      },
+      {
+        "frame": 67,
+        "core_pixels": 9643,
+        "hood_ring_pixels": 3951,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.089011192321777,
+          "badge_core_signed_luma": 1.8654131889343262,
+          "nearby_hood_ring_rgb_mae": 0.9098962545394897
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 15.44519329071045,
+          "badge_core_signed_luma": 13.098069190979004,
+          "nearby_hood_ring_rgb_mae": 0.9869231581687927
+        }
+      },
+      {
+        "frame": 68,
+        "core_pixels": 9790,
+        "hood_ring_pixels": 3974,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.949914932250977,
+          "badge_core_signed_luma": 1.8420889377593994,
+          "nearby_hood_ring_rgb_mae": 0.7750377655029297
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 15.952468872070312,
+          "badge_core_signed_luma": 13.587416648864746,
+          "nearby_hood_ring_rgb_mae": 0.8377789258956909
+        }
+      },
+      {
+        "frame": 69,
+        "core_pixels": 9920,
+        "hood_ring_pixels": 4004,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.986592769622803,
+          "badge_core_signed_luma": 1.8141316175460815,
+          "nearby_hood_ring_rgb_mae": 0.9362304210662842
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 17.552989959716797,
+          "badge_core_signed_luma": 15.53360652923584,
+          "nearby_hood_ring_rgb_mae": 1.0175657272338867
+        }
+      },
+      {
+        "frame": 70,
+        "core_pixels": 10036,
+        "hood_ring_pixels": 4023,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.82253885269165,
+          "badge_core_signed_luma": 1.3902723789215088,
+          "nearby_hood_ring_rgb_mae": 0.9616372585296631
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 20.096752166748047,
+          "badge_core_signed_luma": 18.432085037231445,
+          "nearby_hood_ring_rgb_mae": 0.9873228669166565
+        }
+      },
+      {
+        "frame": 71,
+        "core_pixels": 10156,
+        "hood_ring_pixels": 4040,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.832742691040039,
+          "badge_core_signed_luma": 1.5079114437103271,
+          "nearby_hood_ring_rgb_mae": 0.9488449096679688
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 20.45227813720703,
+          "badge_core_signed_luma": 18.869243621826172,
+          "nearby_hood_ring_rgb_mae": 0.9561055898666382
+        }
+      },
+      {
+        "frame": 72,
+        "core_pixels": 10272,
+        "hood_ring_pixels": 4068,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.7675557136535645,
+          "badge_core_signed_luma": 1.3088752031326294,
+          "nearby_hood_ring_rgb_mae": 0.7598328590393066
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 21.08771324157715,
+          "badge_core_signed_luma": 19.619346618652344,
+          "nearby_hood_ring_rgb_mae": 0.8137496113777161
+        }
+      },
+      {
+        "frame": 73,
+        "core_pixels": 10393,
+        "hood_ring_pixels": 4091,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.73806095123291,
+          "badge_core_signed_luma": 1.2785314321517944,
+          "nearby_hood_ring_rgb_mae": 0.9609712362289429
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 23.19708824157715,
+          "badge_core_signed_luma": 21.959003448486328,
+          "nearby_hood_ring_rgb_mae": 1.0402510166168213
+        }
+      },
+      {
+        "frame": 74,
+        "core_pixels": 10525,
+        "hood_ring_pixels": 4116,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.7236104011535645,
+          "badge_core_signed_luma": 1.102935552597046,
+          "nearby_hood_ring_rgb_mae": 0.8923712372779846
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 25.454219818115234,
+          "badge_core_signed_luma": 24.554889678955078,
+          "nearby_hood_ring_rgb_mae": 0.9229834675788879
+        }
+      },
+      {
+        "frame": 75,
+        "core_pixels": 10649,
+        "hood_ring_pixels": 4133,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.690769195556641,
+          "badge_core_signed_luma": 0.878355085849762,
+          "nearby_hood_ring_rgb_mae": 0.8950721621513367
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 26.287382125854492,
+          "badge_core_signed_luma": 25.494285583496094,
+          "nearby_hood_ring_rgb_mae": 0.9359625577926636
+        }
+      },
+      {
+        "frame": 76,
+        "core_pixels": 10783,
+        "hood_ring_pixels": 4165,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.6475934982299805,
+          "badge_core_signed_luma": 0.8173303604125977,
+          "nearby_hood_ring_rgb_mae": 0.7387754917144775
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 26.17685317993164,
+          "badge_core_signed_luma": 25.385114669799805,
+          "nearby_hood_ring_rgb_mae": 0.7858343124389648
+        }
+      },
+      {
+        "frame": 77,
+        "core_pixels": 10930,
+        "hood_ring_pixels": 4182,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.685178279876709,
+          "badge_core_signed_luma": 0.7842878103256226,
+          "nearby_hood_ring_rgb_mae": 0.9410170316696167
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 27.591644287109375,
+          "badge_core_signed_luma": 26.913480758666992,
+          "nearby_hood_ring_rgb_mae": 0.9838195443153381
+        }
+      },
+      {
+        "frame": 78,
+        "core_pixels": 11100,
+        "hood_ring_pixels": 4219,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.643483638763428,
+          "badge_core_signed_luma": 0.5654332041740417,
+          "nearby_hood_ring_rgb_mae": 0.8736667633056641
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 29.694204330444336,
+          "badge_core_signed_luma": 29.34234046936035,
+          "nearby_hood_ring_rgb_mae": 0.9750335812568665
+        }
+      },
+      {
+        "frame": 79,
+        "core_pixels": 11264,
+        "hood_ring_pixels": 4251,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.6487040519714355,
+          "badge_core_signed_luma": 0.4482124447822571,
+          "nearby_hood_ring_rgb_mae": 0.9146082997322083
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 30.677467346191406,
+          "badge_core_signed_luma": 30.42840576171875,
+          "nearby_hood_ring_rgb_mae": 0.9541284441947937
+        }
+      },
+      {
+        "frame": 80,
+        "core_pixels": 11396,
+        "hood_ring_pixels": 4268,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.588130474090576,
+          "badge_core_signed_luma": 0.3269530236721039,
+          "nearby_hood_ring_rgb_mae": 0.7136832475662231
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 31.256200790405273,
+          "badge_core_signed_luma": 31.149169921875,
+          "nearby_hood_ring_rgb_mae": 0.8095126748085022
+        }
+      },
+      {
+        "frame": 81,
+        "core_pixels": 11522,
+        "hood_ring_pixels": 4290,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.676994800567627,
+          "badge_core_signed_luma": 0.3356072008609772,
+          "nearby_hood_ring_rgb_mae": 0.9594405889511108
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 31.608169555664062,
+          "badge_core_signed_luma": 31.501367568969727,
+          "nearby_hood_ring_rgb_mae": 1.026340365409851
+        }
+      },
+      {
+        "frame": 82,
+        "core_pixels": 11647,
+        "hood_ring_pixels": 4307,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.6312642097473145,
+          "badge_core_signed_luma": 0.12486186623573303,
+          "nearby_hood_ring_rgb_mae": 0.8876248002052307
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 33.328067779541016,
+          "badge_core_signed_luma": 33.500789642333984,
+          "nearby_hood_ring_rgb_mae": 0.9555761814117432
+        }
+      },
+      {
+        "frame": 83,
+        "core_pixels": 11768,
+        "hood_ring_pixels": 4338,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.572314739227295,
+          "badge_core_signed_luma": -0.0525515191257,
+          "nearby_hood_ring_rgb_mae": 0.9124788641929626
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 34.25033950805664,
+          "badge_core_signed_luma": 34.60532760620117,
+          "nearby_hood_ring_rgb_mae": 0.9773321151733398
+        }
+      },
+      {
+        "frame": 84,
+        "core_pixels": 11932,
+        "hood_ring_pixels": 4357,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.481813430786133,
+          "badge_core_signed_luma": -0.1885395050048828,
+          "nearby_hood_ring_rgb_mae": 0.7915997505187988
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 34.83864212036133,
+          "badge_core_signed_luma": 35.23601531982422,
+          "nearby_hood_ring_rgb_mae": 0.8546400666236877
+        }
+      },
+      {
+        "frame": 85,
+        "core_pixels": 12097,
+        "hood_ring_pixels": 4381,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.482102870941162,
+          "badge_core_signed_luma": -0.3195078372955322,
+          "nearby_hood_ring_rgb_mae": 0.9802936911582947
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 35.593177795410156,
+          "badge_core_signed_luma": 35.99833297729492,
+          "nearby_hood_ring_rgb_mae": 1.0151411294937134
+        }
+      },
+      {
+        "frame": 86,
+        "core_pixels": 12242,
+        "hood_ring_pixels": 4415,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.49822998046875,
+          "badge_core_signed_luma": -0.4692045748233795,
+          "nearby_hood_ring_rgb_mae": 0.8864477276802063
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 36.689727783203125,
+          "badge_core_signed_luma": 37.240264892578125,
+          "nearby_hood_ring_rgb_mae": 0.941109836101532
+        }
+      },
+      {
+        "frame": 87,
+        "core_pixels": 12378,
+        "hood_ring_pixels": 4442,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.450584411621094,
+          "badge_core_signed_luma": -0.5119984149932861,
+          "nearby_hood_ring_rgb_mae": 0.9203811883926392
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 37.53226089477539,
+          "badge_core_signed_luma": 38.10869598388672,
+          "nearby_hood_ring_rgb_mae": 1.020035982131958
+        }
+      },
+      {
+        "frame": 88,
+        "core_pixels": 12537,
+        "hood_ring_pixels": 4460,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.430299758911133,
+          "badge_core_signed_luma": -0.4934173822402954,
+          "nearby_hood_ring_rgb_mae": 0.7772048115730286
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 37.909523010253906,
+          "badge_core_signed_luma": 38.53904724121094,
+          "nearby_hood_ring_rgb_mae": 0.8466367721557617
+        }
+      },
+      {
+        "frame": 89,
+        "core_pixels": 12711,
+        "hood_ring_pixels": 4496,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.509217739105225,
+          "badge_core_signed_luma": -0.5329404473304749,
+          "nearby_hood_ring_rgb_mae": 0.9653024673461914
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 38.295806884765625,
+          "badge_core_signed_luma": 38.96956253051758,
+          "nearby_hood_ring_rgb_mae": 0.9937722682952881
+        }
+      },
+      {
+        "frame": 90,
+        "core_pixels": 12950,
+        "hood_ring_pixels": 4530,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.460952281951904,
+          "badge_core_signed_luma": -0.4095574915409088,
+          "nearby_hood_ring_rgb_mae": 0.8384106159210205
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 38.78043746948242,
+          "badge_core_signed_luma": 39.49589920043945,
+          "nearby_hood_ring_rgb_mae": 0.8880059123039246
+        }
+      },
+      {
+        "frame": 91,
+        "core_pixels": 13176,
+        "hood_ring_pixels": 4566,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.50905704498291,
+          "badge_core_signed_luma": -0.3867260217666626,
+          "nearby_hood_ring_rgb_mae": 0.9069207310676575
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 39.37264633178711,
+          "badge_core_signed_luma": 40.1531867980957,
+          "nearby_hood_ring_rgb_mae": 0.8542122840881348
+        }
+      },
+      {
+        "frame": 92,
+        "core_pixels": 13357,
+        "hood_ring_pixels": 4591,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.493024826049805,
+          "badge_core_signed_luma": -0.40763723850250244,
+          "nearby_hood_ring_rgb_mae": 0.7049299478530884
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 39.8824348449707,
+          "badge_core_signed_luma": 40.5852165222168,
+          "nearby_hood_ring_rgb_mae": 0.7293980717658997
+        }
+      },
+      {
+        "frame": 93,
+        "core_pixels": 13499,
+        "hood_ring_pixels": 4624,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.537323951721191,
+          "badge_core_signed_luma": -0.406304270029068,
+          "nearby_hood_ring_rgb_mae": 0.8135092258453369
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 40.20638656616211,
+          "badge_core_signed_luma": 41.03524398803711,
+          "nearby_hood_ring_rgb_mae": 0.8539503812789917
+        }
+      },
+      {
+        "frame": 94,
+        "core_pixels": 13635,
+        "hood_ring_pixels": 4639,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.6694536209106445,
+          "badge_core_signed_luma": -0.38955920934677124,
+          "nearby_hood_ring_rgb_mae": 0.8235251903533936
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 40.862117767333984,
+          "badge_core_signed_luma": 41.66226577758789,
+          "nearby_hood_ring_rgb_mae": 0.89329594373703
+        }
+      },
+      {
+        "frame": 95,
+        "core_pixels": 13779,
+        "hood_ring_pixels": 4658,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.707405090332031,
+          "badge_core_signed_luma": -0.3534507155418396,
+          "nearby_hood_ring_rgb_mae": 0.8988120555877686
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 40.70450210571289,
+          "badge_core_signed_luma": 41.572509765625,
+          "nearby_hood_ring_rgb_mae": 0.9397452473640442
+        }
+      },
+      {
+        "frame": 96,
+        "core_pixels": 13931,
+        "hood_ring_pixels": 4683,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.767664432525635,
+          "badge_core_signed_luma": -0.41673049330711365,
+          "nearby_hood_ring_rgb_mae": 0.6767741441726685
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 41.08771896362305,
+          "badge_core_signed_luma": 41.8785400390625,
+          "nearby_hood_ring_rgb_mae": 0.7087337374687195
+        }
+      },
+      {
+        "frame": 97,
+        "core_pixels": 14091,
+        "hood_ring_pixels": 4708,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.893312454223633,
+          "badge_core_signed_luma": -0.4114741384983063,
+          "nearby_hood_ring_rgb_mae": 0.8853724002838135
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 41.299293518066406,
+          "badge_core_signed_luma": 42.137046813964844,
+          "nearby_hood_ring_rgb_mae": 0.9399603605270386
+        }
+      },
+      {
+        "frame": 98,
+        "core_pixels": 14293,
+        "hood_ring_pixels": 4742,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.877772331237793,
+          "badge_core_signed_luma": -0.5104287266731262,
+          "nearby_hood_ring_rgb_mae": 0.9510754942893982
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 42.061031341552734,
+          "badge_core_signed_luma": 42.90489959716797,
+          "nearby_hood_ring_rgb_mae": 1.006959080696106
+        }
+      },
+      {
+        "frame": 99,
+        "core_pixels": 14490,
+        "hood_ring_pixels": 4774,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.907614231109619,
+          "badge_core_signed_luma": -0.5064640641212463,
+          "nearby_hood_ring_rgb_mae": 0.9599217772483826
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 42.016746520996094,
+          "badge_core_signed_luma": 42.89390182495117,
+          "nearby_hood_ring_rgb_mae": 0.9870129823684692
+        }
+      },
+      {
+        "frame": 100,
+        "core_pixels": 14645,
+        "hood_ring_pixels": 4798,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.877819538116455,
+          "badge_core_signed_luma": -0.47854650020599365,
+          "nearby_hood_ring_rgb_mae": 0.7799777388572693
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 41.873451232910156,
+          "badge_core_signed_luma": 42.642154693603516,
+          "nearby_hood_ring_rgb_mae": 0.82013338804245
+        }
+      },
+      {
+        "frame": 101,
+        "core_pixels": 14786,
+        "hood_ring_pixels": 4814,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.910162925720215,
+          "badge_core_signed_luma": -0.5279452800750732,
+          "nearby_hood_ring_rgb_mae": 0.9284032583236694
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 41.82280349731445,
+          "badge_core_signed_luma": 42.659000396728516,
+          "nearby_hood_ring_rgb_mae": 1.0156488418579102
+        }
+      },
+      {
+        "frame": 102,
+        "core_pixels": 14890,
+        "hood_ring_pixels": 4821,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.917797088623047,
+          "badge_core_signed_luma": -0.5332138538360596,
+          "nearby_hood_ring_rgb_mae": 0.9552651643753052
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 40.51152801513672,
+          "badge_core_signed_luma": 41.29243850708008,
+          "nearby_hood_ring_rgb_mae": 1.0298693180084229
+        }
+      },
+      {
+        "frame": 103,
+        "core_pixels": 14953,
+        "hood_ring_pixels": 4840,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.924407482147217,
+          "badge_core_signed_luma": -0.45502927899360657,
+          "nearby_hood_ring_rgb_mae": 0.9902892708778381
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 40.32597732543945,
+          "badge_core_signed_luma": 41.13429641723633,
+          "nearby_hood_ring_rgb_mae": 1.0568181276321411
+        }
+      },
+      {
+        "frame": 104,
+        "core_pixels": 15036,
+        "hood_ring_pixels": 4848,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.949676513671875,
+          "badge_core_signed_luma": -0.6102611422538757,
+          "nearby_hood_ring_rgb_mae": 0.7789466381072998
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 39.909881591796875,
+          "badge_core_signed_luma": 40.68970489501953,
+          "nearby_hood_ring_rgb_mae": 0.8862073421478271
+        }
+      },
+      {
+        "frame": 105,
+        "core_pixels": 15146,
+        "hood_ring_pixels": 4871,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.96923303604126,
+          "badge_core_signed_luma": -0.6126649379730225,
+          "nearby_hood_ring_rgb_mae": 0.9195921421051025
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 39.68110275268555,
+          "badge_core_signed_luma": 40.50799560546875,
+          "nearby_hood_ring_rgb_mae": 0.9867241382598877
+        }
+      },
+      {
+        "frame": 106,
+        "core_pixels": 15291,
+        "hood_ring_pixels": 4886,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.959910869598389,
+          "badge_core_signed_luma": -0.5629239082336426,
+          "nearby_hood_ring_rgb_mae": 0.9111065864562988
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 38.29330825805664,
+          "badge_core_signed_luma": 39.0438346862793,
+          "nearby_hood_ring_rgb_mae": 1.0192385911941528
+        }
+      },
+      {
+        "frame": 107,
+        "core_pixels": 15430,
+        "hood_ring_pixels": 4908,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.9790449142456055,
+          "badge_core_signed_luma": -0.46520692110061646,
+          "nearby_hood_ring_rgb_mae": 1.0148736238479614
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 36.89596176147461,
+          "badge_core_signed_luma": 37.659278869628906,
+          "nearby_hood_ring_rgb_mae": 1.0661505460739136
+        }
+      },
+      {
+        "frame": 108,
+        "core_pixels": 15560,
+        "hood_ring_pixels": 4925,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.990102767944336,
+          "badge_core_signed_luma": -0.30598488450050354,
+          "nearby_hood_ring_rgb_mae": 0.8023688793182373
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 35.998863220214844,
+          "badge_core_signed_luma": 36.70086669921875,
+          "nearby_hood_ring_rgb_mae": 0.8550253510475159
+        }
+      },
+      {
+        "frame": 109,
+        "core_pixels": 15704,
+        "hood_ring_pixels": 4950,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.9416069984436035,
+          "badge_core_signed_luma": -0.23839591443538666,
+          "nearby_hood_ring_rgb_mae": 1.0647138357162476
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 34.797969818115234,
+          "badge_core_signed_luma": 35.56048583984375,
+          "nearby_hood_ring_rgb_mae": 1.1079461574554443
+        }
+      },
+      {
+        "frame": 110,
+        "core_pixels": 15870,
+        "hood_ring_pixels": 4973,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.963999271392822,
+          "badge_core_signed_luma": -0.18675492703914642,
+          "nearby_hood_ring_rgb_mae": 0.9415510296821594
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 33.90403366088867,
+          "badge_core_signed_luma": 34.580204010009766,
+          "nearby_hood_ring_rgb_mae": 0.986728310585022
+        }
+      },
+      {
+        "frame": 111,
+        "core_pixels": 16060,
+        "hood_ring_pixels": 4996,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.9644455909729,
+          "badge_core_signed_luma": -0.08197712898254395,
+          "nearby_hood_ring_rgb_mae": 1.0395649671554565
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 32.52920150756836,
+          "badge_core_signed_luma": 33.11460876464844,
+          "nearby_hood_ring_rgb_mae": 1.1004804372787476
+        }
+      },
+      {
+        "frame": 112,
+        "core_pixels": 16237,
+        "hood_ring_pixels": 5030,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.972839832305908,
+          "badge_core_signed_luma": 0.0829818919301033,
+          "nearby_hood_ring_rgb_mae": 0.8432736992835999
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 31.39910888671875,
+          "badge_core_signed_luma": 31.956083297729492,
+          "nearby_hood_ring_rgb_mae": 0.9062293171882629
+        }
+      },
+      {
+        "frame": 113,
+        "core_pixels": 16386,
+        "hood_ring_pixels": 5050,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.953456401824951,
+          "badge_core_signed_luma": 0.16019034385681152,
+          "nearby_hood_ring_rgb_mae": 1.0531352758407593
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 30.202978134155273,
+          "badge_core_signed_luma": 30.726449966430664,
+          "nearby_hood_ring_rgb_mae": 1.0903630256652832
+        }
+      },
+      {
+        "frame": 114,
+        "core_pixels": 16516,
+        "hood_ring_pixels": 5066,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.928352355957031,
+          "badge_core_signed_luma": 0.1934109330177307,
+          "nearby_hood_ring_rgb_mae": 0.9810501337051392
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 29.04230308532715,
+          "badge_core_signed_luma": 29.463768005371094,
+          "nearby_hood_ring_rgb_mae": 1.0367811918258667
+        }
+      },
+      {
+        "frame": 115,
+        "core_pixels": 16614,
+        "hood_ring_pixels": 5076,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.946069717407227,
+          "badge_core_signed_luma": 0.32114681601524353,
+          "nearby_hood_ring_rgb_mae": 1.0888495445251465
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 27.457826614379883,
+          "badge_core_signed_luma": 27.780662536621094,
+          "nearby_hood_ring_rgb_mae": 1.0975834131240845
+        }
+      },
+      {
+        "frame": 116,
+        "core_pixels": 16719,
+        "hood_ring_pixels": 5100,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.941403865814209,
+          "badge_core_signed_luma": 0.4559812545776367,
+          "nearby_hood_ring_rgb_mae": 0.8950980305671692
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 26.505373001098633,
+          "badge_core_signed_luma": 26.8465518951416,
+          "nearby_hood_ring_rgb_mae": 0.9919607639312744
+        }
+      },
+      {
+        "frame": 117,
+        "core_pixels": 16855,
+        "hood_ring_pixels": 5115,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 5.977553844451904,
+          "badge_core_signed_luma": 0.6024103760719299,
+          "nearby_hood_ring_rgb_mae": 1.0273704528808594
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 24.818174362182617,
+          "badge_core_signed_luma": 24.997156143188477,
+          "nearby_hood_ring_rgb_mae": 1.1111762523651123
+        }
+      },
+      {
+        "frame": 118,
+        "core_pixels": 17010,
+        "hood_ring_pixels": 5141,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.095904350280762,
+          "badge_core_signed_luma": 0.8281486630439758,
+          "nearby_hood_ring_rgb_mae": 0.9879400730133057
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 22.69768714904785,
+          "badge_core_signed_luma": 22.800045013427734,
+          "nearby_hood_ring_rgb_mae": 1.0548532009124756
+        }
+      },
+      {
+        "frame": 119,
+        "core_pixels": 17179,
+        "hood_ring_pixels": 5166,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.04249382019043,
+          "badge_core_signed_luma": 0.8888275623321533,
+          "nearby_hood_ring_rgb_mae": 1.0829784870147705
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 21.600889205932617,
+          "badge_core_signed_luma": 21.496219635009766,
+          "nearby_hood_ring_rgb_mae": 1.15389084815979
+        }
+      },
+      {
+        "frame": 120,
+        "core_pixels": 17346,
+        "hood_ring_pixels": 5186,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.0702948570251465,
+          "badge_core_signed_luma": 0.9433104991912842,
+          "nearby_hood_ring_rgb_mae": 0.8866178393363953
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 20.517141342163086,
+          "badge_core_signed_luma": 20.385520935058594,
+          "nearby_hood_ring_rgb_mae": 0.9963362812995911
+        }
+      },
+      {
+        "frame": 121,
+        "core_pixels": 17488,
+        "hood_ring_pixels": 5215,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.127744674682617,
+          "badge_core_signed_luma": 1.0660656690597534,
+          "nearby_hood_ring_rgb_mae": 1.0184084177017212
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 19.418954849243164,
+          "badge_core_signed_luma": 19.20946502685547,
+          "nearby_hood_ring_rgb_mae": 1.068648099899292
+        }
+      },
+      {
+        "frame": 122,
+        "core_pixels": 17650,
+        "hood_ring_pixels": 5233,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.151312351226807,
+          "badge_core_signed_luma": 1.354557752609253,
+          "nearby_hood_ring_rgb_mae": 1.0151602029800415
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 17.511613845825195,
+          "badge_core_signed_luma": 17.13266944885254,
+          "nearby_hood_ring_rgb_mae": 1.10733163356781
+        }
+      },
+      {
+        "frame": 123,
+        "core_pixels": 17821,
+        "hood_ring_pixels": 5256,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.163833141326904,
+          "badge_core_signed_luma": 1.4093226194381714,
+          "nearby_hood_ring_rgb_mae": 1.0442034006118774
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 16.736547470092773,
+          "badge_core_signed_luma": 16.28730583190918,
+          "nearby_hood_ring_rgb_mae": 1.0888508558273315
+        }
+      },
+      {
+        "frame": 124,
+        "core_pixels": 17982,
+        "hood_ring_pixels": 5277,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.142568588256836,
+          "badge_core_signed_luma": 1.4377611875534058,
+          "nearby_hood_ring_rgb_mae": 0.8634325265884399
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 15.859359741210938,
+          "badge_core_signed_luma": 15.336479187011719,
+          "nearby_hood_ring_rgb_mae": 0.9417598247528076
+        }
+      },
+      {
+        "frame": 125,
+        "core_pixels": 18112,
+        "hood_ring_pixels": 5295,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.219670295715332,
+          "badge_core_signed_luma": 1.5505106449127197,
+          "nearby_hood_ring_rgb_mae": 0.9917532205581665
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 14.899680137634277,
+          "badge_core_signed_luma": 14.259824752807617,
+          "nearby_hood_ring_rgb_mae": 1.037771463394165
+        }
+      },
+      {
+        "frame": 126,
+        "core_pixels": 18190,
+        "hood_ring_pixels": 5307,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.285651683807373,
+          "badge_core_signed_luma": 1.8541195392608643,
+          "nearby_hood_ring_rgb_mae": 0.9643866419792175
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 12.896939277648926,
+          "badge_core_signed_luma": 11.95385456085205,
+          "nearby_hood_ring_rgb_mae": 1.0190315246582031
+        }
+      },
+      {
+        "frame": 127,
+        "core_pixels": 18203,
+        "hood_ring_pixels": 5305,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.315515995025635,
+          "badge_core_signed_luma": 1.9077435731887817,
+          "nearby_hood_ring_rgb_mae": 0.9761231541633606
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 12.332966804504395,
+          "badge_core_signed_luma": 11.29272174835205,
+          "nearby_hood_ring_rgb_mae": 0.987558901309967
+        }
+      },
+      {
+        "frame": 128,
+        "core_pixels": 18235,
+        "hood_ring_pixels": 5308,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.317119121551514,
+          "badge_core_signed_luma": 1.951789140701294,
+          "nearby_hood_ring_rgb_mae": 0.8204596638679504
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 11.2415132522583,
+          "badge_core_signed_luma": 9.934896469116211,
+          "nearby_hood_ring_rgb_mae": 0.8463953733444214
+        }
+      },
+      {
+        "frame": 129,
+        "core_pixels": 18326,
+        "hood_ring_pixels": 5324,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.349903583526611,
+          "badge_core_signed_luma": 2.0126590728759766,
+          "nearby_hood_ring_rgb_mae": 0.9765840172767639
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 11.015296936035156,
+          "badge_core_signed_luma": 9.665719985961914,
+          "nearby_hood_ring_rgb_mae": 0.9922990202903748
+        }
+      },
+      {
+        "frame": 130,
+        "core_pixels": 18466,
+        "hood_ring_pixels": 5347,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.357828617095947,
+          "badge_core_signed_luma": 2.0850489139556885,
+          "nearby_hood_ring_rgb_mae": 0.9943270087242126
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 9.878804206848145,
+          "badge_core_signed_luma": 8.30434513092041,
+          "nearby_hood_ring_rgb_mae": 1.0029300451278687
+        }
+      },
+      {
+        "frame": 131,
+        "core_pixels": 18607,
+        "hood_ring_pixels": 5364,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.3649702072143555,
+          "badge_core_signed_luma": 2.089198589324951,
+          "nearby_hood_ring_rgb_mae": 1.0674870014190674
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 9.516471862792969,
+          "badge_core_signed_luma": 7.940108299255371,
+          "nearby_hood_ring_rgb_mae": 1.0547477006912231
+        }
+      },
+      {
+        "frame": 132,
+        "core_pixels": 18774,
+        "hood_ring_pixels": 5383,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.305848598480225,
+          "badge_core_signed_luma": 2.1071479320526123,
+          "nearby_hood_ring_rgb_mae": 0.9143600463867188
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 8.658854484558105,
+          "badge_core_signed_luma": 6.817235469818115,
+          "nearby_hood_ring_rgb_mae": 0.8747290968894958
+        }
+      },
+      {
+        "frame": 133,
+        "core_pixels": 18911,
+        "hood_ring_pixels": 5399,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.300795078277588,
+          "badge_core_signed_luma": 2.1668357849121094,
+          "nearby_hood_ring_rgb_mae": 1.0440822839736938
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 8.182538986206055,
+          "badge_core_signed_luma": 6.217994213104248,
+          "nearby_hood_ring_rgb_mae": 0.9991356134414673
+        }
+      },
+      {
+        "frame": 134,
+        "core_pixels": 19054,
+        "hood_ring_pixels": 5422,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.2944440841674805,
+          "badge_core_signed_luma": 2.2087554931640625,
+          "nearby_hood_ring_rgb_mae": 0.9553055167198181
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 7.646653175354004,
+          "badge_core_signed_luma": 5.365203380584717,
+          "nearby_hood_ring_rgb_mae": 0.9539530277252197
+        }
+      },
+      {
+        "frame": 135,
+        "core_pixels": 19196,
+        "hood_ring_pixels": 5442,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.349621295928955,
+          "badge_core_signed_luma": 2.160651445388794,
+          "nearby_hood_ring_rgb_mae": 1.02247953414917
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 7.449103832244873,
+          "badge_core_signed_luma": 5.150341987609863,
+          "nearby_hood_ring_rgb_mae": 1.03975248336792
+        }
+      },
+      {
+        "frame": 136,
+        "core_pixels": 19269,
+        "hood_ring_pixels": 5446,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.253879070281982,
+          "badge_core_signed_luma": 2.2471730709075928,
+          "nearby_hood_ring_rgb_mae": 0.8515729904174805
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 6.482692241668701,
+          "badge_core_signed_luma": 3.5319290161132812,
+          "nearby_hood_ring_rgb_mae": 0.9051291346549988
+        }
+      },
+      {
+        "frame": 137,
+        "core_pixels": 19252,
+        "hood_ring_pixels": 5436,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.309993743896484,
+          "badge_core_signed_luma": 2.341749906539917,
+          "nearby_hood_ring_rgb_mae": 1.0531641244888306
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 6.314045429229736,
+          "badge_core_signed_luma": 3.198021411895752,
+          "nearby_hood_ring_rgb_mae": 1.042555809020996
+        }
+      },
+      {
+        "frame": 138,
+        "core_pixels": 19187,
+        "hood_ring_pixels": 5429,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.233682632446289,
+          "badge_core_signed_luma": 2.3710272312164307,
+          "nearby_hood_ring_rgb_mae": 1.030699372291565
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.989333152770996,
+          "badge_core_signed_luma": 2.7229747772216797,
+          "nearby_hood_ring_rgb_mae": 1.0629950761795044
+        }
+      },
+      {
+        "frame": 139,
+        "core_pixels": 19167,
+        "hood_ring_pixels": 5442,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.249526023864746,
+          "badge_core_signed_luma": 2.4473226070404053,
+          "nearby_hood_ring_rgb_mae": 1.0865490436553955
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.735395908355713,
+          "badge_core_signed_luma": 2.2677536010742188,
+          "nearby_hood_ring_rgb_mae": 1.104434609413147
+        }
+      },
+      {
+        "frame": 140,
+        "core_pixels": 19262,
+        "hood_ring_pixels": 5444,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.207334041595459,
+          "badge_core_signed_luma": 2.4545624256134033,
+          "nearby_hood_ring_rgb_mae": 0.9274430274963379
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.532430171966553,
+          "badge_core_signed_luma": 1.9772260189056396,
+          "nearby_hood_ring_rgb_mae": 0.9996938705444336
+        }
+      },
+      {
+        "frame": 141,
+        "core_pixels": 19384,
+        "hood_ring_pixels": 5479,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.199460029602051,
+          "badge_core_signed_luma": 2.500431537628174,
+          "nearby_hood_ring_rgb_mae": 1.1343311071395874
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 5.090246200561523,
+          "badge_core_signed_luma": 1.1115094423294067,
+          "nearby_hood_ring_rgb_mae": 1.1418750286102295
+        }
+      },
+      {
+        "frame": 142,
+        "core_pixels": 19514,
+        "hood_ring_pixels": 5486,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.180468559265137,
+          "badge_core_signed_luma": 2.5496017932891846,
+          "nearby_hood_ring_rgb_mae": 1.2106574773788452
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 4.827713489532471,
+          "badge_core_signed_luma": 0.5324792861938477,
+          "nearby_hood_ring_rgb_mae": 1.2070118188858032
+        }
+      },
+      {
+        "frame": 143,
+        "core_pixels": 19615,
+        "hood_ring_pixels": 5493,
+        "full_minus_dynamic_guide": {
+          "badge_core_rgb_mae": 6.224250316619873,
+          "badge_core_signed_luma": 2.501330614089966,
+          "nearby_hood_ring_rgb_mae": 1.1591722965240479
+        },
+        "dynamic_guide_minus_fixed_guide": {
+          "badge_core_rgb_mae": 4.879106044769287,
+          "badge_core_signed_luma": 0.3970191776752472,
+          "nearby_hood_ring_rgb_mae": 1.2592997550964355
+        }
+      }
+    ]
+  }
+}

@@ -1,6 +1,7 @@
 """Expand held-out intermediate-photo comparisons to fixed views on both sides."""
 from __future__ import annotations
 
+import argparse
 from functools import lru_cache
 import json
 from pathlib import Path
@@ -22,9 +23,14 @@ Y, X = np.mgrid[:288, :512].astype(np.float32)
 
 
 @lru_cache(maxsize=40)
-def inputs(side, angle):
-    root = ROOT/".runtime"/RANGES[side][2]/"model"
-    photo, maskfile = root/f"cfv/22/{angle:03}.jpg", root/f"masks-22/{angle:03}.png"
+def inputs(side, angle, assets=None):
+    if assets is None:
+        root = ROOT/".runtime"/RANGES[side][2]/"model"
+        photo, maskfile = root/f"cfv/22/{angle:03}.jpg", root/f"masks-22/{angle:03}.png"
+    else:
+        photo, maskfile = assets/side/f"{angle:03}.jpg", assets/side/f"{angle:03}.png"
+    if not photo.is_file() or not maskfile.is_file():
+        raise ValueError(f"Missing prepared photo or matte for {side} {angle}.")
     pixels = cv2.cvtColor(cv2.imread(str(photo), cv2.IMREAD_COLOR), cv2.COLOR_BGR2RGB)
     raw = cv2.imread(str(maskfile), cv2.IMREAD_GRAYSCALE)
     count, labels, sizes, _ = cv2.connectedComponentsWithStats(np.uint8(raw>=128))
@@ -36,8 +42,8 @@ def inputs(side, angle):
     return pixels, alpha, audit.digest(photo)
 
 
-def reconstruct(side, mid, gap):
-    ends = [inputs(side, a)[:2] for a in (mid-gap,mid+gap)]
+def reconstruct(side, mid, gap, assets):
+    ends = [inputs(side, a, assets)[:2] for a in (mid-gap,mid+gap)]
     planes = [np.dstack((pic.astype(np.float32)*alpha[...,None], alpha)) for pic, alpha in ends]
     gray = [cv2.cvtColor(pic, cv2.COLOR_RGB2GRAY) for pic, _ in ends]
     dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
@@ -61,13 +67,13 @@ def visual(pixels, alpha):
     return Image.fromarray(np.rint(np.clip(pixels*alpha[...,None]+bg*(1-alpha[...,None]),0,255)).astype(np.uint8))
 
 
-def audit_side(side, low, high):
+def audit_side(side, low, high, assets):
     rows, examples = [], {}
     middle = (low+high)//2
     for mid in range(low+max(HALF_GAPS), high-max(HALF_GAPS)+1):
-        truth, shape, sha = inputs(side, mid)
+        truth, shape, sha = inputs(side, mid, assets)
         baseline = bands(truth)
-        methods = [reconstruct(side, mid, off) for off in HALF_GAPS]
+        methods = [reconstruct(side, mid, off, assets) for off in HALF_GAPS]
         mask = shape>.96
         for grouping in methods:
             for image in grouping.values():
@@ -122,20 +128,30 @@ def illustrate(examples):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--assets", type=Path, help="prepared CFV photos and the exact evaluation mattes")
+    parser.add_argument("--check", action="store_true", help="verify the published result without replacing its data or figure")
+    args = parser.parse_args()
     cv2.setNumThreads(1)
     bound = audit.load(ROOT/"research/three-case-followup/model/real-car-receipt.json")["source"]["photos_sha256"]
     for angle in range(207,233):
-        assert inputs("left_rear",angle)[2] == bound[str(angle)]
+        assert inputs("left_rear",angle,args.assets)[2] == bound[str(angle)]
     result, examples = {}, []
     for side,(low,high,_folder) in RANGES.items():
-        measured, visual = audit_side(side,low,high)
-        measured["source_photo_sha256_by_angle"] = {k: inputs(side,k)[2] for k in range(low,high+1)}
+        measured, visual = audit_side(side,low,high,args.assets)
+        measured["source_photo_sha256_by_angle"] = {str(k): inputs(side,k,args.assets)[2] for k in range(low,high+1)}
         result[side] = measured
         examples.append(visual)
-    illustrate(examples)
     output = {"protocol_sha256": audit.digest(HERE/"model-photo-protocol.json"), "per_side": result,
               "new_h3_main_calls": 0, "new_h3_vae_calls": 0, "new_hypit_calls": 0}
-    (HERE/"model-photo-results.json").write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n")
+    destination = HERE/"model-photo-results.json"
+    if args.check:
+        if output != audit.load(destination):
+            raise ValueError("Measured photo results differ from the frozen result.")
+        print("Matched the frozen CFV photo audit.")
+    else:
+        illustrate(examples)
+        destination.write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n")
     print(json.dumps({side:value["summary"] for side,value in result.items()},ensure_ascii=False))
 
 
