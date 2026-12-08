@@ -1,0 +1,86 @@
+% Numbering matches automotive-ad-reference-guided-latent-editing-paper.docx.
+% Compile with Tectonic or a standard LaTeX installation with amsmath.
+% In Word's LaTeX equation-input mode, paste one expression without its
+% \begin{equation} ... \end{equation} wrapper or \label, then convert to Professional.
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb}
+\title{Equations for Reference-Guided Video Latent Editing}
+\author{Project contributors}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Reference construction and local latent write}
+\begin{equation}\label{eq:reference}
+Q_c=d\odot\rho_c+R_s,\qquad
+R_c=X+\alpha\odot\bigl[T(Q_c)-X\bigr].
+\end{equation}
+
+\begin{equation}\label{eq:encodings}
+Z_0=E_v(X),\qquad Z_c=E_v(R_c),\qquad
+\Delta Z_c=Z_c-Z_0.
+\end{equation}
+
+\begin{equation}\label{eq:slot}
+k(q)=\min\!\left(143,\,17\left\lfloor \frac q5\right\rfloor
+                     +4(q\bmod 5)\right).
+\end{equation}
+
+\begin{equation}\label{eq:mask}
+M_q=S_{0.012,\,0.63}\bigl(A(D_{15}(\alpha_{k(q)}))\bigr).
+\end{equation}
+
+\begin{equation}\label{eq:write}
+U_p=\gamma_l M_p\Delta Z_{c,p},\qquad
+Z_{\mathrm{base},p}=Z_{0,p}+(Z_{l,p}-Z_{0,p}).
+\end{equation}
+
+\section*{Gated correction at the frozen decoder input}
+\begin{equation}\label{eq:projection}
+f(z_p)=W(Sz_p+\mu)+b,\qquad u_p=SU_p.
+\end{equation}
+
+\begin{equation}\label{eq:ridge}
+K_{\mathrm{ridge}}=\underset{K}{\arg\min}\,
+\bigl[\lVert AK^{\mathsf T}-B\rVert_F^{2}+\eta\lVert K\rVert_F^{2}\bigr].
+\end{equation}
+
+\begin{equation}\label{eq:offset}
+C_p=S^{-1}W^{-1}g_pK u_p,\qquad
+Z_{\mathrm{edit},p}=Z_{\mathrm{base},p}+U_p+C_p.
+\end{equation}
+
+\begin{equation}\label{eq:equivalence}
+WS(U_p+C_p)=W u_p+g_p K u_p.
+\end{equation}
+
+\section*{Paired decoding and local compositing}
+\begin{equation}\label{eq:decode}
+\Delta Y=D(Z_{\mathrm{edit}})-D(Z_0),\qquad
+R=\Delta Y-(P-X).
+\end{equation}
+
+\begin{equation}\label{eq:compose}
+Y=\operatorname{clip}_{8}\bigl(P+\alpha\odot T_{\mathrm{flow}}(R)\bigr).
+\end{equation}
+
+\section*{Motion-aligned assessment}
+% The master supplies the motion coordinates. The comparison o is the
+% order-specific registered plate under matching lighting.
+\begin{equation}\label{eq:second-difference}
+\Delta^{2}\widehat y_t(x)=
+\widehat y_{t-1}(x)-2\widehat y_t(x)+\widehat y_{t+1}(x).
+\end{equation}
+
+\begin{equation}\label{eq:excess-variation}
+e_t(x)=\bigl|v^{\mathsf T}
+ \bigl[\Delta^{2}\widehat y_t(x)-\Delta^{2}\widehat o_t(x)\bigr]\bigr|.
+\end{equation}
+
+\section*{Historical graph-execution scenario}
+\begin{equation}\label{eq:time}
+r=1-\frac{1{,}078.311}{1{,}728.071}\approx37.60\%.
+\end{equation}
+
+\end{document}
