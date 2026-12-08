@@ -62,7 +62,7 @@ details img{{display:block;max-width:100%;max-height:750px;margin:1rem auto}}
 <body><main><h1>汽车广告变体质量复验</h1>
 <p>九个方向的代表样片。车漆本批 100/100，其他方向以本页标注范围的成片为准。</p>
 <p><a href="{relative('automotive-ad-offline-demo/index.html')}">打开百条离线工作台</a> ·
-<a href="{relative('automotive-ad-research-and-validation.docx')}">Word 研究记录</a></p>
+<a href="{relative('research/report-archive/automotive-ad-technical-validation-report.docx')}">技术验证报告</a> <a href="{relative('automotive-ad-research-and-validation.docx')}">研究论文</a></p>
 <nav aria-label="方向">{navigation}</nav>
 {articles}</main>
 <script>

@@ -6,7 +6,9 @@
 
 | 场景 | 入口 |
 | --- | --- |
-| 阅读技术架构、九个方向和费用核算 | [汽车广告变体研究与验证](automotive-ad-research-and-validation.docx) |
+| 阅读论文的方法推导、实验设计和结果 | [面向汽车广告批量派生的参考引导视频潜空间编辑](automotive-ad-research-and-validation.docx) |
+| 展示核心技术与实片结果 | [8 页技术与结果 PowerPoint](automotive-ad-research-highlights.pptx) |
+| 查九个方向的详细实验与原页码 | [统一技术验证报告](research/report-archive/automotive-ad-technical-validation-report.docx) |
 | 看最近三项跨母版实片和回执 | [行驶车型、遮挡轮毂与窗光座舱](research/cross-master-followup/README.md) |
 | 看九项已有完整样片、同秒图和校验回执 | [九项质量复验](research/quality-round/index.html) |
 | 浏览各类别的实际成片 | [汽车广告离线工作台](automotive-ad-offline-demo/index.html) |
@@ -16,7 +18,7 @@
 
 ## Word 字体
 
-统一文档内嵌了 **Noto Sans SC** 的常规和粗体。若另一台电脑的 Word 仍提示缺失字体，请先退出 Word，安装仓库提供的同版字体，再重新打开文档。macOS 双击字体文件后点「安装字体」。Windows 右键字体文件后点「安装」。[常规字体](research/report-fonts/NotoSansSC-Regular.ttf) · [粗体字体](research/report-fonts/NotoSansSC-Bold.ttf) · [开源许可](research/report-fonts/OFL.txt)
+论文和统一技术验证报告内嵌了 **Noto Sans SC** 的常规和粗体。若另一台电脑的 Word 仍提示缺失字体，请先退出 Word，安装仓库提供的同版字体，再重新打开文档。macOS 双击字体文件后点「安装字体」。Windows 右键字体文件后点「安装」。[常规字体](research/report-fonts/NotoSansSC-Regular.ttf) · [粗体字体](research/report-fonts/NotoSansSC-Bold.ttf) · [开源许可](research/report-fonts/OFL.txt)
 
 ## 离线播放
 
