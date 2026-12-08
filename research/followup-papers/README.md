@@ -2,6 +2,8 @@
 
 作者李恩雨。三篇论文各以中文题名命名，含方法流程图、实际成片的同刻比较、原生 Word 公式、LaTeX 源式及可复算资料。
 
+四角色复审后，实际补做了[双母版首轮换漆](recheck-paint/README.md)、[动态真车标三臂](recheck-badge/README.md)、[第二条湿路母版的同步与迟排](recheck-scene/README.md)、[匿名抽帧模型评阅](recheck-blind/MODEL-PILOT.md)与[专属池计费核验](recheck-cost/README.md)。车漆预登记的 4 单均通过技术首轮；蓝绿色样片的窗沿、轮拱和侧裙仍可见原色。新飞水保留首轮保护退回及匹配基线复验。三个评分者的完整视频播放次数和真人评分人数均为 0。实际付款字段按费用中心无明细返回登记。
+
 | 论文 | 评审修订的主要结果 | 阅读与复现 |
 | --- | --- | --- |
 | 汽车广告车漆的参考引导潜空间编辑与批量验证 | 海岸同一母版首轮 83/100，17 单筛选返工后终版 100/100；900 个预定配对用于组内可辨性；增加宝石红 001 的参考来源图和亮光残差复算 | [Word](../../汽车广告车漆的参考引导潜空间编辑与批量验证.docx) · [LaTeX](../paper/equations.tex) · [亮光与入口补偿复算](../paper/peer-review/README.md) · [既有隔离秩成片](../paper/closure/README.md) |
@@ -10,6 +12,6 @@
 
 本轮评审修订新增 **1 次原 H3 隔离 CPU VAE 解码**，实际重建 **3 条 Hypit 对照**，其中 2 条与各自历史输出逐字节一致。完整 H3 主模型视频采样和生产 NPU 新作业均为 **0 次**。上一轮论文补充实验累计 12 条 Hypit 对照和 3 次隔离 VAE 解码，分别在对应章节留档。绝对色号、独立人评、大角度与跨姿态样本、持续多母版端到端交付和实付成本仍需对应实验。
 
-[公开复核与环境锁](reproduce/README.md) · [证据指纹](reproduce/evidence-manifest.json) · [三篇 Word 指纹](reproduce/manuscript-manifest.json)
+[四角色复审记录](rereview-notes.md) · [公开复核与环境锁](reproduce/README.md) · [证据指纹](reproduce/evidence-manifest.json) · [三篇 Word 指纹](reproduce/manuscript-manifest.json)
 
 [统一技术验证报告](../../automotive-ad-research-and-validation.docx) · [项目进展](../../PROJECT_PROGRESS.md)
