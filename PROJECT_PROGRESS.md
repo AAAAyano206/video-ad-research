@@ -6,7 +6,7 @@
 
 ## Word 阅读入口
 
-[面向汽车广告批量派生的参考引导视频潜空间编辑](automotive-ad-reference-guided-latent-editing-paper.docx) 按论文结构呈现研究问题、方法推导、实验与对照、可复现证据和适用范围。第 2 页为可点击目录。原版详图和旧页码见[统一技术验证报告](automotive-ad-research-and-validation.docx)及[四份分卷归档](research/report-archive/README.md)。
+[面向汽车广告批量派生的参考引导视频潜空间编辑](automotive-ad-reference-guided-latent-editing-paper.docx) 采用单栏学术论文版式，首页连续呈现中英文摘要与引言。可用 Word 导航窗格跳转章节。项目研究路线与证据索引见附录 A，详图和报告页码见[统一技术验证报告](automotive-ad-research-and-validation.docx)及[四份分卷归档](research/report-archive/README.md)。
 
 **2026 年 12 月 7 日文档更新。** 按四份原稿逐章补回模型中间态、实测数据及失败对照。宝石红 001 的 47 个时间槽写入分布见第 13 页。这里的页码指统一技术验证报告。
 
