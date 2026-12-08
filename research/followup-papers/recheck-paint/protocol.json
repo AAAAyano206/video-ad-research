@@ -1,0 +1,59 @@
+{
+  "prior_paper_revision": "f0f1108a68ff4f0d2762f16ff016b77f8dd52cda",
+  "source_pool": "R3 independent prior H3 source pool; select lowest registered seed in each predeclared overcast-depot and sunlight-arcade condition, excluding any paint paper calibration or prior localized candidate",
+  "masters": {
+    "overcast-tram-depot-23101": {
+      "video": "b745cbe2f9051159fd8ac7c5234a49e6b2d59a5e379848d6eee4c55b25d0ef48",
+      "mask": "af096441d37b2f18ed2dbeb078a8f0fc2ca66cf2781cecf68df857f0ce36361c"
+    },
+    "sunlit-glass-arcade-23104": {
+      "video": "ccd104a89385e91e69589798dfbc471ae30bcd264f23716c28c3a77ce52f8be9",
+      "mask": "d4f74034d4508d8cbe4c24e3ac3c581993437cebfe5e684e06f46246f573d1e9"
+    }
+  },
+  "orders": {
+    "petrol_blue": [
+      36,
+      100,
+      135
+    ],
+    "dark_copper": [
+      148,
+      84,
+      50
+    ]
+  },
+  "output": {
+    "width": 384,
+    "height": 256,
+    "frames": 144,
+    "fps": 24,
+    "crf": 0
+  },
+  "recipe": {
+    "crop_width": 192,
+    "crop_height": 128,
+    "vae_input_frames": 158,
+    "matte_feather_px": 6,
+    "guide_core_chroma_fraction": 0.86,
+    "vae_delta_gain": 1.46,
+    "finish_chroma_fraction": 0.78,
+    "finish_max_channel": 45,
+    "minimum_guide_shift": 6,
+    "stock_matrix_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06"
+  },
+  "gates": {
+    "minimum_paint_pixel_count_per_frame": 180,
+    "minimum_measurable_candidate_frames": 118,
+    "p10_color_progress_min": 0.4,
+    "p50_color_progress_min": 0.56,
+    "flicker_diff_p95_max": 5.0,
+    "flicker_diff_peak_max": 11.0,
+    "texture_corr_p50_min": 0.84,
+    "background_rgb_p95_max": 1.25,
+    "optical_rgb_p95_max": 2.7,
+    "same_pcm": true,
+    "pre_encode_outside_mask_rgb_same": true
+  },
+  "one_attempt": true
+}
