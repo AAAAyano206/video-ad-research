@@ -291,6 +291,69 @@ def render_side_transfer_update():
     print(work/source.name)
 
 
+def render_point_matte_update():
+    work = ROOT / ".runtime/external-point-matte"
+    data = json.loads((work / "rear-point-results.json").read_text())
+    decision = data.get("visual_review")
+    if not isinstance(decision, dict) or decision.get("status") != "accepted":
+        raise ValueError("The source clip requires a visual acceptance decision before release.")
+    source, doc, _ = editable_section()
+    if any(mark.get(qn("w:name")) == "external_point_matte" for mark in doc._element.xpath(".//w:bookmarkStart")):
+        raise ValueError("The point-matte result is already present.")
+    previous = doc.paragraphs[-1]
+    previous.add_run("　")
+    link(previous, "侧后单点蒙版 · 第 97 页", "external_point_matte")
+    kicker = doc.add_paragraph("第 14 章　单点自动分区　", style="Unified Kicker")
+    kicker.paragraph_format.page_break_before = True
+    kicker.paragraph_format.keep_with_next = True
+    link(kicker, "目录", "toc")
+    heading = doc.add_paragraph("侧后实拍的单点蒙版与人工对照", style="Heading 2")
+    bookmark(doc, heading, "external_point_matte")
+    doc.add_paragraph(
+        "同一条林道侧后实拍，原始 60 fps 连续 144 帧按 24 fps 播放。单点选车后分出车漆、窗框、玻璃、密封条、尾灯和轮毂。"
+        "两组分别使用各自的蒙版，经原 H3 VAE、隔离秩三与 Hypit 出片。",
+        style="Unified Lead",
+    )
+    proof = work / "point-word-figure.jpg"
+    with Image.open(work / "rear-point-detail.jpg") as clip, Image.open(work / "rear-point-masks.jpg") as mask:
+        row_h = clip.height // 7
+        mask_row_h = mask.height // 7
+        rows = (clip.crop((0, row_h, clip.width, 2*row_h)), clip.crop((0, 4*row_h, clip.width, 5*row_h)),
+                mask.crop((0, 4*mask_row_h, mask.width, 5*mask_row_h)))
+        panel = Image.new("RGB", (clip.width, sum(row.height for row in rows)), "#102631")
+        offset = 0
+        for row in rows:
+            panel.paste(row, (0, offset))
+            offset += row.height
+        panel.save(proof, quality=95)
+    plate = doc.add_paragraph(style="Unified Figure")
+    plate.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    figure = plate.add_run().add_picture(str(proof), width=Inches(6.0))
+    figure._inline.docPr.set("descr", "同秒实拍、手工描边成片与单点成片，末行对照两组漆面和保护区。")
+    doc.add_paragraph("图 172　0.75、3.50 秒成片和 3.50 秒蒙版。第二、三列分别为手工与单点路径。", style="Unified Caption")
+    t = data["local_mask_wall_s"]
+    q = data["masks"]
+    for label, body in (
+        ("自动", "两类本地分割模型选车和分件，双向光流补中间帧。窗边用玻璃轮廓及窄带划出密封条与可写金属。"),
+        ("计时", f"单点至蒙版 {t['automatic']:.2f} 秒，手工描边加传播 {t['manual']:.2f} 秒，节省 {t['seconds_saved']:.2f} 秒。采用本轮助手手工录入作为对照。"),
+        ("精度", f"车漆、玻璃和轮毂交并比中位数 {q['paint']['median_iou']:.1%}、{q['glass']['median_iou']:.1%}、{q['wheel']['median_iou']:.1%}。金属窗框和密封条仅 {q['metal']['median_iou']:.1%}、{q['seal']['median_iou']:.1%}。"),
+        ("范围", "此条侧后片验证了单点流程与实际出片。车窗框和密封边存在口径和位置差异，投入新素材时单列这些保护区复核。"),
+    ):
+        paragraph = doc.add_paragraph(style="Normal")
+        paragraph.add_run(label + "　").bold = True
+        paragraph.add_run(body)
+    refs = doc.add_paragraph(style=previous.style)
+    revise_links(refs, (
+        ("原片", MEDIA + "rear-point-camera.mp4"),
+        ("手工成片", MEDIA + "rear-point-manual.mp4"),
+        ("单点成片", MEDIA + "rear-point-automatic.mp4"),
+        ("图证及实测", ARTIFACT_ROOT + "research/dual-video-intake/README.md"),
+    ))
+    output = work / source.name
+    doc.save(output)
+    print(output)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
@@ -298,8 +361,11 @@ if __name__ == "__main__":
     mode.add_argument("--material-boundary", action="store_true")
     mode.add_argument("--panel-light", action="store_true")
     mode.add_argument("--side-transfer", action="store_true")
+    mode.add_argument("--point-matte", action="store_true")
     args = parser.parse_args()
-    if args.side_transfer:
+    if args.point_matte:
+        render_point_matte_update()
+    elif args.side_transfer:
         render_side_transfer_update()
     elif args.panel_light:
         render_panel_light_update()

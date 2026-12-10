@@ -2,6 +2,31 @@
 
 **展示状态。** 自产海岸样片保留[宝石红 001](../../automotive-ad-offline-demo/media/paint/variant-001.mp4)。外部前视实拍选用分件光照校准版。
 
+## 外部侧后单点蒙版
+
+取一条树林道路的侧后实拍，源片第 **69–212 帧**，连续 144 张 60 fps 原始帧按 24 fps 放映为 6 秒。同一固定机位看着车驶远，远处窗边变窄、尾灯和轮毂缩小。实拍源没有录音，两组沿用同一无声时间线。 [原素材](https://www.pexels.com/video/car-driving-through-lush-forest-road-34607403/) · [素材许可](https://www.pexels.com/license/)
+
+以第 18 帧的一次浏览器指针输入选择整车实例。两个部件分割权重识别玻璃、尾灯、轮毂、镜壳和车牌，以双向光流传播到中间帧。容易漏的轮毂短时沿相邻帧跟踪结果补齐。玻璃边缘的窄亮暗带用于估计金属框与黑色密封条。手工组独立在六个原帧上描边，随后用同类光流传播。两组采用相同的原 H3 配光逻辑、潜空间写入、隔离秩三和 Hypit 出片。母版中性编解码共享，复用既有 H3 材质样本，新增 H3 主模型生成 **0 次**。
+
+| 区域 | 与手工蒙版逐帧交并比中位数 |
+| --- | ---: |
+| 车身漆面 | 62.9% |
+| 玻璃 | 61.8% |
+| 尾灯及反射器 | 34.9% |
+| 轮毂与轮胎 | 57.1% |
+| 金属窗框窄带 | 11.8% |
+| 黑色密封条 | 11.1% |
+
+**实测计时。** Apple M5 用 CPU 分割和跟踪。实际浏览器单点确认 **0.06 秒**，模型加跟踪 **5.33 秒**，合计 **5.39 秒**。本轮以助手逐张看原帧并手工录入六帧多边形做对照，初标加传播 **110.51 秒**，节省 **105.12 秒（95.1%）**。二次修订、模型下载、VAE、Hypit 和复核未计入这组节省。自动成片的顺序抽看及局部复核另计 **40.1 秒**，未做不同操作者的工时重复试验。
+
+**成片和保护区。** 两组都是完整 144 帧。单点版在 2.333、5.000、5.333 秒的共同尾门观察区亮度中位数为 **160.5 → 79.9 → 117.0/255**，同秒原片 **181.2 → 97.3 → 125.5/255**。自动图层中的玻璃、密封条、尾灯和轮毂封装前保持原像素，最终 RGB 均差 P95 各为 **1.08、1.95、3.60、0.42/255**。扩大灯边过渡的本地复验 P95 为 **3.61/255**，保留原版窄边。
+
+**验收口径。** 单点成片通过这条六秒样片的顺序观感检查。窄窗框、密封条和尾灯的自动边界仍有分歧，自动可写区与手工尾灯核心区重叠中位数 **29.6%**。换成新机位可先用单点建立蒙版，窗边和车灯单列预览复核，避免把这条试片的可观看性等同于像素级免复核。
+
+[完整原片](media/rear-point-camera.mp4) · [手工蒙版成片](media/rear-point-manual.mp4) · [单点自动成片](media/rear-point-automatic.mp4) · [整车同秒图](rear-point-detail.jpg) · [蒙版同秒图](rear-point-masks.jpg) · [到帧的回执](rear-point-results.json)
+
+复跑使用 Python 3.12、ONNX Runtime、OpenCV 与原有 H3/Hypit 依赖。CPU 权重取 [整车实例](https://huggingface.co/MikeLud/ObjectDetectionYOLO11-ONNX/blob/0d17b24163fbc33dec51d811d7be8db15b8df274/yolo11n-seg.onnx)、[21 类部件](https://huggingface.co/datasets/liokingo/shapenet-cars-textured-renders/blob/2b0c477dd1a092eab4f67ece0b109faa45a23dea/weights_realcars/best_yolo11s_seg_realcars_800.onnx) 和 [23 类部件](https://huggingface.co/tommy33355/damagelens-onnx/blob/50bcc7ecc01ae2a572a85b8f62c13844e9ff64d1/car_parts_seg.onnx)，权重 SHA-256 见回执。把本节完整原片存为 `.runtime/external-point-matte/source.mp4`，把三个 ONNX 权重放在同一目录，运行 `point_matte_trial.py neutral` 准备共享的原片编解码。把 [手工关键帧标注](rear-point-manual-polygons.json) 置为工作目录的 `manual.json`。本地操作为 `point_matte_trial.py mask automatic --pick` 或 `mask manual`，后续各自运行 `guide`、`native`、`finish`。中性 VAE 编解码使用共同的 192×128 原片输入和 158 帧末尾填充。有计时回执后使用 `review` 汇总。
+
 ## 外部侧前跟拍的换漆迁移与窗框
 
 取另一条真实道路跟拍的 34.5 至 40.5 秒，覆盖侧前方车身从日照入树影、再回到亮处。原来前视镜头只见前围，新片还可检查门板、A 柱和车顶窗沿。前后均为 768×512、24 fps、144 帧。 [原素材](https://www.pexels.com/video/black-car-on-road-13796124/) · [素材许可](https://www.pexels.com/license/)
