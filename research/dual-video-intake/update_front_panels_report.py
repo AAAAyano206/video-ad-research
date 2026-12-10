@@ -10,6 +10,7 @@ from update_report import ARTIFACT_ROOT, BOOKMARK, ROOT, link, sync_flow
 
 WORK = ROOT / ".runtime/dual-intake-panels"
 SHADOW = ROOT / ".runtime/dual-intake-shadow"
+MATERIAL = ROOT / ".runtime/dual-intake-material-v2"
 MEDIA = ARTIFACT_ROOT + "research/dual-video-intake/media/"
 
 
@@ -143,10 +144,59 @@ def render_shadow_update():
     print(path)
 
 
+def render_material_update():
+    source, doc, contents = editable_section()
+    lead, figure, caption, scope, process, measurements, limitation, links = contents
+    record = json.loads((MATERIAL / "material-boundary-results.json").read_text())
+    review = record["visual_review"]
+    if not isinstance(review, dict) or review.get("status") != "accepted" or not all(record["technical_checks"].values()):
+        raise ValueError("The reviewed material retake must pass before publishing the report.")
+    proof = MATERIAL / "material-report.jpg"
+    with Image.open(MATERIAL / "external-material-detail.jpg") as board:
+        board.crop((0,0,board.width,3*224)).save(proof,quality=95)
+    revise_figure(doc, figure, proof, "外部实拍原片、失败版及材质重做版的玻璃下沿、灯壳和入影同秒对照。")
+    guard = record["optical_boundary_readback"]
+    lead.runs[0].text = (
+        "自产继续使用宝石红 001。外部片重做挡风玻璃下沿、灯壳轮廓以及机盖、翼子板和前杠之间的光泽过渡。"
+        "全段按日照、入影和深阴影检查。"
+    )
+    caption.runs[0].text = "图 170　3.00、4.42、4.83 秒同秒放大。三列为实拍原片、上一版和材质重做版。"
+    scope.runs[0].text = "边界　"
+    scope.runs[1].text = (
+        "从实拍追挡风玻璃底部黑边，左右灯壳分别贴合实际轮廓，保留车标、雨刷、透明灯罩和黑色格栅。"
+    )
+    process.runs[0].text = "材质　"
+    process.runs[1].text = (
+        "原 H3 参考中的四张正面画面用于估计各块面红漆和反光的低频分布。保留实拍反光的亮暗与运动，"
+        "原 VAE、隔离秩三与 Hypit 完成换色出片。"
+    )
+    measurements.runs[0].text = "全段回读　"
+    measurements.runs[1].text = (
+        f"玻璃下沿保护区均差 P95 从 {guard['cowl']['before_rgb_mae_p95']:.2f} 降到 "
+        f"{guard['cowl']['after_rgb_mae_p95']:.2f}，灯壳从 {guard['lenses']['before_rgb_mae_p95']:.2f} 降到 "
+        f"{guard['lenses']['after_rgb_mae_p95']:.2f}（8 位码值）。完整 144 帧和原声保留。"
+    )
+    limitation.runs[0].text = "范围　"
+    limitation.runs[1].text = "画质判定覆盖这一条外部前视镜头。原 H3 参考提供材质样本，成片的机位、车身轮廓和光照时序来自实拍。"
+    revise_links(links, (
+        ("修前完整视频", MEDIA + "external-front-panels-shadow-uniform.mp4"),
+        ("修后完整视频", MEDIA + "external-front-material-latent.mp4"),
+        ("完整同秒图和实测回执", ARTIFACT_ROOT + "research/dual-video-intake/README.md"),
+    ))
+    path = MATERIAL / source.name
+    doc.save(path)
+    print(path)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--shadow-uniform", action="store_true")
-    if parser.parse_args().shadow_uniform:
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--shadow-uniform", action="store_true")
+    mode.add_argument("--material-boundary", action="store_true")
+    args = parser.parse_args()
+    if args.material_boundary:
+        render_material_update()
+    elif args.shadow_uniform:
         render_shadow_update()
     else:
         render_update()
