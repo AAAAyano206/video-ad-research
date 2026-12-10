@@ -188,13 +188,58 @@ def render_material_update():
     print(path)
 
 
+def render_panel_light_update():
+    work = ROOT / ".runtime/dual-intake-panel-light"
+    result = json.loads((work / "panel-light-results.json").read_text())
+    review = result["visual_review"]
+    if not isinstance(review, dict) or review.get("status") != "accepted" or not all(result["technical_checks"].values()):
+        raise ValueError("A visual decision is required before reporting this cut as selected")
+    source, document, paragraphs = editable_section()
+    lead, figure, caption, scope, process, measurements, limitation, links = paragraphs
+    proof = work / "word-proof.jpg"
+    with Image.open(work / "external-panel-light-detail.jpg") as board:
+        rows = (1, 3, 6)
+        height = board.height // 7
+        printable = Image.new("RGB", (board.width, height*len(rows)), "#102531")
+        for i, row in enumerate(rows):
+            printable.paste(board.crop((0,row*height,board.width,(row+1)*height)), (0,i*height))
+        printable.save(proof,quality=95)
+    revise_figure(document,figure,proof,"实拍原片、修前和分件参照修后的日照、入影边界和深阴影。")
+    lead.runs[0].text = "自产沿用宝石红 001。外部六秒实拍把可见翼子板、前杠漆件与机盖按部件换成酒红，检查由日照入影时同一层漆的反光连续性。"
+    caption.runs[0].text = "图 170　3.00、4.71、5.96 秒。每行依次为实拍原片、修前及修后。"
+    scope.runs[0].text = "分件　"
+    scope.runs[1].text = "补入旧蒙版遗漏的肩线和前围外侧，沿灯壳、挡风玻璃黑边、车标和黑色进气口设保护区。"
+    process.runs[0].text = "材质　"
+    process.runs[1].text = "复用一条 H3 参考片，在日照、入影和深阴影各取三帧。各漆件分别估计色调，由本片光照驱动。逐帧引导经原 VAE 和隔离秩三写入，Hypit 导出。"
+    measurements.runs[0].text = "全段回读　"
+    fixed = result["fixed_previous_regions"]
+    measurements.runs[1].text = (
+        "在上一版固定复核区，左右前杠色强过线帧数分别从 123、85 升到 "
+        f"{fixed['left_bumper']['colored_frames']}、{fixed['right_bumper']['colored_frames']}。"
+        f"光学件逐帧均差 P95 最大 {max(row['after_rgb_mae_p95'] for row in result['optical_readback'].values()):.2f}/255。144 帧及原声音轨对齐。"
+    )
+    limitation.runs[0].text = "适用范围　"
+    limitation.runs[1].text = "参考按部件和光照取样，实拍提供反光的位置和时序。验证限于这条前视镜头，无同车实拍红漆真值。"
+    revise_links(links, (
+        ("修前完整视频",MEDIA+"external-front-material-latent.mp4"),
+        ("修后完整视频",MEDIA+"external-panel-light-latent.mp4"),
+        ("同秒图和实测回执",ARTIFACT_ROOT+"research/dual-video-intake/README.md"),
+    ))
+    output = work/source.name
+    document.save(output)
+    print(output)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--shadow-uniform", action="store_true")
     mode.add_argument("--material-boundary", action="store_true")
+    mode.add_argument("--panel-light", action="store_true")
     args = parser.parse_args()
-    if args.material_boundary:
+    if args.panel_light:
+        render_panel_light_update()
+    elif args.material_boundary:
         render_material_update()
     elif args.shadow_uniform:
         render_shadow_update()
