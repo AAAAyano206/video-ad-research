@@ -1,0 +1,446 @@
+{
+  "generated": {
+    "mode": "archived Ruby 001 from the same frozen H3 source and audio clock",
+    "source_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+    "published_archive_path": "automotive-ad-offline-demo/media/paint/variant-001.mp4",
+    "native_video_spec": {
+      "width": 576,
+      "height": 384,
+      "fps": 24,
+      "frames": 144,
+      "duration_s": 6.0
+    },
+    "hypit_original": {
+      "file_sha256": "559f1fccad04924058b318fca3b9087faa7d87b08374c29d6c2dec8b241e21ab",
+      "hypit_picture_archive_sha256": "c793493748aa731ae59a1c6e640062873136af696d388e8d56f0b9f3d92b4b6a",
+      "decoded_rgb_frames_sha256": "94b433e60841a59f50ce8d1dd940a3eadb06e7298f2ce3ed3fabb0fae7bff14f",
+      "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "decoded_frames": 144,
+      "id": "master",
+      "file": "master.mp4",
+      "source_sha256": "f73ae35b31a5aa4b7f05b34f11976231c9db8c95e434472ad3ee5b66dacf43a2",
+      "original_input_sha256": "8998bea8e1ef2fe29d63e5e7456c92a03e83f2d85520350dd56591026b980d7e",
+      "hypit_build_id": "bld_20261202T174149293Z_C9DF9B85FF"
+    },
+    "hypit_ruby": {
+      "file_sha256": "4548f7611a42abef4ffd7630758ca4c9f9d2d69129dc6834d1c0619621760540",
+      "hypit_picture_archive_sha256": "2744198964a761fa78b623f43dc2b74bed656a1d44f8c9230c53efac0f0d4ebf",
+      "decoded_rgb_frames_sha256": "fa6fc57099663c9d20d786ec87756ff6fcafd7b77ed84dc14abfe15d79e54939",
+      "decoded_pcm_sha256": "5dc2ee94116b4db934a756f4c8c2569a1841c388a572f0585120ababe087a0fd",
+      "decoded_frames": 144,
+      "id": "variant-001",
+      "file": "variants/variant-001.mp4",
+      "source_sha256": "a516eb7dd475a916ce92c318bee17d9af36d517442fc84ea1df7ccaa2974ba00",
+      "original_input_sha256": "a516eb7dd475a916ce92c318bee17d9af36d517442fc84ea1df7ccaa2974ba00",
+      "hypit_build_id": "bld_20261202T174156756Z_43B8E7615A",
+      "changed_frames_vs_master": 144,
+      "order": {
+        "id": "variant-001",
+        "paint_id": "ruby",
+        "paint_zh": "宝石红",
+        "light_id": "neutral",
+        "light_zh": "自然日光",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver"
+      },
+      "upstream_source": {
+        "id": "variant-001",
+        "paint_id": "ruby",
+        "paint_zh": "宝石红",
+        "light_id": "neutral",
+        "light_zh": "自然日光",
+        "vehicle": "same_silver_coupe_geometry",
+        "location": "same_coastal_turnout",
+        "identity": "same_original_driver",
+        "source_sha256": "a516eb7dd475a916ce92c318bee17d9af36d517442fc84ea1df7ccaa2974ba00",
+        "edited_latent_sha256": "065e912ef806766b26dc0f9cc17a91f17193aad43bacf82c1354f3c2eac8b058",
+        "vae_decode": {
+          "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+          "operation": "decode",
+          "worker": 2,
+          "input_sha256": "065e912ef806766b26dc0f9cc17a91f17193aad43bacf82c1354f3c2eac8b058",
+          "output_sha256": "1b3ca4efeab2df9f088d32a58ae71b9ad73d538ff88081b5a03d3af7534ac5fa",
+          "prompt_id": "19f4e2ce-c727-4b3d-b558-7c5801b0f882",
+          "graph": {
+            "1": {
+              "class_type": "VAELoader",
+              "inputs": {
+                "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+              }
+            },
+            "2": {
+              "class_type": "LoadLatent",
+              "inputs": {
+                "latent": "latent-ad-decode-065e912ef806766b26dc0f9cc17a91f17193aad43bacf82c1354f3c2eac8b058.latent"
+              }
+            },
+            "3": {
+              "class_type": "VAEDecode",
+              "inputs": {
+                "vae": [
+                  "1",
+                  0
+                ],
+                "samples": [
+                  "2",
+                  0
+                ]
+              }
+            },
+            "4": {
+              "class_type": "ImageFromBatch",
+              "inputs": {
+                "image": [
+                  "3",
+                  0
+                ],
+                "batch_index": 0,
+                "length": 144
+              }
+            },
+            "5": {
+              "class_type": "CreateVideo",
+              "inputs": {
+                "images": [
+                  "4",
+                  0
+                ],
+                "fps": 24.0
+              }
+            },
+            "6": {
+              "class_type": "SaveVideo",
+              "inputs": {
+                "video": [
+                  "5",
+                  0
+                ],
+                "filename_prefix": "lienyu-vae-latent-ad/latent-ad-decode-065e912ef806766b26dc0f9cc17a91f17193aad43bacf82c1354f3c2eac8b058",
+                "format": "mp4",
+                "codec": "h264"
+              }
+            }
+          },
+          "seconds": 11.029
+        },
+        "projection_equivalent_abs_max": 2.1081765846919787e-08,
+        "method_sha256": "49cdcf45da66be51186181425d8f0c47fc22762bb9f2453f6c6545b1567366a8"
+      }
+    },
+    "projection": {
+      "projection": "post_quant_conv",
+      "matrix_slice_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+      "rank": 3,
+      "weight_relative_frobenius": 0.034,
+      "held_out_colors": [
+        "cobalt",
+        "plum",
+        "teal"
+      ],
+      "held_out_time_cells": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        38,
+        42,
+        46
+      ],
+      "held_out_activation_rmse_before": 0.02751741489913855,
+      "held_out_activation_rmse_after": 0.026624544469313557,
+      "production_weight_written": false
+    },
+    "analysis": {
+      "before": {
+        "pixels_in_reviewed_area_p50": 6676,
+        "red_shift_rgb_codes_p50": 4.5,
+        "red_shift_rgb_codes_p10": 2.65,
+        "paint_area_with_red_shift_at_least_20_p50": 0.38908,
+        "frames_with_red_shift_at_least_20_in_median_paint": 0,
+        "protected_rgb_mae_p95": 1.07904,
+        "luma_texture_r_p50": 0.98641
+      },
+      "ruby001": {
+        "pixels_in_reviewed_area_p50": 6676,
+        "red_shift_rgb_codes_p50": 69.25,
+        "red_shift_rgb_codes_p10": 61.0,
+        "paint_area_with_red_shift_at_least_20_p50": 0.97565,
+        "frames_with_red_shift_at_least_20_in_median_paint": 144,
+        "protected_rgb_mae_p95": 11.80767,
+        "luma_texture_r_p50": 0.76194
+      }
+    }
+  },
+  "external": {
+    "source_asset": "https://www.pexels.com/video/sports-car-on-the-road-7727415/",
+    "normalization": "ea32c421b167ac4a97042e1df1c5e7f6deec47f74c1e62a6d44c57377e052b9b",
+    "annotation_sha256": "35578e1db8f4286f58807ad10b1338d3c6462cb0bb50d74e23e099732e233419",
+    "scope": "expanded front hood and fenders above black intake; glass, optics and badge locked",
+    "badge_alignment": "source hue centroids near marked anchors at local finishing",
+    "old_hood_scope_pixels_p50": 615,
+    "projection": {
+      "rank": 3,
+      "boundary_heldout_cells": 119,
+      "boundary_train_cells": 346,
+      "shape": [
+        1,
+        24,
+        47,
+        8,
+        12
+      ],
+      "before_rmse": 0.010030486043754519,
+      "after_rmse": 0.009406750213496917,
+      "native_projection_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+      "outside_latent_changed": 0,
+      "isolated_equivalence_maximum": 1.8331223627585103e-08,
+      "output_sha256": "008c4d4069a1d9eaec998b5a1b6162ec49db11abf46de7db68564863730217ea",
+      "production_written": false
+    },
+    "scene_h3_calls": 0,
+    "new_text_tokens": 0,
+    "source_vae_operations_reused": {
+      "neutral-encode": {
+        "torch": "2.7.1+cpu",
+        "device": "cpu",
+        "compute_dtype": "float32",
+        "threads": 8,
+        "cpu_affinity_count": 8,
+        "matrix_mode": "dequant",
+        "input_size": [
+          192,
+          128
+        ],
+        "requested_frames": 158,
+        "quantized_linears_in_source": 144,
+        "load_seconds": 2.756,
+        "encode_seconds": 91.382,
+        "latent_shape": [
+          1,
+          24,
+          47,
+          8,
+          12
+        ],
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+        "checkpoint_disk_identity_unchanged": true,
+        "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+        "resident_processes_unchanged": true,
+        "production_weight_written": false,
+        "worker_queue_submissions": 0,
+        "provider": "ModelArts isolated CPU",
+        "input_sha256": "78d67a0f1a9172e538eeb3208c3f5733a9a51d14e07f29f86c02dc15f27d2a2b",
+        "output_sha256": "0a162c332b4c5bea9e62909f5d38cb5dcc249f8b59c1ad1aedb61100085a5ecf",
+        "headroom_before_gib": 265.034,
+        "max_sampled_gib_rss": 15.095,
+        "rss_guard_gib": 32,
+        "nice": 15,
+        "seconds": 100.224,
+        "cache_hit": false
+      },
+      "neutral-decode": {
+        "torch": "2.7.1+cpu",
+        "device": "cpu",
+        "compute_dtype": "float32",
+        "threads": 8,
+        "cpu_affinity_count": 8,
+        "matrix_mode": "dequant",
+        "input_size": [
+          192,
+          128
+        ],
+        "requested_frames": 158,
+        "quantized_linears_in_source": 144,
+        "load_seconds": 2.763,
+        "latent_shape": [
+          1,
+          24,
+          47,
+          8,
+          12
+        ],
+        "decode_seconds": 66.817,
+        "decoded_shape": [
+          158,
+          128,
+          192,
+          3
+        ],
+        "pixels_std": 0.22703,
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+        "checkpoint_disk_identity_unchanged": true,
+        "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+        "resident_processes_unchanged": true,
+        "production_weight_written": false,
+        "worker_queue_submissions": 0,
+        "provider": "ModelArts isolated CPU",
+        "input_sha256": "0a162c332b4c5bea9e62909f5d38cb5dcc249f8b59c1ad1aedb61100085a5ecf",
+        "output_sha256": "be7997fcbd489513911ae002904638815074b1e2e4d0fb904d002cd07dec9720",
+        "headroom_before_gib": 265.033,
+        "max_sampled_gib_rss": 14.362,
+        "rss_guard_gib": 32,
+        "nice": 15,
+        "seconds": 75.383,
+        "cache_hit": false
+      }
+    },
+    "new_vae_jobs": {
+      "guide-encode": {
+        "torch": "2.7.1+cpu",
+        "device": "cpu",
+        "compute_dtype": "float32",
+        "threads": 8,
+        "cpu_affinity_count": 8,
+        "matrix_mode": "dequant",
+        "input_size": [
+          192,
+          128
+        ],
+        "requested_frames": 158,
+        "quantized_linears_in_source": 144,
+        "load_seconds": 2.753,
+        "encode_seconds": 92.94,
+        "latent_shape": [
+          1,
+          24,
+          47,
+          8,
+          12
+        ],
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+        "checkpoint_disk_identity_unchanged": true,
+        "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+        "resident_processes_unchanged": true,
+        "production_weight_written": false,
+        "worker_queue_submissions": 0,
+        "provider": "ModelArts isolated CPU",
+        "input_sha256": "d2caebed5d37c75d539c2edbb7f8d3b34f24c69ba43466a882f413fa17f4ea29",
+        "output_sha256": "eb1ea7f072c725a7f375087faaddc4dcd840bded55ad11f2fe20d18fd5bf4522",
+        "headroom_before_gib": 272.213,
+        "max_sampled_gib_rss": 15.04,
+        "rss_guard_gib": 32,
+        "nice": 15,
+        "seconds": 101.832,
+        "cache_hit": false
+      },
+      "edited-decode": {
+        "torch": "2.7.1+cpu",
+        "device": "cpu",
+        "compute_dtype": "float32",
+        "threads": 8,
+        "cpu_affinity_count": 8,
+        "matrix_mode": "dequant",
+        "input_size": [
+          192,
+          128
+        ],
+        "requested_frames": 158,
+        "quantized_linears_in_source": 144,
+        "load_seconds": 2.918,
+        "latent_shape": [
+          1,
+          24,
+          47,
+          8,
+          12
+        ],
+        "decode_seconds": 67.994,
+        "decoded_shape": [
+          158,
+          128,
+          192,
+          3
+        ],
+        "pixels_std": 0.22705,
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+        "checkpoint_disk_identity_unchanged": true,
+        "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+        "resident_processes_unchanged": true,
+        "production_weight_written": false,
+        "worker_queue_submissions": 0,
+        "provider": "ModelArts isolated CPU",
+        "input_sha256": "008c4d4069a1d9eaec998b5a1b6162ec49db11abf46de7db68564863730217ea",
+        "output_sha256": "1b63a0bda2f156a3ceb2ffb986902a126c4609ca77b1a64286e041dbf101919f",
+        "headroom_before_gib": 273.859,
+        "max_sampled_gib_rss": 22.291,
+        "rss_guard_gib": 32,
+        "nice": 15,
+        "seconds": 77.036,
+        "cache_hit": false
+      }
+    },
+    "hypit": {
+      "name": "latent-retake",
+      "build_id": "bld_20261210T114255261Z_E0550A7D7E",
+      "targets": [
+        "variant"
+      ],
+      "local_operations": 3,
+      "external_provider_requests": 0,
+      "build_wall_s": 4.12,
+      "capabilities": [
+        "inspect-media",
+        "normalize-media",
+        "transform-media"
+      ],
+      "file_sha256": "9c948ffc6d4d08fa2b244582fe5d1c5efcfcb3d14b32b711569f1e9ca39e2740",
+      "hypit_picture_archive_sha256": "28dc7771831abd12a97b8764668fa5706883ce01b4633c83c6ed90e70aaabf79",
+      "decoded_rgb_frames_sha256": "38d103bc92ae51dffef11990634fc00bbcc9cd23c3ae1d9b9983f30cdaf701fd",
+      "decoded_pcm_sha256": "104d80a8c79096a18eb82ecd105f83c038ce6f11943e357396c1241ca41d42df",
+      "decoded_frames": 144,
+      "wall_with_interchange_hypit_audio_and_checks_s": 6.324,
+      "timelocked_audio": {
+        "source_decoded_pcm_sha256": "104d80a8c79096a18eb82ecd105f83c038ce6f11943e357396c1241ca41d42df",
+        "delivery_decoded_pcm_sha256": "104d80a8c79096a18eb82ecd105f83c038ce6f11943e357396c1241ca41d42df",
+        "pcm_identical_to_source": true,
+        "source_samples_per_channel": 288000,
+        "delivery_decode_samples_per_channel": 288000,
+        "timeline_samples_per_channel": 288000,
+        "verification_pcm_sample_rate": 48000,
+        "delivery_aac_sample_rate": 48000,
+        "audio_mode": "copy original AAC packets"
+      }
+    },
+    "pixels_outside_mask_changed_preencode": 0,
+    "decoded_chroma_contribution_norm_p50": 26.6426,
+    "analysis": {
+      "before": {
+        "pixels_in_reviewed_area_p50": 1498,
+        "red_shift_rgb_codes_p50": 29.5,
+        "red_shift_rgb_codes_p10": 1.0,
+        "paint_area_with_red_shift_at_least_20_p50": 0.53302,
+        "frames_with_red_shift_at_least_20_in_median_paint": 86,
+        "protected_rgb_mae_p95": 2.21379,
+        "luma_texture_r_p50": 0.88809
+      },
+      "retake": {
+        "pixels_in_reviewed_area_p50": 1498,
+        "red_shift_rgb_codes_p50": 99.25,
+        "red_shift_rgb_codes_p10": 89.0,
+        "paint_area_with_red_shift_at_least_20_p50": 1.0,
+        "frames_with_red_shift_at_least_20_in_median_paint": 144,
+        "protected_rgb_mae_p95": 0.86935,
+        "luma_texture_r_p50": 0.90096
+      },
+      "retake_no_native_delta": {
+        "pixels_in_reviewed_area_p50": 1498,
+        "red_shift_rgb_codes_p50": 58.5,
+        "red_shift_rgb_codes_p10": 54.5,
+        "paint_area_with_red_shift_at_least_20_p50": 1.0,
+        "frames_with_red_shift_at_least_20_in_median_paint": 144,
+        "protected_rgb_mae_p95": 0.0,
+        "luma_texture_r_p50": 0.9038
+      }
+    }
+  }
+}

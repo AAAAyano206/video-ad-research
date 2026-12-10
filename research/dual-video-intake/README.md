@@ -1,5 +1,33 @@
 # 自产视频与外部 MP4 接入复测
 
+## 完整视频与红漆复验
+
+两个镜头各 **6 秒、144 帧**。自产展示片使用同一母版归档的 **宝石红 001**，外部片使用本轮重新运行的原 H3 VAE 与 Hypit 版本。首轮浅铜样片保留完整对照，便于看出漆面范围和颜色强度的差别。
+
+| 镜头 | 完整原片 | 首轮浅铜 RGB | 首轮浅铜潜空间 | 当前红漆版本 |
+| --- | --- | --- | --- | --- |
+| 自产海岸银车 | [原片](media/generated-original.mp4) | [RGB](media/generated-rgb-baseline.mp4) | [潜空间首版](media/generated-first-latent.mp4) | [宝石红 001](../../automotive-ad-offline-demo/media/paint/variant-001.mp4) |
+| 外部前视实拍 | [原片](media/external-original.mp4) | [RGB](media/external-rgb-baseline.mp4) | [潜空间首版](media/external-first-latent.mp4) | [红漆复验版](media/external-retake-latent.mp4) |
+
+[自产同秒放大](generated-retake-detail.jpg) · [外部同秒放大](external-retake-detail.jpg) · [复验用量和校验](retake-results.json)
+
+外部片改用从画面标记的 12 个关键帧，将机盖内区扩大到灯间和可见翼子板漆面，保留玻璃、车灯、徽记及暗色进气口。采用原画光照生成酒红材质引导。复用中性 VAE 结果，编码新引导，同一原 H3 潜变量上施加局部差值和隔离秩三。解码差分负责部分色度变化，原画与材质引导提供亮暗纹理及剩余色度。Hypit 校验出片时钟、帧数和原声。回执附同参数关闭潜空间色差项的像素对照。
+
+| 同区域色强与纹理 | 首版 | 当前选用版 |
+| --- | ---: | ---: |
+| 自产漆面红色改变量中位数 | 4.50 | 69.25 |
+| 外部漆面红色改变量中位数 | 29.50 | 99.25 |
+| 外部达到色强标线的帧数 | 86/144 | 144/144 |
+| 外部亮度细纹理相关 | 0.888 | 0.901 |
+
+红色改变量取相对原片的 `R − (G+B)/2`。色强标线为每帧核准区域的红色改变量中位数至少 20。外部实拍可写核心区域每帧中位数由 615 扩到 1498 像素。关闭潜空间色差项的同参数像素对照为 58.50，用于核对真实 VAE 色差的增量。两版采用同一个已复核区域计量。自产旧版和宝石红 001 分辨率不同，回读统一采用 384×256。附带的自产光学保护回读使用较宽的通用蒙版，合并了色边与真实部件，因此各项实际差值同时保留，避免把颜色达标当成保护区零偏差。
+
+这次同时改了目标色与蒙版。同秒图和颜色指标用于验收整个修订过程。外部片覆盖所选前视镜头的可见漆面。外部原片为素材第 12 至 18 秒的时间线对照，包含运动和声音。 [Pexels 实拍来源](https://www.pexels.com/video/sports-car-on-the-road-7727415/) · [素材许可](https://www.pexels.com/license/)
+
+首轮本地回执齐备后，可顺次运行 `retake.py prepare`、`retake.py native`、`retake.py finish` 重放。复用本报告记录的原片和中性张量，另核对宝石红 001 的归档媒体和 Hypit 指纹。
+
+## 首轮双入口验证
+
 用同一套车漆处理分别接入两种输入。每种一条六秒单镜头、144 帧、24 fps，交付比较统一为 384×256，潜空间验证在 192×128 执行。两种输入使用同一色卡 RGB `[148, 84, 50]`。每条各有原片基准、RGB 变体、隔离秩三潜空间变体，均由真实 Hypit 本地任务导出。比较限定于画面中的已核准漆面，样本为两个镜头。
 
 | 输入 | 接入时拿到什么 | 本轮处理 |
@@ -63,4 +91,4 @@ for step in probe prepare tracking rgb neutral-encode guide-encode neutral-decod
 done
 ```
 
-用新研究暂存区复跑，以免沿用之前的 Hypit 账本。六条本地完整视频、每次模型回执和 Hypit 归档位于 `.runtime/dual-intake/{generated,external}/`。
+用新研究暂存区复跑，以免沿用之前的 Hypit 账本。首轮本地原始回执和 Hypit 归档位于 `.runtime/dual-intake/{generated,external}/`。
