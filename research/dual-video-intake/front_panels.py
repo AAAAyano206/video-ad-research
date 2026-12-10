@@ -200,18 +200,18 @@ def preview(source, guide, alpha):
     canvas.save(WORK / "preview.jpg", quality=93)
 
 
-def native():
-    n, n_receipt = CASE["job"](WORK, "neutral-encode", "encode", RETAKE["EXTERNAL"] / "neutral.mp4")
-    t, _ = CASE["job"](WORK, "guide-encode", "encode", WORK / "guide.mp4")
-    FOREST.OUT = WORK
+def native(work=WORK):
+    n, n_receipt = CASE["job"](work, "neutral-encode", "encode", RETAKE["EXTERNAL"] / "neutral.mp4")
+    t, _ = CASE["job"](work, "guide-encode", "encode", work / "guide.mp4")
+    FOREST.OUT = work
     if n_receipt["latent_shape"] != [1, 24, 47, 8, 12]:
         raise ValueError("Unexpected neutral original H3 latent.")
-    with np.load(WORK / "scope.npz", allow_pickle=False) as archive:
+    with np.load(work / "scope.npz", allow_pickle=False) as archive:
         smaller = np.stack([cv2.resize(row.astype(np.float32), (384, 256), interpolation=cv2.INTER_AREA)
                             for row in archive["alpha"]])
     edited, rank = FOREST.fit_code(n, t, FOREST.cut(smaller, pad=True))
-    PAINT.save(WORK / "rank3.json", rank)
-    CASE["job"](WORK, "edited-decode", "decode", edited)
+    PAINT.save(work / "rank3.json", rank)
+    CASE["job"](work, "edited-decode", "decode", edited)
 
 
 def chroma(values):
@@ -223,7 +223,7 @@ def native_color(delta):
     return chroma(up)
 
 
-def compose(source, guide, alpha, differences):
+def compose(source, guide, alpha, differences, light_reference=None):
     strengths = []
     for frame, target, matte, delta in zip(source, guide, alpha, differences, strict=True):
         expected = chroma(target.astype(np.float32) - frame)
@@ -246,7 +246,8 @@ def compose(source, guide, alpha, differences):
         orthogonal = proposed - aligned
         orthogonal *= np.minimum(1., .20 * wanted / np.maximum(np.linalg.norm(orthogonal, axis=-1), 1.))[..., None]
         measured = .55 * gain * (aligned + orthogonal) * matte[..., None]
-        luma_delta = edit @ LUMA
+        light_delta = edit if light_reference is None else light_reference[i].astype(np.float32) - base
+        luma_delta = light_delta @ LUMA
         residual = .62 * target_color
         color = measured + residual
         amplitude = np.linalg.norm(color, axis=-1)
@@ -258,8 +259,8 @@ def compose(source, guide, alpha, differences):
     return out, ablation, gain
 
 
-def deliver(images):
-    folder = WORK / "hypit-panel-delivery"
+def deliver(images, work=WORK, filename="external-front-panels-latent.mp4", before=BEFORE):
+    folder = work / "hypit-panel-delivery"
     folder.mkdir()
     env, _ = FOREST.present.encoder(folder, 0)
     ffmpeg = shutil.which("ffmpeg", path=env["PATH"])
@@ -276,12 +277,12 @@ def deliver(images):
         build, artifacts = DELIVERY.build(project, "front-panels", ["variant"], 24, FRAMES)
     finally:
         CASE["call"](DELIVERY.HYPIT, "runtime", "down", project / "runtime.json", "--project", project)
-    audio, audio_proof = DELIVERY.prepare_audio(CASE["FFMPEG"], ffprobe, folder, WORK / "source.mp4",
+    audio, audio_proof = DELIVERY.prepare_audio(CASE["FFMPEG"], ffprobe, folder, work / "source.mp4",
                                                 FRAMES * 2000)
-    path = WORK / "external-front-panels-latent.mp4"
+    path = work / filename
     encoded, _ = DELIVERY.delivery_file(CASE["FFMPEG"], ffprobe, artifacts["variant"], audio,
                                           path, WIDTH, HEIGHT, 24, FRAMES, audio_proof)
-    if DELIVERY.pcm(CASE["FFMPEG"], path) != DELIVERY.pcm(CASE["FFMPEG"], BEFORE):
+    if DELIVERY.pcm(CASE["FFMPEG"], path) != DELIVERY.pcm(CASE["FFMPEG"], before):
         raise ValueError("Final protected audio differs from the preceding version.")
     return path, build | encoded | {"audio": audio_proof}
 

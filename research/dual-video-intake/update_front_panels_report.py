@@ -1,4 +1,5 @@
 """Update the external-shot media and measured reflection evidence on page 95."""
+import argparse
 import json
 
 from docx import Document
@@ -8,6 +9,7 @@ from PIL import Image
 from update_report import ARTIFACT_ROOT, BOOKMARK, ROOT, link, sync_flow
 
 WORK = ROOT / ".runtime/dual-intake-panels"
+SHADOW = ROOT / ".runtime/dual-intake-shadow"
 MEDIA = ARTIFACT_ROOT + "research/dual-video-intake/media/"
 
 
@@ -22,14 +24,40 @@ def proof_image():
     return path
 
 
-def render_update():
+def editable_section():
     source = ROOT / "automotive-ad-research-and-validation.docx"
     doc = Document(source)
     sync_flow(doc, (ROOT / "PROJECT_PROGRESS.md").read_text())
     contents = list(doc.paragraphs)
     section = next(i for i, para in enumerate(contents)
                    if any(entry.get(qn("w:name")) == BOOKMARK for entry in para._p.xpath("./w:bookmarkStart")))
-    lead, figure, caption, scope, procedure, conclusion, limitation, links = contents[section + 1:]
+    return source, doc, contents[section + 1:]
+
+
+def revise_figure(doc, figure, asset, description):
+    embed = figure._p.xpath(".//a:blip")[0].get(qn("r:embed"))
+    doc.part.related_parts[embed]._blob = asset.read_bytes()
+    picture = next(item for item in doc.inline_shapes
+                   if item._inline.graphic.graphicData.pic.blipFill.blip.embed == embed)
+    with Image.open(asset) as image:
+        picture.height = round(picture.width * image.height / image.width)
+    picture._inline.xpath(".//pic:spPr/a:xfrm/a:ext")[0].set("cy", str(picture.height))
+    picture._inline.docPr.set("descr", description)
+
+
+def revise_links(paragraph, entries):
+    for node in list(paragraph._p):
+        if node.tag != qn("w:pPr"):
+            paragraph._p.remove(node)
+    for i, (name, url) in enumerate(entries):
+        if i:
+            paragraph.add_run("　")
+        link(paragraph, name, url, False)
+
+
+def render_update():
+    source, doc, contents = editable_section()
+    lead, figure, caption, scope, procedure, conclusion, limitation, links = contents
     data = json.loads((WORK / "front-panels-results.json").read_text())
     proof = data["proof"]
     if not all(data["checks"].values()):
@@ -40,15 +68,7 @@ def render_update():
         "自产母版仍以已归档的宝石红 001 展示。"
         "外部实拍上一版的红色集中在机盖，本轮沿原片接缝把机盖、两侧可见翼子板和前杠两侧喷漆件连起来。"
     )
-    embed = figure._p.xpath(".//a:blip")[0].get(qn("r:embed"))
-    asset = proof_image()
-    doc.part.related_parts[embed]._blob = asset.read_bytes()
-    picture = next(item for item in doc.inline_shapes
-                   if item._inline.graphic.graphicData.pic.blipFill.blip.embed == embed)
-    with Image.open(asset) as image:
-        picture.height = round(picture.width * image.height / image.width)
-    picture._inline.xpath(".//pic:spPr/a:xfrm/a:ext")[0].set("cy", str(picture.height))
-    picture._inline.docPr.set("descr", "外部片在日照、1 次进阴影和深阴影的原片、修前及分件修后局部。")
+    revise_figure(doc, figure, proof_image(), "外部片在日照、1 次进阴影和深阴影的原片、修前及分件修后局部。")
     caption.runs[0].text = "图 170　外部片 3.00、4.83、5.88 秒同帧放大。三栏依次为原片、修前和修后。"
 
     scope.runs[0].text = "范围　"
@@ -68,21 +88,65 @@ def render_update():
     )
     limitation.runs[0].text = "样本边界　"
     limitation.runs[1].text = "覆盖单条前视镜头，由日照进入深阴影，片尾停留于阴影。取样回读和帧时钟均以完整 144 帧计。"
-    for node in list(links._p):
-        if node.tag != qn("w:pPr"):
-            links._p.remove(node)
-    for i, (name, url) in enumerate((
+    revise_links(links, (
         ("修前完整视频", MEDIA + "external-retake-latent.mp4"),
         ("修后完整视频", MEDIA + "external-front-panels-latent.mp4"),
         ("同秒图、亮度记录与回执", ARTIFACT_ROOT + "research/dual-video-intake/README.md"),
-    )):
-        if i:
-            links.add_run("　")
-        link(links, name, url, False)
+    ))
     result = WORK / source.name
     doc.save(result)
     print(result)
 
 
+def render_shadow_update():
+    source, doc, contents = editable_section()
+    lead, figure, caption, cause, procedure, conclusion, limitation, links = contents
+    result = json.loads((SHADOW / "shadow-uniform-results.json").read_text())
+    if not all(result["checks"].values()):
+        raise ValueError("Shadow report requires a passing full-shot export.")
+    tail = result["last_frame"]
+    optical = result["protected_rgb_mae_p95"]
+    lead.runs[0].text = (
+        "自产母版仍用宝石红 001。外部片沿用机盖、两侧翼子板和前杠的联合漆面范围，"
+        "统一校准深阴影里的红漆响应。五个区域都按原来的标线复核。"
+    )
+    revise_figure(doc, figure, SHADOW / "external-shadow-last-frame.jpg",
+                  "最后一帧的原片、上一版、统一校准版。下排放大画面左侧灯和前杠。")
+    caption.runs[0].text = "图 170　最后一帧 5.958 秒。上排对齐整车前围，下排看画面左侧车灯及前杠喷漆件。"
+    cause.runs[0].text = "原因　"
+    cause.runs[1].text = (
+        f"尾帧左前杠漆面仍覆盖 {tail['paint_samples']} 个核心像素，源亮度中位 {tail['source_luma_p50']:.2f}/255。"
+        f"旧版红色增量在封装前为 {tail['before_pre_hypit_red_p50']:.1f}，成片回读为 {tail['before_red_p50']:.1f}，低于 15 的标线。"
+    )
+    procedure.runs[0].text = "统一规则　"
+    procedure.runs[1].text = (
+        "根据原片亮度增加暗部底漆色度，随亮度抬升平滑退出，高光处压低补偿。"
+        "新材质参考经原 H3 VAE 编码、隔离秩三和重新解码，复合保留原亮暗结构，再由 Hypit 出片。"
+    )
+    conclusion.runs[0].text = "全段回读　"
+    conclusion.runs[1].text = (
+        f"左前杠与其他四个漆面区域均 144/144，尾帧红色增量 {tail['after_red_p50']:.1f}。"
+        f"灯罩和车标保护区均差 P95 为 {optical['lamps']:.2f}、{optical['badges']:.2f} 个 8 位码值。"
+        f"入影细纹相关为 {result['lighting']['shadow_luma_texture_r_p50']:.3f}。"
+    )
+    limitation.runs[0].text = "范围　"
+    limitation.runs[1].text = (
+        "验证覆盖现有前视镜头的完整六秒。两版尺寸和 144 帧时钟相同，原声音轨逐样本一致。"
+    )
+    revise_links(links, (
+        ("修前完整视频", MEDIA + "external-front-panels-latent.mp4"),
+        ("修后完整视频", MEDIA + "external-front-panels-shadow-uniform.mp4"),
+        ("同秒图和逐帧回执", ARTIFACT_ROOT + "research/dual-video-intake/README.md"),
+    ))
+    path = SHADOW / source.name
+    doc.save(path)
+    print(path)
+
+
 if __name__ == "__main__":
-    render_update()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--shadow-uniform", action="store_true")
+    if parser.parse_args().shadow_uniform:
+        render_shadow_update()
+    else:
+        render_update()
