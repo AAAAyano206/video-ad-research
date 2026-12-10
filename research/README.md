@@ -24,6 +24,7 @@
 
 | 研究问题 | 入口 |
 | --- | --- |
+| 如何接入自产视频和无附带信息的外部 MP4 | [双入口换漆实测](dual-video-intake/README.md) |
 | 如何编辑原 H3 潜变量及隔离权重 | [局部潜变量](latent-paint/README.md) · [潜变量迁移](latent-transport/README.md) · [权重探针](weight-probe/README.md) |
 | 如何让模型读取白模、骨架、面部朝向和其他结构条件 | [结构控制](structure-controls/README.md) · [ControlNet 实验](controlnet/README.md) |
 | Hypit 如何处理时间线和原声 | [原生 Hypit](hypit-native/README.md) · [转场与局部构建](../lienyu-h3-ad-workbench/research-cards/README.md) |
