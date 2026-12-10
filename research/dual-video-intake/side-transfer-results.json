@@ -1,0 +1,527 @@
+{
+  "source": {
+    "url": "https://www.pexels.com/video/black-car-on-road-13796124/",
+    "license": "https://www.pexels.com/license/",
+    "start_seconds": 34.5,
+    "duration_seconds": 6,
+    "raw_file_sha256": "7380f3df0d00a3b0fa574be58e3dff1888cbe1427e53ea8f26e7f992d87239fd",
+    "input_file_sha256": "6eb93445c23260276c4bba63d602d73aea411adc989c8ecbb90e61d998487ad2"
+  },
+  "reference": {
+    "reference_archive_video_sha256": "02156dece89fff65f26e79fcd672f41fcdc0e245ad6d9e8e374c69f9ce586437",
+    "reference_archive_receipt": "research/dual-video-intake/panel-light-results.json",
+    "reference_frames_by_lighting": {
+      "sun": [
+        43,
+        54,
+        72
+      ],
+      "transition": [
+        31,
+        122,
+        128
+      ],
+      "shade": [
+        14,
+        22,
+        133
+      ]
+    },
+    "reference_generation_calls": 0,
+    "pairing": "component and lighting statistics from the prior H3 reference; no frame matching"
+  },
+  "registration": {
+    "annotated_frames": [
+      72
+    ],
+    "tracked_frames": 144,
+    "inliers_p10_p50_min": [
+      67.3,
+      116.5,
+      50
+    ]
+  },
+  "direct_matte_transfer": {
+    "method": "old front matte at frame 72, fit once to the new front plate box and using the same new temporal tracking",
+    "median_iou_to_relabelled_matte": 0.4468,
+    "median_window_metal_coverage": 0.0,
+    "median_pixels_overlapping_new_protected_regions": 5570.0
+  },
+  "parts": {
+    "hood": {
+      "area_p50": 17459.5,
+      "red_change_p50": 36.75,
+      "red_change_no_latent_p50": 21.25,
+      "frames_red_change_at_least_15": 144,
+      "non_glint_color_coverage_p10": 0.9896
+    },
+    "fenders": {
+      "area_p50": 4517.5,
+      "red_change_p50": 26.0,
+      "red_change_no_latent_p50": 19.0,
+      "frames_red_change_at_least_15": 144,
+      "non_glint_color_coverage_p10": 0.9631
+    },
+    "bumper": {
+      "area_p50": 19017.0,
+      "red_change_p50": 42.25,
+      "red_change_no_latent_p50": 24.5,
+      "frames_red_change_at_least_15": 144,
+      "non_glint_color_coverage_p10": 0.986
+    },
+    "side": {
+      "area_p50": 7337.0,
+      "red_change_p50": 29.0,
+      "red_change_no_latent_p50": 19.0,
+      "frames_red_change_at_least_15": 144,
+      "non_glint_color_coverage_p10": 0.9804
+    },
+    "window_metal": {
+      "area_p50": 1601.5,
+      "red_change_p50": 26.5,
+      "red_change_no_latent_p50": 23.5,
+      "frames_red_change_at_least_15": 144,
+      "non_glint_color_coverage_p10": 0.9745
+    },
+    "roof_rail": {
+      "area_p50": 386.0,
+      "red_change_p50": 24.62,
+      "red_change_no_latent_p50": 34.5,
+      "frames_red_change_at_least_15": 144,
+      "non_glint_color_coverage_p10": 0.963
+    },
+    "near_a_pillar": {
+      "area_p50": 803.0,
+      "red_change_p50": 32.0,
+      "red_change_no_latent_p50": 35.0,
+      "frames_red_change_at_least_15": 144,
+      "non_glint_color_coverage_p10": 0.9883
+    }
+  },
+  "protected": {
+    "lamp": {
+      "frames": 144,
+      "before_rgb_mae_p95": 0.0,
+      "after_rgb_mae_p95": 0.65675
+    },
+    "glass": {
+      "frames": 144,
+      "before_rgb_mae_p95": 0.0,
+      "after_rgb_mae_p95": 0.59624
+    },
+    "mirror": {
+      "frames": 144,
+      "before_rgb_mae_p95": 0.0,
+      "after_rgb_mae_p95": 0.62567
+    },
+    "wheel": {
+      "frames": 144,
+      "before_rgb_mae_p95": 0.0,
+      "after_rgb_mae_p95": 0.56567
+    },
+    "intake": {
+      "frames": 144,
+      "before_rgb_mae_p95": 0.0,
+      "after_rgb_mae_p95": 0.38666
+    },
+    "badge": {
+      "frames": 144,
+      "before_rgb_mae_p95": 0.0,
+      "after_rgb_mae_p95": 0.62001
+    }
+  },
+  "lighting": {
+    "24": {
+      "time_s": 1.0,
+      "source_luma": 57.8046,
+      "result_luma": 48.1694,
+      "lighting_by_part": [
+        1.0,
+        0.9858999848365784,
+        0.9969000220298767,
+        0.0,
+        0.8554999828338623
+      ]
+    },
+    "72": {
+      "time_s": 3.0,
+      "source_luma": 57.0212,
+      "result_luma": 47.4976,
+      "lighting_by_part": [
+        1.0,
+        0.8605999946594238,
+        0.9991999864578247,
+        0.0,
+        0.8382999897003174
+      ]
+    },
+    "98": {
+      "time_s": 4.083,
+      "source_luma": 46.1576,
+      "result_luma": 35.613,
+      "lighting_by_part": [
+        0.0,
+        0.01810000091791153,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "142": {
+      "time_s": 5.917,
+      "source_luma": 54.592,
+      "result_luma": 45.1314,
+      "lighting_by_part": [
+        1.0,
+        0.5935999751091003,
+        1.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "luma_trend_r": 0.99586,
+  "luma_texture_r_p50": 0.99256,
+  "composition_gain": 1.1182397814325267,
+  "narrow_metal_finish": "retain source-resolution guide chroma when low-resolution decode weakens the rail",
+  "checks": {
+    "source_frame_clock": true,
+    "same_audio_pcm": true,
+    "optical_protection_p95_under_2_5": true,
+    "core_parts_recolored": true,
+    "window_rail_and_a_pillar_recolored": true,
+    "source_luma_matches_through_shade": true
+  },
+  "rank3": {
+    "rank": 3,
+    "boundary_heldout_cells": 409,
+    "boundary_train_cells": 1180,
+    "shape": [
+      1,
+      24,
+      47,
+      8,
+      12
+    ],
+    "before_rmse": 0.009173920947285974,
+    "after_rmse": 0.008633241522009507,
+    "native_projection_sha256": "4092534020d036dc5e30c7b32cf9d5cc5fc0ae8f34cf06e2302151ff507fa527",
+    "outside_latent_changed": 0,
+    "isolated_equivalence_maximum": 1.601379069366554e-08,
+    "output_sha256": "ee9d4fa69d8e5d5ecb873126abebeddc61fd7cb3b0a2946a2f490cbcb093f066",
+    "production_written": false
+  },
+  "vae_jobs": {
+    "neutral-encode": {
+      "torch": "2.7.1+cpu",
+      "device": "cpu",
+      "compute_dtype": "float32",
+      "threads": 8,
+      "cpu_affinity_count": 8,
+      "matrix_mode": "dequant",
+      "input_size": [
+        192,
+        128
+      ],
+      "requested_frames": 158,
+      "quantized_linears_in_source": 144,
+      "load_seconds": 2.733,
+      "encode_seconds": 91.931,
+      "latent_shape": [
+        1,
+        24,
+        47,
+        8,
+        12
+      ],
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "checkpoint_disk_identity_unchanged": true,
+      "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "worker_queue_submissions": 0,
+      "provider": "ModelArts isolated CPU",
+      "input_sha256": "e871cec48c7a21bce737875eb3fc948c2e5311ff3077999f0caa7586f92f5411",
+      "output_sha256": "0870b812aac967817055609bd1e8e4a447cb274d1949b4a2e63f601bc3ac5b05",
+      "headroom_before_gib": 263.635,
+      "max_sampled_gib_rss": 15.248,
+      "rss_guard_gib": 32,
+      "nice": 15,
+      "seconds": 101.098,
+      "cache_hit": false
+    },
+    "neutral-decode": {
+      "torch": "2.7.1+cpu",
+      "device": "cpu",
+      "compute_dtype": "float32",
+      "threads": 8,
+      "cpu_affinity_count": 8,
+      "matrix_mode": "dequant",
+      "input_size": [
+        192,
+        128
+      ],
+      "requested_frames": 158,
+      "quantized_linears_in_source": 144,
+      "load_seconds": 2.744,
+      "latent_shape": [
+        1,
+        24,
+        47,
+        8,
+        12
+      ],
+      "decode_seconds": 67.525,
+      "decoded_shape": [
+        158,
+        128,
+        192,
+        3
+      ],
+      "pixels_std": 0.19595,
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "checkpoint_disk_identity_unchanged": true,
+      "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "worker_queue_submissions": 0,
+      "provider": "ModelArts isolated CPU",
+      "input_sha256": "0870b812aac967817055609bd1e8e4a447cb274d1949b4a2e63f601bc3ac5b05",
+      "output_sha256": "aac9f09b9cd3184c6f5d2cd0ac07331492d0f09dc274abec1e89be69de48e8d4",
+      "headroom_before_gib": 263.635,
+      "max_sampled_gib_rss": 14.364,
+      "rss_guard_gib": 32,
+      "nice": 15,
+      "seconds": 76.193,
+      "cache_hit": false
+    },
+    "guide-encode": {
+      "torch": "2.7.1+cpu",
+      "device": "cpu",
+      "compute_dtype": "float32",
+      "threads": 8,
+      "cpu_affinity_count": 8,
+      "matrix_mode": "dequant",
+      "input_size": [
+        192,
+        128
+      ],
+      "requested_frames": 158,
+      "quantized_linears_in_source": 144,
+      "load_seconds": 2.742,
+      "encode_seconds": 91.671,
+      "latent_shape": [
+        1,
+        24,
+        47,
+        8,
+        12
+      ],
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "checkpoint_disk_identity_unchanged": true,
+      "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "worker_queue_submissions": 0,
+      "provider": "ModelArts isolated CPU",
+      "input_sha256": "7189d18d2393bbc4d7dd78ef71adccb6514283928895910576941d5a8e751b61",
+      "output_sha256": "7b8b3b0be8d01b043c47d76b591fa75f2024a8f1de6889f1833f72e84ae60160",
+      "headroom_before_gib": 267.459,
+      "max_sampled_gib_rss": 15.286,
+      "rss_guard_gib": 32,
+      "nice": 15,
+      "seconds": 100.229,
+      "cache_hit": false
+    },
+    "edited-decode": {
+      "torch": "2.7.1+cpu",
+      "device": "cpu",
+      "compute_dtype": "float32",
+      "threads": 8,
+      "cpu_affinity_count": 8,
+      "matrix_mode": "dequant",
+      "input_size": [
+        192,
+        128
+      ],
+      "requested_frames": 158,
+      "quantized_linears_in_source": 144,
+      "load_seconds": 2.739,
+      "latent_shape": [
+        1,
+        24,
+        47,
+        8,
+        12
+      ],
+      "decode_seconds": 67.399,
+      "decoded_shape": [
+        158,
+        128,
+        192,
+        3
+      ],
+      "pixels_std": 0.19556,
+      "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+      "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+      "checkpoint_disk_identity_unchanged": true,
+      "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+      "resident_processes_unchanged": true,
+      "production_weight_written": false,
+      "worker_queue_submissions": 0,
+      "provider": "ModelArts isolated CPU",
+      "input_sha256": "ee9d4fa69d8e5d5ecb873126abebeddc61fd7cb3b0a2946a2f490cbcb093f066",
+      "output_sha256": "f5699421507d2dc3c6aa2017402fb8385a7d7e2285a60723852fab58e710b920",
+      "headroom_before_gib": 267.733,
+      "max_sampled_gib_rss": 14.358,
+      "rss_guard_gib": 32,
+      "nice": 15,
+      "seconds": 76.174,
+      "cache_hit": false
+    }
+  },
+  "hypit": {
+    "name": "front-panels",
+    "build_id": "bld_20261210T133100871Z_D4C87DA93E",
+    "targets": [
+      "variant"
+    ],
+    "local_operations": 3,
+    "external_provider_requests": 0,
+    "build_wall_s": 8.519,
+    "capabilities": [
+      "inspect-media",
+      "normalize-media",
+      "transform-media"
+    ],
+    "file_sha256": "4abe1a64e7ecdab87ee3f27a8eeb3b62f27ded8dcd3c10a27d67071bc5f5ba3f",
+    "hypit_picture_archive_sha256": "67b9f948cf8c366ca704f4e6917c83fb97aeaf406336a2d053743b286cb3bc9e",
+    "decoded_rgb_frames_sha256": "de33d5236177d749d06fdaa6342b32168a755aa6874e0c75a4fb1c228de07d79",
+    "decoded_pcm_sha256": "87b70eb78776e7b61f70a6fdbd06bddbfb7e877812b593071945976f73a89269",
+    "decoded_frames": 144,
+    "audio": {
+      "source_decoded_pcm_sha256": "87b70eb78776e7b61f70a6fdbd06bddbfb7e877812b593071945976f73a89269",
+      "delivery_decoded_pcm_sha256": "87b70eb78776e7b61f70a6fdbd06bddbfb7e877812b593071945976f73a89269",
+      "pcm_identical_to_source": true,
+      "source_samples_per_channel": 288000,
+      "delivery_decode_samples_per_channel": 288000,
+      "timeline_samples_per_channel": 288000,
+      "verification_pcm_sample_rate": 48000,
+      "delivery_aac_sample_rate": 48000,
+      "audio_mode": "copy original AAC packets"
+    }
+  },
+  "visual_review": {
+    "status": "accepted",
+    "method": "reviewed 144 decoded result frames in time order, same-time car and window enlarged comparisons and registered surface overlays",
+    "scope": "one new six-second oblique road camera shot",
+    "appearance": "the near A-pillar and painted roof/window rail carry the garnet base. Bright sky reflections survive with the photographed thin glazing seal. The hood and fascia are visibly darker under shadow and the light returns toward the tail."
+  },
+  "first_window_trial": {
+    "near_a_pillar": {
+      "area_p50": 803.0,
+      "red_change_p50": 18.5,
+      "red_change_no_latent_p50": 18.5,
+      "frames_red_change_at_least_15": 144,
+      "non_glint_color_coverage_p10": 0.9434
+    },
+    "roof_rail": {
+      "area_p50": 386.0,
+      "red_change_p50": 15.0,
+      "red_change_no_latent_p50": 18.5,
+      "frames_red_change_at_least_15": 81,
+      "non_glint_color_coverage_p10": 0.8584
+    },
+    "vae_jobs": {
+      "guide-encode": {
+        "torch": "2.7.1+cpu",
+        "device": "cpu",
+        "compute_dtype": "float32",
+        "threads": 8,
+        "cpu_affinity_count": 8,
+        "matrix_mode": "dequant",
+        "input_size": [
+          192,
+          128
+        ],
+        "requested_frames": 158,
+        "quantized_linears_in_source": 144,
+        "load_seconds": 2.629,
+        "encode_seconds": 92.879,
+        "latent_shape": [
+          1,
+          24,
+          47,
+          8,
+          12
+        ],
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+        "checkpoint_disk_identity_unchanged": true,
+        "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+        "resident_processes_unchanged": true,
+        "production_weight_written": false,
+        "worker_queue_submissions": 0,
+        "provider": "ModelArts isolated CPU",
+        "input_sha256": "9917f0768016d177069be81adb77dab7d9242997436bb0b26b43e7ed28f23684",
+        "output_sha256": "6369970dd81bddb619ae716c6b2354e5163f7b7421187cdeb651c835a0539e21",
+        "headroom_before_gib": 263.627,
+        "max_sampled_gib_rss": 15.164,
+        "rss_guard_gib": 32,
+        "nice": 15,
+        "seconds": 101.83,
+        "cache_hit": false
+      },
+      "edited-decode": {
+        "torch": "2.7.1+cpu",
+        "device": "cpu",
+        "compute_dtype": "float32",
+        "threads": 8,
+        "cpu_affinity_count": 8,
+        "matrix_mode": "dequant",
+        "input_size": [
+          192,
+          128
+        ],
+        "requested_frames": 158,
+        "quantized_linears_in_source": 144,
+        "load_seconds": 2.733,
+        "latent_shape": [
+          1,
+          24,
+          47,
+          8,
+          12
+        ],
+        "decode_seconds": 67.415,
+        "decoded_shape": [
+          158,
+          128,
+          192,
+          3
+        ],
+        "pixels_std": 0.19555,
+        "model": "minimax_h3_video_vae_int8_convrot.safetensors",
+        "checkpoint_header_sha256": "924832324df60052c8bca092f0e78d76fe82e9c6583d7fd1131c53e11876ff06",
+        "checkpoint_disk_identity_unchanged": true,
+        "runner_sha256": "9da5528c8835358d1cfa3f5fc89182839211831d004e2f2ae759a2dd26346dbf",
+        "resident_processes_unchanged": true,
+        "production_weight_written": false,
+        "worker_queue_submissions": 0,
+        "provider": "ModelArts isolated CPU",
+        "input_sha256": "7b6c474ee58f81ac13039e9424e07c6d4dfe718904b669df87887a921cb41f72",
+        "output_sha256": "bf2c30d9baaca79ea108d59ed324753e42efade307a749cac4d0e460f7fa3640",
+        "headroom_before_gib": 263.633,
+        "max_sampled_gib_rss": 14.295,
+        "rss_guard_gib": 32,
+        "nice": 15,
+        "seconds": 76.179,
+        "cache_hit": false
+      }
+    },
+    "result": "window rail diffuse tint was too muted in parts of the shot"
+  }
+}

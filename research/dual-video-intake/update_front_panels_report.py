@@ -3,10 +3,12 @@ import argparse
 import json
 
 from docx import Document
+from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
+from docx.shared import Inches
 from PIL import Image
 
-from update_report import ARTIFACT_ROOT, BOOKMARK, ROOT, link, sync_flow
+from update_report import ARTIFACT_ROOT, BOOKMARK, ROOT, bookmark, link, sync_flow
 
 WORK = ROOT / ".runtime/dual-intake-panels"
 SHADOW = ROOT / ".runtime/dual-intake-shadow"
@@ -32,7 +34,7 @@ def editable_section():
     contents = list(doc.paragraphs)
     section = next(i for i, para in enumerate(contents)
                    if any(entry.get(qn("w:name")) == BOOKMARK for entry in para._p.xpath("./w:bookmarkStart")))
-    return source, doc, contents[section + 1:]
+    return source, doc, contents[section + 1:section + 9]
 
 
 def revise_figure(doc, figure, asset, description):
@@ -230,14 +232,76 @@ def render_panel_light_update():
     print(output)
 
 
+def render_side_transfer_update():
+    work=ROOT / ".runtime/external-paint-transfer"
+    data=json.loads((work/"side-transfer-results.json").read_text())
+    review = data["visual_review"]
+    if not isinstance(review,dict) or review.get("status")!="accepted" or not all(data["checks"].values()):
+        raise ValueError("The transfer experiment requires technical and visual acceptance")
+    source, doc, existing=editable_section()
+    if any(mark.get(qn("w:name"))=="external_side_transfer" for mark in doc._element.xpath(".//w:bookmarkStart")):
+        raise ValueError("The side transfer page is already present")
+    existing[-1].add_run("　")
+    link(existing[-1],"侧前迁移 · 第 96 页","external_side_transfer")
+
+    kicker=doc.add_paragraph("第 14 章　跨机位复验　",style="Unified Kicker")
+    kicker.paragraph_format.page_break_before=True
+    kicker.paragraph_format.keep_with_next=True
+    link(kicker,"目录","toc")
+    heading=doc.add_paragraph("外部侧前跟拍的换漆迁移与窗框",style="Heading 2")
+    bookmark(doc,heading,"external_side_transfer")
+    doc.add_paragraph("本例换用独立实拍。六秒侧前跟拍可见门板、近侧 A 柱与车顶窗沿，画面从日照进入树影后再回到日照。复用此前 H3 的九张材质样本。",style="Unified Lead")
+
+    overview=Image.open(work/"external-side-detail.jpg")
+    frame=Image.open(work/"external-side-window.jpg")
+    wide=overview.width
+    figure=Image.new("RGB",(wide,3*170+142),"#102531")
+    for j,i in enumerate((0,3,5)):
+        figure.paste(overview.crop((0,i*170,wide,(i+1)*170)),(0,j*170))
+    figure.paste(frame.crop((0,142,wide,284)),(0,510))
+    proof=work/"word-proof.jpg"
+    figure.save(proof,quality=95)
+    plate=doc.add_paragraph(style="Unified Figure")
+    plate.alignment=WD_ALIGN_PARAGRAPH.CENTER
+    img=plate.add_run().add_picture(str(proof),width=Inches(4.95))
+    img._inline.docPr.set("descr","同秒实拍修前与换漆后。正文三行是亮、暗、再亮，末行是金属窗框放大。")
+    doc.add_paragraph("图 171　1.00、4.08、5.92 秒整车对照和 3.00 秒窗框局部。左为实拍，右为修后。",style="Unified Caption")
+
+    old=data["direct_matte_transfer"]
+    parts=data["parts"]
+    for title,body in (
+        ("复用","三段光照色样和配光计算、原 H3 VAE、隔离秩三及 Hypit。反光时序由实拍驱动。"),
+        ("重标",f"在第 72 帧重标漆件和玻璃、灯壳、轮毂等保护件，用光流传播至 144 帧。只把旧蒙版套到车头，和重标蒙版交并比中位数 {old['median_iou_to_relabelled_matte']:.1%}。"),
+        ("窗框",f"窄窗沿修版保留全分辨率引导色。A 柱和车顶金属窗沿红色增量中位数 {parts['near_a_pillar']['red_change_p50']:.1f}、{parts['roof_rail']['red_change_p50']:.1f}/255。密封条随玻璃保护。"),
+        ("结论","本条侧前机位在重新标注部件后通过整段复看。共同的材质和编解码方法能迁移，原前视蒙版不能直接沿用。"),
+    ):
+        p=doc.add_paragraph(style=existing[3].style)
+        p.add_run(title+"　").bold=True
+        p.add_run(body)
+    p=doc.add_paragraph(style=existing[-1].style)
+    for label,url in (
+        ("完整修前视频",MEDIA+"external-side-original.mp4"),
+        ("完整修后视频",MEDIA+"external-side-garnet-latent.mp4"),
+        ("窗框、蒙版和实测",ARTIFACT_ROOT+"research/dual-video-intake/README.md"),
+    ):
+        if p._p.xpath("./w:hyperlink"):
+            p.add_run("　")
+        link(p,label,url,False)
+    doc.save(work/source.name)
+    print(work/source.name)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--shadow-uniform", action="store_true")
     mode.add_argument("--material-boundary", action="store_true")
     mode.add_argument("--panel-light", action="store_true")
+    mode.add_argument("--side-transfer", action="store_true")
     args = parser.parse_args()
-    if args.panel_light:
+    if args.side_transfer:
+        render_side_transfer_update()
+    elif args.panel_light:
         render_panel_light_update()
     elif args.material_boundary:
         render_material_update()

@@ -139,13 +139,13 @@ def scope_for_plate(source, prior):
             np.asarray(panels), track, uv)
 
 
-def plate_lighting(source, panels):
+def plate_lighting(source, panels, sun_frames=slice(28,92), shade_frames=slice(132,144)):
     brightness = np.asarray([
         [np.quantile((LINEAR[frame] @ LUMA)[panel], .58) for panel in masks]
         for frame, masks in zip(source, panels, strict=True)
     ], dtype=np.float32)
-    sun = np.median(brightness[28:92], axis=0)
-    shade = np.median(brightness[132:144], axis=0)
+    sun = np.median(brightness[sun_frames], axis=0)
+    shade = np.median(brightness[shade_frames], axis=0)
     level = (brightness-shade)/(np.maximum(sun-shade, .006))
     # The real shot controls each panel independently, including a brief return of light.
     return SMOOTH(cv2.GaussianBlur(level, (1,5), .8), -.02, .97)
@@ -153,32 +153,44 @@ def plate_lighting(source, panels):
 
 def generate_guide(source, scope, calibration):
     alpha, lamps, _, _, _, panels, _, uv = scope
-    light = plate_lighting(source, panels)
+    weights = (panel_weights(u,v).transpose(1,2,0) for u,v in uv)
+    return guide_from_panels(source,alpha,lamps,panels,weights,(v for _,v in uv),calibration)
+
+
+def guide_from_panels(source,alpha,lamps,panels,weights,vertical,calibration,*,
+                      sun_frames=slice(28,92),shade_frames=slice(132,144),fascia=(3,4),
+                      narrow_metal=None):
+    light = plate_lighting(source, panels,sun_frames,shade_frames)
     guide = np.empty_like(source)
-    for i, (frame, matte, lamp, (u,v), panel_light) in enumerate(zip(source,alpha,lamps,uv,light,strict=True)):
+    inputs = zip(source,alpha,lamps,weights,vertical,light,strict=True)
+    for i, (frame,matte,lamp,regions,v,panel_light) in enumerate(inputs):
         original = LINEAR[frame]
         y = original @ LUMA
-        weights = panel_weights(u,v).transpose(1,2,0)
         shaded = (1.-SMOOTH(panel_light, .03, .53))[:,None]
         sunny = SMOOTH(panel_light, .42, .97)[:,None]
         style = shaded*calibration[2] + (1.-shaded-sunny)*calibration[1] + sunny*calibration[0]
-        base_red = weights @ style[:,0]
-        bright_red = weights @ style[:,1]
-        blue = weights @ style[:,2]
+        base_red = regions @ style[:,0]
+        bright_red = regions @ style[:,1]
+        blue = regions @ style[:,2]
         weight = cv2.GaussianBlur(matte,(0,0), 5.5)
         diffuse_y = np.divide(cv2.GaussianBlur(y*matte,(0,0),5.5), weight,
                               out=y.copy(), where=weight>.045)
         ridge = SMOOTH((y-diffuse_y)/(.009+.30*diffuse_y), .11, .99)
         sky = SMOOTH((original[...,2]-original[...,0])/(y+.013), .07, .45)
-        local_light = weights @ panel_light
+        local_light = regions @ panel_light
         # Keep the real sharp glints and sky tint, with a smaller response in diffuse paint.
         upper = (1.-SMOOTH(v,.10,.70)) * SMOOTH(y,.010,.065)
         lamp_dist = cv2.distanceTransform((~lamp).astype(np.uint8),cv2.DIST_L2,5)
         halo = (1.-SMOOTH(lamp_dist,2.,14.)) * SMOOTH(y,.029,.18)
         clear = np.clip(.18 + .20*SMOOTH(y,.032,.18) + .53*ridge
                         + .18*sky + .19*upper + .30*halo, .15, .94)
+        if narrow_metal is not None:
+            # The small metal rail keeps its colored base. Preserve the strongest
+            # source glints rather than letting broad gray reflections hide the base.
+            keep_glint=np.maximum(ridge,SMOOTH(y,.14,.31))
+            clear=np.maximum(.13,clear-.24*narrow_metal[i]*(1.-.87*keep_glint))
         reference_strength = np.clip(.35 + .77*base_red + .29*bright_red, .35, 1.20)
-        side_fascia = weights[...,3]+weights[...,4]
+        side_fascia = regions[...,fascia].sum(axis=-1)
         ambient = .0025+.0045*side_fascia
         diffuse = np.power(np.maximum(y-.001,0.), .96) * (.87+.13*local_light) + ambient
         pigment = np.stack((1.20 + .89*reference_strength,
