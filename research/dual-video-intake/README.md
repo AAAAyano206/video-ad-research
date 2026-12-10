@@ -1,6 +1,10 @@
 # 自产视频与外部 MP4 接入复测
 
-## 深阴影车漆统一校准
+**展示状态。** 自产海岸样片保留[宝石红 001](../../automotive-ad-offline-demo/media/paint/variant-001.mp4)。外部实拍前围换漆已退回视觉复核，以下外部出片保留为失败对照和技术证据。
+
+## 深阴影色强复验（视觉退回）
+
+**结论为视觉退回。** 外部实拍在日照下仍出现大片均匀红色，机盖、翼子板和前杠之间的反光层次不足，灯罩周围也能看见蒙版过渡。五区 144/144 只表示颜色增量越过阈值。亮度相关和保护区误差用于诊断，展示需要另过整段观感复核。
 
 尾帧（5.958 秒）左前杠仍有 275 个有效漆面像素，原片亮度中位数为 **10.14/255**。上一版画面封装前的红色增量正好为 **15.0**，成片回读为 **14.5**，比当时的 15.0 标线低 0.5。回读统一复用前围版的原片、蒙版与 768×512 规格。
 
@@ -8,7 +12,7 @@
 
 左前杠 **143/144 → 144/144**。其他四个漆面区域均 **144/144**。尾帧红色增量 **14.5 → 21.0**，同一流程屏蔽 VAE 色差项时为 **16.5**。修前修后核准漆面的亮度均差 P95 为 **0.54/255**。入影细纹相关为 **0.903**，灯罩／车标 P95 为 **0.80／1.26**。保持 144 帧和原声。
 
-[修前完整视频](media/external-front-panels-latent.mp4) · [修后完整视频](media/external-front-panels-shadow-uniform.mp4) · [最后一帧同秒放大](external-shadow-last-frame.jpg) · [逐帧数据与回执](shadow-uniform-results.json)
+[上一轮失败对照](media/external-front-panels-latent.mp4) · [本轮失败对照](media/external-front-panels-shadow-uniform.mp4) · [尾帧诊断图](external-shadow-last-frame.jpg) · [逐帧数据与回执](shadow-uniform-results.json)
 
 复跑时先准备前围版的工作目录，再依次运行 `shadow_uniform.py prepare`、`shadow_uniform.py native` 和 `shadow_uniform.py export`。
 
@@ -34,10 +38,10 @@
 
 两个镜头各 **6 秒、144 帧**。自产展示片使用同一母版归档的 **宝石红 001**，外部片使用本轮重新运行的原 H3 VAE 与 Hypit 版本。首轮浅铜样片保留完整对照，便于看出漆面范围和颜色强度的差别。
 
-| 镜头 | 完整原片 | 首轮浅铜 RGB | 首轮浅铜潜空间 | 当前红漆版本 |
+| 镜头 | 完整原片 | 首轮浅铜 RGB | 首轮浅铜潜空间 | 红漆记录 |
 | --- | --- | --- | --- | --- |
 | 自产海岸银车 | [原片](media/generated-original.mp4) | [RGB](media/generated-rgb-baseline.mp4) | [潜空间首版](media/generated-first-latent.mp4) | [宝石红 001](../../automotive-ad-offline-demo/media/paint/variant-001.mp4) |
-| 外部前视实拍 | [原片](media/external-original.mp4) | [RGB](media/external-rgb-baseline.mp4) | [潜空间首版](media/external-first-latent.mp4) | [红漆复验版](media/external-retake-latent.mp4) |
+| 外部前视实拍 | [原片](media/external-original.mp4) | [RGB](media/external-rgb-baseline.mp4) | [潜空间首版](media/external-first-latent.mp4) | [历史红漆对照](media/external-retake-latent.mp4) |
 
 [自产同秒放大](generated-retake-detail.jpg) · [外部同秒放大](external-retake-detail.jpg) · [复验用量和校验](retake-results.json)
 

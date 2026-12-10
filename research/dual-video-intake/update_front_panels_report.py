@@ -107,12 +107,12 @@ def render_shadow_update():
     tail = result["last_frame"]
     optical = result["protected_rgb_mae_p95"]
     lead.runs[0].text = (
-        "自产母版仍用宝石红 001。外部片沿用机盖、两侧翼子板和前杠的联合漆面范围，"
-        "统一校准深阴影里的红漆响应。五个区域都按原来的标线复核。"
+        "外部实拍样片退回视觉复核。前围仍有贴片感，边界和反光过渡不足。"
+        "本页保留暗部色强复算作为失败对照。自产母版仍用宝石红 001。"
     )
     revise_figure(doc, figure, SHADOW / "external-shadow-last-frame.jpg",
                   "最后一帧的原片、上一版、统一校准版。下排放大画面左侧灯和前杠。")
-    caption.runs[0].text = "图 170　最后一帧 5.958 秒。上排对齐整车前围，下排看画面左侧车灯及前杠喷漆件。"
+    caption.runs[0].text = "图 170　最后一帧 5.958 秒的失败对照。下排放大左侧车灯及前杠漆件。"
     cause.runs[0].text = "原因　"
     cause.runs[1].text = (
         f"尾帧左前杠漆面仍覆盖 {tail['paint_samples']} 个核心像素，源亮度中位 {tail['source_luma_p50']:.2f}/255。"
@@ -129,13 +129,13 @@ def render_shadow_update():
         f"灯罩和车标保护区均差 P95 为 {optical['lamps']:.2f}、{optical['badges']:.2f} 个 8 位码值。"
         f"入影细纹相关为 {result['lighting']['shadow_luma_texture_r_p50']:.3f}。"
     )
-    limitation.runs[0].text = "范围　"
+    limitation.runs[0].text = "判定　"
     limitation.runs[1].text = (
-        "验证覆盖现有前视镜头的完整六秒。两版尺寸和 144 帧时钟相同，原声音轨逐样本一致。"
+        "144/144 仅覆盖色强条件。展示判断检查全段的漆区边界、灯罩周边和光泽连续性，当前画质退回修正。"
     )
     revise_links(links, (
-        ("修前完整视频", MEDIA + "external-front-panels-latent.mp4"),
-        ("修后完整视频", MEDIA + "external-front-panels-shadow-uniform.mp4"),
+        ("上一轮失败对照", MEDIA + "external-front-panels-latent.mp4"),
+        ("暗部校准失败对照", MEDIA + "external-front-panels-shadow-uniform.mp4"),
         ("同秒图和逐帧回执", ARTIFACT_ROOT + "research/dual-video-intake/README.md"),
     ))
     path = SHADOW / source.name
