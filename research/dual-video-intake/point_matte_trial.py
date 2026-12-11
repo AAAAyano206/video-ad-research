@@ -88,13 +88,17 @@ def draw_comparison(path,source,masks,names,indices=MOMENTS):
     canvas.save(path,quality=95)
 
 
-def auto_masks(source,point,stride,checkpoints):
+def auto_masks(source,point,stride,checkpoints,rear_boundary=False,native_rail=None):
     vehicle=segmentation.Model(checkpoints[0])
     parts=[segmentation.Model(p) for p in checkpoints[1:]]
+    if rear_boundary:
+        from rear_material_scope import material_partition
+        return segmentation.collect(source,point,ANCHOR,vehicle,parts,stride,
+                                    boundary_refiner=native_rail or material_partition)
     return segmentation.collect(source,point,ANCHOR,vehicle,parts,stride)
 
 
-def prepare_masks(arm,point,interactive,stride,checkpoints):
+def prepare_masks(arm,point,interactive,stride,checkpoints,rear_boundary=False,rail_inputs=None):
     source=PANELS["read"](SOURCE)
     out=WORK/arm
     out.mkdir(exist_ok=True)
@@ -110,7 +114,8 @@ def prepare_masks(arm,point,interactive,stride,checkpoints):
             raise ValueError("Choose one vehicle point")
     start=time.perf_counter()
     if arm=="automatic":
-        frames,support=auto_masks(source,point,stride,checkpoints)
+        frames,support=auto_masks(source,point,stride,checkpoints,rear_boundary,
+                                   make_rail_partition(out,rail_inputs,stride) if rail_inputs else None)
     else:
         frames,support=manual_labels(source),{}
     arrays=mask_stack(frames)
@@ -118,6 +123,8 @@ def prepare_masks(arm,point,interactive,stride,checkpoints):
     np.savez_compressed(out/"masks.npz",**arrays)
     if arm=="automatic":
         receipt={"point":list(point),"anchor_frame":ANCHOR,"input_points":1,
+                 "rear_boundary_refinement":rear_boundary,
+                 "native_rail_refinement":rail_inputs is not None,
                  "point_wait_wall_s":user_wall,
                  "mask_model_and_tracking_wall_s":round(finished,3),
                  "key_detector_report":support,
@@ -133,14 +140,63 @@ def prepare_masks(arm,point,interactive,stride,checkpoints):
     print(arm, {k: round(float(np.median(v.sum((1,2)))),1) for k,v in arrays.items()},receipt["mask_model_and_tracking_wall_s" if arm=="automatic" else "mask_tracking_wall_s"],flush=True)
 
 
+def make_rail_partition(out,inputs,stride):
+    from native_rail import patch_rails
+    from rear_boundary import tracked_side
+    from rear_material_scope import material_partition
+    from window_material_prior import material_keys
+
+    capture,weights,first_frame=inputs
+
+    def partition(source,dense):
+        base=mask_stack(material_partition(source,dense))
+        keys=("car","rear_glass","front_side","rear_side","roof_skin","paint_skin")
+        states={name:np.stack([masks[name] for masks in dense]) for name in keys}
+        rear,side=tracked_side(source,states)
+        evidence=material_keys(source,dense,weights,stride)
+        materials={name:np.stack([masks[name] for masks in evidence]) for name in evidence[0]}
+        result,rail,expanded,alignment=patch_rails(source,states,base,side,rear,materials,capture,first_frame)
+        kernel=np.ones((5,5),np.uint8)
+        protected=base["glass"]|base["seal"]
+        optical_core=np.stack([cv2.erode(frame.astype(np.uint8),kernel)>0 for frame in protected])
+        np.savez_compressed(out/"rail.npz",confirmed=rail,expanded=expanded,optical_core=optical_core)
+        PAINT.save(out/"rail-registration.json",{"source_sha256":FOREST.digest(capture),
+                                                "first_capture_frame":first_frame,
+                                                "material_model_sha256":FOREST.digest(weights),
+                                                "frames":alignment})
+        return [{name:values[i] for name,values in result.items()} for i in range(len(source))]
+
+    return partition
+
+
 def guide(arm):
     source=PANELS["read"](SOURCE)
     out=WORK/arm
     with np.load(out/"masks.npz",allow_pickle=False) as z:
         paint=z["paint"]; metal=z["metal"]; lights=z["light"]
         protected=np.logical_or.reduce([z[key] for key in segmentation.PROTECTED])
+    mask_receipt=out/"mask-receipt.json"
+    mask_config=PAINT.load(mask_receipt) if mask_receipt.is_file() else {}
+    matched_boundaries=mask_config.get("rear_boundary_refinement",False)
+    rail_path=out/"rail.npz"
+    rail=None
+    if mask_config.get("native_rail_refinement",False):
+        with np.load(rail_path,allow_pickle=False) as areas:
+            rail=areas["confirmed"]
     exposed=(paint|metal) & ~protected
-    alpha=np.stack([LIB["SMOOTH"](cv2.distanceTransform(frame.astype(np.uint8),cv2.DIST_L2,5),.55,2.7) for frame in exposed])
+    alpha=[]
+    for i,(bitmap,lamp) in enumerate(zip(exposed,lights,strict=True)):
+        distance=cv2.distanceTransform(bitmap.astype(np.uint8),cv2.DIST_L2,5)
+        feather=LIB["SMOOTH"](distance,.55,2.7)
+        if matched_boundaries:
+            from_lamp=cv2.distanceTransform((~lamp).astype(np.uint8),cv2.DIST_L2,5)
+            near_lamp=1.-LIB["SMOOTH"](from_lamp,2.0,5.0)
+            tight=LIB["SMOOTH"](distance,.48,1.85)
+            feather+=near_lamp*(tight-feather)
+        if rail is not None:
+            feather[rail[i]]=LIB["SMOOTH"](distance[rail[i]],.25,1.68)
+        alpha.append(feather)
+    alpha=np.stack(alpha)
     measure=np.stack((paint & (alpha>=.65),metal & (alpha>=.38)),axis=1)
     model,refs=paint_profile()
 
@@ -157,12 +213,18 @@ def guide(arm):
     # No H3 frame matching: color samples are pooled by state.
     guidance,lighting=LIB["guide_from_panels"](source,alpha,lights,measure,part_weights(),vertical_field(),model,
                                             sun_frames=slice(28,57),shade_frames=slice(91,117),fascia=(0,),
-                                            narrow_metal=metal.astype(np.float32))
+                                            narrow_metal=metal.astype(np.float32),
+                                            lamp_halo=(1.,5.,.12) if matched_boundaries else (2.,14.,.30))
+    if rail is not None:
+        from native_rail import reinforce_pigment
+        reinforce_pigment(source,guidance,alpha,rail,paint,LUMA)
     small=np.stack([cv2.resize(frame,(384,256),interpolation=cv2.INTER_AREA) for frame in guidance])
     FOREST.cropped_input(out/"guide.mp4",small)
     np.save(out/"guide.npy",guidance,allow_pickle=False)
     np.save(out/"alpha.npy",alpha.astype(np.float16),allow_pickle=False)
-    PAINT.save(out/"guide-receipt.json",{"reference_frames_by_lighting":refs,"source_lighting":lighting.round(4).tolist()})
+    PAINT.save(out/"guide-receipt.json",{"reference_frames_by_lighting":refs,"source_lighting":lighting.round(4).tolist(),
+                                       "tight_lens_feather":matched_boundaries,
+                                       "native_rail_diffuse_fit":rail is not None})
     print(f"{arm}: prepared source-conditioned guide",flush=True)
 
 
@@ -194,12 +256,25 @@ def finish(arm):
     source=PANELS["read"](SOURCE)
     guide_frame=np.load(out/"guide.npy",mmap_mode="r",allow_pickle=False)
     alpha=np.load(out/"alpha.npy",allow_pickle=False).astype(np.float32)
+    palette=PAINT.load(out/"guide-receipt.json")
+    rail_file=out/"rail.npz"
+    optical_core=None
+    if palette.get("native_rail_diffuse_fit",False):
+        with np.load(rail_file,allow_pickle=False) as rail:
+            optical_core=rail["optical_core"]
     neutral=FOREST.from_cpu(WORK/"neutral-decode/hero.mp4").astype(np.float32)
     decoded=FOREST.from_cpu(out/"edited-decode/hero.mp4").astype(np.float32)
     result,disabled,gain=PANELS["compose"](source,guide_frame,alpha,decoded-neutral)
+    if optical_core is not None:
+        result[optical_core]=source[optical_core]
+        disabled[optical_core]=source[optical_core]
+        alpha[optical_core]=0.
     with np.load(out/"masks.npz",allow_pickle=False) as z:
         guards={k:z[k] for k in segmentation.PROTECTED}
         eligible={k:z[k] for k in ("paint","metal")}
+    if optical_core is not None:
+        from native_rail import protect_shared_chroma
+        protect_shared_chroma(source,result,alpha,guards["glass"]|guards["seal"]|guards["light"]|optical_core,LUMA)
     for mask in (alpha==0,*guards.values()):
         if not np.array_equal(result[mask],source[mask]):
             raise ValueError("Protected pixels differ before final codec")
@@ -209,9 +284,9 @@ def finish(arm):
     optics=LIB["MATERIAL"]["boundary_readback"](source,source,after,guards)
     side=runpy.run_path(str(HERE/"side_transfer.py"))
     readings={k:side["region_readback"](source,after,disabled,mask&(alpha>=.40)) for k,mask in eligible.items()}
-    palette=PAINT.load(out/"guide-receipt.json")
     PAINT.save(out/"export-receipt.json",{"hypit":receipt,"gain":gain,
                                         "protection":optics,"color":readings,"guide":palette,
+                                        "native_optical_core_restored":optical_core is not None,
                                         "rank3":PAINT.load(out/"rank3.json"),
                                         "vae_jobs":{key:PAINT.load(out/key/"receipt.json") for key in ("guide-encode","edited-decode")}})
     print(arm,readings,optics,flush=True)
@@ -334,9 +409,19 @@ if __name__=="__main__":
     cli.add_argument("--point",type=int,nargs=2)
     cli.add_argument("--pick",action="store_true")
     cli.add_argument("--stride",type=int,default=6)
+    cli.add_argument("--workspace",type=Path,default=WORK)
+    cli.add_argument("--rear-boundary",action="store_true",
+                     help="Track both side windows and refine their borders and the rear lights")
+    cli.add_argument("--native-rail",type=Path,help="Original camera file preceding the scaled delivery input")
+    cli.add_argument("--material-weights",type=Path,help="Local DMS46 material weights for the native rail")
+    cli.add_argument("--first-capture-frame",type=int,default=69)
     cli.add_argument("--models",type=Path,nargs="+",
                      default=[WORK/"yolo11n-seg.onnx",WORK/"real-cars-800.onnx",WORK/"car_parts_seg.onnx"])
     options=cli.parse_args()
+    WORK=options.workspace.resolve()
+    SOURCE=WORK/"source.mp4"
+    if options.native_rail and not (options.rear_boundary and options.material_weights):
+        cli.error("--native-rail requires --rear-boundary and --material-weights")
     if options.step=="neutral":
         prepare_neutral()
     elif options.step=="review":
@@ -344,6 +429,7 @@ if __name__=="__main__":
     elif options.arm is None:
         cli.error("specify the automatic or manual arm")
     elif options.step=="mask":
-        prepare_masks(options.arm,options.point,options.pick,options.stride,options.models)
+        inputs=(options.native_rail,options.material_weights,options.first_capture_frame) if options.native_rail else None
+        prepare_masks(options.arm,options.point,options.pick,options.stride,options.models,options.rear_boundary,inputs)
     else:
         {"guide":guide,"native":native,"finish":finish}[options.step](options.arm)

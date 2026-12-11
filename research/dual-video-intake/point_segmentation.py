@@ -127,7 +127,7 @@ def clean(mask,minimum=16):
     return sizes[labeled]
 
 
-def base_parts(frame,car,detectors):
+def base_parts(frame,car,detectors,*,split_rear=False):
     h,w=frame.shape[:2]
     x,y,bw,bh=car.box
     px,py=round(.09*bw),round(.11*bh)
@@ -137,6 +137,10 @@ def base_parts(frame,car,detectors):
     roi=frame[y0:y1,x0:x1]
     # Use separate shape and part detectors. Parts must overlap this instance.
     masks={k:np.zeros(region.shape,bool) for k in ("glass","light","wheel","hardware")}
+    if split_rear:
+        masks.update({name:np.zeros(region.shape,bool) for name in
+                      ("rear_glass","front_side","rear_side","rear_light","paint_skin","roof_skin")})
+        silhouette_margin = cv2.dilate(region.astype(np.uint8), np.ones((7,7),np.uint8)) > 0
     groups={}
     for model in detectors:
         for det in model.detect(roi,.19):
@@ -144,6 +148,19 @@ def base_parts(frame,car,detectors):
             if np.count_nonzero(bitmap & region)<.60*np.count_nonzero(bitmap):
                 continue
             name=det.name
+            if split_rear:
+                material={
+                    "back windshield":"rear_glass","back glass":"rear_glass",
+                    "front window":"front_side","back window":"rear_side",
+                    "tail light":"rear_light","back light":"rear_light",
+                    "back left light":"rear_light","back right light":"rear_light",
+                }.get(name)
+                if material is not None:
+                    masks[material]|=bitmap & region
+                if name == "roof":
+                    masks["roof_skin"] |= bitmap & silhouette_margin
+                if any(part in name for part in ("door", "fender", "quarter panel", "roof", "trunk", "tailgate")):
+                    masks["paint_skin"] |= bitmap & silhouette_margin
             if name in GLASS or any(s in name for s in ("window","glass","windshield")):
                 name="glass"
             elif name in WHEELS or "wheel" in name:
@@ -239,7 +256,7 @@ def refine(image,labels):
     return {"paint":paint,"metal":metal,"glass":inner,"seal":seal,**guards}
 
 
-def collect(source,point,anchor,vehicle,detectors,stride):
+def collect(source,point,anchor,vehicle,detectors,stride,*,boundary_refiner=None):
     """Point selects one vehicle. The other frames and parts use model output."""
     indices=sorted(set(range(0,len(source),stride))|{anchor,len(source)-1})
     chosen={anchor:nearest_click(vehicle.detect(source[anchor],.2,VEHICLES),point)}
@@ -255,9 +272,11 @@ def collect(source,point,anchor,vehicle,detectors,stride):
     keys={}
     support={}
     for i,car in chosen.items():
-        keys[i],support[i]=base_parts(source[i],car,detectors)
+        keys[i],support[i]=base_parts(source[i],car,detectors,split_rear=boundary_refiner is not None)
     repair_intermittent_wheels(source,keys)
     dense=optical_states(source,keys)
+    if boundary_refiner is not None:
+        return boundary_refiner(source,dense),support
     return [refine(frame,labels) for frame,labels in zip(source,dense,strict=True)],support
 
 

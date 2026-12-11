@@ -354,6 +354,64 @@ def render_point_matte_update():
     print(output)
 
 
+def render_painted_rail_update():
+    work = ROOT / ".runtime/external-painted-rail"
+    evidence = json.loads((work / "rail-results.json").read_text())
+    if evidence.get("quality") != "accepted":
+        raise ValueError("Review the complete rail export before publishing the report.")
+    source, doc, _ = editable_section()
+    cover = [doc.paragraphs[0], *doc.tables[0].cell(2, 1).paragraphs]
+    for paragraph in cover:
+        for run in paragraph.runs:
+            if "2026 年 12 月 10 日" in run.text:
+                run.text = run.text.replace("2026 年 12 月 10 日", "2026 年 12 月 11 日")
+    paragraphs = doc.paragraphs
+    position = next(i for i, paragraph in enumerate(paragraphs)
+                    if any(mark.get(qn("w:name")) == "external_point_matte"
+                           for mark in paragraph._p.xpath("./w:bookmarkStart")))
+    lead, figure, caption, method, timing, optics, limits, sources = paragraphs[position+1:position+9]
+    lead.runs[0].text = (
+        "同一条六秒林道侧后实拍。一次点击锁定车辆，将 4K 原素材与交付画面逐帧配准，"
+        "修整后半段发灰的金属窗沿。黑色密封条、玻璃和尾灯沿原片保护。"
+    )
+    revise_figure(doc, figure, work / "rail-word.jpg",
+                  "4.50、5.67 和 5.958 秒的 4K 原素材、修前成片与修后成片同位置放大。")
+    caption.runs[0].text = "图 172　晚段三个时刻的同秒放大。三栏依次为 4K 原素材、修前和修后。"
+    before, after = evidence["before"], evidence["after"]
+    wall = evidence["click"]["browser_point_to_ack_seconds"] + evidence["mask_run"]["mask_model_and_tracking_wall_s"]
+    registered = evidence["registration"]["frames"]
+    lens = evidence["source_emitter"]["emitter"]
+    old_iou = evidence["fixed_manual_iou"]["before"]
+    new_iou = evidence["fixed_manual_iou"]["after"]
+    rows = (
+        ("窗口边界", "用原片像素和部件预测确认可着色金属。窄边沿邻近漆面补漫反射色度，"
+                    "明暗变化沿用实拍。原 H3 VAE 编解码和隔离秩三写入后由 Hypit 输出。"),
+        ("计时与覆盖", f"单点到蒙版 {wall:.2f} 秒，原手工标注与传播耗时 110.51 秒。"
+                     f"后半段窗沿非高光区域的变色覆盖率 P10 从 {before['late_diffuse_coverage_p10']:.1%}"
+                     f" 到 {after['late_diffuse_coverage_p10']:.1%}。4K 配准覆盖 {len(registered)} 帧。"),
+        ("光学保护", f"后半段窗沿亮度纹理相关系数 P10 为 {after['late_texture_correlation_p10']:.3f}，"
+                    f"高光逐帧亮度均差 P95 为 {after['late_highlight_luma_mae_p95']:.2f}/255。"
+                    f"原片可见灯芯逐帧 RGB 均差 P95 为 {lens['after_rgb_mae_p95']:.2f}/255。"),
+        ("参考口径", f"沿用旧手工轮廓时，窗沿、密封条、尾灯交并比中位数分别为 "
+                    f"{old_iou['metal']['median_iou']:.1%}→{new_iou['metal']['median_iou']:.1%}、"
+                    f"{old_iou['seal']['median_iou']:.1%}→{new_iou['seal']['median_iou']:.1%}、"
+                    f"{old_iou['light']['median_iou']:.1%}→{new_iou['light']['median_iou']:.1%}。"
+                    "部分旧轮廓与原片可见边缘有偏移，本次保留 4K 同秒图和固定区域回读。"),
+    )
+    for paragraph, (label, body) in zip((method, timing, optics, limits), rows, strict=True):
+        paragraph.runs[0].text = label + "　"
+        paragraph.runs[1].text = body
+    revise_links(sources, (
+        ("修前完整视频", MEDIA + "rear-painted-rail-before.mp4"),
+        ("修后完整视频", MEDIA + "rear-painted-rail-after.mp4"),
+        ("同秒放大", ARTIFACT_ROOT + "research/dual-video-intake/rear-painted-rail-detail.jpg"),
+        ("实测数据", ARTIFACT_ROOT + "research/dual-video-intake/rear-painted-rail-results.json"),
+    ))
+    output = work / source.name
+    doc.save(output)
+    print(output)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
@@ -362,8 +420,11 @@ if __name__ == "__main__":
     mode.add_argument("--panel-light", action="store_true")
     mode.add_argument("--side-transfer", action="store_true")
     mode.add_argument("--point-matte", action="store_true")
+    mode.add_argument("--painted-rail", action="store_true")
     args = parser.parse_args()
-    if args.point_matte:
+    if args.painted_rail:
+        render_painted_rail_update()
+    elif args.point_matte:
         render_point_matte_update()
     elif args.side_transfer:
         render_side_transfer_update()

@@ -159,7 +159,7 @@ def generate_guide(source, scope, calibration):
 
 def guide_from_panels(source,alpha,lamps,panels,weights,vertical,calibration,*,
                       sun_frames=slice(28,92),shade_frames=slice(132,144),fascia=(3,4),
-                      narrow_metal=None):
+                      narrow_metal=None,lamp_halo=(2.,14.,.30)):
     light = plate_lighting(source, panels,sun_frames,shade_frames)
     guide = np.empty_like(source)
     inputs = zip(source,alpha,lamps,weights,vertical,light,strict=True)
@@ -181,9 +181,10 @@ def guide_from_panels(source,alpha,lamps,panels,weights,vertical,calibration,*,
         # Keep the real sharp glints and sky tint, with a smaller response in diffuse paint.
         upper = (1.-SMOOTH(v,.10,.70)) * SMOOTH(y,.010,.065)
         lamp_dist = cv2.distanceTransform((~lamp).astype(np.uint8),cv2.DIST_L2,5)
-        halo = (1.-SMOOTH(lamp_dist,2.,14.)) * SMOOTH(y,.029,.18)
+        inner,outer,strength = lamp_halo
+        halo = (1.-SMOOTH(lamp_dist,inner,outer)) * SMOOTH(y,.029,.18)
         clear = np.clip(.18 + .20*SMOOTH(y,.032,.18) + .53*ridge
-                        + .18*sky + .19*upper + .30*halo, .15, .94)
+                        + .18*sky + .19*upper + strength*halo, .15, .94)
         if narrow_metal is not None:
             # The small metal rail keeps its colored base. Preserve the strongest
             # source glints rather than letting broad gray reflections hide the base.
