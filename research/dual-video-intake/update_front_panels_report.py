@@ -528,6 +528,52 @@ def render_cross_model_rail_review():
     print(output)
 
 
+def render_cross_model_rail_target():
+    work = ROOT / ".runtime/external-cross-car/rail-target"
+    evidence = json.loads((work / "rear-cross-model-rail-target-results.json").read_text())
+    if evidence.get("quality") != "accepted":
+        raise ValueError("Review the complete export and the final seal before publication.")
+    source, doc, _ = editable_section()
+    position = next(i for i, paragraph in enumerate(doc.paragraphs)
+                    if any(mark.get(qn("w:name")) == "external_cross_model_rail"
+                           for mark in paragraph._p.xpath("./w:bookmarkStart")))
+    lead, figure, caption, diagnosis, method, metrics, scope, links = doc.paragraphs[position+1:position+9]
+    lead.runs[0].text = (
+        "沿用奔驰 380 SL 的 144 帧、原点击、自动蒙版和原 H3 潜变量。"
+        "后半段窗沿覆盖率 P10 的目标为 90.7%，并逐像素复核 5.958 秒黑边与全段尾灯。"
+    )
+    revise_figure(doc, figure, work / "rear-cross-model-5p958.jpg",
+                  "第 144 帧的原片、修前和修后。下排放大后窗黑边与金属底色的交界。")
+    caption.runs[0].text = "图 173　5.958 秒同位置放大。三栏依次为原片、修前和修后。"
+    before, after = evidence["summary"]["before"], evidence["summary"]["after"]
+    last = evidence["frames"]["after"][-1]
+    dark = evidence["stage"][-1]
+    readings = (
+        ("归因", "先前复查发现，多数漏色来自边界限色和最终编码。本轮逐帧对比同片已交付的颜色与 H3 解码后合成的颜色。"
+         "即使一个 2×2 采样内全是可写像素，窄金属的颜色也可能被周围取样稀释。"),
+        ("处理", "只在该采样完全可写且远离原片暗边及尾灯的已确认金属上，沿原编辑色向有限补偿。"
+         "保留原亮度与尖亮反光，保持同一 ModelArts 原 H3 VAE 和隔离秩三解码结果，由 Hypit 重新导出。"),
+        ("读数", f"后半段窗沿覆盖率 P10 从 {before['late_rail_diffuse_coverage_p10']:.1%} 到 {after['late_rail_diffuse_coverage_p10']:.1%}。"
+         f"最后一帧覆盖率为 {last['diffuse_coverage_at_12']:.1%}，补回 {dark['pixels_gained_same_scope']} 个达标像素。"
+         f"该帧 {dark['black_sample_pixels']:,} 个自动暗边取样像素及独立黑边取样的 RGB 与修前逐像素相同。"),
+        ("验收", f"全段尾灯保护区 RGB 与修前一致。窗沿高光亮度均差 P95 为 {after['highlight_luma_mae_p95']:.2f}/255。"
+         "只验收本条连续镜头，前后视频同为六秒，24 fps。"),
+    )
+    for paragraph, (label, text) in zip((diagnosis, method, metrics, scope), readings, strict=True):
+        paragraph.runs[0].text = label + "　"
+        paragraph.runs[1].text = text
+    revise_links(links, (
+        ("原片", MEDIA + "rear-cross-model-original.mp4"),
+        ("修前完整视频", MEDIA + "rear-cross-model-rail-after.mp4"),
+        ("修后完整视频", MEDIA + "rear-cross-model-rail-target.mp4"),
+        ("5.958 秒放大", ARTIFACT_ROOT + "research/dual-video-intake/rear-cross-model-5p958.jpg"),
+        ("逐帧数据", ARTIFACT_ROOT + "research/dual-video-intake/rear-cross-model-rail-target-results.json"),
+    ))
+    target = work / source.name
+    doc.save(target)
+    print(target)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
@@ -539,8 +585,11 @@ if __name__ == "__main__":
     mode.add_argument("--painted-rail", action="store_true")
     mode.add_argument("--cross-model", action="store_true")
     mode.add_argument("--cross-model-rail-review", action="store_true")
+    mode.add_argument("--cross-model-rail-target", action="store_true")
     args = parser.parse_args()
-    if args.cross_model_rail_review:
+    if args.cross_model_rail_target:
+        render_cross_model_rail_target()
+    elif args.cross_model_rail_review:
         render_cross_model_rail_review()
     elif args.cross_model:
         render_cross_model_update()

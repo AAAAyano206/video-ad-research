@@ -258,7 +258,7 @@ def prepare_neutral():
     CASE["job"](WORK,"neutral-decode","decode",latent)
 
 
-def finish(arm,recover_rail_chroma=False):
+def finish(arm,recover_rail_chroma=False,rail_delivery_reference=None):
     out=WORK/arm
     shutil.copy2(SOURCE,out/"source.mp4")
     source=PANELS["read"](SOURCE)
@@ -286,8 +286,13 @@ def finish(arm,recover_rail_chroma=False):
         eligible={k:z[k] for k in ("paint","metal")}
     if optical_core is not None:
         from native_rail import protect_shared_chroma
-        protect_shared_chroma(source,result,alpha,guards["glass"]|guards["seal"]|guards["light"]|optical_core,
-                              LUMA,confirmed,guards["light"])
+        optical = guards["glass"]|guards["seal"]|guards["light"]|optical_core
+        protect_shared_chroma(source,result,alpha,optical,LUMA,confirmed,guards["light"])
+        if rail_delivery_reference is not None:
+            from native_rail import compensate_delivery_loss
+            reference = PANELS["read"](rail_delivery_reference)
+            held = optical|guards["hardware"]|guards["wheel"]
+            compensate_delivery_loss(source,result,reference,alpha,confirmed,optical,held,guards["light"],LUMA)
     for mask in (alpha==0,*guards.values()):
         if not np.array_equal(result[mask],source[mask]):
             raise ValueError("Protected pixels differ before final codec")
@@ -301,6 +306,7 @@ def finish(arm,recover_rail_chroma=False):
                                         "protection":optics,"color":readings,"guide":palette,
                                         "native_optical_core_restored":optical_core is not None,
                                         "rail_chroma_recovery":recover_rail_chroma,
+                                        "rail_delivery_reference_sha256":FOREST.digest(rail_delivery_reference) if rail_delivery_reference is not None else None,
                                         "rank3":PAINT.load(out/"rank3.json"),
                                         "vae_jobs":{key:PAINT.load(out/key/"receipt.json") for key in ("guide-encode","edited-decode")}})
     print(arm,readings,optics,flush=True)
@@ -430,6 +436,7 @@ if __name__=="__main__":
     cli.add_argument("--material-weights",type=Path,help="Local DMS46 material weights for the native rail")
     cli.add_argument("--rear-optics-transfer",action="store_true",help="Protect paired rear lamps, rubber, and reflective hardware with source evidence")
     cli.add_argument("--recover-rail-chroma",action="store_true",help="Recover diffuse metal color in shared chroma samples during finish")
+    cli.add_argument("--rail-delivery-reference",type=Path,help="Prior same-source export for measuring confirmed rail color loss")
     cli.add_argument("--first-capture-frame",type=int,default=69)
     cli.add_argument("--models",type=Path,nargs="+",
                      default=[WORK/"yolo11n-seg.onnx",WORK/"real-cars-800.onnx",WORK/"car_parts_seg.onnx"])
@@ -442,6 +449,8 @@ if __name__=="__main__":
         cli.error("--rear-optics-transfer requires --native-rail")
     if options.recover_rail_chroma and options.step!="finish":
         cli.error("--recover-rail-chroma applies to the finish step")
+    if options.rail_delivery_reference and not options.recover_rail_chroma:
+        cli.error("--rail-delivery-reference requires --recover-rail-chroma")
     if options.step=="neutral":
         prepare_neutral()
     elif options.step=="review":
@@ -452,6 +461,6 @@ if __name__=="__main__":
         inputs=(options.native_rail,options.material_weights,options.first_capture_frame) if options.native_rail else None
         prepare_masks(options.arm,options.point,options.pick,options.stride,options.models,options.rear_boundary,inputs,options.rear_optics_transfer)
     elif options.step=="finish":
-        finish(options.arm,options.recover_rail_chroma)
+        finish(options.arm,options.recover_rail_chroma,options.rail_delivery_reference)
     else:
         {"guide":guide,"native":native}[options.step](options.arm)

@@ -218,3 +218,29 @@ def protect_shared_chroma(source, images, alpha, guarded, luma, rail=None, light
         luminance=(delta @ luma)[:,None]
         value=original[transition]+luminance+(delta-luminance)*room[transition,None]
         frame[transition]=np.rint(np.clip(value,0,255)).astype(np.uint8)
+
+
+def compensate_delivery_loss(source, images, reference, alpha, rail, optical, forbidden, lights, luma):
+    """Use measured export loss to restore latent-derived color in safe rail samples."""
+    red = np.array([1.,-.5,-.5],np.float32)
+    for original,image,delivered,matte,metal,glass,held,lamp in zip(
+            source,images,reference,alpha,rail,optical,forbidden,lights,strict=True):
+        rgb = original.astype(np.float32)
+        y = rgb @ luma
+        local = cv2.GaussianBlur(y,(0,0),2.)
+        predicted = image.astype(np.float32)-rgb
+        color = predicted-(predicted @ luma)[...,None]
+        intended = color @ red
+        observed = (delivered.astype(np.float32)-rgb) @ red
+        dark_optical = glass & (y < 105.) & ((y+9. < local) | (y < 70.))
+        editable_samples = sample_mean(held) == 0.
+        interior = editable_samples.repeat(2,axis=0).repeat(2,axis=1)
+        distinct = ~dilate(dark_optical,4) & ~dilate(lamp,5)
+        diffuse = (y > 68.) & (y < 212.) & ~((y-local > 25.) & (y > 153.))
+        write = metal & interior & distinct & diffuse & ~held & (matte > .33) & (intended > 14.)
+        # Drain only a limited part of the measured loss. Keep the local hue
+        # direction and luminance that came from the earlier decoded edit.
+        missing = np.clip(.78*intended-observed,0.,24.)
+        gain = np.minimum(1.2*missing/np.maximum(intended,1.),.95)
+        updated = image[write].astype(np.float32)+gain[write,None]*color[write]
+        image[write] = np.rint(np.clip(updated,0,255)).astype(np.uint8)
