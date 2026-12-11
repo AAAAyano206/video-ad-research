@@ -1,5 +1,6 @@
 """Update the external-shot media and measured reflection evidence on page 95."""
 import argparse
+from copy import deepcopy
 import json
 
 from docx import Document
@@ -412,6 +413,72 @@ def render_painted_rail_update():
     print(output)
 
 
+def render_cross_model_update():
+    work = ROOT / ".runtime/external-cross-car"
+    evidence = json.loads((work / "rear-cross-model-results.json").read_text())
+    if evidence.get("quality") != "accepted":
+        raise ValueError("The complete cross-model export must pass review before publication.")
+    source, doc, _ = editable_section()
+    locator = "external_cross_model_rail"
+    title = "侧后实拍跨车型换漆复验"
+    previous = [p for p in doc.paragraphs if p.style.name == "Unified Toc"][-1]
+    following = next(p for p in doc.paragraphs if p._p is previous._p.getnext())
+    entry = following.insert_paragraph_before(style=previous.style)
+    entry._p.replace(entry._p.get_or_add_pPr(), deepcopy(previous._p.pPr))
+    entry.add_run("14.1　")
+    link(entry, title, locator)
+    entry.add_run("\t98")
+    previous_sources = doc.paragraphs[-1]
+    previous_sources.add_run("　")
+    link(previous_sources, "跨车型复验 · 第 98 页", locator)
+
+    kicker = doc.add_paragraph("第 14 章　原片配准与部件保护　", style="Unified Kicker")
+    kicker.paragraph_format.page_break_before = True
+    kicker.paragraph_format.keep_with_next = True
+    link(kicker, "目录", "toc")
+    heading = doc.add_paragraph(title, style="Heading 2")
+    bookmark(doc, heading, locator)
+    doc.add_paragraph(
+        "新素材为奔驰 380 SL 林道侧后实拍。连续取 144 帧，统一为 24 fps、6 秒。只点一次车，两组共用该坐标。"
+        "原素材为 1080 × 1920，裁切并配准到交付帧，保留树影和亮处交替时的车身纹理。",
+        style="Unified Lead",
+    )
+    figure = doc.add_paragraph(style="Unified Figure")
+    picture = figure.add_run().add_picture(str(work / "rear-cross-model-word.jpg"), width=Inches(6.25))
+    picture._inline.docPr.set("descr", "同一时刻的原片、旧规则成片与补齐保护规则后的成片，展示漆面、窗沿、车牌与尾灯。")
+    doc.add_paragraph("图 173　原片、旧规则和修正版的同秒放大。白色尖亮带保留原片亮度。", style="Unified Caption")
+    before, after = evidence["direct"]["summary"], evidence["final"]["summary"]
+    def worst_seal(arm):
+        return max(frame["witness"]["seal"]["rgb_mae"] for frame in evidence[arm]["by_frame"]
+                   if "seal" in frame["witness"])
+
+    for label, body in (
+        ("旧规则", "车身分件、原片配准和金属窗沿补色能直接运行。旧保护规则在车牌及个别琥珀色尾灯处漏检，成片退回。"),
+        ("改动", "从原片寻找相邻红灯芯、琥珀发光边、两灯之间的车牌和亮金属旁的黑色窄线。"
+         "自动加到保护区，再用实拍亮度约束反光。原 H3 VAE 在 ModelArts 编解码，隔离秩三写入潜变量，Hypit 输出成片。"),
+        ("同口径读数", f"后半段窗沿非高光覆盖率 P10 为 {after['late_rail_diffuse_coverage_p10']:.1%}。"
+         f"窗沿高光亮度均差 P95 从 {before['highlight_luma_mae_p95']:.2f} 降至 {after['highlight_luma_mae_p95']:.2f}/255。"
+         f"可见发光像素 RGB 均差 P95 从 {before['emitter_rgb_mae_p95']:.2f} 降至 {after['emitter_rgb_mae_p95']:.2f}/255。"
+         f"六个固定时刻中，黑边最差一处的 RGB 均差从 {worst_seal('direct'):.2f} 降至 {worst_seal('final'):.2f}/255。"),
+        ("验收范围", "修正版通过本条整段复核。重新计算部件蒙版时无需手工描边。"
+         "本次没有新增 H3 主模型参考图，复用九张存档材质样图，没有逐帧配对。"),
+    ):
+        paragraph = doc.add_paragraph(style="Normal")
+        paragraph.add_run(label + "　").bold = True
+        paragraph.add_run(body)
+    sources = doc.add_paragraph(style="Unified Link")
+    revise_links(sources, (
+        ("原片", MEDIA + "rear-cross-model-original.mp4"),
+        ("旧规则", MEDIA + "rear-cross-model-direct.mp4"),
+        ("修正版", MEDIA + "rear-cross-model-after.mp4"),
+        ("放大图与实测", ARTIFACT_ROOT + "research/dual-video-intake/README.md#侧后实拍跨车型换漆复验"),
+        ("实拍来源", evidence["source"]["source_asset"]),
+    ))
+    output = work / source.name
+    doc.save(output)
+    print(output)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
@@ -421,8 +488,11 @@ if __name__ == "__main__":
     mode.add_argument("--side-transfer", action="store_true")
     mode.add_argument("--point-matte", action="store_true")
     mode.add_argument("--painted-rail", action="store_true")
+    mode.add_argument("--cross-model", action="store_true")
     args = parser.parse_args()
-    if args.painted_rail:
+    if args.cross_model:
+        render_cross_model_update()
+    elif args.painted_rail:
         render_painted_rail_update()
     elif args.point_matte:
         render_point_matte_update()

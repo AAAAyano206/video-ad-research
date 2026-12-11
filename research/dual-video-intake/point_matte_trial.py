@@ -98,7 +98,7 @@ def auto_masks(source,point,stride,checkpoints,rear_boundary=False,native_rail=N
     return segmentation.collect(source,point,ANCHOR,vehicle,parts,stride)
 
 
-def prepare_masks(arm,point,interactive,stride,checkpoints,rear_boundary=False,rail_inputs=None):
+def prepare_masks(arm,point,interactive,stride,checkpoints,rear_boundary=False,rail_inputs=None,optics_transfer=False):
     source=PANELS["read"](SOURCE)
     out=WORK/arm
     out.mkdir(exist_ok=True)
@@ -115,7 +115,7 @@ def prepare_masks(arm,point,interactive,stride,checkpoints,rear_boundary=False,r
     start=time.perf_counter()
     if arm=="automatic":
         frames,support=auto_masks(source,point,stride,checkpoints,rear_boundary,
-                                   make_rail_partition(out,rail_inputs,stride) if rail_inputs else None)
+                                   make_rail_partition(out,rail_inputs,stride,optics_transfer) if rail_inputs else None)
     else:
         frames,support=manual_labels(source),{}
     arrays=mask_stack(frames)
@@ -125,6 +125,7 @@ def prepare_masks(arm,point,interactive,stride,checkpoints,rear_boundary=False,r
         receipt={"point":list(point),"anchor_frame":ANCHOR,"input_points":1,
                  "rear_boundary_refinement":rear_boundary,
                  "native_rail_refinement":rail_inputs is not None,
+                 "rear_optics_transfer":optics_transfer,
                  "point_wait_wall_s":user_wall,
                  "mask_model_and_tracking_wall_s":round(finished,3),
                  "key_detector_report":support,
@@ -140,7 +141,7 @@ def prepare_masks(arm,point,interactive,stride,checkpoints,rear_boundary=False,r
     print(arm, {k: round(float(np.median(v.sum((1,2)))),1) for k,v in arrays.items()},receipt["mask_model_and_tracking_wall_s" if arm=="automatic" else "mask_tracking_wall_s"],flush=True)
 
 
-def make_rail_partition(out,inputs,stride):
+def make_rail_partition(out,inputs,stride,optics_transfer=False):
     from native_rail import patch_rails
     from rear_boundary import tracked_side
     from rear_material_scope import material_partition
@@ -156,6 +157,10 @@ def make_rail_partition(out,inputs,stride):
         evidence=material_keys(source,dense,weights,stride)
         materials={name:np.stack([masks[name] for masks in evidence]) for name in evidence[0]}
         result,rail,expanded,alignment=patch_rails(source,states,base,side,rear,materials,capture,first_frame)
+        if optics_transfer:
+            from rear_optics import protect_rear_optics
+            additions=protect_rear_optics(source,dense,rear,result,rail)
+            PAINT.save(out/"rear-optics.json",{"columns":["seal","light","hardware"],"new_guard_pixels":additions})
         kernel=np.ones((5,5),np.uint8)
         protected=base["glass"]|base["seal"]
         optical_core=np.stack([cv2.erode(frame.astype(np.uint8),kernel)>0 for frame in protected])
@@ -218,6 +223,9 @@ def guide(arm):
     if rail is not None:
         from native_rail import reinforce_pigment
         reinforce_pigment(source,guidance,alpha,rail,paint,LUMA)
+    if mask_config.get("rear_optics_transfer",False):
+        from rear_optics import preserve_reflections
+        preserve_reflections(source,guidance,alpha,LUMA)
     small=np.stack([cv2.resize(frame,(384,256),interpolation=cv2.INTER_AREA) for frame in guidance])
     FOREST.cropped_input(out/"guide.mp4",small)
     np.save(out/"guide.npy",guidance,allow_pickle=False)
@@ -414,6 +422,7 @@ if __name__=="__main__":
                      help="Track both side windows and refine their borders and the rear lights")
     cli.add_argument("--native-rail",type=Path,help="Original camera file preceding the scaled delivery input")
     cli.add_argument("--material-weights",type=Path,help="Local DMS46 material weights for the native rail")
+    cli.add_argument("--rear-optics-transfer",action="store_true",help="Protect paired rear lamps, rubber, and reflective hardware with source evidence")
     cli.add_argument("--first-capture-frame",type=int,default=69)
     cli.add_argument("--models",type=Path,nargs="+",
                      default=[WORK/"yolo11n-seg.onnx",WORK/"real-cars-800.onnx",WORK/"car_parts_seg.onnx"])
@@ -422,6 +431,8 @@ if __name__=="__main__":
     SOURCE=WORK/"source.mp4"
     if options.native_rail and not (options.rear_boundary and options.material_weights):
         cli.error("--native-rail requires --rear-boundary and --material-weights")
+    if options.rear_optics_transfer and not options.native_rail:
+        cli.error("--rear-optics-transfer requires --native-rail")
     if options.step=="neutral":
         prepare_neutral()
     elif options.step=="review":
@@ -430,6 +441,6 @@ if __name__=="__main__":
         cli.error("specify the automatic or manual arm")
     elif options.step=="mask":
         inputs=(options.native_rail,options.material_weights,options.first_capture_frame) if options.native_rail else None
-        prepare_masks(options.arm,options.point,options.pick,options.stride,options.models,options.rear_boundary,inputs)
+        prepare_masks(options.arm,options.point,options.pick,options.stride,options.models,options.rear_boundary,inputs,options.rear_optics_transfer)
     else:
         {"guide":guide,"native":native,"finish":finish}[options.step](options.arm)
