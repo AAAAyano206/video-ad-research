@@ -258,7 +258,7 @@ def prepare_neutral():
     CASE["job"](WORK,"neutral-decode","decode",latent)
 
 
-def finish(arm):
+def finish(arm,recover_rail_chroma=False):
     out=WORK/arm
     shutil.copy2(SOURCE,out/"source.mp4")
     source=PANELS["read"](SOURCE)
@@ -267,9 +267,13 @@ def finish(arm):
     palette=PAINT.load(out/"guide-receipt.json")
     rail_file=out/"rail.npz"
     optical_core=None
+    confirmed=None
     if palette.get("native_rail_diffuse_fit",False):
         with np.load(rail_file,allow_pickle=False) as rail:
             optical_core=rail["optical_core"]
+            confirmed=rail["confirmed"] if recover_rail_chroma else None
+    elif recover_rail_chroma:
+        raise ValueError("Rail chroma recovery requires the registered single-point rail masks")
     neutral=FOREST.from_cpu(WORK/"neutral-decode/hero.mp4").astype(np.float32)
     decoded=FOREST.from_cpu(out/"edited-decode/hero.mp4").astype(np.float32)
     result,disabled,gain=PANELS["compose"](source,guide_frame,alpha,decoded-neutral)
@@ -282,7 +286,8 @@ def finish(arm):
         eligible={k:z[k] for k in ("paint","metal")}
     if optical_core is not None:
         from native_rail import protect_shared_chroma
-        protect_shared_chroma(source,result,alpha,guards["glass"]|guards["seal"]|guards["light"]|optical_core,LUMA)
+        protect_shared_chroma(source,result,alpha,guards["glass"]|guards["seal"]|guards["light"]|optical_core,
+                              LUMA,confirmed,guards["light"])
     for mask in (alpha==0,*guards.values()):
         if not np.array_equal(result[mask],source[mask]):
             raise ValueError("Protected pixels differ before final codec")
@@ -295,6 +300,7 @@ def finish(arm):
     PAINT.save(out/"export-receipt.json",{"hypit":receipt,"gain":gain,
                                         "protection":optics,"color":readings,"guide":palette,
                                         "native_optical_core_restored":optical_core is not None,
+                                        "rail_chroma_recovery":recover_rail_chroma,
                                         "rank3":PAINT.load(out/"rank3.json"),
                                         "vae_jobs":{key:PAINT.load(out/key/"receipt.json") for key in ("guide-encode","edited-decode")}})
     print(arm,readings,optics,flush=True)
@@ -423,6 +429,7 @@ if __name__=="__main__":
     cli.add_argument("--native-rail",type=Path,help="Original camera file preceding the scaled delivery input")
     cli.add_argument("--material-weights",type=Path,help="Local DMS46 material weights for the native rail")
     cli.add_argument("--rear-optics-transfer",action="store_true",help="Protect paired rear lamps, rubber, and reflective hardware with source evidence")
+    cli.add_argument("--recover-rail-chroma",action="store_true",help="Recover diffuse metal color in shared chroma samples during finish")
     cli.add_argument("--first-capture-frame",type=int,default=69)
     cli.add_argument("--models",type=Path,nargs="+",
                      default=[WORK/"yolo11n-seg.onnx",WORK/"real-cars-800.onnx",WORK/"car_parts_seg.onnx"])
@@ -433,6 +440,8 @@ if __name__=="__main__":
         cli.error("--native-rail requires --rear-boundary and --material-weights")
     if options.rear_optics_transfer and not options.native_rail:
         cli.error("--rear-optics-transfer requires --native-rail")
+    if options.recover_rail_chroma and options.step!="finish":
+        cli.error("--recover-rail-chroma applies to the finish step")
     if options.step=="neutral":
         prepare_neutral()
     elif options.step=="review":
@@ -442,5 +451,7 @@ if __name__=="__main__":
     elif options.step=="mask":
         inputs=(options.native_rail,options.material_weights,options.first_capture_frame) if options.native_rail else None
         prepare_masks(options.arm,options.point,options.pick,options.stride,options.models,options.rear_boundary,inputs,options.rear_optics_transfer)
+    elif options.step=="finish":
+        finish(options.arm,options.recover_rail_chroma)
     else:
-        {"guide":guide,"native":native,"finish":finish}[options.step](options.arm)
+        {"guide":guide,"native":native}[options.step](options.arm)

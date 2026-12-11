@@ -172,12 +172,47 @@ def reinforce_pigment(source, guide, alpha, rail, paint, luma):
         # variation in the red adjustment's spatial weight.
         target[zone]=np.rint(np.clip(new_rgb,0,255)).astype(np.uint8)
 
-def protect_shared_chroma(source, images, alpha, guarded, luma):
+def sample_mean(values):
+    height, width = values.shape
+    return values.reshape(height//2, 2, width//2, 2).mean(axis=(1,3))
+
+
+def restore_rail_chroma(original, frame, matte, mask, rail, lights, room, luma):
+    """Compensate confirmed metal by a limited amount within shared color samples."""
+    rgb = original.astype(np.float32)
+    y = rgb @ luma
+    local = cv2.GaussianBlur(y,(0,0),2.)
+    dull = (y > 77.) & (y < 209.) & ~((y-local > 26.) & (y > 155.))
+    metal = rail & dull & ~mask & (matte > .30) & ~dilate(lights,3)
+    red = (frame.astype(np.float32)-rgb) @ np.array([1.,-.5,-.5],np.float32)
+    # Estimate how much red reaches one 4:2:0 sample after boundary damping.
+    # Reallocate within a sample only if at least two pixels are editable.
+    available = sample_mean(metal*np.maximum(red,0.))
+    predicted = sample_mean(np.where(mask,0.,red*room))
+    needed = np.clip(19.-predicted,0.,10.)
+    gain = np.divide(needed,available,out=np.zeros_like(available),where=available>0.)
+    gain = np.minimum(gain,.65)
+    held_fraction = sample_mean(mask)
+    eligible = (held_fraction <= .50) & (held_fraction > 0.)
+    # Preserve the measured dark rim next to the targeted part. The lower
+    # budget limits chroma spreading into the very dark original pixels.
+    dark_rim = mask & (y < 96.) & ((y+10. < local) | (y < 64.))
+    same_sample = sample_mean(dark_rim) > 0.
+    close_rim = sample_mean(dilate(dark_rim,1)) > 0.
+    seal_budget = np.where(same_sample,.32,np.where(close_rim,.62,1.))
+    gain *= eligible * seal_budget
+    increase = gain.repeat(2,axis=0).repeat(2,axis=1)
+    return np.minimum(room+increase*metal,1.)
+
+
+def protect_shared_chroma(source, images, alpha, guarded, luma, rail=None, lights=None):
     """Reduce new chroma at a protected part's 4:2:0 sample boundary."""
-    for original,frame,matte,mask in zip(source,images,alpha,guarded,strict=True):
+    for i,(original,frame,matte,mask) in enumerate(zip(source,images,alpha,guarded,strict=True)):
         h,w=mask.shape
         count=mask.reshape(h//2,2,w//2,2).sum(axis=(1,3))
         room=np.repeat(np.repeat((1.-count/4.)**1.35,2,axis=0),2,axis=1)
+        if rail is not None:
+            room=restore_rail_chroma(original,frame,matte,mask,rail[i],lights[i],room,luma)
         transition=(room<1)&~mask&(matte>0)
         delta=frame[transition].astype(np.float32)-original[transition]
         luminance=(delta @ luma)[:,None]
